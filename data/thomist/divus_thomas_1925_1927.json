@@ -1,0 +1,41 @@
+{
+  "work": "Fr. Luis Urbano, O.P. — Divus Thomas Treatises on Relativity & Time (1925–1927)",
+  "author": "Fr. Luis Urbano, O.P. (Doctor en Ciencias Físicas, Real Convento de Predicadores, Valencia)",
+  "source_files": [
+    "Relativity Text.html",
+    "Urbano-EinsteinSantoToms-1925.pdf",
+    "Urbano-EinsteinSantoToms-1925 (1).pdf"
+  ],
+  "journal": "Divus Thomas (Piacenza / Edizioni Studio Domenicano), Vol. 28 (1925) & Respuesta a un Crítico Novísimo (1927)",
+  "parts": [
+    {
+      "id": "DT-PART-I-1925",
+      "pages": "Vol. 28 (1925), pp. 26–64",
+      "topics": [
+        "Preámbulo (Weyl on space, time, and matter; three-fold philosophical, mathematical, and physical inquiry)",
+        "I. Se plantea la cuestión (Thomist opposition to Galileo/Descartes/Newton; Newton's tempus absolutum vs. relativum; Balmes)",
+        "II. Se exponen los argumentos en contrario (Arguments 1–7: Rossi & Maritain; Vial on simultaneity; Mélizan on scientific time; de Medio & Ubach on local time; Ibeas & Eddington on Minkowski's four-dimensional interval; clock paradox; two observers)",
+        "III. Teorías relativistas acerca del tiempo (6 April 1922 Société Française de Philosophie with Langevin, Brunschvicg, Bergson, Einstein; Lorentz local time; Minkowski continuum; Lémeray; relativity of simultaneity on the train & Nova Persei 1901/1871; past/future light-cone regions)"
+      ]
+    },
+    {
+      "id": "DT-PART-II-1925",
+      "pages": "Vol. 28 (1925), pp. 669–719",
+      "topics": [
+        "IV. Las Doctrinas Tomistas (Aristotle & Aquinas Com. in Phys. III–IV; soul & time; cognitive reciprocity of time & motion; measurement of duration; intrinsic vs. extrinsic time; continuous/incommensurable measure; analysis of the now [nunc]; eternity [tota simul] & aevum; creation of the temporal Universe by divine will)",
+        "V. Conclusiones Harmónicas (11 Einsteinian conclusions & 11 Thomistic conclusions)",
+        "VI. Solución de las Objeciones (Replies 1–7 to Maritain, Vial, Mélizan, de Medio, Ubach, Ibeas, Eddington, and Gredt)"
+      ]
+    },
+    {
+      "id": "DT-CRITICO-NOVISIMO-1927",
+      "pages": "Respuesta a un Crítico Novísimo (1927)",
+      "topics": [
+        "Aclaraciones acerca del Espacio",
+        "Observaciones relativas al Tiempo & Nuevo análisis del movimiento local",
+        "Influencia del alma en el tiempo & Confusión de lo subjetivo y lo objetivo",
+        "El asombro del nuevo crítico & Textos comprobatorios (1–18)"
+      ]
+    }
+  ]
+}

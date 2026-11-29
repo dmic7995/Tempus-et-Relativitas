@@ -1,0 +1,23 @@
+{
+  "work": "Einstein y Santo Tomás: Estudio crítico de las teorías relativistas (Madrid, 1926)",
+  "author": "R. P. Fr. Luis Urbano, O.P.",
+  "imprint": "Biblioteca de Tomistas Españoles, Vol. II — Madrid: La Ciencia Tomista / Valencia: Real Convento de Predicadores, 1926 (272 pp.)",
+  "source_files": [
+    "Urbano_Einstein_y_Santo_Tomas_ES.pdf",
+    "Urbano_Einstein_and_St_Thomas_EN.pdf",
+    "Draft Translation set.pdf"
+  ],
+  "v28_metrics": {
+    "total_sections": 33,
+    "verified_sections": 33,
+    "total_spanish_words": 113317,
+    "divus_thomas_modules": 42
+  },
+  "key_thomist_doctrines_mapped": [
+    "Realismo templado (moderate realism) and abstraction of universals (Sum. Theol. I, q. 85, a. 2; De Veritate q. 4, a. 2)",
+    "Real distinction between corporeal substance and dimensive quantity (Sum. Theol. III, q. 77, aa. 1–2; De Generatione et Corruptione lect. 11)",
+    "Locus as terminus continentis immobilis primum and extrinsic order to the primum mobile vs. Nys's lieu interne",
+    "Impossibility of actual infinite body and actual vacuum; finitude without external boundary ('finito y no limitado')",
+    "Time as numerus motus secundum prius et posterius, relation to the rational soul, aevum, and eternity (tota simul)"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "work": "Mensura, Numerus, Pondus — Philosophical & Thomist Apparatus",
+  "source_file": "Mensura_Numerus_Pondus_Relativity_and_Quantum_Theory.pdf",
+  "pre_1955_rule": "Strictly pre-1955 Catholic and Scholastic sources only.",
+  "prolegomena_seven_questions": [
+    "I. What is space? (Aristotle Physics IV.1–9; Aquinas In IV Physicorum; Newton vs. Einstein)",
+    "II. What is time? (St. Augustine Confessions XI; Aristotle Physics IV.10–14; Aquinas In IV Physicorum & S. Th. I, q. 10)",
+    "III. What happens when things move? (Actus existentis in potentia; omne quod movetur ab alio movetur; continuity vs. quanta/stationary states)",
+    "IV. What is light? (Lux, lumen, radius, splendor; illuminatio; Grosseteste De luce; corpuscles, waves, electromagnetic field, quanta)",
+    "V. What happens when we see things moving? (Sensibilia communia; finite signal speed from Rømer & Bradley to Einstein simultaneity)",
+    "VI. What happens when we, moving, see things move? (Per se vs. per accidens motion; Oresme, Galileo, Michelson-Morley)",
+    "VII. Where does this end? (Primum mobile and prima via unmoved mover vs. relativistic invariants and non-privileged frames)"
+  ],
+  "three_thomist_stances_1919_1955": [
+    {
+      "stance": "Critical stance",
+      "representatives": ["J. Maritain (1924, 1932)", "Dominican manual tradition (Hugon)"],
+      "thesis": "Relativity is valid as a physico-mathematical construction and measure relative to a frame, but does not overturn the ontological being of time, space, or motion; invariance is not relativism."
+    },
+    {
+      "stance": "Separating stance",
+      "representatives": ["D. Nys (1922)", "H. Dopp, S.J.", "A.-D. Sertillanges, O.P.", "G. Lemaître"],
+      "thesis": "Physics and philosophy/theology answer distinct questions; relativity and physical cosmology neither confirm nor refute Thomist metaphysics or creation."
+    },
+    {
+      "stance": "Engaging stance",
+      "representatives": ["D. Dubarle, O.P.", "River Forest Dominicans (W. H. Kane, B. Ashley, J. Weisheipl, W. Wallace)"],
+      "thesis": "Modern physics must be learned from within and integrated into a renewed philosophy of nature."
+    }
+  ],
+  "notanda_pro_philosopho_chapters": [
+    "Prolegomena (hypotheses saving phenomena — S. Th. I, q. 32, a. 1, ad 2; three historical senses of æther)",
+    "Caput I (action through a medium vs. action at a distance; conservation of energy)",
+    "Caput III (Lorentz/Poincaré formal equivalence vs. distinct ontological interpretation)",
+    "Caput IV (symmetry principle, synchronization convention, and mass-energy proportionality)",
+    "Caput V (spacetime interval geometry and neutrality of formalism on block-universe vs. presentist ontology)",
+    "Caput VI (dynamical metric, geodesics, and general covariance vs. physical relativity of acceleration/rotation)",
+    "Caput VII (quantum of action h and indivisibility of action)",
+    "Caput VIII (wave-particle duality and individual vs. statistical conservation)",
+    "Caput IX (stationary states, quantum leaps, and causation in atomic transitions)",
+    "Caput X (matter waves and individuality vs. indistinguishability — materia signata quantitate)",
+    "Caput XI (non-commuting observables, spin, and non-visualizable quantum states)",
+    "Caput XII (deterministic wave evolution vs. Born probability and Lorentz covariance generating spin/antimatter)",
+    "Caput XIII (indeterminacy, complementarity, and the Bohr–Einstein debate)"
+  ]
+}
