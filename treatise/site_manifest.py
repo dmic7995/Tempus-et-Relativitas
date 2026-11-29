@@ -75,7 +75,7 @@ def part(name):
 
 def main():
     out = sys.argv[1]
-    sha = sys.argv[sys.argv.index('--commit') + 1] if '--commit' in sys.argv else ''
+    sha = (sys.argv[sys.argv.index('--commit') + 1] if '--commit' in sys.argv else '')[:7]
     data = {
         'built_at': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'),
         'commit': sha,

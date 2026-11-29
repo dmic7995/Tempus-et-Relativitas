@@ -33,7 +33,7 @@ jobs:
         run: python3 check.py
       - name: Describe the build for the site
         working-directory: treatise
-        run: python3 site_manifest.py build.json --commit "${GITHUB_SHA::7}"
+        run: python3 site_manifest.py build.json --commit "$GITHUB_SHA"
       - name: Scan the Urbano edition (report only)
         run: python3 tools/scan_recertify.py data/book_data.json --summary --fail-on DUPLICATE
       - uses: actions/upload-artifact@v4
