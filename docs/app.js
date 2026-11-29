@@ -135,7 +135,7 @@
   const kpi = (label, val, sub) =>
     `<div class="kpi"><div class="kpi-label">${esc(label)}</div><div class="kpi-val">${esc(val)}</div><div class="kpi-sub">${esc(sub)}</div></div>`;
 
-  // Build ordered reader chapters/works: books/articles + inline Mensura, Numerus, Pondus e-book chapters & equations
+  // Complete chapter-by-chapter equation sets for Mensura, Numerus, Pondus (Prolegomena & Cap. I–XIII)
   const mensuraChapters = [
     {
       id: 'MENSURA-PROLEGOMENA',
@@ -169,35 +169,177 @@
       ]
     },
     {
-      id: 'MENSURA-CAP-II-VI',
+      id: 'MENSURA-CAP-II',
       group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Caput II–VI: Maxwell, Lorentz, 1905 Special Relativity, Minkowski & General Relativity',
+      title: 'Caput II: Maxwell’s Equations and the Luminiferous Æther',
       status: 'Phase 5 Next',
       equations: [
-        { label: '(II.3) Electromagnetic Wave Equation', formula: '$$\\nabla^2\\mathbf{E} - \\frac{1}{c^2}\\frac{\\partial^2\\mathbf{E}}{\\partial t^2} = 0, \\qquad c = \\frac{1}{\\sqrt{\\mu_0\\epsilon_0}}$$' },
-        { label: '(III.3) Lorentz Transformation', formula: '$$x\' = \\gamma(x - vt), \\quad y\' = y, \\quad z\' = z, \\quad t\' = \\gamma\\left(t - \\frac{vx}{c^2}\\right)$$' },
-        { label: '(V.1) Spacetime Interval', formula: '$$ds^2 = -c^2dt^2 + dx^2 + dy^2 + dz^2 = \\eta_{\\mu\\nu}dx^\\mu dx^\\nu$$' },
-        { label: '(VI.6) Einstein Field Equations', formula: '$$R_{\\mu\\nu} - \\frac{1}{2}g_{\\mu\\nu}R = \\frac{8\\pi G}{c^4}T_{\\mu\\nu}$$' }
+        { label: '(2.1) Ampère–Maxwell Law', formula: '$$\\nabla\\times\\mathbf{B} = \\mu_0\\mathbf{J} + \\mu_0\\epsilon_0\\frac{\\partial\\mathbf{E}}{\\partial t}$$' },
+        { label: '(2.3) Electromagnetic Wave Equation & Speed of Light', formula: '$$\\nabla^2\\mathbf{E} - \\frac{1}{c^2}\\frac{\\partial^2\\mathbf{E}}{\\partial t^2} = 0, \\qquad c = \\frac{1}{\\sqrt{\\mu_0\\epsilon_0}}$$' },
+        { label: '(2.6) Poynting Flux Vector', formula: '$$\\mathbf{S} = \\frac{1}{\\mu_0}(\\mathbf{E}\\times\\mathbf{B})$$' }
       ],
       seq: [
-        { k: 'sh', es: 'Éter luminífero, invariancia de Lorentz, intervalo de Minkowski y geometría gravitatoria', en: 'Luminiferous Æther, Lorentz Invariance, Minkowski Interval & Gravitational Geometry' },
-        { k: 'p', es: 'Reúne las ecuaciones de Maxwell, el experimento de Michelson-Morley, la relatividad restringida de 1905, el continuo tetradimensional de Minkowski y las ecuaciones de campo de la relatividad general (1907–1917) junto con sus Notanda pro Philosopho.', en: 'Brings together Maxwell\'s equations, the Michelson-Morley experiment, 1905 special relativity, Minkowski\'s four-dimensional continuum, and the field equations of general relativity (1907–1917) alongside their Notanda pro Philosopho.' }
+        { k: 'sh', es: 'Síntesis electromagnética de Maxwell, corriente de desplazamiento y ondas transversales', en: 'Maxwell’s Electromagnetic Synthesis, Displacement Current & Transverse Waves' },
+        { k: 'p', es: 'Analiza la introducción de la corriente de desplazamiento por Maxwell, la unificación de la óptica con el electromagnetismo y los límites mecánicos del éter luminífero.', en: 'Examines Maxwell\'s introduction of the displacement current, the unification of optics with electromagnetism, and the mechanical strains of the luminiferous æther.' }
       ]
     },
     {
-      id: 'MENSURA-CAP-VII-XIII',
+      id: 'MENSURA-CAP-III',
       group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Caput VII–XIII: Planck, Light Quanta, Bohr–Sommerfeld, de Broglie, Matrix & Wave Mechanics, Copenhagen',
-      status: 'Treatise Apparatus',
+      title: 'Caput III: Michelson–Morley, Lorentz, FitzGerald & Poincaré',
+      status: 'Treatise Chapter',
       equations: [
-        { label: '(VII.3) Planck’s Radiation Law', formula: '$$u(\\nu, T) = \\frac{8\\pi h\\nu^3}{c^3}\\frac{1}{e^{h\\nu/kT} - 1}$$' },
-        { label: '(VIII.1) Einstein’s Photoelectric Equation', formula: '$$eV_{\\text{stop}} = K_{\\max} = h\\nu - W$$' },
-        { label: '(XII.1) Schrödinger Equation', formula: '$$i\\hbar\\frac{\\partial\\psi}{\\partial t} = \\left(-\\frac{\\hbar^2}{2m}\\nabla^2 + V(\\mathbf{x})\\right)\\psi = \\hat{H}\\psi$$' },
-        { label: '(XIII.1) Heisenberg–Kennard Uncertainty Relation', formula: '$$\\sigma_x\\sigma_p \\ge \\frac{\\hbar}{2}$$' }
+        { label: '(3.1) Michelson–Morley Fringe Shift', formula: '$$\\Delta N = \\frac{2L}{\\lambda}\\left(\\frac{v^2}{c^2}\\right)$$' },
+        { label: '(3.2) FitzGerald–Lorentz Length Contraction', formula: '$$L = L_0\\sqrt{1 - \\frac{v^2}{c^2}} = \\frac{L_0}{\\gamma}$$' },
+        { label: '(3.4) Lorentz Local Time', formula: '$$t\' = \\gamma\\left(t - \\frac{vx}{c^2}\\right), \\qquad \\gamma = \\frac{1}{\\sqrt{1 - v^2/c^2}}$$' }
       ],
       seq: [
-        { k: 'sh', es: 'El cuanto de acción, dualidad onda-corpúsculo, mecánica cuántica y complementariedad (1900–1935)', en: 'Quantum of Action, Wave–Particle Duality, Quantum Mechanics & Complementarity (1900–1935)' },
-        { k: 'p', es: 'Cubre la radiación del cuerpo negro de Planck, el efecto fotoeléctrico y Compton, el átomo de Bohr-Sommerfeld, las ondas de materia de de Broglie y estadística de Bose-Einstein, la mecánica matricial y ondulatoria, la ecuación de Dirac y el debate Bohr-Einstein hasta 1935.', en: 'Covers Planck\'s black-body radiation, the photoelectric effect and Compton scattering, the Bohr-Sommerfeld atom, de Broglie matter waves and Bose-Einstein statistics, matrix and wave mechanics, the Dirac equation, and the Bohr-Einstein debate through 1935.' }
+        { k: 'sh', es: 'Resultado nulo interferométrico, contracción compensadora y tiempo local', en: 'Interferometric Null Result, Compensating Contraction & Local Time' },
+        { k: 'p', es: 'Estudia el experimento de Michelson-Morley, la hipótesis de contracción de FitzGerald y Lorentz, el tiempo local y la formulación de Poincaré sobre el principio de relatividad.', en: 'Studies the Michelson-Morley experiment, the FitzGerald-Lorentz contraction hypothesis, local time, and Poincaré\'s formulation of the relativity principle.' }
+      ]
+    },
+    {
+      id: 'MENSURA-CAP-IV',
+      group: 'Mensura, Numerus, Pondus (Treatise)',
+      title: 'Caput IV: Einstein’s Special Relativity (1905) & Relativistic Kinematics',
+      status: 'Treatise Chapter',
+      equations: [
+        { label: '(4.1) Lorentz Velocity Addition', formula: '$$u_x\' = \\frac{u_x - v}{1 - u_x v / c^2}$$' },
+        { label: '(4.2) Proper Time & Time Dilation', formula: '$$d\\tau = \\frac{dt}{\\gamma} = dt\\sqrt{1 - \\frac{v^2}{c^2}}$$' },
+        { label: '(4.5) Relativistic Mass–Energy Equivalence', formula: '$$E = \\gamma mc^2, \\qquad E_0 = mc^2$$' }
+      ],
+      seq: [
+        { k: 'sh', es: 'Sincronía de relojes, dilatación temporal, composición de velocidades e inercia de la energía', en: 'Clock Synchrony, Time Dilation, Velocity Composition & Inertia of Energy' },
+        { k: 'p', es: 'Deriva la cinemática relativista a partir de los dos postulados de 1905, redefiniendo la simultaneidad a distancia y estableciendo la equivalencia entre masa y energía.', en: 'Derives relativistic kinematics from the two 1905 postulates, redefining distant simultaneity and establishing the equivalence of mass and energy.' }
+      ]
+    },
+    {
+      id: 'MENSURA-CAP-V',
+      group: 'Mensura, Numerus, Pondus (Treatise)',
+      title: 'Caput V: Minkowski Spacetime & Four-Dimensional Geometry',
+      status: 'Treatise Chapter',
+      equations: [
+        { label: '(5.1) Spacetime Interval & Minkowski Metric', formula: '$$ds^2 = -c^2dt^2 + dx^2 + dy^2 + dz^2 = \\eta_{\\mu\\nu}dx^\\mu dx^\\nu$$' },
+        { label: '(5.3) Four-Velocity & Four-Momentum Norm', formula: '$$U^\\mu = \\frac{dx^\\mu}{d\\tau}, \\qquad p_\\mu p^\\mu = -m^2c^2$$' }
+      ],
+      seq: [
+        { k: 'sh', es: 'El continuo tetradimensional, el cono luminoso y los cuadrivectores invariantes', en: 'Four-Dimensional Continuum, Light-Cone & Lorentz-Invariant Four-Vectors' },
+        { k: 'p', es: 'Expone la reformulación geométrica de Minkowski, la clasificación causal de intervalos (temporal, lumínico, espacial) y el análisis filosófico sobre espacio-tiempo y realidad sucesiva.', en: 'Sets out Minkowski\'s geometric reformulation, the causal classification of intervals (timelike, lightlike, spacelike), and philosophical notes on spacetime and successive reality.' }
+      ]
+    },
+    {
+      id: 'MENSURA-CAP-VI',
+      group: 'Mensura, Numerus, Pondus (Treatise)',
+      title: 'Caput VI: General Relativity (1907–1917), Gravitation & Cosmology',
+      status: 'Treatise Chapter',
+      equations: [
+        { label: '(6.1) Geodesic Equation in Curved Spacetime', formula: '$$\\frac{d^2x^\\mu}{d\\tau^2} + \\Gamma^\\mu_{\\alpha\\beta}\\frac{dx^\\alpha}{d\\tau}\\frac{dx^\\beta}{d\\tau} = 0$$' },
+        { label: '(6.4) Einstein Field Equations', formula: '$$R_{\\mu\\nu} - \\frac{1}{2}g_{\\mu\\nu}R + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^4}T_{\\mu\\nu}$$' },
+        { label: '(6.7) Schwarzschild Line Element', formula: '$$ds^2 = -\\left(1 - \\frac{2GM}{c^2r}\\right)c^2dt^2 + \\left(1 - \\frac{2GM}{c^2r}\\right)^{-1}dr^2 + r^2d\\Omega^2$$' }
+      ],
+      seq: [
+        { k: 'sh', es: 'Principio de equivalencia, covariancia general, métrica de Schwarzschild y cosmología relativista', en: 'Equivalence Principle, General Covariance, Schwarzschild Metric & Relativistic Cosmology' },
+        { k: 'p', es: 'Traza el paso de la equivalencia entre inercia y gravitación a la geometría riemanniana, las ecuaciones de campo, las pruebas clásicas y los modelos cosmológicos de Einstein, de Sitter, Friedmann y Lemaître.', en: 'Traces the passage from inertial-gravitational equivalence to Riemannian geometry, the field equations, classical tests, and relativistic cosmological models.' }
+      ]
+    },
+    {
+      id: 'MENSURA-CAP-VII',
+      group: 'Mensura, Numerus, Pondus (Treatise)',
+      title: 'Caput VII: Planck & the Quantum of Action (1900)',
+      status: 'Treatise Chapter',
+      equations: [
+        { label: '(7.1) Planck’s Energy Quantum', formula: '$$E = nh\\nu, \\qquad h \\approx 6.626 \\times 10^{-34}\\text{ J}\\cdot\\text{s}$$' },
+        { label: '(7.3) Planck Black-Body Spectral Distribution', formula: '$$u(\\nu, T) = \\frac{8\\pi h\\nu^3}{c^3}\\frac{1}{e^{h\\nu/k_BT} - 1}$$' }
+      ],
+      seq: [
+        { k: 'sh', es: 'La catástrofe ultravioleta y la discontinuidad elemental de la acción', en: 'Ultraviolet Catastrophe & Elementary Discontinuity of Action' },
+        { k: 'p', es: 'Examines black-body thermodynamics, Wien and Rayleigh-Jeans laws, and Planck\'s discretization of oscillator energy that inaugurated quantum theory.', en: 'Examines black-body thermodynamics, the Wien and Rayleigh-Jeans laws, and Planck\'s energy discretization that inaugurated quantum theory.' }
+      ]
+    },
+    {
+      id: 'MENSURA-CAP-VIII',
+      group: 'Mensura, Numerus, Pondus (Treatise)',
+      title: 'Caput VIII: Light Quanta — Einstein, Millikan & Compton',
+      status: 'Treatise Chapter',
+      equations: [
+        { label: '(8.1) Einstein Photoelectric Relation', formula: '$$K_{\\max} = h\\nu - \\Phi_0$$' },
+        { label: '(8.3) Compton Scattering Wavelength Shift', formula: '$$\\Delta\\lambda = \\lambda\' - \\lambda = \\frac{h}{m_ec}(1 - \\cos\\theta)$$' }
+      ],
+      seq: [
+        { k: 'sh', es: 'Cuantos de luz localizados, umbral fotoeléctrico y dispersión de Compton', en: 'Localized Light Quanta, Photoelectric Threshold & Compton Scattering' },
+        { k: 'p', es: 'Recorre la hipótesis heurística de Einstein de 1905 sobre los cuantos de luz, las mediciones de Millikan y el impulso fotónico confirmado por Compton.', en: 'Traces Einstein\'s 1905 light-quantum hypothesis, Millikan\'s photoelectric measurements, and photon momentum confirmed by Compton scattering.' }
+      ]
+    },
+    {
+      id: 'MENSURA-CAP-IX',
+      group: 'Mensura, Numerus, Pondus (Treatise)',
+      title: 'Caput IX: The Quantum Atom — Rutherford, Bohr & Sommerfeld',
+      status: 'Treatise Chapter',
+      equations: [
+        { label: '(9.1) Bohr Angular Momentum Quantization', formula: '$$L = mvr = n\\hbar, \\qquad n = 1, 2, 3, \\dots$$' },
+        { label: '(9.2) Bohr Energy Levels & Transition Frequency', formula: '$$E_n = -\\frac{m_ee^4}{8\\epsilon_0^2h^2n^2}, \\qquad h\\nu = E_i - E_f$$' },
+        { label: '(9.4) Sommerfeld Wilson–Sommerfeld Phase Integral', formula: '$$\\oint p_q\\,dq = n_q h$$' }
+      ],
+      seq: [
+        { k: 'sh', es: 'Núcleo atómico, estados estacionarios, líneas espectrales y cuantización de Sommerfeld', en: 'Atomic Nucleus, Stationary States, Spectral Lines & Sommerfeld Quantization' },
+        { k: 'p', es: 'Analiza el modelo nuclear de Rutherford, los postulados de Bohr sobre estados estacionarios y saltos cuánticos, y la generalización elíptica y relativista de Sommerfeld.', en: 'Examines Rutherford\'s nuclear model, Bohr\'s postulates of stationary states and quantum transitions, and Sommerfeld\'s elliptical and relativistic quantization.' }
+      ]
+    },
+    {
+      id: 'MENSURA-CAP-X',
+      group: 'Mensura, Numerus, Pondus (Treatise)',
+      title: 'Caput X: Matter Waves & Quantum Statistics — de Broglie, Bose & Einstein',
+      status: 'Treatise Chapter',
+      equations: [
+        { label: '(10.1) de Broglie Wavelength', formula: '$$\\lambda = \\frac{h}{p} = \\frac{h}{\\gamma mv}$$' },
+        { label: '(10.4) Bose–Einstein Occupation Number', formula: '$$\\langle n_i \\rangle = \\frac{1}{e^{(\\epsilon_i - \\mu)/k_BT} - 1}$$' }
+      ],
+      seq: [
+        { k: 'sh', es: 'Ondas asociadas a la materia, indistinguibilidad cuántica y condensación de Bose-Einstein', en: 'Matter Waves, Quantum Indistinguishability & Bose–Einstein Statistics' },
+        { k: 'p', es: 'Estudia la extensión de la dualidad onda-corpúsculo a las partículas materiales de de Broglie y las estadísticas cuánticas de Bose-Einstein (y Fermi-Dirac).', en: 'Studies de Broglie\'s extension of wave-particle duality to material particles and the quantum statistics of Bose-Einstein (and Fermi-Dirac).' }
+      ]
+    },
+    {
+      id: 'MENSURA-CAP-XI',
+      group: 'Mensura, Numerus, Pondus (Treatise)',
+      title: 'Caput XI: Matrix Mechanics & Exclusion — Heisenberg, Born, Jordan & Pauli',
+      status: 'Treatise Chapter',
+      equations: [
+        { label: '(11.1) Canonical Commutation Relation', formula: '$$[\\hat{x}, \\hat{p}_x] = \\hat{x}\\hat{p}_x - \\hat{p}_x\\hat{x} = i\\hbar$$' },
+        { label: '(11.3) Pauli Spin Matrices', formula: '$$\\sigma_x = \\begin{pmatrix}0 & 1\\\\ 1 & 0\\end{pmatrix}, \\quad \\sigma_y = \\begin{pmatrix}0 & -i\\\\ i & 0\\end{pmatrix}, \\quad \\sigma_z = \\begin{pmatrix}1 & 0\\\\ 0 & -1\\end{pmatrix}$$' }
+      ],
+      seq: [
+        { k: 'sh', es: 'Observables no conmutativos, álgebra matricial, espín y principio de exclusión de Pauli', en: 'Non-Commuting Observables, Matrix Algebra, Spin & Pauli Exclusion Principle' },
+        { k: 'p', es: 'Presenta el tránsito de Heisenberg hacia las cantidades observables, la mecánica matricial de Born y Jordan, el espín electrónico y el principio de exclusión de Pauli.', en: 'Presents Heisenberg\'s shift to observable quantities, Born and Jordan\'s matrix mechanics, electron spin, and Pauli\'s exclusion principle.' }
+      ]
+    },
+    {
+      id: 'MENSURA-CAP-XII',
+      group: 'Mensura, Numerus, Pondus (Treatise)',
+      title: 'Caput XII: Wave Mechanics, Probability & Dirac Equation',
+      status: 'Treatise Chapter',
+      equations: [
+        { label: '(12.1) Time-Dependent Schrödinger Equation', formula: '$$i\\hbar\\frac{\\partial\\psi}{\\partial t} = \\left(-\\frac{\\hbar^2}{2m}\\nabla^2 + V(\\mathbf{x})\\right)\\psi$$' },
+        { label: '(12.2) Born Probability Density', formula: '$$\\rho(\\mathbf{x}, t) = |\\psi(\\mathbf{x}, t)|^2 = \\psi^*\\psi$$' },
+        { label: '(12.5) Dirac Relativistic Wave Equation', formula: '$$\\left(i\\hbar\\gamma^\\mu\\partial_\\mu - mc\\right)\\psi = 0$$' }
+      ],
+      seq: [
+        { k: 'sh', es: 'Ecuación de Schrödinger, interpretación probabilística de Born y ecuación relativista de Dirac', en: 'Schrödinger Equation, Born Probability Interpretation & Dirac Relativistic Equation' },
+        { k: 'p', es: 'Examina la mecánica ondulatoria de Schrödinger, la regla probabilística de Born y la formulación relativista de Dirac con el espín semientero y la antipartícula.', en: 'Examines Schrödinger\'s wave mechanics, Born\'s probability rule, and Dirac\'s relativistic wave equation yielding half-integer spin and antiparticles.' }
+      ]
+    },
+    {
+      id: 'MENSURA-CAP-XIII',
+      group: 'Mensura, Numerus, Pondus (Treatise)',
+      title: 'Caput XIII: Indeterminacy, Complementarity & the Bohr–Einstein Debate (1927–1935)',
+      status: 'Treatise Chapter',
+      equations: [
+        { label: '(13.1) Position–Momentum Uncertainty Relation', formula: '$$\\Delta x\\,\\Delta p_x \\ge \\frac{\\hbar}{2}$$' },
+        { label: '(13.2) Time–Energy Uncertainty Relation', formula: '$$\\Delta E\\,\\Delta t \\ge \\frac{\\hbar}{2}$$' }
+      ],
+      seq: [
+        { k: 'sh', es: 'Relaciones de indeterminación, complementariedad de Bohr y discusión con Einstein (1927–1935)', en: 'Indeterminacy Relations, Bohr’s Complementarity & Debate with Einstein (1927–1935)' },
+        { k: 'p', es: 'Concluye el tratado con el principio de indeterminación de Heisenberg, la complementariedad de Bohr, las objeciones de Einstein en Solvay (1927, 1930) y EPR (1935), y su valoración filosófica.', en: 'Concludes the treatise with Heisenberg\'s indeterminacy principle, Bohr\'s complementarity, Einstein\'s objections at Solvay (1927, 1930) and EPR (1935), and philosophical evaluation.' }
       ]
     }
   ];
