@@ -1,0 +1,231 @@
+\caput{Einstein, 1905: The Special Theory}{Einstein, 1905: The Special Theory of Relativity}
+{Dixitque Deus: Fiat lux. Et facta est lux.}
+{And God said: Be light made. And light was made.}
+{Gen.\ i.\ 3}
+\label{ch:einstein}
+
+\quaestio{What is time? And what happens when we, moving, see things move?}{---Einstein's answer: there is no time common to all observers, and no experiment can tell who is at rest.}
+\initium{I}{n June 1905} Albert Einstein, a technical expert at the Swiss Patent Office in Bern, submitted to \emph{Annalen der Physik} the paper ``Zur Elektrodynamik bewegter Körper'' (vol.~17, p.~891). He began not with the æther but with an asymmetry: in Maxwell's theory as then understood, a magnet moving past a stationary conductor and a conductor moving past a stationary magnet were described by entirely different mechanisms, yet produced identical currents. Only relative motion, it seemed, mattered.
+
+\section{The Two Postulates}
+\begin{postulatum}[Principle of Relativity]
+The laws by which the states of physical systems undergo change are the same in all coordinate systems moving uniformly relative to one another.
+\end{postulatum}
+\begin{postulatum}[Constancy of the Velocity of Light]
+Light is always propagated in empty space with a definite velocity $c$, independent of the state of motion of the emitting body.
+\end{postulatum}
+The two seem at first incompatible: if light has speed $c$ relative to the source and one observer, the second postulate together with the first requires that it have speed $c$ relative to \emph{every} inertial observer. Einstein's resolution was to examine what is meant by ``time''. He declared the æther ``superfluous'', since no absolutely resting space was required.
+
+\section{The Definition of Simultaneity}
+A clock at $A$ defines time at $A$; a clock at $B$ defines time at $B$. To compare them one must \emph{define} a common time. Einstein's definition: if a light signal leaves $A$ at $t_A$, is reflected at $B$ at $t_B$, and returns to $A$ at $t'_A$, then the clocks are synchronous if
+\begin{equation}
+t_B - t_A = t'_A - t_B.\label{eq:sync}
+\end{equation}
+This is a \emph{convention} that the one-way speed of light is the same in both directions---Reichenbach later stressed its conventional character. Applied in two frames in relative motion, it yields events that are simultaneous in one frame but not in the other. Simultaneity at a distance ceases to be absolute.
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[scale=0.92]
+ \begin{scope}
+  \draw[ink,thick] (-4,0) -- (4,0); \foreach \x in {-3.8,-3.4,...,3.8}{\draw[ink!50] (\x,0) -- (\x-0.15,-0.15);}
+  \draw[ink,thick,fill=gilt!20] (-3,0.12) rectangle (3,0.85);
+  \foreach \x in {-2.5,-1.5,...,2.5}{\draw[ink!50] (\x-0.25,0.4) rectangle (\x+0.25,0.72);}
+  \draw[arr,thick] (-1.2,1.25) -- (0.0,1.25) node[right,font=\scriptsize] {$v$ (train)};
+  \draw[rubric,very thick,decorate,decoration={zigzag,segment length=4pt,amplitude=2pt}] (-3,2.1) -- (-3,0.9); \node[font=\scriptsize,rubric] at (-3,2.35) {$A$};
+  \draw[rubric,very thick,decorate,decoration={zigzag,segment length=4pt,amplitude=2pt}] (3,2.1) -- (3,0.9); \node[font=\scriptsize,rubric] at (3,2.35) {$B$};
+  \fill[ink] (0,-0.35) circle (2pt) node[below,font=\scriptsize] {$M$ (embankment)};
+  \fill[rubric] (0,0.6) circle (2pt) node[above,font=\scriptsize,rubric] {$M'$};
+  \node[font=\scriptsize,align=center] at (0,-1.3) {(a) lightning strikes $A$ and $B$; both flashes reach $M$ together};
+ \end{scope}
+ \begin{scope}[yshift=-4.1cm]
+  \draw[ink,thick] (-4,0) -- (4,0); \foreach \x in {-3.8,-3.4,...,3.8}{\draw[ink!50] (\x,0) -- (\x-0.15,-0.15);}
+  \draw[ink,thick,fill=gilt!20] (-2.4,0.12) rectangle (3.6,0.85);
+  \foreach \x in {-1.9,-0.9,...,3.1}{\draw[ink!50] (\x-0.25,0.4) rectangle (\x+0.25,0.72);}
+  \draw[rubric,thick,arr] (2.95,0.6) -- (0.75,0.6); \draw[rubric,thick,arr,dashed] (-3,0.25) -- (-0.15,0.25);
+  \fill[ink] (0,-0.35) circle (2pt) node[below,font=\scriptsize] {$M$};
+  \fill[rubric] (0.6,0.6) circle (2pt) node[above,font=\scriptsize,rubric] {$M'$};
+  \node[font=\scriptsize,align=center] at (0,-1.3) {(b) a moment earlier: $M'$, carried toward $B$, meets $B$'s flash first};
+ \end{scope}
+\end{tikzpicture}
+\caption{Einstein's train (\emph{Über die spezielle und die allgemeine Relativitätstheorie}, 1917, \S9). Lightning strikes the embankment at $A$ and $B$, equidistant from the observer $M$. If the flashes reach $M$ at the same instant, the strokes are simultaneous for the embankment. The observer $M'$ at the midpoint of the train moves toward $B$, receives $B$'s flash first, and---since by the second postulate light travels at $c$ in the train's frame too---must judge that $B$ struck before $A$. Events simultaneous in one frame are not simultaneous in another.}
+\label{fig:train}
+\end{figure}
+
+\section{Derivation of the Lorentz Transformation from the Postulates}
+Einstein derived from his two postulates the very transformation Lorentz had constructed from the electron theory. The argument below follows his method, simplified as in his popular exposition of 1917.
+
+\begin{proof}[Derivatio]
+Let frame $K'$ move with speed $v$ along the common $x$-axis of frame $K$, the origins coinciding at $t = t' = 0$.
+
+\emph{(i) Linearity.} Homogeneity of space and time requires the transformation to be linear; otherwise equal intervals in different places would transform differently. Since the origin $x' = 0$ moves as $x = vt$, we have $x' = \gamma(x - vt)$ for some constant $\gamma$.
+
+\emph{(ii) Reciprocity.} By the principle of relativity, $K$ moves with speed $-v$ relative to $K'$ and the same law holds: $x = \gamma(x' + vt')$, with the same $\gamma$ (the two frames are equivalent; reversal of the $x$-axes shows $\gamma(v) = \gamma(-v)$).
+
+\emph{(iii) Light.} A light pulse emitted from the origin at $t = 0$ obeys $x = ct$ in $K$ and, by the second postulate, $x' = ct'$ in $K'$. Substituting,
+\[
+ct' = \gamma(c - v)t,\qquad ct = \gamma(c + v)t'.
+\]
+Multiplying, $c^2tt' = \gamma^2(c^2 - v^2)tt'$, whence
+\[
+\gamma = \frac{1}{\sqrt{1 - v^2/c^2}}.
+\]
+\emph{(iv) Time.} Eliminating $x'$ between $x' = \gamma(x-vt)$ and $x = \gamma(x' + vt')$ gives $t' = \gamma(t - vx/c^2)$. Transverse coordinates are unchanged, for otherwise a rod set perpendicular to the motion could be used to tell which frame is ``really'' moving.
+\end{proof}
+
+The result is \eqref{eq:LT}, now obtained without any hypothesis about the constitution of matter or the æther. The contraction and the local time are no longer dynamical effects but \emph{kinematical} consequences of how space and time are measured.
+
+\section{Consequences}
+\subsection{Time dilation}
+A clock at rest in $K'$ at $x' = 0$ ticks at intervals $\Delta t'$. In $K$ its position is $x = vt$; from $t' = \gamma(t - vx/c^2) = \gamma t(1 - \beta^2) = t/\gamma$:
+
+\begin{aeq}{Time Dilation}{Einstein, 1905}\label{box:time-dilation}
+\begin{equation}
+\Delta t = \gamma\,\Delta\tau,\qquad \Delta\tau = \text{proper time of the moving clock.}\label{eq:dilation}
+\end{equation}
+\fs{\cite{einstein1905b}, \S4 (where he notes that a clock carried around a closed path returns behind a stationary one by $\tfrac12 t v^2/c^2$---the origin of the ``clock paradox''). Larmor (1900) had found the same factor for the period of a moving electron orbit. Experimental confirmation: \cite{ives1938}; \cite{rossi1941}.}{$\Delta\tau$ is the \emph{proper time} between two ticks of a clock, measured by the clock itself; $\Delta t$ is the time between the same two ticks as measured by an observer relative to whom the clock moves with speed $v$. Since $\gamma > 1$, the moving clock is found to run slow. The effect is symmetric between inertial observers, and applies to every physical process---atomic vibrations, radioactive decay, biological ageing---since by the principle of relativity all clocks must agree in their own rest frame. Proper time is the invariant measure of duration along a world-line; coordinate time depends on the observer.}
+\end{aeq}
+\begin{exemplum}{cosmic-ray mesons reaching the ground}
+Mesons (muons) produced high in the atmosphere decay with mean life $\tau = 2.2\,\mu$s in their own frame. Even at nearly the speed of light they would travel on average only $c\tau = 660$\,m---yet they reach sea level in abundance from heights of $10$\,km or more. At $v = 0.995c$, $\gamma = 10$: their life in the Earth's frame is $22\,\mu$s and their mean range $6.6$\,km. Rossi and Hall (1941) confirmed the dependence of the decay rate on momentum. (In the meson's own frame the same fact appears as a contraction of the atmosphere by the factor $10$.)
+\end{exemplum}
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.9]
+  \begin{scope}
+    \draw[thick] (-0.5,0)--(0.5,0); \draw[thick] (-0.5,2.4)--(0.5,2.4);
+    \draw[rubric,thick,arr] (0.05,0.05)--(0.05,2.35); \draw[rubric,thick,arr](-0.05,2.35)--(-0.05,0.05);
+    \draw[|<->|,faded] (0.8,0)--(0.8,2.4) node[midway,right,font=\scriptsize]{$D$};
+    \node[font=\scriptsize,align=center] at (0,-0.75) {clock at rest\\$\Delta\tau = 2D/c$};
+  \end{scope}
+  \begin{scope}[xshift=3.0cm]
+    \foreach \x in {0,1.8,3.6}{\draw[thick] (\x-0.5,0)--(\x+0.5,0); \draw[thick] (\x-0.5,2.4)--(\x+0.5,2.4);}
+    \draw[rubric,thick,arr] (0,0.05)--(1.8,2.35); \draw[rubric,thick,arr] (1.8,2.35)--(3.6,0.05);
+    \draw[dashed,faded] (1.8,0)--(1.8,2.4);
+    \draw[|<->|,faded] (0,-0.25)--(1.8,-0.25) node[midway,below,font=\scriptsize]{$v\Delta t/2$};
+    \node[font=\scriptsize,rubric,rotate=52] at (0.7,1.45) {$c\Delta t/2$};
+    \draw[arr,thick] (4.3,1.2)--(5.1,1.2) node[right,font=\scriptsize]{$v$};
+    \node[font=\scriptsize,align=center] at (1.8,-1.15) {the same clock in motion:\\$(c\Delta t/2)^2 = D^2 + (v\Delta t/2)^2$};
+  \end{scope}
+\end{tikzpicture}
+\caption{The light-clock. A pulse bouncing between mirrors separated by $D$ marks proper time $\Delta\tau = 2D/c$. Seen from a frame in which the clock moves, the pulse follows the longer diagonal path; since the second postulate fixes its speed at $c$, the interval is longer: solving the triangle gives $\Delta t = \Delta\tau/\sqrt{1-v^2/c^2}$.}
+\label{fig:lightclock}
+\end{figure}
+
+\subsection{Length contraction}
+A rod at rest in $K'$ with ends at $x'_1, x'_2$ is measured in $K$ by marking both ends \emph{at the same $K$-time}. From $x' = \gamma(x - vt)$ with $t$ fixed, $\Delta x' = \gamma\Delta x$, so $L = L_0/\gamma$---the FitzGerald--Lorentz formula \eqref{eq:contraction}, now reciprocal: each observer finds the other's rods contracted.
+
+\subsection{The composition of velocities}
+
+\begin{aeq}{Relativistic Addition of Velocities}{Einstein, 1905}\label{box:relativistic-addition-of-velocities}
+\begin{equation}
+w = \frac{u + v}{1 + uv/c^2}.\label{eq:veladd}
+\end{equation}
+\fs{\cite{einstein1905b}, \S5, ``The addition theorem of velocities''; the general (non-collinear) form is given there too. Poincaré gave the same law in a letter to Lorentz (May 1905) and in \cite{poincare1905}. Application to Fizeau's experiment: M.~von Laue, \emph{Ann.\ Phys.}\ 23, 989 (1907).}{If a body moves with velocity $u$ relative to a frame which itself moves with velocity $v$ relative to the observer (both along the same line), the observer finds the body's velocity to be $w$---not $u + v$ as in Newtonian mechanics. The denominator $1 + uv/c^2$ is negligible for ordinary speeds but prevents $w$ from ever exceeding $c$: combining any two velocities less than $c$ gives a velocity less than $c$, and combining anything with $c$ gives exactly $c$. The speed of light thus acts as a limit and an invariant, as the second postulate requires.}
+\end{aeq}
+
+\begin{proof}[Derivatio]
+A body moves with $x' = ut'$ in $K'$. Using the inverse transformation $x = \gamma(x' + vt')$, $t = \gamma(t' + vx'/c^2)$:
+\[
+w = \frac{x}{t} = \frac{ut' + vt'}{t' + vut'/c^2} = \frac{u+v}{1 + uv/c^2}.
+\]
+If $u = c$, then $w = (c+v)/(1+v/c) = c$: the speed of light is the same in all frames, as the second postulate requires. No composition of sub-luminal velocities can exceed $c$.
+\end{proof}
+\begin{exemplum}{two fast rockets}
+A rocket moves at $0.8c$ relative to the Earth and fires a probe forward at $0.8c$ relative to itself. Galileo would give $1.6c$; Einstein's law gives
+\[
+w = \frac{0.8c + 0.8c}{1 + 0.64} = 0.976c.
+\]
+For ordinary speeds the correction is minute: two velocities of $30$\,km/s combine to $59.999\,999\,4$\,km/s instead of $60$.
+\end{exemplum}
+
+Fizeau's experiment of 1851 on light in moving water, which had been explained by Fresnel's ``partial drag'' coefficient $1 - 1/n^2$, follows at once to first order: with $u = c/n$, $w \approx c/n + v(1 - 1/n^2)$, as von Laue showed in 1907.
+
+\subsection{The relativistic Doppler effect}
+For a source receding with speed $v$, combining the classical Doppler shift with time dilation gives
+\begin{aeq}{Relativistic Doppler Effect}{Einstein, 1905}\label{box:relativistic-doppler-effect}
+\begin{equation}
+\nu_{\text{obs}} = \nu_{\text{src}}\sqrt{\frac{1-\beta}{1+\beta}}.\label{eq:doppler}
+\end{equation}
+\fs{\cite{einstein1905b}, \S7, ``Theory of Doppler's principle and of aberration''. Transverse effect observed: \cite{ives1938}.}{$\nu_{\text{src}}$ is the frequency of light in the frame of its source; $\nu_{\text{obs}}$ the frequency received by an observer from whom the source recedes with speed $\beta c$. The formula combines the ordinary Doppler effect (the stretching of the wave train by the recession) with time dilation of the source's clock; unlike the classical formulae it is the same whether one says the source or the observer is moving---only relative velocity enters. For motion at right angles to the line of sight a pure red-shift by the factor $1/\gamma$ remains, a direct signature of time dilation.}
+\end{aeq}
+The purely transverse part of the effect, a red-shift by the factor $1/\gamma$ arising from time dilation alone, was measured by Ives and Stilwell with canal rays of hydrogen in 1938. The dilation of time was observed directly in the lengthened lifetimes of cosmic-ray mesons by Rossi and Hall in 1941.
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}
+\begin{axis}[name=g,width=0.5\textwidth,height=4.8cm,xmin=0,xmax=1,ymin=1,ymax=7,
+  xlabel={$\beta = v/c$},ylabel={$\gamma$},axis lines=left,tick label style={font=\scriptsize},label style={font=\small},
+  axis background/.style={fill=white!40!parchment},title={\scriptsize (a) the Lorentz factor}]
+\addplot[rubric,very thick,domain=0:0.99,samples=200] {1/sqrt(1-x^2)};
+\addplot[faded,dashed] coordinates {(0.866,1) (0.866,2)}; \addplot[faded,dashed] coordinates {(0,2) (0.866,2)};
+\node[font=\tiny,anchor=west] at (axis cs:0.05,2.25) {$\gamma=2$ at $\beta=0.866$};
+\end{axis}
+\begin{axis}[at={(g.east)},anchor=west,xshift=0.9cm,width=0.5\textwidth,height=4.8cm,xmin=0,xmax=1,ymin=0,ymax=1.6,
+  xlabel={$u/c$},ylabel={$w/c$},axis lines=left,tick label style={font=\scriptsize},label style={font=\small},
+  axis background/.style={fill=white!40!parchment},title={\scriptsize (b) adding $u$ to $v = 0.6c$},
+  legend style={font=\tiny,draw=none,fill=none,at={(0.02,0.98)},anchor=north west}]
+\addplot[faded,dashed,domain=0:1] {x+0.6};
+\addplot[rubric,very thick,domain=0:1,samples=100] {(x+0.6)/(1+0.6*x)};
+\addplot[ink,densely dotted] coordinates {(0,1) (1,1)};
+\legend{Galileo: $u+v$,Einstein,$c$}
+\end{axis}
+\end{tikzpicture}
+\caption{(a) The factor $\gamma = (1 - v^2/c^2)^{-1/2}$ that governs contraction, dilation and relativistic mass. It differs from $1$ by less than one part in a million below $400$\,km/s, and diverges as $v \to c$. (b) The composition of a velocity $u$ with $v = 0.6c$: Galileo's sum exceeds $c$, while Einstein's law \eqref{eq:veladd} approaches $c$ asymptotically and reaches it only for $u = c$.}
+\label{fig:gamma}
+\end{figure}
+
+\section{Relativistic Dynamics and the Inertia of Energy}
+In September 1905 Einstein published a three-page sequel, ``Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?'' (\emph{Ann.\ Phys.}\ 18, 639).
+
+\begin{aeq}{Equivalence of Mass and Energy}{Einstein, 1905}\label{box:equivalence-of-mass-and-energy}
+\begin{equation}
+\Delta m = \frac{\Delta E}{c^2},\qquad\text{or}\qquad E_0 = mc^2.\label{eq:emc2}
+\end{equation}
+\fs{\cite{einstein1905c}, the whole paper (three pages); the energy transformation of a light complex used in the argument is from \cite{einstein1905b}, \S8. The general form $E = mc^2$ for the rest energy of any body is in Einstein, \emph{Ann.\ Phys.}\ 23, 371 (1907), and \cite{einstein1907}, \S11. Partial anticipations: J.~J.~Thomson (1881), F.~Hasenöhrl (1904), Poincaré (1900) for electromagnetic energy.}{When a body gives off energy $\Delta E$ (as light, heat, or any other form) its inertial mass decreases by $\Delta E/c^2$, and conversely. In its general form, every body at rest has an energy $E_0 = mc^2$ by virtue of its mass alone. The factor $c^2 \approx 9\times10^{16}$\,J/kg is so large that ordinary energy changes produce immeasurable mass changes, which is why the relation was not noticed before; nuclear reactions, where about one part in a thousand of the mass changes, confirm it. The equation asserts that inertia and energy are proportional and convertible; it is not itself a statement about what mass ``is''.}
+\end{aeq}
+
+\begin{proof}[Derivatio (after Einstein, 1905)]
+Let a body at rest in $K$ emit two equal light pulses in opposite directions, each of energy $L/2$, so that it remains at rest. Its energy decreases from $E_0$ to $E_1$ with $E_0 = E_1 + L$.
+
+Consider the same process in $K'$, in which the body moves with speed $v$ at angle $\phi$ to the pulses. Einstein had shown in the first paper that the energy of a light pulse transforms as $\ell' = \ell\,\gamma(1 - \beta\cos\phi)$. Hence in $K'$
+\[
+H_0 = H_1 + \frac{L}{2}\gamma(1-\beta\cos\phi) + \frac{L}{2}\gamma(1+\beta\cos\phi) = H_1 + \gamma L.
+\]
+Subtracting, $(H_0 - E_0) - (H_1 - E_1) = L(\gamma - 1)$. Now $H - E$ is the energy of the body in $K'$ minus its energy in $K$---that is, its kinetic energy $T$, up to an additive constant which cancels. Thus the kinetic energy decreases by
+\[
+T_0 - T_1 = L(\gamma - 1) \approx \frac12\,\frac{L}{c^2}\,v^2.
+\]
+The velocity is unchanged; the kinetic energy $\tfrac12 m v^2$ has decreased as if the mass had diminished by $L/c^2$. ``The mass of a body is a measure of its energy content.''
+\end{proof}
+\begin{exemplum}{the energy in a gram of matter, and the shining of the Sun}
+The complete conversion of $1$\,g of mass would release $E = (10^{-3})(3.0\times10^8)^2 = 9\times10^{13}$\,J, roughly the energy of burning $3000$ tonnes of coal. Conversely, the Sun radiates $L_\odot = 3.8\times10^{26}$\,W; it therefore loses mass at the rate $L_\odot/c^2 = 4.2\times10^9$\,kg every second. Eddington argued in 1920 that only such a conversion---the fusion of hydrogen into helium, in which $0.7\%$ of the mass disappears---could keep the Sun shining for the age of the Earth.
+\end{exemplum}
+
+
+The complete dynamics, worked out by Planck (1906), Einstein, and Minkowski, defines momentum and energy as
+\begin{equation}
+\vect p = \gamma m\vect u,\qquad E = \gamma mc^2,\label{eq:pE}
+\end{equation}
+so that, eliminating $\vect u$,
+
+\begin{aeq}{Relativistic Energy--Momentum Relation}{Planck, 1906; Minkowski, 1908}\label{box:relativistic-energy-momentum-relation}
+\begin{equation}
+E^2 = p^2c^2 + m^2c^4.\label{eq:Ep}
+\end{equation}
+\fs{\cite{planck1906}, where the relativistic momentum $\vect p = m\vect u/\sqrt{1-u^2/c^2}$ and Lagrangian are first set out; \cite{minkowski1909}, where energy and momentum are recognized as components of one four-vector. The dynamics of the electron is already in \cite{einstein1905b}, \S10.}{$E$ is the total energy of a particle, $p$ the magnitude of its momentum, $m$ its rest mass. The equation states that $E^2 - p^2c^2$ has the same value, $m^2c^4$, for every observer, although $E$ and $p$ separately differ from frame to frame---exactly as the length of a rod is the same however it is turned, though its projections change. At rest ($p = 0$) it gives $E = mc^2$; for small speeds it gives $E \approx mc^2 + p^2/2m$, rest energy plus Newtonian kinetic energy; for a massless particle such as the photon it gives $E = pc$. It is the bridge used by Compton, de Broglie, Klein, Gordon and Dirac to carry relativity into the quantum theory.}
+\end{aeq}
+\begin{proof}
+$E^2 - p^2c^2 = \gamma^2 m^2c^4 - \gamma^2m^2u^2c^2 = \gamma^2m^2c^4(1 - u^2/c^2) = m^2c^4$.
+\end{proof}
+\begin{exemplum}{a fast electron}
+An electron has rest energy $mc^2 = 0.511$\,MeV. If its momentum is $p = 1.00$\,MeV$/c$, then $E = \sqrt{1.00^2 + 0.511^2} = 1.123$\,MeV, its kinetic energy is $E - mc^2 = 0.612$\,MeV, and its speed is $v = pc^2/E = 0.890c$. The Newtonian formula $p^2/2m$ would have given a kinetic energy of $0.98$\,MeV---an error of $60\%$. The relation was confirmed for $\beta$-ray electrons by Bucherer (1908).
+\end{exemplum}
+
+For a particle of zero rest mass, such as the light quantum, $E = pc$. This relation will reappear in Compton's scattering (Chapter~\ref{ch:photo}), in de Broglie's waves (Chapter~\ref{ch:debroglie}) and in the equations of Klein, Gordon and Dirac (Chapter~\ref{ch:wave}).
+
+\begin{notanda}
+Three distinct philosophical theses are often run together under ``relativity'': (a) that the laws of nature take the same form in all inertial frames (a principle of symmetry); (b) that distant simultaneity is not given by nature but fixed by a convention of synchronization (an epistemological thesis about measurement); (c) that there is no privileged present moment (a metaphysical thesis about time). Einstein's 1905 paper asserts (a), argues for (b), and is silent on (c). Lorentz accepted (a) as an empirical fact while denying (b) and (c). The equation $E = mc^2$ asserts a proportionality between inertia and energy; whether this amounts to an \emph{identity} of mass and energy, or to the claim that energy possesses inertia, is a question of interpretation and not of experiment.
+\end{notanda}

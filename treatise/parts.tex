@@ -1,0 +1,212 @@
+% =====================================================================
+%  parts.tex -- the division of the treatise into two Parts, and the
+%  new kinds of box (Experimentum, Usus, Opus, Applicatio).
+%  The master file sets \def\PARS{I} or \def\PARS{II} before \input{preamble}.
+% =====================================================================
+\makeatletter
+\providecommand\PARS{I}
+\newif\ifboxrecord\boxrecordtrue
+\newif\ifparsprima
+\def\pars@I{I}\ifx\PARS\pars@I\parsprimatrue\else\parsprimafalse\fi
+\def\PartFileI{Mensura_Numerus_Pondus_Pars_Prima.pdf}
+\def\PartFileII{Mensura_Numerus_Pondus_Pars_Secunda.pdf}
+\ifparsprima
+  \def\partordinal{prima}\def\otherjob{pars2}\edef\otherpdf{\PartFileII}
+\else
+  \def\partordinal{secunda}\def\otherjob{pars1}\edef\otherpdf{\PartFileI}
+\fi
+% references that cross from one Part to the other (labels are unique across both)
+\IfFileExists{\otherjob.aux}{\externaldocument[][nocite]{\otherjob}[\otherpdf]}{}
+
+% ---------- running head names the Part ----------
+\fancyhead[LE]{\Rx{\fell\thepage}\hfill{\fellsc\small mensura, numerus, pondus\enspace\textperiodcentered\enspace pars \partordinal}\hfill\phantom{\thepage}}
+
+% ---------- continuous page numbers: Pars Secunda continues from Pars Prima ----------
+\newwrite\pars@lpw
+\ifparsprima
+  \AtEndDocument{\clearpage\immediate\openout\pars@lpw=pars1.lastpage\relax
+    \immediate\write\pars@lpw{\string\gdef\string\parsIlastpage{\the\numexpr\value{page}-1\relax}}%
+    \immediate\closeout\pars@lpw}
+\else
+  \InputIfFileExists{pars1.lastpage}{}{\gdef\parsIlastpage{0}}
+\fi
+\newcommand\startmainmatter{\clearpage
+  \ifparsprima\def\pars@first{1}\else\edef\pars@first{\the\numexpr\parsIlastpage+1\relax}\fi
+  % the first page of the main text must fall on the side (recto or verso) its number calls for
+  \ifodd\numexpr\c@page+\pars@first\relax\hbox{}\thispagestyle{empty}\clearpage\fi
+  \@mainmattertrue\pagenumbering{arabic}\setcounter{page}{\pars@first}}
+
+% ---------- lists that show both Parts: contents, equations, experiments ----------
+\renewcommand\@pnumwidth{2.9em}
+\newcommand\parsmark[1]{\hbox{\scriptsize\fellsc\Rx{#1}}\kern0.25em}
+\def\pars@foreigncl#1#2#3#4{\csname l@#1\endcsname{#2}{\parsmark{\pars@tag}#3}}
+\newcommand\foreignlist[2]{% #1 file of the other Part, #2 its tag
+  \IfFileExists{#1}{\begingroup\makeatletter\def\pars@tag{#2}\let\contentsline\pars@foreigncl
+     \@input{#1}\endgroup}%
+   {\par\noindent{\small\itshape\color{faded}The entries of this Part will appear here once it has been built.}\par}}
+\newcommand\parshead[2]{\par\addvspace{12pt}\needspace{5\baselineskip}%
+  {\centering{\fraktur\Large\Rx{#1}}\par\nobreak\vspace{1pt}{\fell\itshape\small #2}\par}\nobreak\addvspace{4pt}}
+\newcommand\fulllist[1]{% #1 = extension: toc, eql, exl
+  \parshead{Pars Prima}{Doctrina \textperiodcentered\ the development of the theories, 1600--1935}%
+  \ifparsprima\@starttoc{#1}\else\foreignlist{pars1.#1}{i}\fi
+  \parshead{Pars Secunda}{Fructus et Instrumenta \textperiodcentered\ the fruits, 1935--1955, and the instruments of understanding}%
+  \ifparsprima\foreignlist{pars2.#1}{ii}\else\@starttoc{#1}\fi}
+\newcommand\contentsfull{\chapter*{Contents}\markboth{Contents}{}%
+  {\small\noindent\textit{Both Parts are listed. Page numbers run continuously through the two volumes; an entry of the other Part is marked with its numeral,} \parsmark{i} \textit{or} \parsmark{ii}\textit{, beside the page.}\par}%
+  \fulllist{toc}}
+\renewcommand{\tabulaeq}{\chapter*{Tabula Æquationum}\markboth{Tabula Æquationum}{}%
+  \addcontentsline{toc}{chapter}{Tabula Æquationum}%
+  {\small\noindent\textit{A register of the named equations of both Parts, by chapter, with the page on which each is stated, derived, or justified.}\par\medskip}%
+  \fulllist{eql}}
+
+% ---------- the register of experiments, works and applications ----------
+\newcommand{\exlword}{Caput}
+\gdef\exl@pending{}
+\newcommand\exlchap[2]{\gdef\exl@pending{\exlheadprint{#1}{#2}}}
+\newcommand\exlheadprint[2]{\par\addvspace{6pt}{\fellsc\color{rubric}#1}\quad{\fell #2}\par\nobreak\addvspace{1pt}}
+\newcommand*\l@exitem[2]{\exl@pending\gdef\exl@pending{}\@dottedtocline{1}{1.5em}{7.2em}{#1}{#2}}
+\newcommand\exkind[2]{\makebox[7.2em][l]{\fellsc\color{rubric}#1~#2}}
+\newcommand\indexexperimentorum{\chapter*{Index Experimentorum, Operum et Usuum}%
+  \markboth{Index Experimentorum, Operum et Usuum}{}%
+  \addcontentsline{toc}{chapter}{Index Experimentorum, Operum et Usuum}%
+  {\small\noindent\textit{The laboratory experiments (Exp.), the working models (Opus) and the applications in practice (Usus) of both Parts, by chapter.}\par\medskip}%
+  \fulllist{exl}}
+
+% ---------- unnumbered openings: Epilogue, and the numberless default ----------
+\newcommand\numberlessdefault{\titleformat{name=\chapter,numberless}[display]{\centering}{}{0pt}
+  {\fraktur\fontsize{24}{29}\selectfont}[\vspace{2pt}\Rx{\pgfornament[width=4.2cm]{84}}]}
+\numberlessdefault
+\titlecontents{epilogus}[6.6em]{\addvspace{9pt}\fell\color{rubric}}{}
+  {\hspace*{-6.6em}\makebox[6.6em][l]{\fellsc Epilogus}\color{ink}\fell\large}{\hfill\Rx{\contentspage}}
+\newcommand\eqlplain[1]{\par\addvspace{6pt}{\fellsc\color{rubric}#1}\par\addvspace{1pt}}
+\newcommand{\epilogus}[5]{% #1 short, #2 long title, #3 Latin, #4 Douay, #5 citation
+  \titleformat{name=\chapter,numberless}[display]{\centering}{}{0pt}
+    {\Rx{\fellsc\large Epilogus}\\[4pt]\fraktur\fontsize{24}{29}\selectfont}[\vspace{2pt}\Rx{\pgfornament[width=4.2cm]{84}}]%
+  \chapter*{#2}\numberlessdefault
+  \markboth{Epilogus\;\cross\; #1}{}%
+  \phantomsection\addcontentsline{toc}{epilogus}{#1}%
+  \addtocontents{eql}{\protect\eqlplain{Epilogus}}%
+  \addtocontents{exl}{\protect\exlchap{Epilogus}{#1}}%
+  \setcounter{section}{0}\setcounter{equation}{0}\setcounter{figure}{0}\setcounter{table}{0}%
+  \setcounter{experimentum}{0}\setcounter{usus}{0}\setcounter{opus}{0}%
+  \renewcommand{\thesection}{Ep.\,\arabic{section}}%
+  \renewcommand{\theequation}{Ep.\arabic{equation}}%
+  \renewcommand{\thefigure}{Ep.\arabic{figure}}\renewcommand{\thetable}{Ep.\arabic{table}}%
+  \renewcommand{\theexperimentum}{Ep.\arabic{experimentum}}\renewcommand{\theusus}{Ep.\arabic{usus}}\renewcommand{\theopus}{Ep.\arabic{opus}}%
+  \begin{center}\begin{minipage}{0.84\textwidth}\centering
+   {\itshape #3}\\[2pt]{\small\color{faded}#4}\\[3pt]{\footnotesize\fellsc\color{rubric}#5}
+  \end{minipage}\end{center}\vspace{4pt}}
+
+% ---------- a placeholder for sections not yet written ----------
+\newcommand\inpraeparatione[1]{\par\noindent{\small\itshape\color{faded}In praeparatione: this section will be written in Phase~#1 of the plan of work.}\par}
+
+% ---------- the bibliography heading differs between the Parts ----------
+\ifparsprima
+  \newcommand\fonteshead{}
+\else
+  \newcommand\fonteshead{\section{Fontes: The Original Sources, Numbered}\label{sec:fontes}}
+\fi
+
+% =====================================================================
+%  New boxes
+% =====================================================================
+\newcounter{experimentum}[chapter]\renewcommand{\theexperimentum}{\thechapter.\arabic{experimentum}}
+\newcounter{usus}[chapter]\renewcommand{\theusus}{\thechapter.\arabic{usus}}
+\newcounter{opus}[chapter]\renewcommand{\theopus}{\thechapter.\arabic{opus}}
+\colorlet{labink}{ink!78!parchment}
+
+% run-in headings inside the laboratory boxes
+\newcommand\labpart[1]{\par\addvspace{3pt}\noindent{\fellsc\color{rubric}#1.}\enspace\ignorespaces}
+\newcommand\propositum{\labpart{Propositum}}
+\newcommand\apparatus{\labpart{Apparatus}}
+\newcommand\modus{\labpart{Modus}}
+\newcommand\observationes{\labpart{Observationes}}
+\newcommand\graphium{\labpart{Graphium}}
+\newcommand\calculatio{\labpart{Calculatio et Eventus}}
+\newcommand\cautiones{\labpart{Cautiones}}
+\newcommand\connexio{\labpart{Connexio}}
+\newcommand\quaestiones{\labpart{Quaestiones}}
+\newcommand\schema{\labpart{Schema}}
+\newcommand\circuitus{\labpart{Circuitus}}
+\newcommand\partes{\labpart{Partes}}
+\newcommand\physica{\labpart{Ratio physica}}
+\newcommand\cautio{\labpart{Cautio}}
+\newcommand\specimennote{\par\nobreak\noindent{\scriptsize\itshape\color{faded}Specimen readings (illustrative): generated from accepted values with realistic scatter and rounded to the least count of the instrument; they are not historical measurements.}\par}
+
+% the observation table: \begin{obstab}{colspec} header \\ \midrule rows \end{obstab}
+\newenvironment{obstab}[1]{\par\smallskip\begin{center}\footnotesize\renewcommand{\arraystretch}{1.12}\begin{tabular}{#1}\toprule}
+  {\\\bottomrule\end{tabular}\end{center}\vspace{-6pt}\specimennote\smallskip}
+
+% Experimentum: a laboratory exercise.  \begin{experimentum}{title}[syllabus reference]
+\NewDocumentEnvironment{experimentum}{m o}{%
+  \refstepcounter{experimentum}%
+  \begin{tcolorbox}[enhanced,breakable,before skip=9pt plus 4pt minus 2pt,after skip=9pt plus 4pt minus 2pt,
+    colback=white!55!parchment,colframe=labink,boxrule=0.35pt,arc=0pt,left=8pt,right=8pt,top=4pt,bottom=5pt,
+    toprule=1.4pt,bottomrule=1.4pt,leftrule=0.35pt,rightrule=0.35pt,
+    fontupper=\small,
+    title={\fellsc Experimentum \theexperimentum\enspace\cross\enspace\itshape #1},
+    coltitle=parchment,colbacktitle=labink,toptitle=2pt,bottomtitle=2pt,
+    before upper={\setlength{\parskip}{2pt}\phantomsection\ifboxrecord
+      \addcontentsline{exl}{exitem}{\protect\exkind{Exp.}{\theexperimentum}#1}\fi
+      \IfValueT{#2}{\par\noindent\hfill{\scriptsize\fellsc\color{faded}Syllabus:\ #2}\par\vspace{-2pt}}}]}
+  {\end{tcolorbox}}
+
+% Usus: an application in practice.  \begin{usus}{title}{inventor and date}
+\NewDocumentEnvironment{usus}{m m}{%
+  \refstepcounter{usus}%
+  \begin{tcolorbox}[enhanced,breakable,before skip=8pt plus 3pt minus 2pt,after skip=8pt plus 3pt minus 2pt,
+    colback=gilt!6!parchment,colframe=gilt!70!black,boxrule=0.3pt,arc=0pt,leftrule=0.3pt,rightrule=0.3pt,
+    borderline north={0.3pt}{1.6pt}{gilt!70!black},left=8pt,right=8pt,top=3pt,bottom=4pt,fontupper=\small,
+    title={\fellsc Usus \theusus\enspace\textperiodcentered\enspace\itshape #1\hfill\upshape\footnotesize\fellsc #2},
+    coltitle=gilt!45!black,colbacktitle=gilt!6!parchment,toptitle=3pt,bottomtitle=0pt,
+    before upper={\setlength{\parskip}{2pt}\phantomsection\ifboxrecord
+      \addcontentsline{exl}{exitem}{\protect\exkind{Usus}{\theusus}#1}\fi}]}
+  {\end{tcolorbox}}
+
+% Opus: a working model or project.  \begin{opus}{title}
+\NewDocumentEnvironment{opus}{m}{%
+  \refstepcounter{opus}%
+  \begin{tcolorbox}[enhanced,breakable,before skip=9pt plus 4pt minus 2pt,after skip=9pt plus 4pt minus 2pt,
+    colback=white!55!parchment,colframe=gilt!80!black,boxrule=0.35pt,arc=0pt,
+    leftrule=1.6pt,left=8pt,right=8pt,top=4pt,bottom=5pt,fontupper=\small,
+    title={\fellsc Opus \theopus\enspace\cross\enspace\itshape #1},
+    coltitle=gilt!45!black,colbacktitle=white!55!parchment,
+    attach boxed title to top left={xshift=6pt,yshift=-2.2mm},
+    boxed title style={colback=white!55!parchment,colframe=white!55!parchment,boxrule=0pt,left=3pt,right=3pt,top=0pt,bottom=0pt},
+    before upper={\setlength{\parskip}{2pt}\vspace{2pt}\phantomsection\ifboxrecord
+      \addcontentsline{exl}{exitem}{\protect\exkind{Opus}{\theopus}#1}\fi}]}
+  {\end{tcolorbox}}
+
+% Applicatio: where a foundational idea is used in the treatise (Appendices A and B)
+\newtcolorbox{applicatio}[1]{enhanced,breakable,before skip=7pt plus 3pt minus 2pt,after skip=7pt plus 3pt minus 2pt,
+  colback=white!40!parchment,colframe=rubric!70!parchment,boxrule=0.35pt,arc=0pt,left=8pt,right=6pt,top=3pt,bottom=3pt,
+  borderline={0.25pt}{-2.5pt}{rubric!70!parchment,dashed},
+  fontupper=\small,title={\fellsc Applicatio:\ \itshape #1},coltitle=rubric,colbacktitle=white!40!parchment,
+  toptitle=2pt,bottomtitle=0pt,before upper={\setlength{\parskip}{2pt}}}
+
+% Praerequisita: the foundations a chapter presupposes
+\newcommand\praerequisita[1]{\par\noindent{\footnotesize\fellsc\color{rubric}Praerequisita.}\enspace{\footnotesize\itshape #1}\par\smallskip}
+
+% ---------- the laboratory graph (syllabus rules: grid, plotted point as a dotted circle, best-fit line) ----------
+\pgfdeclareplotmark{odot}{\pgfpathcircle{\pgfpointorigin}{\pgfplotmarksize}\pgfusepathqstroke
+  \pgfpathcircle{\pgfpointorigin}{0.28\pgfplotmarksize}\pgfusepathqfill}
+\pgfplotsset{labgraph/.style={width=0.82\textwidth,height=0.52\textwidth,
+    grid=both,minor tick num=4,
+    major grid style={gilt!55!parchment,line width=0.35pt},minor grid style={gilt!28!parchment,line width=0.2pt},
+    axis line style={ink},tick style={ink},tick label style={font=\scriptsize},label style={font=\footnotesize},
+    every axis plot/.append style={line width=0.6pt}},
+  labpoints/.style={only marks,mark=odot,mark size=2.1pt,ink},
+  labfit/.style={rubric,no marks,line width=0.7pt}}
+\makeatother
+
+% ---------- values computed by regfit.py, read as \regval{id}{key} ----------
+\makeatletter
+\newcommand\regdef[3]{\expandafter\gdef\csname reg@#1@#2\endcsname{#3}}
+\newcommand\regval[2]{\@ifundefined{reg@#1@#2}{\textbf{??}\PackageWarning{parts}{regression value #1/#2 undefined}}{\csname reg@#1@#2\endcsname}}
+\makeatother
+\IfFileExists{figdata/regvals.tex}{\input{figdata/regvals.tex}}{}
+
+% ---------- check.py --figures: draw every TikZ bounding box in blue ----------
+\ifdefined\DBGBOX
+  \tikzset{every picture/.append style={execute at end picture={\draw[blue,thin] (current bounding box.south west) rectangle (current bounding box.north east);}}}
+\fi

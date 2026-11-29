@@ -1,0 +1,68 @@
+% =====================================================================
+%  front_common.tex -- the cover and the part-title page, shared by both Parts
+%  \coverpage{Pars line}{span of contents}{date line}
+%  \partitlepage{Pars}{name}{subtitle}{Latin}{Douay}{citation}{contents}
+% =====================================================================
+\newcommand\coverpage[3]{%
+\newgeometry{paperwidth=7in,paperheight=10in,inner=0.9in,outer=0.9in,top=1.1in,bottom=1.05in}
+\begin{titlepage}
+\thispagestyle{empty}
+\centering
+\vspace*{-0.5in}
+{\Rx{\pgfornament[width=1.9cm]{162}}}\par\vspace{20pt}
+{\fraktur\fontsize{34}{41}\selectfont\lineskiplimit=-\maxdimen
+\makebox[0pt]{\Rx{M}ensura\rlap{,}}\par
+\makebox[0pt]{\Rx{N}umerus\rlap{,}}\par
+\makebox[0pt]{\Rx{P}ondus}\par}
+\vspace{6pt}
+{\Rx{\pgfornament[width=5.4cm]{69}}}\par\vspace{7pt}
+{\fellsc\Large A Treatise on the Development of}\par\vspace{2pt}
+{\fell\LARGE the Theory of Relativity}\par\vspace{2pt}
+{\fellsc\large and of}\par\vspace{2pt}
+{\fell\LARGE the Quantum Theory}\par\vspace{10pt}
+{\lineskiplimit=-\maxdimen
+\newcommand\tier[1]{{\fontsize{8.5}{11}\fellsc\color{rubric}##1}\par}%
+\newcommand\names[1]{{\itshape\fontsize{12.5}{15}\selectfont ##1}\par\vspace{2pt}}%
+\tier{from}\names{Galileo\enspace\textperiodcentered\enspace Newton\enspace\textperiodcentered\enspace Maxwell}
+\tier{through}\names{Lorentz\enspace\textperiodcentered\enspace Planck\enspace\textperiodcentered\enspace Millikan}
+\tier{to}\names{Born\enspace\textperiodcentered\enspace Bohr\enspace\textperiodcentered\enspace Heisenberg\enspace\textperiodcentered\enspace Pauli}}
+\vspace{4pt}{\fellsc\color{rubric}#3}\par
+\vspace{5pt}
+{\fellsc\color{rubric}\large #1}\par\vspace{1pt}
+{\footnotesize\itshape #2}\par
+\vspace{6pt}
+\begin{minipage}{0.8\textwidth}\centering\small
+\textit{with the principal equations stated, derived, or traced to their foundations;\\
+diagrams of the experiments and constructions, and their applications;\\
+and appendices of the mathematical and chemical foundations}
+\end{minipage}\par
+\vfill
+{\itshape Sed omnia in mensura, et numero, et pondere disposuisti.}\par
+{\footnotesize\fellsc\color{rubric}Sap.\ xi.\ 21}\par
+\vspace{8pt}
+{\fellsc Prepared for the use of a philosophical translation and reconciliation}\par
+\vspace{4pt}
+{\fellsc\color{rubric}Anno Domini mmxxvi}\par
+\end{titlepage}
+\restoregeometry}
+
+\newcommand\partitlepage[7]{%
+\clearpage\thispagestyle{empty}
+\null\vfill
+\begin{center}
+{\Rx{\pgfornament[width=1.5cm]{162}}}\par\vspace{18pt}
+{\fraktur\fontsize{34}{40}\selectfont\Rx{#1}}\par\vspace{8pt}
+{\fell\fontsize{20}{24}\selectfont\itshape #2}\par\vspace{6pt}
+{\fellsc\large #3}\par\vspace{12pt}
+{\Rx{\pgfornament[width=4.6cm]{84}}}\par\vspace{14pt}
+\begin{minipage}{0.78\textwidth}\centering\small
+#7
+\end{minipage}\par\vspace{22pt}
+\begin{minipage}{0.8\textwidth}\centering
+{\itshape #4}\\[3pt]
+{\small\color{faded}#5}\\[4pt]
+{\footnotesize\fellsc\color{rubric}#6}
+\end{minipage}
+\end{center}
+\vfill\vfill\null
+\clearpage}

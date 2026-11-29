@@ -1,0 +1,190 @@
+\caput{Planck and the Quantum of Action}{Planck, 1900: Black-body Radiation and the Quantum of Action}
+{Arenam maris, et pluviae guttas, et dies saeculi quis dinumeravit?}
+{Who hath numbered the sand of the sea, and the drops of rain, and the days of the world?}
+{Eccli.\ i.\ 2}
+\label{ch:planck}
+
+\quaestio{What happens when things move?}{---Their action, it turns out, is not divisible without end.}
+\initium{T}{he second revolution} began not in the æther but in the furnace. Gustav Kirchhoff had shown in 1859--60, from the second law of thermodynamics alone, that the radiation in equilibrium inside a closed cavity at temperature $T$ has a spectral energy density $u(\nu, T)$ that is a \emph{universal} function, independent of the material of the walls. To find this function was, in Planck's words, to grasp something absolute; and the German Imperial Physico-Technical Institute in Berlin, interested in standards for electric lighting, had the furnaces and bolometers to measure it.
+
+\section{What Thermodynamics Alone Could Establish}
+\subsection{The Stefan--Boltzmann law}
+Josef Stefan inferred from experiment (1879), and Ludwig Boltzmann deduced from thermodynamics and Maxwell's radiation pressure (1884), that the total energy density grows as the fourth power of temperature.
+\begin{proof}[Derivatio (Boltzmann, 1884)]
+Electromagnetic theory gives isotropic radiation a pressure $p = u/3$, where $u$ is the energy density. For the radiation in a cylinder of volume $V$ treated as a thermodynamic system with energy $U = uV$, the fundamental relation $\dd U = T\dd S - p\dd V$ implies the identity $(\partial U/\partial V)_T = T(\partial p/\partial T)_V - p$. Since $u$ depends on $T$ only, $(\partial U/\partial V)_T = u$, and so
+\[
+u = \frac{T}{3}\tdiff{u}{T} - \frac{u}{3}\;\Longrightarrow\;4u = T\tdiff{u}{T}\;\Longrightarrow\;u = aT^4.
+\]
+\end{proof}
+
+\subsection{Wien's displacement law}
+Wilhelm Wien showed in 1893, by considering the adiabatic compression of radiation by a moving mirror (with Doppler shifts at each reflection), that the spectrum must have the form
+\begin{aeq}{Wien's Displacement Form of the Spectrum}{Wien, 1893}\label{box:wien-s-displacement-form-of-the-spectrum}
+\begin{equation}
+u(\nu, T) = \nu^3 F\Big(\frac{\nu}{T}\Big),\label{eq:wiendisp}
+\end{equation}
+\fs{\cite{wien1893}, 1893 paper, from the adiabatic compression of radiation in a cavity with a moving reflecting piston.}{Thermodynamics and electrodynamics alone, without any model of matter, restrict the black-body spectrum to the form $\nu^3$ times an unknown function of the single variable $\nu/T$. Hence if the spectrum is known at one temperature it is known at all, by rescaling frequency in proportion to temperature. The form fixes the $T^4$ law of total radiation and the inverse relation between peak wavelength and temperature; the function $F$ itself required Planck's quantum hypothesis.}
+\end{aeq}
+with $F$ unknown. It follows that the wavelength of maximum intensity varies inversely as the temperature, $\lambda_{\max}T = \text{const}$. Thermodynamics could go no further: the function $F$ required a model of the radiation's microscopic constitution.
+
+\section{Two Laws That Failed}
+Wien guessed in 1896 the form $F = \alpha\,\ee^{-\beta\nu/T}$, which fitted the short-wavelength measurements of Paschen and of Lummer and Pringsheim. In 1900 Lord Rayleigh, with a correction of a factor 8 by James Jeans in 1905, applied the classical equipartition theorem.
+
+\begin{aeq}{Rayleigh--Jeans Law}{Rayleigh, 1900; Jeans, 1905}\label{box:rayleigh-jeans-law}
+\begin{equation}
+u(\nu,T)\,\dd\nu = \frac{8\pi\nu^2}{c^3}\,kT\,\dd\nu.\label{eq:rj}
+\end{equation}
+\fs{\cite{rayleigh1900} (form $c_1\nu^2T$ with an exponential factor; the mode-counting argument), corrected by a factor 8 by Jeans (\emph{Nature} 72, 101 and 293, 1905; \cite{rayleigh1900}). Lorentz derived it independently from electron theory (1903), and Einstein in \cite{einstein1905a}, \S1, showing it must hold if classical physics is right.}{$u(\nu,T)\,\dd\nu$ is the energy per unit volume of cavity radiation with frequencies between $\nu$ and $\nu + \dd\nu$ at temperature $T$. The factor $8\pi\nu^2/c^3$ counts the number of standing-wave modes per unit volume in that frequency interval; the factor $kT$ is the average energy that classical statistical mechanics assigns to each mode. The law is correct at low frequencies but grows without bound as $\nu^2$ at high frequencies, so that the total energy would be infinite---the ``ultraviolet catastrophe''. Its failure shows that classical equipartition cannot apply to radiation.}
+\end{aeq}
+\begin{proof}[Derivatio]
+\emph{Counting modes.} In a cubical cavity of side $L$ with conducting walls, standing waves have wave-vectors $\vect k = (\pi/L)(n_1,n_2,n_3)$ with positive integers $n_i$. Each lattice point occupies a volume $(\pi/L)^3$ in $\vect k$-space. The number with $|\vect k| < K$ is one octant of a sphere:
+\[
+N(K) = 2\times\frac18\cdot\frac{\tfrac43\pi K^3}{(\pi/L)^3} = \frac{K^3L^3}{3\pi^2},
+\]
+the factor $2$ for the two polarizations. With $K = 2\pi\nu/c$ and $V = L^3$, the number of modes per unit volume between $\nu$ and $\nu + \dd\nu$ is
+\[
+\frac{1}{V}\tdiff{N}{\nu}\dd\nu = \frac{8\pi\nu^2}{c^3}\dd\nu.
+\]
+\emph{Equipartition.} Each mode is a harmonic oscillator, and classical statistical mechanics assigns to each oscillator in equilibrium the mean energy $kT$ ($\tfrac12kT$ for each of its two quadratic degrees of freedom). Multiplying gives \eqref{eq:rj}.
+\end{proof}
+\begin{exemplum}{how badly the classical law fails for sunlight}
+For radiation at $T = 5800$\,K (the Sun's surface) and $\lambda = 500$\,nm, the ratio of Planck's to the Rayleigh--Jeans energy density is $x/(\ee^x - 1)$ with $x = hc/\lambda kT = 4.96$: the ratio is $4.96/141.6 = 0.035$. The classical law overestimates green light by a factor of nearly thirty, ultraviolet light by vastly more. At $\lambda = 50\,\mu$m, $x = 0.050$ and the ratio is $0.975$: in the far infra-red the classical law is nearly exact, which is where Rubens and Kurlbaum measured in 1900.
+\end{exemplum}
+
+The derivation is rigorous by the standards of classical physics, and its result is absurd: integrated over all frequencies it gives infinite energy. Ehrenfest in 1911 named this the \emph{ultraviolet catastrophe}. It fits the measurements only at long wavelengths---where, in October 1900, Heinrich Rubens and Ferdinand Kurlbaum found that Wien's law failed.
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[scale=0.95]
+ \begin{scope}
+  \fill[gilt!55!black] (-1.9,-1.4) rectangle (1.9,1.4); \fill[rubric!15] (-1.6,-1.1) rectangle (1.6,1.1);
+  \fill[white!40!parchment] (1.6,-0.12) rectangle (1.9,0.12);
+  \draw[rubric,thick,domain=-1.6:1.6,samples=60] plot (\x,{0.35*sin(deg(pi*(\x+1.6)/3.2))});
+  \draw[ink,thick,domain=-1.6:1.6,samples=80] plot (\x,{0.28*sin(deg(3*pi*(\x+1.6)/3.2))});
+  \draw[faded,thick,domain=-1.6:1.6,samples=120] plot (\x,{0.2*sin(deg(7*pi*(\x+1.6)/3.2))});
+  \draw[rubric,arr,decorate,decoration={snake,amplitude=1.2pt,segment length=5pt,post length=2mm}] (1.95,0) -- (3.0,0);
+  \node[font=\tiny,anchor=west] at (2.0,0.3) {radiation};
+  \node[font=\tiny,white] at (0,1.25) {walls at temperature $T$};
+  \node[font=\scriptsize,align=center] at (0.4,-2.0) {(a) a cavity with a small hole:\\standing-wave modes};
+ \end{scope}
+ \begin{scope}[xshift=5.2cm,yshift=-1.4cm]
+  \draw[arr,ink] (0,0) -- (0,3.1) node[above,font=\scriptsize] {energy};
+  \fill[ink!20] (0.3,0) rectangle (0.9,2.9); \node[font=\tiny,align=center] at (0.6,-0.35) {classical\\continuum};
+  \foreach \n/\w in {0/1.6,1/0.95,2/0.56,3/0.33,4/0.2,5/0.12}{
+    \draw[rubric,thick] (1.6,{0.5*\n}) -- (2.4,{0.5*\n});
+    \fill[gilt!70!black] (2.6,{0.5*\n-0.06}) rectangle ({2.6+\w},{0.5*\n+0.06});
+    \node[font=\tiny,anchor=east] at (1.55,{0.5*\n}) {\ifnum\n=0 $0$\else\ifnum\n=1 $h\nu$\else $\n h\nu$\fi\fi};}
+  \node[font=\tiny,align=center] at (2.0,-0.35) {Planck's\\ladder};
+  \node[font=\tiny,align=left,anchor=west] at (2.6,2.85) {Boltzmann weight\\$\propto \ee^{-nh\nu/kT}$};
+  \node[font=\scriptsize,align=center] at (1.7,-1.0) {(b) allowed energies of one mode};
+ \end{scope}
+\end{tikzpicture}
+\caption{(a) Kirchhoff's cavity, the ``Hohlraum'': radiation inside a closed oven at uniform temperature, sampled through a small hole, is black-body radiation, independent of the material of the walls. The field inside is a superposition of standing waves (three are drawn); the Rayleigh--Jeans law counts them and gives each the energy $kT$. (b) Planck's hypothesis: each mode of frequency $\nu$ can hold only the energies $0, h\nu, 2h\nu, \ldots$, occupied with the Boltzmann weights shown. When $h\nu \gg kT$ nearly all the weight is on the lowest rung, and the mode is ``frozen out''.}
+\label{fig:cavity}
+\end{figure}
+
+\section{Planck's Law}
+On 19 October 1900 Max Planck presented to the German Physical Society a formula obtained by interpolating between the Wien behaviour at high frequency and the new data at low. That evening Rubens compared it with his measurements and found it exact. On 14 December 1900 Planck gave its theoretical derivation (\emph{Verh.\ Dtsch.\ Phys.\ Ges.}\ 2, 237; full paper \emph{Ann.\ Phys.}\ 4, 553, 1901). This date is commonly taken as the birthday of the quantum theory.
+
+\begin{aeq}{Planck's Radiation Law}{Planck, 14 Dec.\ 1900}\label{box:planck-s-radiation-law}
+\begin{equation}
+u(\nu,T) = \frac{8\pi h\nu^3}{c^3}\,\frac{1}{\ee^{h\nu/kT} - 1}.\label{eq:planck}
+\end{equation}
+\fs{\cite{planck1900}, both communications (the formula on 19 Oct., the derivation on 14 Dec.); full presentation in \cite{planck1901}, eq.~(12). Experimental data that fixed it: H.~Rubens and F.~Kurlbaum, \emph{Sitzungsber.\ Preuss.\ Akad.}\ (1900), 929; O.~Lummer and E.~Pringsheim, \emph{Verh.\ Dtsch.\ Phys.\ Ges.}\ 2, 163 (1900).}{This gives the energy distribution of black-body radiation over frequency at any temperature. It is the Rayleigh--Jeans law with the classical mean energy per mode, $kT$, replaced by $h\nu/(\ee^{h\nu/kT} - 1)$---the mean energy of an oscillator that can possess only whole multiples of $h\nu$. At low frequency ($h\nu \ll kT$) the two agree; at high frequency the exponential suppresses the modes, because the minimum quantum $h\nu$ is too large to be excited thermally. The constant $h$ fixes where the curve turns over. This law introduced the quantum of action into physics and is still exact.}
+\end{aeq}
+\begin{exemplum}{the mean energy of a mode, warm and cold}
+At room temperature ($kT = 0.0259$\,eV), a mode of visible light at $500$\,nm has quantum $h\nu = 2.48$\,eV, so $h\nu/kT = 96$ and its mean energy is $h\nu\,\ee^{-96} \approx 10^{-42}$\,eV: entirely frozen out, which is why objects at room temperature do not glow. An infra-red mode at $50\,\mu$m has $h\nu = 0.0248$\,eV, $h\nu/kT = 0.96$, and mean energy $0.0248/(\ee^{0.96} - 1) = 0.015$\,eV, more than half of the classical $kT$.
+\end{exemplum}
+
+
+\subsection{Planck's own derivation: entropy and complexions}
+Planck worked with the entropy of a set of $N$ resonators (charged oscillators in the cavity wall) of frequency $\nu$ sharing a total energy $U_N = NU$. Following Boltzmann's relation between entropy and probability, $S = k\log W$ (which Planck was the first to write in this form, and in which he introduced the constant $k$), he needed the number of ways $W$ of distributing the energy. Here he made the decisive step: he supposed $U_N$ to consist of a finite number $P$ of equal \emph{energy elements} $\varepsilon$, $U_N = P\varepsilon$, so that the distributions could be counted.
+
+\begin{proof}[Derivatio]
+The number of ways of distributing $P$ indistinguishable elements among $N$ distinguishable resonators is the number of arrangements of $P$ balls and $N-1$ partitions:
+\[
+W = \frac{(N + P - 1)!}{P!\,(N-1)!}.
+\]
+With Stirling's approximation $\log n! \approx n\log n - n$ for large numbers, and $P/N = U/\varepsilon$, the entropy per resonator $S = k\log W/N$ becomes
+\[
+S = k\Big[\Big(1 + \frac{U}{\varepsilon}\Big)\log\Big(1 + \frac{U}{\varepsilon}\Big) - \frac{U}{\varepsilon}\log\frac{U}{\varepsilon}\Big].
+\]
+The thermodynamic temperature is defined by $1/T = \dd S/\dd U$:
+\[
+\frac1T = \frac{k}{\varepsilon}\log\Big(1 + \frac{\varepsilon}{U}\Big)\;\Longrightarrow\; U = \frac{\varepsilon}{\ee^{\varepsilon/kT} - 1}.
+\]
+Wien's displacement law \eqref{eq:wiendisp} requires that $U$ depend on $\nu$ and $T$ only through $\nu/T$; hence $\varepsilon$ must be proportional to $\nu$:
+\[
+\varepsilon = h\nu.
+\]
+Planck had shown separately, from classical electrodynamics, that the energy density of radiation in equilibrium with resonators of frequency $\nu$ is $u = (8\pi\nu^2/c^3)\,U$. Combining gives \eqref{eq:planck}.
+\end{proof}
+
+\subsection{The modern derivation: Boltzmann weighting of discrete energies}
+The same result follows more directly if each mode can possess only the energies $E_n = nh\nu$, $n = 0, 1, 2, \ldots$, weighted by the Boltzmann factor $\ee^{-E_n/kT}$. With $x = h\nu/kT$,
+\[
+\langle E\rangle = \frac{\sum_n nh\nu\,\ee^{-nx}}{\sum_n \ee^{-nx}} = -h\nu\,\tdiff{}{x}\log\sum_{n=0}^\infty \ee^{-nx} = -h\nu\,\tdiff{}{x}\log\frac{1}{1-\ee^{-x}} = \frac{h\nu}{\ee^{x} - 1}.
+\]
+For $h\nu \ll kT$, $\langle E\rangle \to kT$ and the Rayleigh--Jeans law is recovered; for $h\nu \gg kT$, $\langle E\rangle \to h\nu\,\ee^{-h\nu/kT}$ and Wien's law is recovered. The high-frequency modes are ``frozen out'' because a single quantum $h\nu$ is too costly to excite.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.86\textwidth,height=6.2cm,xmin=0,xmax=2.6,ymin=0,ymax=0.125,
+  xlabel={wavelength $\lambda$ ($\mu$m)},ylabel={$u_\lambda$ (arbitrary units)},
+  axis line style={ink},tick style={ink},tick label style={font=\scriptsize},label style={font=\small},
+  yticklabels={},samples=180,legend style={font=\scriptsize,draw=none,fill=none,at={(0.97,0.72)},anchor=north east},
+  axis background/.style={fill=white!40!parchment}]
+\addplot[rubric,very thick,domain=0.08:2.6] {1/(x^5*(exp(14.388/(x*5))-1))};
+\addplot[ink,thick,domain=0.1:2.6] {1/(x^5*(exp(14.388/(x*4))-1))};
+\addplot[faded,thick,domain=0.12:2.6] {1/(x^5*(exp(14.388/(x*3))-1))};
+\addplot[gilt!80!black,thick,dashed,domain=0.62:2.6] {5/(14.388*x^4)};
+\legend{{Planck, 5000\,K},{Planck, 4000\,K},{Planck, 3000\,K},{Rayleigh--Jeans, 5000\,K}}
+\addplot[rubric,densely dotted] coordinates {(0.5796,0) (0.5796,0.1073)};
+\node[font=\scriptsize,rubric,anchor=west,fill=white!40!parchment,inner sep=1pt] at (axis cs:0.95,0.098) {$\lambda_{\max}T = 2.898\times10^{-3}$\,m\,K};
+\end{axis}
+\end{tikzpicture}
+\caption{The spectrum of black-body radiation by wavelength at three temperatures, computed from Planck's law, with the classical Rayleigh--Jeans law at 5000\,K. The classical curve agrees at long wavelengths but rises without limit toward the ultraviolet; Planck's curve turns over and falls to zero. The peak moves to shorter wavelength as $T$ rises, according to Wien's displacement law.}
+\label{fig:blackbody}
+\end{figure}
+
+\section{Consequences of Planck's Law}
+\begin{aeq}{Stefan--Boltzmann Law}{Stefan, 1879; Boltzmann, 1884; constant from Planck}\label{box:stefan-boltzmann-law}
+\begin{equation}
+u = \int_0^\infty u(\nu,T)\,\dd\nu = aT^4,\qquad a = \frac{8\pi^5k^4}{15h^3c^3},\qquad \sigma = \frac{ac}{4} = \frac{2\pi^5k^4}{15h^3c^2}.\label{eq:sb}
+\end{equation}
+\fs{Empirical: \cite{stefan1879}; thermodynamic derivation: \cite{boltzmann1884}. The value of the constant in terms of $h$ and $k$ follows from Planck's law by the integral of \S\ref{app:zeta}; see \cite{planck1901}, and Planck, \emph{Vorlesungen über die Theorie der Wärmestrahlung} (Leipzig, 1906).}{$u$ is the total energy density of black-body radiation, summed over all frequencies; $\sigma$ is the corresponding power radiated per unit area from the surface of a black body. Both are proportional to the \emph{fourth power} of the absolute temperature: doubling the temperature multiplies the radiated power by sixteen. Boltzmann obtained the $T^4$ form from thermodynamics and radiation pressure alone; Planck's law supplies the numerical coefficient, showing that this classical constant is built from the quantum constants $h$ and $k$ and the speed of light.}
+\end{aeq}
+\begin{proof}[Derivatio]
+With $x = h\nu/kT$, $\int_0^\infty u\,\dd\nu = (8\pi k^4T^4/h^3c^3)\int_0^\infty x^3(\ee^x - 1)^{-1}\dd x$. Expanding $(\ee^x - 1)^{-1} = \sum_{n\ge1}\ee^{-nx}$ and integrating term by term with $\int_0^\infty x^3\ee^{-nx}\dd x = 3!/n^4$,
+\[
+\int_0^\infty\frac{x^3\,\dd x}{\ee^x - 1} = 6\sum_{n=1}^\infty\frac{1}{n^4} = 6\,\zeta(4) = 6\cdot\frac{\pi^4}{90} = \frac{\pi^4}{15},
+\]
+using Euler's evaluation of $\zeta(4)$ (Appendix~\ref{app:zeta}). The flux through a small aperture is $c/4$ times the energy density.
+\end{proof}
+\begin{exemplum}{the luminosity of the Sun}
+With $\sigma = 5.67\times10^{-8}$\,W\,m$^{-2}$K$^{-4}$ and a surface temperature of $5800$\,K, each square metre of the Sun radiates $\sigma T^4 = 6.4\times10^7$\,W. Multiplying by the area $4\pi R_\odot^2 = 6.1\times10^{18}$\,m$^2$ gives a total of $3.9\times10^{26}$\,W, in agreement with the measured solar constant ($1.36$\,kW/m$^2$ at the Earth) multiplied by $4\pi(1.50\times10^{11}\,\text{m})^2$. A human body at $310$\,K radiates about $520$\,W/m$^2$, largely balanced by absorption from the surroundings.
+\end{exemplum}
+
+
+\begin{aeq}{Wien's Displacement Law}{Wien, 1893; constant from Planck}\label{box:wien-s-displacement-law}
+\begin{equation}
+\lambda_{\max}T = \frac{hc}{4.965\,k} = 2.898\times10^{-3}\ \text{m\,K}.\label{eq:wienmax}
+\end{equation}
+\fs{\cite{wien1893}, 1893 paper (the general form $u = \nu^3F(\nu/T)$ and $\lambda_{\max}T = $ const.); the numerical constant from Planck's law, \cite{planck1901}. Lummer and Pringsheim measured $\lambda_{\max}T \approx 2.94\times10^{-3}$\,m\,K (\emph{Verh.\ Dtsch.\ Phys.\ Ges.}\ 1, 23, 1899).}{$\lambda_{\max}$ is the wavelength at which a black body at temperature $T$ radiates most intensely. As the temperature rises the peak shifts (is ``displaced'') to shorter wavelengths in inverse proportion: a body at $3000$\,K glows red, at $6000$\,K (the Sun's surface) it peaks in the green-yellow, and hotter stars appear blue. The number $4.965$ is the root of a transcendental equation obtained by maximizing Planck's formula. The law allows temperature to be read from colour, and is how the temperatures of stars are measured.}
+\end{aeq}
+\begin{proof}[Derivatio]
+By wavelength, $u_\lambda \propto \lambda^{-5}(\ee^{hc/\lambda kT} - 1)^{-1}$. With $x = hc/\lambda kT$, maximizing $x^5/(\ee^x - 1)$ gives $5(\ee^x - 1) = x\ee^x$, i.e.\ $x = 5(1 - \ee^{-x})$. Iterating from $x = 5$: $x = 4.966, 4.9651, \ldots$; the root is $x = 4.96511$.
+\end{proof}
+\begin{exemplum}{the colour of stars and of bodies}
+The Sun at $5800$\,K has $\lambda_{\max} = 2.898\times10^{-3}/5800 = 500$\,nm, in the blue-green, near the peak sensitivity of the eye. A red star such as Betelgeuse at about $3500$\,K peaks at $830$\,nm, in the near infra-red; the blue-white Rigel at about $12\,000$\,K at $240$\,nm. A human body at $310$\,K peaks at $9.3\,\mu$m, in the far infra-red.
+\end{exemplum}
+
+
+From the data of Lummer, Pringsheim, Rubens and Kurlbaum, Planck determined in 1901 the two constants: $h = 6.55\times10^{-27}$\,erg\,s and $k = 1.346\times10^{-16}$\,erg/K (modern values $6.626\times10^{-27}$ and $1.381\times10^{-16}$). From $k$ and the gas constant he obtained Avogadro's number $N_A = 6.175\times10^{23}$, and thence, with the Faraday constant, $e = 4.69\times10^{-10}$\,esu---better than any direct measurement then available.
+
+\enlargethispage{2.5\baselineskip}
+\begin{notanda}
+Planck called his assumption ``a purely formal assumption'' and an ``act of desperation''; for years he treated the energy elements as a counting device, not a property of radiation. The constant $h$ has the dimensions of \emph{action} (energy $\times$ time), the quantity extremized by every natural motion in the principle of least action; the quantum theory thus begins with the discovery that action is not infinitely divisible. Whether this discreteness belongs to nature or to our description of it was disputed by the founders themselves, and is a question for the philosopher of quantity.
+\end{notanda}

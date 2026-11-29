@@ -332,3 +332,9 @@ tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap;
   .page-frame { margin: 8px; padding: 18px 16px 28px; }
   .reader-grid { grid-template-columns: 1fr; }
 }
+
+/* Bilingual reader: the edition's own markup */
+.reader-col .eq { display: block; text-align: center; font-style: italic; margin: 0.5em 0; }
+.reader-col sup { font-size: 0.7em; color: var(--red); }
+.reader-h { text-align: center; margin: 0.8em 0; }
+.reader-h svg { max-width: 100%; height: auto; }

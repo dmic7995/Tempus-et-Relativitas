@@ -1,0 +1,78 @@
+# Build the treatise PDFs and publish the site (docs/ + data/ + PDFs) to GitHub Pages.
+#
+# - Every push and pull request: the treatise is compiled (both Parts, three passes),
+#   checked by treatise/check.py, and the Urbano data is scanned; the PDFs are attached
+#   to the run as an artifact.
+# - Pushes to main (and manual runs): the site is assembled and deployed to Pages.
+#   Requires Settings -> Pages -> Build and deployment -> Source: "GitHub Actions".
+name: Treatise and site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  treatise:
+    runs-on: ubuntu-latest
+    container: texlive/texlive:latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools for the checks
+        run: |
+          apt-get update -qq
+          apt-get install -y -qq --no-install-recommends poppler-utils python3-numpy python3-pil python3-scipy >/dev/null
+      - name: Build Pars Prima and Pars Secunda
+        working-directory: treatise
+        run: ./build.sh 3
+      - name: Check logs, page continuity and layout
+        working-directory: treatise
+        run: python3 check.py
+      - name: Describe the build for the site
+        working-directory: treatise
+        run: python3 site_manifest.py build.json --commit "${GITHUB_SHA::7}"
+      - name: Scan the Urbano edition (report only)
+        run: python3 tools/scan_recertify.py data/book_data.json --summary --fail-on DUPLICATE
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mensura-pdfs
+          path: |
+            treatise/Mensura_Numerus_Pondus_Pars_Prima.pdf
+            treatise/Mensura_Numerus_Pondus_Pars_Secunda.pdf
+            treatise/build.json
+          retention-days: 30
+
+  pages:
+    needs: treatise
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: mensura-pdfs
+          path: _site/pdf
+      - name: Assemble the site
+        run: |
+          cp -r docs/. _site/
+          cp -r data _site/data
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -20,46 +20,364 @@
       "Draft Translation set.pdf (2026-11-12 V28 progress report across 33 book sections + 42 Divus Thomas modules)",
       "Mensura_Numerus_Pondus_Relativity_and_Quantum_Theory.pdf (Prolegomena & Cap. I–XIII treatise)"
     ],
-    "recertification_note": "Paragraph-continuity audit & recertification queue prepared for disjointed/abrupt paragraph openings across the collated ES/EN texts."
+    "recertification_note": "Paragraph-continuity audit & recertification queue prepared for disjointed/abrupt paragraph openings across the collated ES/EN texts.",
+    "english_coverage_pct": 100.0,
+    "book_items": 1119,
+    "book_spanish_words": 113435,
+    "sections_scan_clean": 15,
+    "sections_check_by_hand": 6,
+    "sections_to_restructure": 12
   },
   "sections": [
-    {"id": "INTRO", "group": "Introducción General", "title": "Introducción General", "pages": "ix–xxix", "items": 60, "en_status": "Verified in V28 Report (60/60 items, 9,648 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C1P", "group": "Capítulo I — El Espacio", "title": "Preámbulo", "pages": "1–2", "items": 13, "en_status": "Verified in V28 Report (13/13 items, 963 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C1A1", "group": "Capítulo I — El Espacio", "title": "Art. I: Importancia de la cuestión planteada", "pages": "3–5", "items": 7, "en_status": "Verified in V28 Report (7/7 items, 534 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C1A2", "group": "Capítulo I — El Espacio", "title": "Art. II: Se exponen los argumentos de los contrarios", "pages": "6–11", "items": 31, "en_status": "Verified in V28 Report (31/31 items, 3,289 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C1A3", "group": "Capítulo I — El Espacio", "title": "Art. III: Exposición de las doctrinas relativistas acerca del espacio", "pages": "12–24", "items": 91, "en_status": "Verified in V28 Report (91/91 items, 5,530 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C1A4", "group": "Capítulo I — El Espacio", "title": "Art. IV: Las doctrinas del Angélico Doctor", "pages": "25–43", "items": 102, "en_status": "Verified in V28 Report (102/102 items, 9,126 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C1A5", "group": "Capítulo I — El Espacio", "title": "Art. V: Conclusiones harmónicas", "pages": "44–46", "items": 26, "en_status": "Verified in V28 Report (26/26 items, 1,397 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C1A6", "group": "Capítulo I — El Espacio", "title": "Art. VI: Se responde a las objeciones", "pages": "47–53", "items": 32, "en_status": "Verified in V28 Report (32/32 items, 2,538 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C2P", "group": "Capítulo II — El Tiempo", "title": "Preámbulo", "pages": "54", "items": 3, "en_status": "Verified in V28 Report (3/3 items, 227 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C2A1", "group": "Capítulo II — El Tiempo", "title": "Art. I: Planteo y dificultad de la cuestión", "pages": "55–58", "items": 16, "en_status": "Verified in V28 Report (16/16 items, 1,822 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C2A2", "group": "Capítulo II — El Tiempo", "title": "Art. II: Se exponen los argumentos en contrario", "pages": "59–65", "items": 28, "en_status": "Verified in V28 Report (28/28 items, 2,917 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C2A3", "group": "Capítulo II — El Tiempo", "title": "Art. III: Teorías relativistas acerca del tiempo", "pages": "66–83", "items": 77, "en_status": "Verified in V28 Report (77/77 items, 6,930 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C2A4", "group": "Capítulo II — El Tiempo", "title": "Art. IV: Las doctrinas tomistas", "pages": "84–106", "items": 104, "en_status": "Verified in V28 Report (104/104 items, 11,402 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C2A5", "group": "Capítulo II — El Tiempo", "title": "Art. V: Conclusiones harmónicas", "pages": "107–110", "items": 10, "en_status": "Verified in V28 Report (10/10 items, 1,876 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C2A6", "group": "Capítulo II — El Tiempo", "title": "Art. VI: Solución de las objeciones", "pages": "111–122", "items": 27, "en_status": "Verified in V28 Report (27/27 items, 4,512 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C3P", "group": "Capítulo III — El Movimiento", "title": "Preámbulo", "pages": "123–124", "items": 7, "en_status": "Verified in V28 Report (7/7 items, 1,140 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C3A1", "group": "Capítulo III — El Movimiento", "title": "Art. I: Ideas relativistas referentes al movimiento", "pages": "125–143", "items": 75, "en_status": "Verified in V28 Report (75/75 items, 7,743 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C3A2", "group": "Capítulo III — El Movimiento", "title": "Art. II: El puente colgante de Isaac Newton", "pages": "144–157", "items": 53, "en_status": "Verified in V28 Report (53/53 items, 6,143 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C3A3", "group": "Capítulo III — El Movimiento", "title": "Art. III: La oposición escolástica", "pages": "158–162", "items": 21, "en_status": "Verified in V28 Report (21/21 items, 2,617 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C3A4", "group": "Capítulo III — El Movimiento", "title": "Art. IV: Las doctrinas del Angélico Doctor", "pages": "163–197", "items": 114, "en_status": "Verified in V28 Report (114/114 items, 13,284 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C3A5", "group": "Capítulo III — El Movimiento", "title": "Art. V: El ser completo del movimiento no existe en la naturaleza, sino en el alma", "pages": "198–202", "items": 47, "en_status": "Verified in V28 Report (47/47 items, 5,011 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C3A5b", "group": "Capítulo III — El Movimiento", "title": "Florilegio de conclusiones harmónicas", "pages": "203–207", "items": 16, "en_status": "Verified in V28 Report (16/16 items, 3,748 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "C3A6", "group": "Capítulo III — El Movimiento", "title": "Art. VI: Solución de las objeciones", "pages": "208–218", "items": 64, "en_status": "Verified in V28 Report (64/64 items, 4,899 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "APENDICE", "group": "Apéndice — Respuesta al P. Vial", "title": "Apéndice — Respuesta a un crítico novísimo", "pages": "219", "items": 4, "en_status": "Verified in V28 Report (4/4 items, 261 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "AP1", "group": "Apéndice — Respuesta al P. Vial", "title": "Aclaraciones acerca del Espacio", "pages": "219–220", "items": 5, "en_status": "Verified in V28 Report (5/5 items, 497 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "AP2", "group": "Apéndice — Respuesta al P. Vial", "title": "Observaciones relativas al Tiempo", "pages": "221–222", "items": 9, "en_status": "Verified in V28 Report (9/9 items, 635 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "AP3", "group": "Apéndice — Respuesta al P. Vial", "title": "Nuevo análisis del movimiento local", "pages": "222–223", "items": 7, "en_status": "Verified in V28 Report (7/7 items, 819 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "AP4", "group": "Apéndice — Respuesta al P. Vial", "title": "Influencia del alma en el tiempo", "pages": "224–225", "items": 10, "en_status": "Verified in V28 Report (10/10 items, 872 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "AP5", "group": "Apéndice — Respuesta al P. Vial", "title": "Confusión de lo subjetivo y lo objetivo", "pages": "225–226", "items": 6, "en_status": "Verified in V28 Report (6/6 items, 705 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "AP6", "group": "Apéndice — Respuesta al P. Vial", "title": "Ni el astrónomo en la luna, ni la luna en el Observatorio", "pages": "226–227", "items": 6, "en_status": "Verified in V28 Report (6/6 items, 658 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "AP7", "group": "Apéndice — Respuesta al P. Vial", "title": "El asombro del nuevo crítico", "pages": "227–228", "items": 6, "en_status": "Verified in V28 Report (6/6 items, 489 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "AP8", "group": "Apéndice — Respuesta al P. Vial", "title": "Textos comprobatorios", "pages": "229–231", "items": 37, "en_status": "Verified in V28 Report (37/37 items, 860 ES words)", "recert_status": "Queued for Paragraph Audit"},
-    {"id": "AP9", "group": "Apéndice — Respuesta al P. Vial", "title": "Concluso para sentencia", "pages": "231–232", "items": 5, "en_status": "Verified in V28 Report (5/5 items, 225 ES words)", "recert_status": "Queued for Paragraph Audit"}
+    {
+      "id": "INTRO",
+      "group": "Introducción General",
+      "title": "Introducción General",
+      "pages": "ix–xxix",
+      "items": 60,
+      "en_status": "Verified in V28 Report (60/60 items, 9,648 ES words)",
+      "recert_status": "Check by hand (6 flags)",
+      "scan_flags": 6
+    },
+    {
+      "id": "C1P",
+      "group": "Capítulo I — El Espacio",
+      "title": "Preámbulo",
+      "pages": "1–2",
+      "items": 13,
+      "en_status": "Verified in V28 Report (13/13 items, 963 ES words)",
+      "recert_status": "Check by hand (1 flags)",
+      "scan_flags": 1
+    },
+    {
+      "id": "C1A1",
+      "group": "Capítulo I — El Espacio",
+      "title": "Art. I: Importancia de la cuestión planteada",
+      "pages": "3–5",
+      "items": 7,
+      "en_status": "Verified in V28 Report (7/7 items, 534 ES words)",
+      "recert_status": "Scan clean",
+      "scan_flags": 0
+    },
+    {
+      "id": "C1A2",
+      "group": "Capítulo I — El Espacio",
+      "title": "Art. II: Se exponen los argumentos de los contrarios",
+      "pages": "6–11",
+      "items": 31,
+      "en_status": "Verified in V28 Report (31/31 items, 3,289 ES words)",
+      "recert_status": "Scan clean",
+      "scan_flags": 0
+    },
+    {
+      "id": "C1A3",
+      "group": "Capítulo I — El Espacio",
+      "title": "Art. III: Exposición de las doctrinas relativistas acerca del espacio",
+      "pages": "12–24",
+      "items": 91,
+      "en_status": "Verified in V28 Report (91/91 items, 5,530 ES words)",
+      "recert_status": "Check by hand (30 flags)",
+      "scan_flags": 30
+    },
+    {
+      "id": "C1A4",
+      "group": "Capítulo I — El Espacio",
+      "title": "Art. IV: Las doctrinas del Angélico Doctor",
+      "pages": "25–43",
+      "items": 102,
+      "en_status": "Verified in V28 Report (102/102 items, 9,126 ES words)",
+      "recert_status": "Check by hand (7 flags)",
+      "scan_flags": 7
+    },
+    {
+      "id": "C1A5",
+      "group": "Capítulo I — El Espacio",
+      "title": "Art. V: Conclusiones harmónicas",
+      "pages": "44–46",
+      "items": 26,
+      "en_status": "Verified in V28 Report (26/26 items, 1,397 ES words)",
+      "recert_status": "Scan clean",
+      "scan_flags": 0
+    },
+    {
+      "id": "C1A6",
+      "group": "Capítulo I — El Espacio",
+      "title": "Art. VI: Se responde a las objeciones",
+      "pages": "47–53",
+      "items": 32,
+      "en_status": "Verified in V28 Report (32/32 items, 2,538 ES words)",
+      "recert_status": "Check by hand (2 flags)",
+      "scan_flags": 2
+    },
+    {
+      "id": "C2P",
+      "group": "Capítulo II — El Tiempo",
+      "title": "Preámbulo",
+      "pages": "54",
+      "items": 3,
+      "en_status": "Verified in V28 Report (3/3 items, 227 ES words)",
+      "recert_status": "Restructure from scan (6 flags)",
+      "scan_flags": 6
+    },
+    {
+      "id": "C2A1",
+      "group": "Capítulo II — El Tiempo",
+      "title": "Art. I: Planteo y dificultad de la cuestión",
+      "pages": "55–58",
+      "items": 16,
+      "en_status": "Verified in V28 Report (16/16 items, 1,822 ES words)",
+      "recert_status": "Restructure from scan (28 flags)",
+      "scan_flags": 28
+    },
+    {
+      "id": "C2A2",
+      "group": "Capítulo II — El Tiempo",
+      "title": "Art. II: Se exponen los argumentos en contrario",
+      "pages": "59–65",
+      "items": 28,
+      "en_status": "Verified in V28 Report (28/28 items, 2,917 ES words)",
+      "recert_status": "Restructure from scan (36 flags)",
+      "scan_flags": 36
+    },
+    {
+      "id": "C2A3",
+      "group": "Capítulo II — El Tiempo",
+      "title": "Art. III: Teorías relativistas acerca del tiempo",
+      "pages": "66–83",
+      "items": 77,
+      "en_status": "Verified in V28 Report (77/77 items, 6,930 ES words)",
+      "recert_status": "Restructure from scan (151 flags)",
+      "scan_flags": 151
+    },
+    {
+      "id": "C2A4",
+      "group": "Capítulo II — El Tiempo",
+      "title": "Art. IV: Las doctrinas tomistas",
+      "pages": "84–106",
+      "items": 104,
+      "en_status": "Verified in V28 Report (104/104 items, 11,402 ES words)",
+      "recert_status": "Restructure from scan (364 flags)",
+      "scan_flags": 364
+    },
+    {
+      "id": "C2A5",
+      "group": "Capítulo II — El Tiempo",
+      "title": "Art. V: Conclusiones harmónicas",
+      "pages": "107–110",
+      "items": 10,
+      "en_status": "Verified in V28 Report (10/10 items, 1,876 ES words)",
+      "recert_status": "Restructure from scan (22 flags)",
+      "scan_flags": 22
+    },
+    {
+      "id": "C2A6",
+      "group": "Capítulo II — El Tiempo",
+      "title": "Art. VI: Solución de las objeciones",
+      "pages": "111–122",
+      "items": 27,
+      "en_status": "Verified in V28 Report (27/27 items, 4,512 ES words)",
+      "recert_status": "Restructure from scan (29 flags)",
+      "scan_flags": 29
+    },
+    {
+      "id": "C3P",
+      "group": "Capítulo III — El Movimiento",
+      "title": "Preámbulo",
+      "pages": "123–124",
+      "items": 7,
+      "en_status": "Verified in V28 Report (7/7 items, 1,140 ES words)",
+      "recert_status": "Restructure from scan (10 flags)",
+      "scan_flags": 10
+    },
+    {
+      "id": "C3A1",
+      "group": "Capítulo III — El Movimiento",
+      "title": "Art. I: Ideas relativistas referentes al movimiento",
+      "pages": "125–143",
+      "items": 75,
+      "en_status": "Verified in V28 Report (75/75 items, 7,743 ES words)",
+      "recert_status": "Restructure from scan (181 flags)",
+      "scan_flags": 181
+    },
+    {
+      "id": "C3A2",
+      "group": "Capítulo III — El Movimiento",
+      "title": "Art. II: El puente colgante de Isaac Newton",
+      "pages": "144–157",
+      "items": 53,
+      "en_status": "Verified in V28 Report (53/53 items, 6,143 ES words)",
+      "recert_status": "Restructure from scan (169 flags)",
+      "scan_flags": 169
+    },
+    {
+      "id": "C3A3",
+      "group": "Capítulo III — El Movimiento",
+      "title": "Art. III: La oposición escolástica",
+      "pages": "158–162",
+      "items": 21,
+      "en_status": "Verified in V28 Report (21/21 items, 2,617 ES words)",
+      "recert_status": "Restructure from scan (67 flags)",
+      "scan_flags": 67
+    },
+    {
+      "id": "C3A4",
+      "group": "Capítulo III — El Movimiento",
+      "title": "Art. IV: Las doctrinas del Angélico Doctor",
+      "pages": "163–197",
+      "items": 114,
+      "en_status": "Verified in V28 Report (114/114 items, 13,284 ES words)",
+      "recert_status": "Restructure from scan (404 flags)",
+      "scan_flags": 404
+    },
+    {
+      "id": "C3A5",
+      "group": "Capítulo III — El Movimiento",
+      "title": "Art. V: El ser completo del movimiento no existe en la naturaleza, sino en el alma",
+      "pages": "198–202",
+      "items": 47,
+      "en_status": "Verified in V28 Report (47/47 items, 5,011 ES words)",
+      "recert_status": "Scan clean",
+      "scan_flags": 0
+    },
+    {
+      "id": "C3A5b",
+      "group": "Capítulo III — El Movimiento",
+      "title": "Florilegio de conclusiones harmónicas",
+      "pages": "203–207",
+      "items": 16,
+      "en_status": "Verified in V28 Report (16/16 items, 3,748 ES words)",
+      "recert_status": "Check by hand (3 flags)",
+      "scan_flags": 3
+    },
+    {
+      "id": "C3A6",
+      "group": "Capítulo III — El Movimiento",
+      "title": "Art. VI: Solución de las objeciones",
+      "pages": "208–218",
+      "items": 64,
+      "en_status": "Verified in V28 Report (64/64 items, 4,899 ES words)",
+      "recert_status": "Scan clean",
+      "scan_flags": 0
+    },
+    {
+      "id": "APENDICE",
+      "group": "Apéndice — Respuesta al P. Vial",
+      "title": "Apéndice — Respuesta a un crítico novísimo",
+      "pages": "219",
+      "items": 4,
+      "en_status": "Verified in V28 Report (4/4 items, 261 ES words)",
+      "recert_status": "Scan clean",
+      "scan_flags": 0
+    },
+    {
+      "id": "AP1",
+      "group": "Apéndice — Respuesta al P. Vial",
+      "title": "Aclaraciones acerca del Espacio",
+      "pages": "219–220",
+      "items": 5,
+      "en_status": "Verified in V28 Report (5/5 items, 497 ES words)",
+      "recert_status": "Scan clean",
+      "scan_flags": 0
+    },
+    {
+      "id": "AP2",
+      "group": "Apéndice — Respuesta al P. Vial",
+      "title": "Observaciones relativas al Tiempo",
+      "pages": "221–222",
+      "items": 9,
+      "en_status": "Verified in V28 Report (9/9 items, 635 ES words)",
+      "recert_status": "Scan clean",
+      "scan_flags": 0
+    },
+    {
+      "id": "AP3",
+      "group": "Apéndice — Respuesta al P. Vial",
+      "title": "Nuevo análisis del movimiento local",
+      "pages": "222–223",
+      "items": 7,
+      "en_status": "Verified in V28 Report (7/7 items, 819 ES words)",
+      "recert_status": "Scan clean",
+      "scan_flags": 0
+    },
+    {
+      "id": "AP4",
+      "group": "Apéndice — Respuesta al P. Vial",
+      "title": "Influencia del alma en el tiempo",
+      "pages": "224–225",
+      "items": 10,
+      "en_status": "Verified in V28 Report (10/10 items, 872 ES words)",
+      "recert_status": "Scan clean",
+      "scan_flags": 0
+    },
+    {
+      "id": "AP5",
+      "group": "Apéndice — Respuesta al P. Vial",
+      "title": "Confusión de lo subjetivo y lo objetivo",
+      "pages": "225–226",
+      "items": 6,
+      "en_status": "Verified in V28 Report (6/6 items, 705 ES words)",
+      "recert_status": "Scan clean",
+      "scan_flags": 0
+    },
+    {
+      "id": "AP6",
+      "group": "Apéndice — Respuesta al P. Vial",
+      "title": "Ni el astrónomo en la luna, ni la luna en el Observatorio",
+      "pages": "226–227",
+      "items": 6,
+      "en_status": "Verified in V28 Report (6/6 items, 658 ES words)",
+      "recert_status": "Scan clean",
+      "scan_flags": 0
+    },
+    {
+      "id": "AP7",
+      "group": "Apéndice — Respuesta al P. Vial",
+      "title": "El asombro del nuevo crítico",
+      "pages": "227–228",
+      "items": 6,
+      "en_status": "Verified in V28 Report (6/6 items, 489 ES words)",
+      "recert_status": "Scan clean",
+      "scan_flags": 0
+    },
+    {
+      "id": "AP8",
+      "group": "Apéndice — Respuesta al P. Vial",
+      "title": "Textos comprobatorios",
+      "pages": "229–231",
+      "items": 37,
+      "en_status": "Verified in V28 Report (37/37 items, 860 ES words)",
+      "recert_status": "Scan clean",
+      "scan_flags": 0
+    },
+    {
+      "id": "AP9",
+      "group": "Apéndice — Respuesta al P. Vial",
+      "title": "Concluso para sentencia",
+      "pages": "231–232",
+      "items": 5,
+      "en_status": "Verified in V28 Report (5/5 items, 225 ES words)",
+      "recert_status": "Scan clean",
+      "scan_flags": 0
+    }
   ],
   "divus_thomas": [
-    {"id": "DT-I", "title": "Divus Thomas Vol. 28 (1925, pp. 26–64): Las teorías relativistas acerca del tiempo y las doctrinas del Angélico Doctor (Parte I)", "modules": 22, "status": "Complete (A01–A22)"},
-    {"id": "DT-II", "title": "Divus Thomas Vol. 28 (1925, pp. 669–719): Conclusión (Parte II)", "modules": 14, "status": "Complete (B01–B14)"},
-    {"id": "DT-III", "title": "Respuesta a un Crítico Novísimo (1927): Aclaraciones, Tiempo, Movimiento, Alma, Subjetivo/Objetivo & Textos Comprobatorios", "modules": 6, "status": "Complete (C01–C06)"}
+    {
+      "id": "DT-I",
+      "title": "Divus Thomas Vol. 28 (1925, pp. 26–64): Las teorías relativistas acerca del tiempo y las doctrinas del Angélico Doctor (Parte I)",
+      "modules": 22,
+      "status": "Complete (A01–A22)"
+    },
+    {
+      "id": "DT-II",
+      "title": "Divus Thomas Vol. 28 (1925, pp. 669–719): Conclusión (Parte II)",
+      "modules": 14,
+      "status": "Complete (B01–B14)"
+    },
+    {
+      "id": "DT-III",
+      "title": "Respuesta a un Crítico Novísimo (1927): Aclaraciones, Tiempo, Movimiento, Alma, Subjetivo/Objetivo & Textos Comprobatorios",
+      "modules": 6,
+      "status": "Complete (C01–C06)"
+    }
   ]
 }

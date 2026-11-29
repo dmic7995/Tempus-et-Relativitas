@@ -1,0 +1,142 @@
+\caput{Lorentz, FitzGerald and Poincaré}{The Electron Theory of Lorentz, the Contraction of FitzGerald, and the Group of Poincaré}
+{Quis mensus est pugillo aquas, et caelos palmo ponderavit?}
+{Who hath measured the waters in the hollow of his hand, and weighed the heavens with his palm?}
+{Isai.\ xl.\ 12}
+\label{ch:lorentz}
+
+\quaestio{What happens when we, moving, see things move?}{---Lorentz's answer: our measuring-rods and clocks are themselves altered by motion through the æther.}
+\initium{H}{endrik Antoon Lorentz} of Leiden constructed, between 1892 and 1904, the most complete theory of electricity and matter of the classical era. Matter consists of charged particles---``ions'', soon ``electrons''---moving in a stationary æther, the æther itself carrying Maxwell's fields. The force on a charge $q$ moving with velocity $\vect u$ is
+
+\begin{aeq}{Lorentz Force Law}{Lorentz, 1892}\label{box:lorentz-force-law}
+\begin{equation}
+\vect F = q\,(\vect E + \vect u\times\vect B).\label{eq:lorentzforce}
+\end{equation}
+\fs{\cite{lorentz1892}, \emph{Archives néerlandaises} 25; definitive statements in \cite{lorentz1895} and \cite{lorentz1909}, ch.~I. The magnetic term had been given by Heaviside (1889) and in part by J.~J.~Thomson (1881).}{The force on a charge $q$ is the sum of two parts. The electric part $q\vect E$ acts whether the charge moves or not. The magnetic part $q\,\vect u\times\vect B$ acts only on a moving charge, is perpendicular both to its velocity $\vect u$ and to $\vect B$, and so changes the direction of motion but never the speed: it does no work. This law is the bridge from field to matter: Maxwell's equations say how charges make fields; the Lorentz force says how fields push charges. That the force depends on velocity is one reason classical electrodynamics was not invariant under Galilean transformations.}
+\end{aeq}
+\begin{exemplum}{an electron circling in a magnetic field}
+An electron ($m = 9.11\times10^{-31}$\,kg, $q = 1.60\times10^{-19}$\,C) moving at $u = 1.0\times10^7$\,m/s perpendicular to a field $B = 0.010$\,T feels a force $quB = 1.6\times10^{-14}$\,N at right angles to its motion. It therefore moves in a circle of radius $r = mu/(qB) = 5.7$\,mm, completing $qB/(2\pi m) = 2.8\times10^8$ revolutions per second regardless of its speed. J.~J.~Thomson's measurement of $e/m$ for cathode rays (1897) rested on exactly this deflection.
+\end{exemplum}
+
+This law was \emph{postulated} as the link between field and matter; it is the one ingredient of electrodynamics not contained in Maxwell's equations, and it is confirmed by every cathode-ray tube and mass spectrometer.
+
+\section{The Contraction Hypothesis}
+In 1889 George Francis FitzGerald, in a brief letter to \emph{Science}, and independently Lorentz in 1892, proposed that a body moving through the æther with speed $v$ is shortened along its direction of motion by the factor $\sqrt{1-v^2/c^2}$.
+
+\begin{aeq}{FitzGerald--Lorentz Contraction}{FitzGerald, 1889; Lorentz, 1892}\label{box:fitzgerald-lorentz-contraction}
+\begin{equation}
+L_\parallel = L_0\sqrt{1 - \frac{v^2}{c^2}} = \frac{L_0}{\gamma},\qquad \gamma \equiv \frac{1}{\sqrt{1-v^2/c^2}}.\label{eq:contraction}
+\end{equation}
+\fs{\cite{fitzgerald1889} (a single paragraph); independently \cite{lorentz1892}, \emph{Verslagen} 1, 74, and with the dynamical argument from molecular forces in \cite{lorentz1895}, \S\S89--92.}{$L_0$ is the length of a body measured at rest; $L_\parallel$ its length along the direction of motion when it moves with speed $v$. The factor $\gamma = 1/\sqrt{1 - v^2/c^2}$, the \emph{Lorentz factor}, is $1$ at rest, rises slowly at ordinary speeds ($\gamma - 1 \approx 5\times10^{-9}$ at the Earth's orbital speed) and grows without bound as $v \to c$. Dimensions perpendicular to the motion are unchanged. For FitzGerald and Lorentz the contraction was a real physical compression caused by motion through the æther; in Einstein's theory the same formula expresses a reciprocal relation between the measurements of two observers.}
+\end{aeq}
+
+\paragraph{Foundation.} Inspection of the Michelson--Morley calculation shows at once that if the parallel arm is shortened to $L\sqrt{1-\beta^2}$, then $t_1 = (2L/c)(1-\beta^2)^{-1/2} = t_2$ exactly, and the null result follows to all orders. Lorentz sought a physical reason: if intermolecular forces are electromagnetic, and electromagnetic fields of moving charges are compressed in the direction of motion (as Heaviside had shown in 1888 for the field of a moving charge), then the equilibrium configuration of a moving body should be compressed by the same factor. The hypothesis was thus at first \emph{ad hoc}, then given a dynamical motive.
+\begin{exemplum}{the Earth in its orbit, and a fast rod}
+For the Earth's orbital speed $v = 30$\,km/s, $\beta^2 = 10^{-8}$ and $1 - 1/\gamma \approx \tfrac12\beta^2 = 5\times10^{-9}$. The Earth's diameter of $12\,742$\,km would be shortened along its motion by only $6.4$\,cm---just enough to cancel the Michelson--Morley effect, and far too little to be measured by any rod, which would itself contract. For a metre rod moving at $v = 0.6c$, $\gamma = 1.25$ and $L = 0.80$\,m; at $0.99c$, $\gamma = 7.09$ and $L = 0.14$\,m.
+\end{exemplum}
+
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[scale=1]
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (0.000,0) -- ++(1.226,0.244);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (0.000,0) -- ++(1.039,0.694);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (0.000,0) -- ++(0.694,1.039);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (0.000,0) -- ++(0.244,1.226);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (0.000,0) -- ++(-0.244,1.226);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (0.000,0) -- ++(-0.694,1.039);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (0.000,0) -- ++(-1.039,0.694);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (0.000,0) -- ++(-1.226,0.244);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (0.000,0) -- ++(-1.226,-0.244);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (0.000,0) -- ++(-1.039,-0.694);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (0.000,0) -- ++(-0.694,-1.039);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (0.000,0) -- ++(-0.244,-1.226);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (0.000,0) -- ++(0.244,-1.226);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (0.000,0) -- ++(0.694,-1.039);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (0.000,0) -- ++(1.039,-0.694);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (0.000,0) -- ++(1.226,-0.244);
+ \fill[ink] (0,0) circle (3pt); \node[font=\scriptsize,align=center] at (0,-1.75) {(a) charge at rest:\\field lines uniform};
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (3.600,0) -- ++(1.110,0.574);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (3.600,0) -- ++(0.624,1.083);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (3.600,0) -- ++(0.311,1.211);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (3.600,0) -- ++(0.095,1.246);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (3.600,0) -- ++(-0.095,1.246);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (3.600,0) -- ++(-0.311,1.211);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (3.600,0) -- ++(-0.624,1.083);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (3.600,0) -- ++(-1.110,0.574);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (3.600,0) -- ++(-1.110,-0.574);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (3.600,0) -- ++(-0.624,-1.083);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (3.600,0) -- ++(-0.311,-1.211);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (3.600,0) -- ++(-0.095,-1.246);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (3.600,0) -- ++(0.095,-1.246);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (3.600,0) -- ++(0.311,-1.211);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (3.600,0) -- ++(0.624,-1.083);
+\draw[rubric,thin,-{Stealth[length=1.2mm]}] (3.600,0) -- ++(1.110,-0.574);
+ \fill[ink] (3.6,0) circle (3pt); \draw[arr,thick] (3.3,1.55) -- (3.9,1.55) node[right,font=\scriptsize] {$v$};
+ \node[font=\scriptsize,align=center] at (3.6,-1.75) {(b) moving charge:\\lines crowd to the equator};
+ \draw[ink,thick,fill=gilt!25] (7.0,0) circle (0.9); \node[font=\scriptsize] at (7.0,0) {rest};
+ \draw[ink,thick,fill=rubric!15] (9.0,0) ellipse (0.45 and 0.9); \node[font=\scriptsize,rotate=90] at (9.0,0) {moving};
+ \draw[arr,thick] (8.6,1.15) -- (9.4,1.15) node[right,font=\tiny] {$v$};
+ \node[font=\scriptsize,align=center] at (8.0,-1.75) {(c) a sphere becomes an\\oblate spheroid, axis $\div\gamma$};
+\end{tikzpicture}
+\caption{The physical picture behind the contraction hypothesis. (a) The electric field of a charge at rest. (b) The field of the same charge in uniform motion, as found by Heaviside (1888) and used by Lorentz: the lines are compressed toward the plane perpendicular to the motion, the angle $\theta$ to the axis becoming $\theta'$ with $\tan\theta' = \gamma\tan\theta$ (drawn here for $\gamma = 2.6$). (c) If the cohesive forces of matter are electromagnetic, an elastic sphere in motion should settle into a spheroid flattened by $1/\gamma$ along its motion---Lorentz's ``Heaviside ellipsoid''.}
+\label{fig:heaviside}
+\end{figure}
+
+\section{Local Time and the Transformation of 1904}
+To explain why no first-order optical experiment detected the æther, Lorentz in 1895 (\emph{Versuch einer Theorie der electrischen und optischen Erscheinungen in bewegten Körpern}) introduced an auxiliary variable he called \emph{Ortszeit}, ``local time'':
+\[
+t' = t - \frac{v x}{c^2}.
+\]
+He regarded it as a mathematical device without physical meaning. Poincaré pointed out in 1900 that it is precisely the time shown by clocks synchronized by light signals on the assumption that light travels at equal speeds in both directions within the moving frame. In 1899 and decisively in 1904 (``Electromagnetic phenomena in a system moving with any velocity smaller than that of light,'' \emph{Proc.\ Acad.\ Amsterdam} 6, 809) Lorentz completed the set of transformations under which the equations of the electron theory keep their form. In the notation of Poincaré, who named them after Lorentz in 1905:
+
+\begin{aeq}{The Lorentz Transformation}{Lorentz, 1904; Poincaré, 1905}\label{box:the-lorentz-transformation}
+\begin{equation}
+x' = \gamma\,(x - vt),\quad y' = y,\quad z' = z,\quad t' = \gamma\Big(t - \frac{vx}{c^2}\Big).\label{eq:LT}
+\end{equation}
+\fs{\cite{lorentz1904}, \S4 (with a scale factor $l$, later set to $1$); Lorentz's ``local time'' appears first in \cite{lorentz1895}, \S31. Named, corrected and shown to form a group by \cite{poincare1905}, \S1. Independently derived from two postulates by \cite{einstein1905b}, \S3. Anticipated mathematically by W.~Voigt (\emph{Göttinger Nachr.}\ 1887, 41) and J.~Larmor (\emph{Aether and Matter}, Cambridge, 1900).}{These four equations convert the coordinates $(x,y,z,t)$ that one observer assigns to an event into the coordinates $(x',y',z',t')$ assigned by a second observer moving at velocity $v$ along the $x$-axis. Two features distinguish them from Newton's (Galilean) rule $x' = x - vt$, $t' = t$: lengths are scaled by $\gamma$, and time is \emph{mixed with space}---the term $vx/c^2$ means that two events at the same $t$ but different $x$ have different $t'$. They are the unique linear transformations that keep the speed of light the same in both frames, and they reduce to the Galilean rule when $v \ll c$.}
+\end{aeq}
+\begin{exemplum}{one event seen from two frames}
+In frame $K$ an event occurs at $x = 3.0\times10^8$\,m (one light-second) and $t = 2.0$\,s. Frame $K'$ moves at $v = 0.6c$, so $\gamma = 1.25$. Then
+\[
+\begin{aligned}x' &= 1.25\,(3.0\times10^8 - 0.6c\times2.0) = -0.75\times10^8\ \text{m},\\ t' &= 1.25\,\Big(2.0 - \frac{0.6\times3.0\times10^8}{c}\Big) = 1.75\ \text{s}.\end{aligned}
+\]
+Check: $-c^2t^2 + x^2 = -c^2(4 - 1) = -3c^2$ and $-c^2t'^2 + x'^2 = -c^2(3.0625 - 0.0625) = -3c^2$. The coordinates differ; the interval \eqref{eq:interval} does not.
+\end{exemplum}
+
+
+Lorentz's own 1904 form contained an undetermined factor $l$, later set to unity; and his transformation of charge density was not quite correct. Both points were repaired by Henri Poincaré in ``Sur la dynamique de l'électron'' (\emph{Comptes Rendus} 140, 1504, 5 June 1905; full memoir in \emph{Rendiconti del Circolo Matematico di Palermo} 21, 1906).
+
+\section{Invariance of the Wave Equation}\label{sec:boxinv}
+
+\begin{theorema}
+The d'Alembertian $\Box \equiv \nabla^2 - c^{-2}\partial^2_t$ is invariant under \eqref{eq:LT}.
+\end{theorema}
+\begin{proof}
+By the chain rule, with $\partial_x = \pd{x'}{x}\partial_{x'} + \pd{t'}{x}\partial_{t'}$ and similarly for $\partial_t$,
+\[
+\partial_x = \gamma\Big(\partial_{x'} - \frac{v}{c^2}\partial_{t'}\Big),\qquad \partial_t = \gamma\big(\partial_{t'} - v\,\partial_{x'}\big).
+\]
+Then
+\begin{align*}
+\partial_x^2 - \frac{1}{c^2}\partial_t^2 &= \gamma^2\Big[\partial_{x'}^2 - \frac{2v}{c^2}\partial_{x'}\partial_{t'} + \frac{v^2}{c^4}\partial_{t'}^2\Big] - \frac{\gamma^2}{c^2}\Big[\partial_{t'}^2 - 2v\,\partial_{x'}\partial_{t'} + v^2\partial_{x'}^2\Big]\\
+&= \gamma^2\Big(1 - \frac{v^2}{c^2}\Big)\Big(\partial_{x'}^2 - \frac{1}{c^2}\partial_{t'}^2\Big) = \partial_{x'}^2 - \frac{1}{c^2}\partial_{t'}^2.
+\end{align*}
+The cross terms cancel exactly and $\gamma^2(1-\beta^2) = 1$. The $y$ and $z$ derivatives are unchanged.
+\end{proof}
+\fonsnote{\cite{poincare1905}, \S1 (invariance of the field equations); \cite{lorentz1904}, \S\S4--5; \cite{einstein1905b}, \S6.}{The theorem shows that the operator governing all electromagnetic waves takes exactly the same form for every observer related by a Lorentz transformation. Consequently light travels at $c$ in every inertial frame, as the second postulate of relativity requires---the formal reason the Lorentz transformations, and not the Galilean, are the true symmetries of electrodynamics.}
+
+
+Hence light obeys the same law, with the same speed $c$, in every frame related to the æther frame by a Lorentz transformation. Poincaré went further. He showed that these transformations, together with spatial rotations, form a \emph{group} (what is now called the Lorentz group), and that the quantity
+\begin{equation}
+x^2 + y^2 + z^2 - c^2t^2\label{eq:quadform}
+\end{equation}
+is left unchanged by every member of the group. Writing $ict$ for the time coordinate, he observed that the transformation is formally a rotation in a four-dimensional space---the germ of Minkowski's spacetime (Chapter~\ref{ch:minkowski}). He also proposed, before Einstein, a ``principle of relativity'' as a general law of nature (St.\ Louis address, 1904).
+
+\section{The Mass of the Moving Electron}
+Lorentz's theory predicted that the inertia of an electron depends on its velocity. For a force along the motion the ``longitudinal mass'' is $m_0\gamma^3$; for a force transverse to it the ``transverse mass'' is $m_0\gamma$. Max Abraham (1902) had proposed a rival rigid-sphere electron with different velocity dependence. Walter Kaufmann's experiments with $\beta$-rays from radium (1901--1906) at first seemed to favour Abraham; those of Alfred Bucherer (1908) and later of Neumann (1914) and Guye and Lavanchy (1915) confirmed the Lorentz--Einstein formula.
+
+\enlargethispage{3\baselineskip}
+\begin{notanda}
+By 1905 the formal content of special relativity was largely present in the work of Lorentz and Poincaré: the transformations, their group property, the invariance of electrodynamics, a principle of relativity. What differed was the \emph{ontology}. For Lorentz there remained a true time and a true length, those measured in the æther frame; the contracted lengths and local times of moving observers were real physical distortions produced by motion through a substantial medium. The quantities were the same; their metaphysical standing was different. Lorentz himself maintained this view to the end of his life (\emph{The Theory of Electrons}, 2nd ed.\ 1916, note 72*), while granting that Einstein's formulation was simpler.
+\end{notanda}

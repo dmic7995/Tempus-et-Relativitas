@@ -1,0 +1,154 @@
+\section{Bose and Einstein: The Statistics of Indistinguishable Quanta}\label{sec:bose}
+
+\noindent{\itshape\color{faded}What happens when things move---if the things that move cannot be told apart?}\par\smallskip
+
+In the early summer of 1924 Satyendra Nath Bose, a reader in physics at the University of Dacca, sent to Einstein in Berlin a short manuscript that the \emph{Philosophical Magazine} had declined. Its title was ``Planck's law and the hypothesis of light quanta.'' Its claim was that Planck's radiation law could be derived \emph{without any use of classical electrodynamics}, from the light-quantum hypothesis alone, by a new way of counting. Einstein recognized its importance at once, translated it into German himself, and sent it to the \emph{Zeitschrift für Physik} with a note: ``Bose's derivation of Planck's formula appears to me to be an important step forward. The method used here also yields the quantum theory of the ideal gas, as I will show elsewhere'' \cite{bose1924}. Within six months Einstein had done so, in three communications to the Prussian Academy \cite{einstein1924}.
+
+\subsection{The problem Bose solved}
+Every earlier derivation of Planck's law had been a hybrid. Planck (Chapter~\ref{ch:planck}) quantized the energy of material \emph{resonators} but took the factor $8\pi\nu^2/c^3$, the number of radiation modes per unit volume, from classical wave theory. Einstein's derivation of 1916--17 used Bohr's atoms and the coefficients $A$ and $B$, and still required that same classical factor. If light really consisted of quanta, why should one of the two factors in its distribution law be borrowed from the theory of waves? Bose's achievement was to obtain the whole law by treating the radiation as a gas of quanta in phase space.
+
+\subsection{Bose's counting}
+A light quantum of frequency $\nu$ has energy $h\nu$ and momentum $p = h\nu/c$. The quanta with momenta between $p$ and $p + \dd p$, in a volume $V$, occupy a region of phase space (the six-dimensional space of position and momentum) of extent
+\[
+V\cdot4\pi p^2\,\dd p = V\,\frac{4\pi h^3\nu^2}{c^3}\,\dd\nu.
+\]
+Bose divided this region into \emph{cells} of volume $h^3$, and doubled the count for the two states of polarization. The number of cells belonging to the frequency interval $\dd\nu$ is therefore
+\begin{equation}
+A^s = \frac{8\pi V\nu^2}{c^3}\,\dd\nu,\label{eq:bosecells}
+\end{equation}
+precisely the classical number of modes---but now obtained by dividing phase space into quantum cells, with no appeal to waves.
+
+The decisive and, as Einstein soon saw, wholly novel step was what Bose counted next. He did not ask, as Boltzmann had, \emph{which quanta} were in which cell. He asked only \emph{how many cells} contained no quantum, how many contained one, two, and so on. Two arrangements that differ only by interchanging two quanta between cells were counted \emph{once}, not twice. The quanta were treated as \emph{indistinguishable} (Figura~\ref{fig:counting}).
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.82,
+  cell/.style={draw=ink,thick,minimum width=0.85cm,minimum height=0.85cm,fill=white!45!parchment},
+  pa/.style={circle,fill=rubric,inner sep=0pt,minimum size=5.5pt},
+  pb/.style={circle,fill=ink,inner sep=0pt,minimum size=5.5pt},
+  pp/.style={circle,fill=gilt!80!black,inner sep=0pt,minimum size=5.5pt}]
+ % ---- Maxwell-Boltzmann
+ \node[font=\scriptsize\fellsc,align=center] at (1.0,2.05) {Maxwell--Boltzmann\\[-1pt]\tiny distinguishable};
+ \foreach \row in {0,1,2,3}{\node[cell] at (0.5,{1.15-\row*1.0}) {}; \node[cell] at (1.5,{1.15-\row*1.0}) {};}
+ \node[pa] at (0.32,1.15) {}; \node[pb] at (0.68,1.15) {};
+ \node[pa] at (1.32,0.15) {}; \node[pb] at (1.68,0.15) {};
+ \node[pa] at (0.5,-0.85) {}; \node[pb] at (1.5,-0.85) {};
+ \node[pb] at (0.5,-1.85) {}; \node[pa] at (1.5,-1.85) {};
+ \node[font=\scriptsize\fellsc,rubric] at (1.0,-2.7) {4 ways};
+ % ---- Bose-Einstein
+ \begin{scope}[xshift=3.6cm]
+ \node[font=\scriptsize\fellsc,align=center] at (1.0,2.05) {Bose--Einstein\\[-1pt]\tiny indistinguishable};
+ \foreach \row in {0,1,2}{\node[cell] at (0.5,{1.15-\row*1.0}) {}; \node[cell] at (1.5,{1.15-\row*1.0}) {};}
+ \node[pp] at (0.32,1.15) {}; \node[pp] at (0.68,1.15) {};
+ \node[pp] at (1.32,0.15) {}; \node[pp] at (1.68,0.15) {};
+ \node[pp] at (0.5,-0.85) {}; \node[pp] at (1.5,-0.85) {};
+ \node[font=\scriptsize\fellsc,rubric] at (1.0,-2.7) {3 ways};
+ \end{scope}
+ % ---- Fermi-Dirac
+ \begin{scope}[xshift=7.2cm]
+ \node[font=\scriptsize\fellsc,align=center] at (1.0,2.05) {Fermi--Dirac\\[-1pt]\tiny indistinguishable, exclusive};
+ \node[cell] at (0.5,1.15) {}; \node[cell] at (1.5,1.15) {};
+ \node[pp] at (0.5,1.15) {}; \node[pp] at (1.5,1.15) {};
+ \node[font=\scriptsize\fellsc,rubric] at (1.0,-2.7) {1 way};
+ \end{scope}
+ \node[font=\scriptsize,align=left,anchor=west] at (10.0,0.6) {two particles,\\two cells:\\probability that both\\share a cell};
+ \node[font=\scriptsize,align=left,anchor=west] at (10.0,-1.0) {MB: $2/4 = \tfrac12$\\BE: $2/3$\\FD: $0$};
+\end{tikzpicture}
+\caption{Three ways of counting. Two particles are distributed between two cells of phase space. If the particles are distinguishable (red and black), there are four arrangements, and in half of them the particles share a cell. If they are indistinguishable, interchanging them produces no new arrangement: Bose's counting gives three, and the particles are found together in two of the three---more often than chance would suggest. If in addition no two may share a cell (Pauli's principle, Chapter~\ref{ch:matrix}), only one arrangement remains. Bose's quanta and Einstein's gas atoms obey the second rule; electrons, the third.}
+\label{fig:counting}
+\end{figure}
+
+Let $N^s$ quanta of frequency $\nu^s$ be shared among the $A^s$ cells, and let $p^s_r$ be the number of cells holding exactly $r$ quanta. The number of distinct ways of realizing a given set $\{p^s_r\}$ is
+\begin{equation}
+W = \prod_s\frac{A^s!}{p^s_0!\,p^s_1!\,p^s_2!\cdots},\qquad \sum_r p^s_r = A^s,\quad \sum_r r\,p^s_r = N^s.\label{eq:bosecount}
+\end{equation}
+Bose then maximized $\log W$ subject to the fixed total energy $E = \sum_s N^sh\nu^s$, in the manner of Boltzmann.
+
+\begin{aeq}{Bose's Derivation of Planck's Law}{Bose, 1924}\label{box:bose-s-derivation-of-planck-s-law}
+\begin{equation}
+\bar n(\nu) = \frac{N^s}{A^s} = \frac{1}{\ee^{h\nu/kT} - 1},\qquad u(\nu,T)\,\dd\nu = \frac{A^s}{V}\,h\nu\,\bar n = \frac{8\pi h\nu^3}{c^3}\,\frac{\dd\nu}{\ee^{h\nu/kT} - 1}.\label{eq:bose}
+\end{equation}
+\fs{\cite{bose1924}, the whole paper (four pages), with Einstein's translator's note appended. English translation of the original: \emph{Am.\ J.\ Phys.}\ 44, 1056 (1976).}
+{$\bar n(\nu)$ is the mean number of light quanta in one cell of phase space (one mode of the radiation) at frequency $\nu$ and temperature $T$. Multiplying by the number of cells per unit volume and by the energy $h\nu$ of each quantum gives Planck's law, here obtained entirely from the statistics of quanta. The formula expresses the fact that a cell may hold any number of indistinguishable quanta, and that arrangements differing only by an exchange of quanta are one and the same state.}
+\end{aeq}
+\begin{proof}[Derivatio]
+Using Stirling's approximation $\log n! \approx n\log n - n$, $\log W = \sum_s\big(A^s\log A^s - \sum_r p^s_r\log p^s_r\big)$. Maximize it subject to $\sum_r p^s_r = A^s$ for each $s$ (multipliers $\lambda^s$) and to $\sum_s\sum_r r\,p^s_r h\nu^s = E$ (multiplier $\beta$). Setting the variation to zero,
+\[
+-\log p^s_r - 1 - \lambda^s - \beta\,r\,h\nu^s = 0\quad\Longrightarrow\quad p^s_r = B^s\,\ee^{-\beta r h\nu^s}.
+\]
+The cells holding $r$ quanta thus fall off geometrically with $r$. From $\sum_r p^s_r = A^s$, $B^s = A^s(1 - \ee^{-\beta h\nu^s})$; and
+\[
+N^s = \sum_r r\,p^s_r = A^s(1 - \ee^{-x})\sum_r r\,\ee^{-rx} = \frac{A^s\,\ee^{-x}}{1 - \ee^{-x}} = \frac{A^s}{\ee^{x} - 1},\qquad x = \beta h\nu^s.
+\]
+The thermodynamic relation $\partial S/\partial E = 1/T$ with $S = k\log W$ identifies $\beta = 1/kT$. Multiplying $N^s/V$ by $h\nu^s$ and using \eqref{eq:bosecells} gives Planck's law.
+\end{proof}
+
+\begin{exemplum}{the number of light quanta in a room}
+At room temperature, $T = 293$\,K, the total number of black-body quanta per unit volume is $\int(8\pi\nu^2/c^3)\,\bar n\,\dd\nu = 16\pi\zeta(3)(kT/hc)^3 = 2.03\times10^7\,T^3$\,m$^{-3}$ with $T$ in kelvin, that is, about $5\times10^{14}$ quanta per cubic metre, almost all in the infra-red. The mean occupation of a cell at the peak of the spectrum, $h\nu \approx 2.8\,kT$, is only $1/(\ee^{2.8} - 1) = 0.063$; at the low-frequency end, where $h\nu \ll kT$, a single cell holds on average $kT/h\nu \gg 1$ quanta---the classical, wave-like regime of the Rayleigh--Jeans law.
+\end{exemplum}
+
+\subsection{Einstein's quantum gas}
+Einstein's first paper on the ideal gas (read 10 July 1924) applied Bose's counting to atoms of mass $m$, whose energy is $\varepsilon = p^2/2m$ and whose number $N$, unlike the number of light quanta, is fixed. A second multiplier then enters the maximization, and the occupation of a cell of energy $\varepsilon$ becomes:
+
+\begin{aeq}{Bose--Einstein Distribution}{Einstein, 1924}\label{box:bose-einstein-distribution}
+\begin{equation}
+\bar n(\varepsilon) = \frac{1}{\ee^{(\varepsilon - \mu)/kT} - 1},\qquad N = \sum_{\text{cells}}\bar n(\varepsilon),\quad \mu \le 0.\label{eq:bedist}
+\end{equation}
+\fs{\cite{einstein1924}, first communication (with $A = \ee^{-\mu/kT}$ in his notation, the ``degeneracy parameter''). The Fermi--Dirac analogue, with $+1$ in place of $-1$: E.~Fermi, \cite{fermi1926}; \cite{dirac1926}.}
+{$\bar n(\varepsilon)$ is the mean number of atoms occupying a single quantum cell of energy $\varepsilon$ in a gas at temperature $T$. The chemical potential $\mu$ is fixed by the requirement that the occupations add up to the total number of atoms $N$. When the cells are sparsely filled ($\bar n \ll 1$), the $-1$ is negligible and the formula reduces to Boltzmann's $\ee^{-(\varepsilon - \mu)/kT}$: the gas is classical. When they are densely filled, the $-1$ dominates and indistinguishable atoms crowd together in the same cells---the quantum ``degeneracy'' of the gas. For light quanta, whose number is not conserved, $\mu = 0$ and \eqref{eq:bose} is recovered.}
+\end{aeq}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.86\textwidth,height=5.6cm,xmin=-1,xmax=4,ymin=0,ymax=3.2,axis lines=left,
+  xlabel={$(\varepsilon - \mu)/kT$},ylabel={mean occupation $\bar n$},tick label style={font=\scriptsize},label style={font=\small},
+  axis background/.style={fill=white!40!parchment},samples=200,
+  legend style={font=\scriptsize,draw=none,fill=none,at={(0.97,0.95)},anchor=north east}]
+\addplot[rubric,very thick,domain=0.27:4] {1/(exp(x)-1)};
+\addplot[ink,thick,dashed,domain=-1:4] {exp(-x)};
+\addplot[gilt!80!black,thick,domain=-1:4] {1/(exp(x)+1)};
+\legend{Bose--Einstein: $1/(\ee^{x}-1)$,Maxwell--Boltzmann: $\ee^{-x}$,Fermi--Dirac: $1/(\ee^{x}+1)$}
+\addplot[faded,densely dotted] coordinates {(0,0) (0,3.2)};
+\node[font=\tiny,anchor=south west,rubric] at (axis cs:0.32,2.5) {diverges as $\varepsilon \to \mu$};
+\node[font=\tiny,anchor=north west,gilt!70!black] at (axis cs:-0.95,0.95) {never exceeds 1};
+\end{axis}
+\end{tikzpicture}
+\caption{The three distribution laws. At high energies, $(\varepsilon - \mu) \gg kT$, all three coincide: cells are sparsely occupied and the particles behave classically. At low energies they part. Bosons (Bose--Einstein) crowd into the lowest cells without limit; fermions (Fermi--Dirac) can never have more than one particle per cell, as Pauli's principle requires; Boltzmann's law lies between them.}
+\label{fig:distributions}
+\end{figure}
+
+\subsection{The condensation}
+In his second communication (read 8 January 1925) Einstein drew a startling consequence. For an ideal gas in a large volume, the number of atoms that can be accommodated in the \emph{excited} cells, with $\mu \le 0$, is bounded:
+\[
+N_{\text{exc}} \le \sum_{\varepsilon > 0}\frac{1}{\ee^{\varepsilon/kT} - 1} = V\,\zeta(\tfrac32)\Big(\frac{2\pi mkT}{h^2}\Big)^{3/2}.
+\]
+If the gas is compressed, or cooled, beyond this limit, the excess atoms have nowhere to go but the single lowest cell. In that case, Einstein argued, a number of molecules growing with the density passes into the first quantum state, the state of zero kinetic energy: ``a separation is effected; one part condenses, the rest remains a `saturated ideal gas'.''
+
+\begin{aeq}{Einstein Condensation Temperature}{Einstein, 1925}\label{box:einstein-condensation-temperature}
+\begin{equation}
+T_c = \frac{2\pi\hbar^2}{mk}\Big(\frac{n}{\zeta(3/2)}\Big)^{2/3},\qquad \frac{N_0}{N} = 1 - \Big(\frac{T}{T_c}\Big)^{3/2}\quad (T < T_c),\qquad \zeta(\tfrac32) = 2.612.\label{eq:bec}
+\end{equation}
+\fs{\cite{einstein1924}, second communication (\emph{Sitzungsber.\ Preuss.\ Akad.\ Wiss.}\ 1925, 3). Application to liquid helium: F.~London, \cite{london1938}.}
+{$T_c$ is the temperature below which a gas of $n$ indistinguishable atoms of mass $m$ per unit volume begins to collect, in macroscopic numbers $N_0$, in the single lowest quantum state. The condition can be read as $n\lambda_T^3 = 2.612$, where $\lambda_T = h/\sqrt{2\pi mkT}$ is the thermal de Broglie wavelength: condensation begins when the waves of neighbouring atoms overlap. Below $T_c$ the fraction in the ground state rises as $1 - (T/T_c)^{3/2}$, reaching one at absolute zero. It is a phase transition produced by statistics alone, with no forces between the atoms.}
+\end{aeq}
+\begin{proof}[Derivatio]
+Replacing the sum over cells by an integral over phase space, with $h^3$ per cell, $N_{\text{exc}} = (V/h^3)\int 4\pi p^2\,\dd p\,/(\ee^{(p^2/2m - \mu)/kT} - 1)$. With $x = p^2/(2mkT)$ and $\mu = 0$, the largest value it can take,
+\[
+N_{\text{exc,max}} = \frac{2\pi V(2mkT)^{3/2}}{h^3}\int_0^\infty\frac{x^{1/2}\,\dd x}{\ee^x - 1} = V\Big(\frac{2\pi mkT}{h^2}\Big)^{3/2}\zeta(\tfrac32),
+\]
+using $\int_0^\infty x^{s-1}(\ee^x - 1)^{-1}\dd x = \Gamma(s)\zeta(s)$ (Appendix~\ref{app:zeta}) with $\Gamma(\tfrac32) = \sqrt\pi/2$. Setting $N_{\text{exc,max}} = N$ defines $T_c$. Below $T_c$, $N_{\text{exc}} = N(T/T_c)^{3/2}$ and the remainder, $N_0$, occupies the ground cell.
+\end{proof}
+
+\begin{exemplum}{liquid helium and London's conjecture}
+Liquid helium-4 has density $145$\,kg/m$^3$; with $m = 6.65\times10^{-27}$\,kg, $n = 2.18\times10^{28}$\,m$^{-3}$. Treated as an ideal Bose gas, $2\pi\hbar^2/(mk) = 7.61\times10^{-19}$\,m$^2$K and $(n/2.612)^{2/3} = 4.11\times10^{18}$\,m$^{-2}$, giving $T_c = 3.1$\,K. Helium becomes ``superfluid,'' flowing without measurable viscosity, below $2.17$\,K (Kapitza; Allen and Misener, 1938). Fritz London proposed in 1938 that this ``$\lambda$-transition'' is Einstein's condensation, modified by the forces between the atoms; helium-3, whose atoms obey Fermi--Dirac statistics, shows no such transition at these temperatures. For hydrogen molecules at the density of a gas under ordinary conditions ($2.7\times10^{25}$\,m$^{-3}$) the same formula gives $T_c \approx 0.07$\,K, far below the temperature at which hydrogen freezes, which is why the effect was never seen in ordinary gases.
+\end{exemplum}
+
+\subsection{Waves, fluctuations, and de Broglie}
+Einstein's second paper also computed the energy fluctuations of the quantum gas, and found---as he had for radiation in 1909 (Chapter~\ref{ch:photo})---two terms: one of particle type, and one that, he wrote, ``must be interpreted as an interference fluctuation.'' Where did a gas of atoms acquire wave properties? Einstein answered by citing de Broglie's thesis, which Langevin had sent him: ``a material particle or a system of material particles can be associated with a (scalar) wave field\ldots\ I believe it is a matter of more than a mere analogy.'' This passage was the route by which de Broglie's waves reached Schrödinger (Chapter~\ref{ch:wave}). Bose's statistics thus stand at the junction of the three lines of this book: the light quantum, the matter wave, and the wave mechanics that followed.
+
+What Bose had introduced, Einstein acknowledged, was a ``mutual influence of the molecules of a type which is for the time being quite mysterious.'' The indistinguishable particles are not independent: they are found together more often than chance would allow (Figura~\ref{fig:counting}). In the wave mechanics of 1926 the mystery was resolved as a matter of \emph{symmetry}: the joint wave function of identical particles must be either symmetric under their exchange (Bose--Einstein: photons, helium-4 atoms; later called \emph{bosons} by Dirac) or antisymmetric (Fermi--Dirac: electrons, protons, helium-3; \emph{fermions}), as Heisenberg and Dirac showed (Chapter~\ref{ch:matrix}, \eqref{eq:pauli}).
+
+\begin{notanda}
+Bose statistics raises in a new form the ancient question of what makes one thing \emph{this} thing and not another. For Leibniz, two things that differ in no property are not two but one (the \emph{identity of indiscernibles}). For St.~Thomas, two bodies of the same species are individuated not by their form, which they share, but by their matter as marked by dimensive quantity---\emph{materia signata quantitate} (\emph{De ente et essentia}, c.~2; \emph{S.~Th.}\ I, q.~3, a.~3) \cite{aquinasst}. Identical quanta in the same cell of phase space share every quantity that physics can assign them, including position and momentum; the statistics shows that nature does not count their interchange as a distinct state. Whether they are then two individuals that cannot be distinguished, or a single state with a number but no individuals, is a question the physics poses sharply and does not answer.
+\end{notanda}

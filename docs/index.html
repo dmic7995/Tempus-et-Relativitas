@@ -39,6 +39,7 @@
     <nav class="tabs" role="tablist" aria-label="Workspace sections">
       <button type="button" class="tab" role="tab" data-tab="overview" aria-selected="true">Domus</button>
       <button type="button" class="tab" role="tab" data-tab="mensura" aria-selected="false">Mensura Tracker</button>
+      <button type="button" class="tab" role="tab" data-tab="treatise" aria-selected="false">Treatise</button>
       <button type="button" class="tab" role="tab" data-tab="urbano" aria-selected="false">Urbano &amp; Recertification</button>
       <button type="button" class="tab" role="tab" data-tab="reader" aria-selected="false">Bilingual Reader</button>
     </nav>
@@ -50,7 +51,7 @@
         <p>This repository unifies your theological-physical treatise (<em>Mensura, Numerus, Pondus</em>, 1600–1935) with the bilingual critical edition of Fr. Luis Urbano, O.P., <em>Einstein y Santo Tomás</em> (1926) and his three <em>Divus Thomas</em> treatises. Both Claude and Gemini edit modular JSON/Markdown files in this repository under shared <code>CLAUDE.md</code> and <code>GEMINI.md</code> verification rules.</p>
       </div>
       <div class="exemplum">
-        <strong>Recertification Queue Active:</strong> Drop exported recertification outputs from Gemini’s daily task into <code>data/recertification/</code> and <code>data/book_data.json</code> to verify paragraph continuity with <code>tools/scan_recertify.py</code> and publish directly to the Bilingual Reader tab.
+        <strong>How this site updates:</strong> every push to <code>main</code> compiles the treatise in <code>treatise/</code>, scans <code>data/book_data.json</code> with <code>tools/scan_recertify.py</code>, and republishes these pages with the new PDFs and data. The sections the scan marks for restructuring are listed under <em>Urbano &amp; Recertification</em> (report: <code>data/recertification/scan_report.json</code>).
       </div>
     </section>
 
@@ -58,7 +59,7 @@
       <h2>I. Mensura Implementation Tracker<em>27-phase weighted build ledger (Pars Prima &amp; Pars Secunda)</em></h2>
       <div class="kpi-grid" id="mensura-kpis"></div>
       <div class="phase-strip" id="phase-strip" aria-label="Weighted completion by phase"></div>
-      <p style="font-size:0.9rem;color:var(--soft);margin-top:4px;">Crimson bars mark completed phases (Phases 0–4, 20.7% weighted). Hover any segment for details.</p>
+      <p style="font-size:0.9rem;color:var(--soft);margin-top:4px;" id="phase-strip-note"></p>
 
       <h2>II. Implementation Runs<em>Working sessions and deliverables</em></h2>
       <div class="table-wrap">
@@ -82,6 +83,12 @@
           <tbody></tbody>
         </table>
       </div>
+    </section>
+
+    <section class="panel" id="panel-treatise" hidden>
+      <h2>Mensura, Numerus, Pondus<em>The two Parts as last built from <code>treatise/</code></em></h2>
+      <div class="kpi-grid" id="treatise-kpis"></div>
+      <div id="treatise-host"></div>
     </section>
 
     <section class="panel" id="panel-urbano" hidden>
@@ -110,7 +117,7 @@
     </section>
 
     <section class="panel" id="panel-reader" hidden>
-      <h2>Bilingual Reader<em>Spanish–English side-by-side edition (auto-loads data/book_data.json)</em></h2>
+      <h2>Bilingual Reader<em>Spanish–English side by side: the 1926 book and the Divus Thomas articles</em></h2>
       <div class="controls">
         <select id="reader-article" aria-label="Select article"></select>
         <select id="reader-lang" aria-label="Language view">

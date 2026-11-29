@@ -1,0 +1,16 @@
+\appendix
+\addtocontents{eql}{\protect\renewcommand{\protect\eqlword}{Appendix}}
+\addtocontents{exl}{\protect\renewcommand{\protect\exlword}{Appendix}}
+\titleformat{\chapter}[display]{\centering}
+  {\Rx{\fellsc\large Appendix \thechapter}}{4pt}
+  {\fraktur\fontsize{24}{29}\selectfont}
+  [\vspace{2pt}\Rx{\pgfornament[width=4.2cm]{84}}]
+\renewcommand{\thechapter}{\Alph{chapter}}
+\renewcommand{\thesection}{\Alph{chapter}.\arabic{section}}
+\renewcommand{\theequation}{\Alph{chapter}.\arabic{equation}}
+\renewcommand{\thefigure}{\Alph{chapter}.\arabic{figure}}\renewcommand{\thetable}{\Alph{chapter}.\arabic{table}}
+\renewcommand{\chaptermark}[1]{\markboth{Appendix \Alph{chapter}\;\cross\; #1}{}}
+\titlecontents{chapter}[6.6em]{\addvspace{9pt}\fell\color{rubric}}
+  {\contentslabel[\fellsc App.\ \thecontentslabel]{6.6em}\color{ink}\fell\large}{\large}
+  {\hfill\Rx{\contentspage}}
+\renewcommand{\theexperimentum}{\thechapter.\arabic{experimentum}}\renewcommand{\theusus}{\thechapter.\arabic{usus}}\renewcommand{\theopus}{\thechapter.\arabic{opus}}

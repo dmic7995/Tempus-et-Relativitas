@@ -1,0 +1,96 @@
+% ---- Phase 4: inserted after the Faraday subsection (end of §II.2) ----
+\subsection{Dynamos and motors, 1832--1888}\label{sec:dynamo}
+
+Faraday's disc of 1831 gave a few millivolts; within a year Hippolyte Pixii in Paris turned a horseshoe magnet beneath a pair of coils and obtained an alternating current, which, at Ampère's suggestion, he made unidirectional with a rotating switch, the first \emph{commutator}. For thirty years such ``magneto-electric'' machines, with permanent magnets, served telegraphs and lighthouses. The step that made electricity an industry was the \emph{self-excited} machine, whose field magnets are electromagnets fed by the machine's own current: the slight remaining magnetism of the iron starts a small current, which strengthens the field, which raises the current. Werner Siemens described this \emph{dynamo-electric principle} to the Berlin Academy on 17~January 1867 \cite{siemens1867}; Charles Wheatstone and Samuel Alfred Varley reached it independently in the same weeks. Zénobe Gramme's ring armature (patented 1869--70) gave a nearly steady current, and at the Vienna Exhibition of 1873 it was found that a Gramme dynamo, connected to a second one, would run as a motor: the generator and the motor are one machine, run in opposite directions.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.92]
+ \fill[ink!25] (-2.6,-1.1) rectangle (-1.7,1.1); \fill[ink!25] (1.7,-1.1) rectangle (2.6,1.1);
+ \node[font=\scriptsize] at (-2.15,0) {N}; \node[font=\scriptsize] at (2.15,0) {S};
+ \foreach \y in {-0.9,-0.45,0,0.45,0.9}{\draw[gilt!80!black,-{Stealth[length=1.4mm]}] (-1.65,\y) -- (1.65,\y);}
+ \draw[rubric,very thick] (-1.2,0.6) -- (1.2,0.6) -- (1.2,-0.6) -- (-1.2,-0.6) -- cycle;
+ \node[font=\scriptsize,rubric] at (0,0.85) {armature coil};
+ \draw[rubric,thick] (-0.25,-0.6) -- (-0.25,-1.45); \draw[rubric,thick] (0.25,-0.6) -- (0.25,-1.45);
+ \draw[ink,thick,fill=gilt!50] (-0.45,-1.45) arc[start angle=180,end angle=360,radius=0.45] -- cycle;
+ \draw[ink,thick,fill=gilt!35] (-0.45,-1.45) arc[start angle=180,end angle=0,radius=0.45] -- cycle;
+ \draw[parchment,line width=1.5pt] (0,-1.0) -- (0,-1.9);
+ \fill[ink!65] (-0.95,-1.62) rectangle (-0.48,-1.28); \fill[ink!65] (0.48,-1.62) rectangle (0.95,-1.28);
+ \node[font=\tiny,anchor=east] at (-1.0,-1.45) {brush}; \node[font=\tiny,anchor=west] at (1.0,-1.45) {brush};
+ \draw[ink] (-0.95,-1.45) -- (-1.6,-1.45) -- (-1.6,-2.5) -- (-0.4,-2.5); \draw[ink] (0.95,-1.45) -- (1.6,-1.45) -- (1.6,-2.5) -- (0.4,-2.5);
+ \draw[ink,thick] (-0.4,-2.75) rectangle (0.4,-2.25); \node[font=\tiny] at (0,-2.5) {load};
+ \node[font=\tiny,anchor=north] at (0,-1.95) {split-ring commutator};
+ \draw[ink!60,-{Stealth[length=1.6mm]}] (1.45,1.35) arc[start angle=20,end angle=160,radius=1.55];
+ \node[font=\tiny,anchor=south] at (0,1.9) {rotation};
+ \begin{scope}[xshift=5.2cm,yshift=-0.6cm]
+  \draw[faded,arr] (0,0) -- (3.4,0) node[right,font=\tiny] {$t$}; \draw[faded,arr] (0,-0.1) -- (0,1.9) node[above,font=\tiny] {e.m.f.};
+  \draw[ink!40,dashed,domain=0:3.14,samples=40] plot (\x,{1.3*sin(deg(2*\x))});
+  \draw[rubric,thick,domain=0:3.14,samples=60] plot (\x,{1.3*abs(sin(deg(2*\x)))});
+  \node[font=\tiny,align=center] at (1.6,-0.55) {one coil: the commutator turns\\alternating into one-way e.m.f.};
+ \end{scope}
+\end{tikzpicture}
+\caption{The d.c.\ machine. A coil turning between the poles has an alternating e.m.f.\ induced in it (dashed); the split-ring commutator reverses its connection to the brushes every half turn, so that the e.m.f.\ at the brushes is always in one direction (red). Many coils, set round the armature, smooth it to a nearly steady value. Fed with current instead, the same machine turns as a motor.}
+\label{fig:dcmachine}
+\end{figure}
+
+\begin{aeq}{The D.C. Machine: Generator and Motor}{Siemens, 1867; Gramme, 1871}\label{box:dcmachine}
+\begin{equation}
+E_g = \frac{\phi ZN}{60}\,\frac{P}{A};\qquad \text{generator: } V = E_g - I_aR_a;\label{eq:dcmachine}
+\end{equation}
+\[
+\text{motor: } V = E_b + I_aR_a,\qquad P_{\text{mech}} = E_bI_a.
+\]
+\fs{\cite{faraday1832} (the induced e.m.f.); \cite{siemens1867} (self-excitation). The e.m.f.\ equation in this form, with $A$ the number of parallel paths ($A = 2$ for a wave winding, $A = P$ for a lap winding), is that of the engineering texts after 1890.}
+{The e.m.f.\ generated is the rate at which the $Z$ armature conductors cut the flux $\phi$ of each of the $P$ poles, at $N$ revolutions a minute, divided among $A$ parallel paths: it is Faraday's law \eqref{eq:faraday} summed over the armature. Driven as a generator, the machine delivers $V = E_g - I_aR_a$ at its terminals. Run as a motor, the same e.m.f.\ appears as a \emph{back e.m.f.}\ $E_b$ opposing the supply; the current is $(V - E_b)/R_a$, and the mechanical power developed is $E_bI_a$. At starting $E_b = 0$, which is why a motor needs a starter resistance.}
+\end{aeq}
+
+\begin{exemplum}{a shunt motor at full load and at starting}
+A $220$\,V shunt motor has an armature resistance $R_a = 0.50\,\Omega$ and takes an armature current of $20$\,A at full load. Its back e.m.f.\ is $E_b = 220 - 20\times0.50 = 210$\,V, and it develops $E_bI_a = 4.2$\,kW of mechanical power, of which a little is lost in friction. Switched straight on to the supply at rest, with $E_b = 0$, it would draw $220/0.50 = 440$\,A, twenty-two times its rating; a starter of about $10\,\Omega$, cut out step by step as the speed and the back e.m.f.\ rise, holds the starting current to about twice full load.
+\end{exemplum}
+
+\noindent The machines differ in how the field windings are connected. In a \emph{series} machine they carry the armature current: the series motor gives a large torque at starting and slows under load, and drove the tramways and railways from Siemens's line at Lichterfelde (1881) onward. In a \emph{shunt} machine they are across the supply: the shunt motor keeps a nearly constant speed. \emph{Compound} machines combine the two. Moritz Jacobi's motor of 1834, which drove a boat with fourteen passengers on the Neva in 1838--39 from a large battery, had shown that electric power was possible; the dynamo of 1867 made it cheap, since mechanical power from steam was cheaper than chemical power from zinc.
+
+\begin{experimentum}{the characteristics of a small d.c.\ generator and motor}[ISC 866, project 12]\label{exp:occ}
+\propositum To find the open-circuit (``magnetization'') characteristic of a small separately excited generator. \apparatus A $12$\,V laboratory d.c.\ machine coupled to a constant-speed drive motor; a $12$\,V bench supply and rheostat for the field; ammeter ($0$--$1$\,A) in the field circuit; voltmeter ($0$--$15$\,V) across the armature. \modus At constant speed, raise the field current $I_f$ in steps from zero and read the generated e.m.f.\ $E$ with the armature on open circuit. \observationes
+\begin{obstab}{ccc}
+No. & $I_f$ (A) & $E$ (V)\\\midrule
+\input{figdata/spec_e8_occ_rows.tex}
+\end{obstab}
+\calculatio The e.m.f.\ is not zero at $I_f = 0$, because of the residual magnetism of the poles; it rises nearly in proportion to $I_f$ at first, and then more slowly as the iron saturates. It is from the residual e.m.f.\ that a self-excited machine builds up its voltage, provided its field resistance is below the \emph{critical resistance}, the slope of the straight part of this curve. \cautiones Use only the low-voltage machine; keep guards over couplings; reduce the field current before stopping. \connexio The curve is the magnetization curve of the iron, shown by Faraday's law \eqref{eq:dcmachine} at constant speed.
+\end{experimentum}
+
+\begin{opus}{a simple d.c.\ motor}
+\schema A coil of enamelled copper wire, its two ends scraped bare on one side only, rests in two loops of bare wire that serve as bearings and brushes, above a ceramic magnet; a $1.5$\,V cell feeds the bearings. \partes Enamelled wire (about $0.5$\,mm), two large paper clips, a ceramic magnet, a $1.5$\,V D-cell in a holder, sandpaper. \physica When the bare halves touch, current flows and Ampère's force \eqref{eq:ampere} on the coil in the field of the magnet turns it; for the other half turn the insulated side breaks the circuit, and the coil coasts on, so that the half-scraped wire acts as a commutator and the turning is always the same way. \cautio One cell only; the coil and clips become warm, so do not leave the circuit connected (ISC 866, project 11).
+\end{opus}
+
+% =====================================================================
+\subsection{The distribution of electric power, and wiring, 1881--1890}\label{sec:wiring}
+
+The first public supply was a water-wheel driving Siemens alternators at Godalming in Surrey, in the autumn of 1881. In January 1882 Thomas Edison's company opened a steam-driven station of $110$\,V direct current at Holborn Viaduct in London, and in September his Pearl Street station in New York. In the same year the Society of Telegraph Engineers and Electricians, later the Institution of Electrical Engineers, issued its first \emph{Rules and Regulations for the Prevention of Fire Risks Arising from Electric Lighting}, the beginning of the wiring regulations still in force in revised form. Edison's system distributed direct current at low voltage on two wires, and from 1883 on three, with a central ``neutral'' wire between two outer wires at $+110$ and $-110$\,V, which halved the copper needed. The losses in long lines, $I^2R$ \eqref{eq:joule}, set the limit: a direct-current station could serve only a mile or so around it. The remedy, alternating current raised to high voltage by the transformer for transmission and lowered for use, belongs with alternating currents in Chapter~\ref{ch:maxwell}.
+
+\begin{exemplum}{the size of a cable, and the voltage drop}
+A $3$\,kW heater on a $230$\,V supply takes $13$\,A. Copper has a resistivity of $1.72\times10^{-8}\,\Omega$\,m. In a cable of $2.5$\,mm$^2$ conductors, $20$\,m from the fuse board, the current goes out and back through $40$\,m of conductor, of resistance $1.72\times10^{-8}\times40/2.5\times10^{-6} = 0.28\,\Omega$; the voltage drop is $13\times0.28 = 3.6$\,V, about $1.6\%$ of the supply, and the heat lost in the cable is $I^2R = 47$\,W. In a $1.0$\,mm$^2$ cable the drop would be $9.0$\,V ($3.9\%$) and the cable would run hot: this is why the regulations link the size of a cable to the current it may carry and to the length of the run, and limit the drop to a few per cent.
+\end{exemplum}
+
+\begin{figure}[htbp]
+\centering
+\begin{circuitikz}[scale=0.8,transform shape]
+ \draw (0,3) node[left,font=\scriptsize]{phase (L)} to[fuse,l=fuse or MCB] (2.4,3) -- (8.6,3);
+ \draw (0,0) node[left,font=\scriptsize]{neutral (N)} -- (8.6,0);
+ \draw[ink!60,dashed] (0,-0.8) node[left,font=\scriptsize,ink]{earth (E)} -- (8.6,-0.8);
+ \draw (3.6,3) to[spst,l_=switch] (3.6,1.6) to[lamp,l_=lamp] (3.6,0);
+ \draw (6.6,3) to[fuse,l=plug fuse] (6.6,1.6) to[R,l=appliance] (6.6,0);
+ \draw[ink!60,dashed] (8.1,1.3) -- (8.1,-0.8); \node[font=\tiny,align=left,anchor=west] at (8.2,0.85) {its metal\\case, earthed};
+ \fill (3.6,3) circle (1.5pt); \fill (6.6,3) circle (1.5pt); \fill (3.6,0) circle (1.5pt); \fill (6.6,0) circle (1.5pt); \fill (8.1,-0.8) circle (1.5pt);
+\end{circuitikz}
+\caption{A lighting circuit and a socket outlet, schematically. The fuse or circuit breaker and every switch are in the phase conductor, so that a lamp switched off is dead; metal cases are joined to earth, so that a fault from the phase to the case draws a large current and blows the fuse instead of leaving the case live.}
+\label{fig:wiring}
+\end{figure}
+
+\begin{opus}{a model of domestic lighting and power circuits at 12 volts}
+\schema On a board, a $12$\,V supply feeds a distribution board with a fuse in the phase line, a lighting circuit with two lamps on one switch and a third lamp switched from two places by two two-way switches, and a ``power'' circuit of two sockets. \circuitus As in Figura~\ref{fig:wiring}: fuses and switches in the phase conductor; the lighting and power circuits separate, each with its own fuse; the power circuit either radial (a tree, each socket fed from the one before) or a ring returning to the board, which shares the current between two paths. \partes $12$\,V bench supply or battery, $12$\,V lamps in batten holders, tumbler and two-way switches, a ceiling rose and junction box, $1$\,A and $3$\,A fuses, insulated wire in three colours. \physica The current in each branch, the voltage drop along the run, and the action of the fuse: a short circuit deliberately made on the power circuit blows its fuse and leaves the lights on. \cautio Never connect any part of the model to the mains; use a supply of $12$\,V or less, and a fuse at the supply (ISC 866, project 10).
+\end{opus}
+
+\begin{usus}{cables, switches and the protection of circuits}{Edison, 1880; IEE, 1882}
+A \emph{cable} is one or more conductors, solid or stranded (stranded for flexibility, as in a \emph{flex}), each with its insulation and an outer sheath. The insulations of the syllabus are vulcanized India rubber (VIR), introduced in the 1880s; tough-rubber sheathed (TRS); and polyvinyl chloride (PVC), which has displaced both since the 1940s. \emph{Switches} make and break the phase conductor: the quick-break knife and main switches, the metal-clad and air-break switches of distribution boards, the tumbler and piano-key switches of rooms; a good switch makes firm contact and breaks quickly, so that no arc is drawn. \emph{Protection} is threefold: the fuse, a thin wire that melts when the current exceeds its rating (Edison patented the lead-wire fuse in 1880), or the miniature circuit breaker, which trips on overload by a bimetal strip and on short circuit by an electromagnet; the earthing of exposed metal; and the mechanical protection of cables in conduit or trunking. The law behind all three is Joule's: the heat $I^2Rt$ that a fault current develops is what the fuse uses and what the cable must be protected from (ISC 866, projects 2 and 4).
+\end{usus}

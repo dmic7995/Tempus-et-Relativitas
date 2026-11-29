@@ -1,0 +1,12 @@
+# source: Ohm, "Bestimmung des Gesetzes, nach welchem Metalle die Contaktelektricität leiten", Schweigger's Journal für Chemie und Physik 46 (1826), 137-166: first series, eight copper wires of length x (inches), force X (torsion of the balance), thermocouple at 0 and 100 degrees C; Ohm's fit X = 7285/(20.25 + x)
+# status: from-knowledge
+# note: not re-checked against the volume; agrees with Ohm's own fit X = 7285/(20.25 + x) to within 0.6 per cent
+x,X
+2,326.75
+4,300.75
+6,277.75
+10,238.25
+18,190.75
+34,134.5
+66,83.25
+130,48.5

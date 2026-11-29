@@ -1,0 +1,216 @@
+\documentclass[10pt,openany,twoside]{book}
+\usepackage[paperwidth=7in,paperheight=10in,inner=0.95in,outer=0.85in,top=1.1in,bottom=1.05in,headsep=0.28in,footskip=0.5in,marginparwidth=0.6in]{geometry}
+
+% ---------- mathematics (Palatino) ----------
+\usepackage{amsmath,amssymb}
+\usepackage[sc]{mathpazo}
+\usepackage{amsthm}
+\usepackage[no-math]{fontspec}
+\linespread{1.06}
+\setlength{\emergencystretch}{2.5em}
+\raggedbottom
+\setlength{\parskip}{0pt plus 1.5pt}
+\renewcommand{\topfraction}{0.92}\renewcommand{\bottomfraction}{0.85}\renewcommand{\textfraction}{0.06}\renewcommand{\floatpagefraction}{0.75}\setcounter{topnumber}{3}\setcounter{bottomnumber}{2}\setcounter{totalnumber}{5}
+\setlength{\textfloatsep}{12pt plus 4pt minus 3pt}\setlength{\floatsep}{10pt plus 3pt minus 2pt}\setlength{\intextsep}{10pt plus 3pt minus 2pt}
+\clubpenalty=1500 \widowpenalty=1500 \displaywidowpenalty=1000
+
+% ---------- period types ----------
+\defaultfontfeatures{Path=fonts/,Extension=.ttf,Ligatures=TeX}
+\setmainfont{eb-garamond}[
+  UprightFont=*-400-normal, ItalicFont=*-400-italic,
+  BoldFont=*-600-normal, BoldItalicFont=*-600-italic,
+  SmallCapsFont=im-fell-english-sc-400-normal]
+\newfontfamily\fraktur{unifrakturmaguntia-400-normal}
+\newfontfamily\fell{im-fell-english-400-normal}[ItalicFont=im-fell-english-400-italic]
+\newfontfamily\fellsc{im-fell-english-sc-400-normal}
+\newfontfamily\symb{DejaVuSans}[Path=fonts/,Extension=.ttf]
+
+% ---------- colours of the rubric ----------
+\usepackage[dvipsnames]{xcolor}
+\definecolor{rubric}{HTML}{A11A1E}
+\definecolor{parchment}{HTML}{F7F0DE}
+\definecolor{ink}{HTML}{22190F}
+\definecolor{gilt}{HTML}{A88534}
+\definecolor{faded}{HTML}{6B5A45}
+\pagecolor{parchment}
+\color{ink}
+
+\usepackage{tikz,pgfplots,pgfornament,eso-pic,tikz-3dplot}
+\usepackage[european,cuteinductors]{circuitikz}
+\usetikzlibrary{arrows.meta,calc,decorations.pathmorphing,decorations.markings,patterns,shapes.geometric,positioning}
+\pgfplotsset{compat=1.17}
+\usepackage{longtable,needspace}
+\usepackage{graphicx,booktabs,enumitem,multicol,caption,lettrine,microtype,titlesec,titletoc,fancyhdr,xparse,tabularx,array}
+\usepackage[most]{tcolorbox}
+\usepackage{xr-hyper}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\usepackage{refcount}
+
+\newcommand{\cross}{{\symb\char"2720}}
+\newcommand{\Rx}[1]{\textcolor{rubric}{#1}}
+
+% ---------- the page frame, after the manner of the old Missals ----------
+\AddToShipoutPictureBG{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \draw[rubric,line width=1.3pt] ($(current page.north west)+(0.42in,-0.42in)$) rectangle ($(current page.south east)+(-0.42in,0.42in)$);
+    \draw[rubric,line width=0.4pt] ($(current page.north west)+(0.5in,-0.5in)$) rectangle ($(current page.south east)+(-0.5in,0.5in)$);
+    \foreach \c/\dx/\dy in {north west/1/-1,north east/-1/-1,south west/1/1,south east/-1/1}{
+      \fill[rubric] ($(current page.\c)+(\dx*0.46in,\dy*0.46in)$) +(0,0.07in) -- +(0.07in,0) -- +(0,-0.07in) -- +(-0.07in,0) -- cycle;}
+  \end{tikzpicture}}
+
+% ---------- running heads ----------
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[LE]{\Rx{\fell\thepage}\hfill{\fellsc\small mensura, numerus, pondus}\hfill\phantom{\thepage}}
+\fancyhead[RO]{\phantom{\thepage}\hfill{\fellsc\small\nouppercase{\leftmark}}\hfill\Rx{\fell\thepage}}
+\renewcommand{\chaptermark}[1]{\markboth{Caput \Roman{chapter}\;\cross\; #1}{}}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\Rx{\fell\thepage}}}
+
+% ---------- chapter and section headings ----------
+\renewcommand{\thechapter}{\Roman{chapter}}
+\renewcommand{\thesection}{\Roman{chapter}.\arabic{section}}
+\titleformat{\chapter}[display]{\centering}
+  {\Rx{\fellsc\large Caput \thechapter}}{4pt}
+  {\fraktur\fontsize{24}{29}\selectfont}
+  [\vspace{2pt}\Rx{\pgfornament[width=4.2cm]{84}}]
+\titlespacing*{\chapter}{0pt}{-6pt}{12pt}
+\titleformat{\section}{\fell\Large\color{rubric}}{\textsection\,\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{14pt plus 5pt minus 3pt}{5pt plus 2pt}
+\titleformat{\subsection}{\fell\large\itshape}{}{0em}{}
+\titlespacing*{\subsection}{0pt}{9pt plus 4pt minus 2pt}{3pt plus 1pt}
+\setcounter{secnumdepth}{1}
+\setcounter{tocdepth}{1}
+
+% ---------- contents: chapters, sections, and equations by name ----------
+\makeatletter
+\titlecontents{chapter}[6.6em]{\addvspace{9pt}\fell\color{rubric}}
+  {\contentslabel[\fellsc Caput \thecontentslabel]{6.6em}\color{ink}\fell\large}{\large}
+  {\hfill\Rx{\contentspage}}
+\titlecontents{section}[10.2em]{\addvspace{1pt}\small}
+  {\contentslabel{3.6em}}{}{\titlerule*[0.7pc]{.}\contentspage}
+\newcommand*\l@eqn{\@dottedtocline{1}{10.2em}{2.4em}}
+\newcommand{\eqlword}{Caput}
+\newcommand{\eqlhead}[2]{\par\addvspace{6pt}{\fellsc\color{rubric}\eqlword\ #1}\quad{\fell #2}\par\addvspace{1pt}}
+\newcommand{\tabulaeq}{\chapter*{Tabula Æquationum}\markboth{Tabula Æquationum}{}%
+  \addcontentsline{toc}{chapter}{Tabula Æquationum}%
+  {\small\noindent\textit{A register of the named equations of this treatise, by chapter, with the page on which each is stated, derived, or justified.}\par\medskip\@starttoc{eql}}}
+\makeatother
+\renewcommand{\theequation}{\Roman{chapter}.\arabic{equation}}
+
+% ---------- the named equation (Aequatio) ----------
+\NewDocumentEnvironment{aeq}{m m}{%
+  \par\noindent\begin{tcolorbox}[enhanced,breakable,before skip=8pt plus 4pt minus 2pt,after skip=8pt plus 4pt minus 2pt,colback=white!45!parchment,colframe=rubric,
+    boxrule=0.4pt,arc=0pt,left=6pt,right=6pt,top=6pt,bottom=3pt,
+    borderline={0.3pt}{1.4pt}{rubric},
+    title={\fell\itshape #1 \;\textup{\footnotesize\fellsc(#2)}},coltitle=rubric,
+    attach boxed title to top center={yshift=-2.4mm},
+    boxed title style={colback=white!45!parchment,colframe=white!45!parchment,boxrule=0pt,left=4pt,right=4pt,top=0pt,bottom=0pt},
+    segmentation style={rubric,dashed,line width=0.3pt},middle=3pt,lower separated=true,
+    before upper={\phantomsection\ifboxrecord\addcontentsline{toc}{eqn}{\textit{Æq.}\ #1}\addcontentsline{eql}{eqn}{#1}\fi}]%
+  \vspace{-4pt}}{\end{tcolorbox}}
+
+% ---------- note for the philosopher ----------
+\newtcolorbox{notanda}{enhanced,breakable,before skip=8pt plus 4pt minus 2pt,after skip=8pt plus 4pt minus 2pt,colback=white!35!parchment,colframe=rubric,boxrule=0pt,leftrule=2pt,arc=0pt,
+  left=8pt,right=6pt,top=4pt,bottom=4pt,fontupper=\small,
+  title={\fellsc Notanda pro Philosopho},coltitle=rubric,colbacktitle=white!35!parchment,
+  before upper={\setlength{\parskip}{3pt}}}
+
+% ---------- Latin theorem styles ----------
+\newtheoremstyle{latin}{6pt}{6pt}{\itshape}{}{\fellsc\color{rubric}}{.}{0.5em}{}
+\theoremstyle{latin}
+\newtheorem{theorema}{Theorema}[chapter]
+\newtheorem{lemma}[theorema]{Lemma}
+\newtheorem{postulatum}{Postulatum}[chapter]
+\newtheoremstyle{latinup}{6pt}{6pt}{}{}{\fellsc\color{rubric}}{.}{0.5em}{}
+\theoremstyle{latinup}
+\newtheorem{definitio}[theorema]{Definitio}
+\newtheorem{scholium}[theorema]{Scholium}
+\newtheorem{corollarium}[theorema]{Corollarium}
+\renewcommand{\proofname}{Demonstratio}
+\renewcommand{\qedsymbol}{\Rx{\fellsc q.e.d.}}
+\makeatletter
+\renewenvironment{proof}[1][\proofname]{\par\pushQED{\qed}\normalfont\topsep6pt\trivlist\item[\hskip\labelsep{\fellsc\color{rubric}#1.}]\ignorespaces}{\popQED\endtrivlist\@endpefalse}
+\makeatother
+
+% ---------- the chapter opening, with an epigraph from the Vulgate ----------
+\newcommand{\caput}[5]{% #1 short, #2 long title, #3 Latin, #4 Douay, #5 citation
+  \chapter[#1]{#2}
+  \addtocontents{eql}{\protect\eqlhead{\thechapter}{#1}}
+  \addtocontents{exl}{\protect\exlchap{\protect\exlword\ \thechapter}{#1}}
+  \begin{center}\begin{minipage}{0.84\textwidth}\centering
+   {\itshape #3}\\[2pt]
+   {\small\color{faded}#4}\\[3pt]
+   {\footnotesize\fellsc\color{rubric}#5}
+  \end{minipage}\end{center}\vspace{4pt}}
+
+\renewcommand{\LettrineFontHook}{\fraktur\color{rubric}}
+\setlength{\DefaultFindent}{2pt}
+\setlength{\DefaultNindent}{0pt}
+\newcommand{\initium}[2]{\lettrine[lines=3,loversize=0.05]{#1}{#2}}
+
+\newcommand{\divider}{\par\smallskip\begin{center}\Rx{\pgfornament[width=2.6cm]{81}}\end{center}\smallskip}
+
+% ---------- figures ----------
+\captionsetup{font={small},labelfont={color=rubric,sc},labelsep=period}
+\captionsetup[figure]{name=Figura}
+\renewcommand{\thefigure}{\Roman{chapter}.\arabic{figure}}
+\renewcommand{\thetable}{\Roman{chapter}.\arabic{table}}
+\captionsetup[table]{name=Tabula}
+\setlist{itemsep=1pt,topsep=3pt,leftmargin=1.6em}
+\setlist[itemize]{label=\Rx{\textbullet}}
+
+% ---------- notation ----------
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\vect}[1]{\boldsymbol{#1}}
+\newcommand{\pd}[2]{\frac{\partial #1}{\partial #2}}
+\newcommand{\tdiff}[2]{\frac{\dd #1}{\dd #2}}
+\newcommand{\bra}[1]{\langle #1|}
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\braket}[2]{\langle #1|#2\rangle}
+\newcommand{\expval}[1]{\langle #1\rangle}
+\newcommand{\comm}[2]{[#1,#2]}
+\newcommand{\hb}{\hbar}
+\tikzset{rub/.style={rubric}, arr/.style={-{Stealth[length=2.2mm]}}}
+
+% ---------- sources and meanings ----------
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\textsc{doi}:\,\nolinkurl{#1}}}
+\newcommand{\fs}[2]{\tcblower\footnotesize\setlength{\parskip}{2.5pt}\linespread{1.0}\selectfont
+  \noindent{\fellsc\color{rubric}Fons.}\ #1\par
+  \noindent{\fellsc\color{rubric}Sensus.}\ #2}
+\newtcolorbox{fonsbox}{enhanced,breakable,before skip=6pt plus 3pt minus 2pt,after skip=6pt plus 3pt minus 2pt,colback=white!45!parchment,colframe=rubric,boxrule=0.3pt,arc=0pt,
+  left=6pt,right=6pt,top=3pt,bottom=3pt,fontupper=\footnotesize,before upper={\setlength{\parskip}{2.5pt}}}
+\newcommand{\fonsnote}[2]{\begin{fonsbox}\noindent{\fellsc\color{rubric}Fons.}\ #1\par\noindent{\fellsc\color{rubric}Sensus.}\ #2\end{fonsbox}}
+\makeatletter
+\renewenvironment{thebibliography}[1]{\list{\@biblabel{\@arabic\c@enumiv}}{\settowidth\labelwidth{\@biblabel{#1}}\leftmargin\labelwidth\advance\leftmargin\labelsep\itemsep 2pt\usecounter{enumiv}\let\p@enumiv\@empty\renewcommand\theenumiv{\@arabic\c@enumiv}}\small\sloppy\clubpenalty4000\widowpenalty4000}{\endlist}
+\renewcommand{\@biblabel}[1]{\textcolor{rubric}{[#1]}}
+\renewcommand{\@cite}[2]{\textcolor{rubric}{[{#1\if@tempswa , #2\fi}]}}
+\makeatother
+
+\newfontfamily\greekfont{GFSPorson}[Path=fonts/,Extension=.otf]
+\newcommand{\textgreek}[1]{{\greekfont #1}}
+\newcommand{\eqlprol}{\par\addvspace{6pt}{\fellsc\color{rubric}Prolegomena}\par\addvspace{1pt}}
+
+\newtcolorbox{exemplum}[1]{enhanced,breakable,before skip=7pt plus 3pt minus 2pt,after skip=7pt plus 3pt minus 2pt,
+  colback=gilt!9!parchment,colframe=gilt!80!black,boxrule=0pt,leftrule=2pt,arc=0pt,left=8pt,right=6pt,top=3pt,bottom=3pt,
+  fontupper=\small,title={\fellsc Exemplum:\ \itshape #1},coltitle=gilt!50!black,colbacktitle=gilt!9!parchment,
+  toptitle=1pt,bottomtitle=0pt,before upper={\setlength{\parskip}{2pt}}}
+
+\newcommand{\quaestio}[2]{\par\noindent{\fell\itshape\color{rubric}#1}\ {\small\itshape\color{faded}#2}\par\smallskip}
+
+\newtcolorbox{thomistica}[1]{enhanced,breakable,before skip=8pt plus 4pt minus 2pt,after skip=8pt plus 4pt minus 2pt,
+  colback=white!30!parchment,colframe=rubric,boxrule=0.4pt,leftrule=2.5pt,rightrule=0.4pt,arc=0pt,
+  left=8pt,right=6pt,top=3pt,bottom=4pt,fontupper=\small,
+  title={\cross\ \fellsc Ratio Thomistica:\ \itshape #1},coltitle=rubric,colbacktitle=white!30!parchment,
+  toptitle=2pt,bottomtitle=0pt,before upper={\setlength{\parskip}{3pt}}}
+
+% keep headings with what follows: if fewer than ~4 lines would follow a heading at the foot of a page, start it on the next page
+\let\origsection\section
+\renewcommand{\section}{\needspace{6\baselineskip}\origsection}
+\let\origsubsection\subsection
+\renewcommand{\subsection}{\needspace{5\baselineskip}\origsubsection}
+
+\input{parts}
