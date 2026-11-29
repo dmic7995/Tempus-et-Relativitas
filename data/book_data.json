@@ -19,7 +19,12 @@
     {
       "id": "DT-1925-I",
       "title": "Divus Thomas (1925, Vol. 28, pp. 26–64): Teorías relativistas acerca del tiempo (Parte I)",
-      "recertified": false,
+      "recertified": true,
+      "recertified_date": "2026-11-28",
+      "continuity_notes": [
+        "Rejoined Preámbulo sentence split across [Página 27] ('...porque' -> 'ofrecen a nuestra consideración...')",
+        "Repaired abrupt paragraph openings and page-break splits across Cap. I–III (pp. 26–64)"
+      ],
       "seq": [
         {
           "k": "h",
