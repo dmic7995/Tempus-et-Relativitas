@@ -2,11 +2,18 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Tempus et Relativitas — Mensura &amp; Urbano</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=IM+FELL+English+SC&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+      options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -47,10 +54,10 @@
       <div class="kpi-grid" id="overview-kpis"></div>
       <div class="box">
         <h3>Modular Dual-Model Architecture</h3>
-        <p>This repository organizes your work into two distinct hierarchical branches: <strong>Tracking &amp; Progress Analytics</strong> (27-phase <em>Mensura, Numerus, Pondus</em> build ledger, session runs, 33-section <em>Einstein y Santo Tomás</em> coverage, and per-section recertification audit) and <strong>Treatises, Articles &amp; Books</strong> (compiled bilingual <em>Einstein y Santo Tomás</em> &amp; <em>Divus Thomas</em> texts, <em>Mensura</em> treatise apparatus, and Thomist source dossiers).</p>
+        <p>This repository organizes your work into two distinct hierarchical branches: <strong>Tracking &amp; Progress Analytics</strong> (27-phase <em>Mensura, Numerus, Pondus</em> build ledger, session runs, 33-section <em>Einstein y Santo Tomás</em> coverage, and per-section recertification audit) and <strong>Treatises, Articles &amp; Books</strong> (compiled bilingual <em>Einstein y Santo Tomás</em> &amp; <em>Divus Thomas</em> texts, inline <em>Mensura, Numerus, Pondus</em> e-book reader, and Thomist source dossiers).</p>
       </div>
       <div class="exemplum">
-        <strong>How this site updates:</strong> every push to <code>main</code> compiles the treatise in <code>treatise/</code>, scans <code>data/book_data.json</code> with <code>tools/scan_recertify.py</code>, and republishes these pages with the new PDFs and data. Choose <strong>Tracking &amp; Progress Analytics</strong> for the phase ledger and the recertification matrix, or <strong>Treatises, Articles &amp; Books</strong> for the PDFs, the bilingual reader and the Thomist dossiers.
+        <strong>Branch Navigation:</strong> Select <strong>Tracking &amp; Progress Analytics</strong> or <strong>Treatises, Articles &amp; Books</strong> above to switch between sub-tabs and nested sections. Inside <strong>Treatises, Articles &amp; Books</strong>, both books/articles and the <em>Mensura</em> treatise open directly in the inline e-book reader with a collapsible contents sidebar/drawer linking chapters, sections, and equations.
       </div>
     </section>
 
@@ -66,8 +73,18 @@
         <section class="nested-section">
           <h2>I. Mensura Progress &amp; Weighted Ledger<em>27-phase build progress across Pars Prima &amp; Pars Secunda</em></h2>
           <div class="kpi-grid" id="mensura-kpis"></div>
+          <div class="realtime-progress-wrap" id="realtime-progress-wrap" aria-live="polite">
+            <div class="realtime-progress-header">
+              <span class="realtime-progress-title" id="realtime-progress-label">Real-Time Phase Completion Meter</span>
+              <span class="realtime-progress-pct" id="realtime-progress-pct">0%</span>
+            </div>
+            <div class="realtime-progress-track" role="progressbar" id="realtime-progress-bar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div class="realtime-progress-fill" id="realtime-progress-fill" style="width:0%"></div>
+            </div>
+            <div class="realtime-progress-meta" id="realtime-progress-meta"></div>
+          </div>
           <div class="phase-strip" id="phase-strip" aria-label="Weighted completion by phase"></div>
-          <p style="font-size:0.9rem;color:var(--soft);margin-top:4px;" id="phase-strip-note"></p>
+          <p style="font-size:0.9rem;color:var(--soft);margin-top:4px;">Filled segments mark completed phases and update dynamically as you complete phases or trigger skipped-ahead verification resets. Hover any segment for details.</p>
         </section>
 
         <section class="nested-section">
@@ -81,17 +98,18 @@
         </section>
 
         <section class="nested-section">
-          <h2>III. All Phases &amp; Deliverables<em>Filter by status or volume</em></h2>
+          <h2>III. All Phases &amp; Deliverables<em>Filter by status or select an action under a phase marker to activate completion or post-completion verification reset</em></h2>
           <div class="controls">
             <select id="phase-filter" aria-label="Filter phases">
               <option value="all">All phases</option>
               <option value="Done">Completed only</option>
               <option value="Planned">Planned only</option>
             </select>
+            <button type="button" class="theme-btn" id="reset-local-overrides">Reset Local Status Overrides</button>
           </div>
           <div class="table-wrap">
             <table id="phases-table">
-              <thead><tr><th>Phase</th><th>Work</th><th>Part</th><th>Weight</th><th>Status</th><th>Run</th><th>Deliverable</th></tr></thead>
+              <thead><tr><th>Phase</th><th>Work</th><th>Part</th><th>Weight</th><th>Status &amp; Marker Controls</th><th>Run</th><th>Deliverable</th></tr></thead>
               <tbody></tbody>
             </table>
           </div>
@@ -164,17 +182,7 @@
         </section>
 
         <section class="nested-section">
-          <h2>II. Recertification Records<em>Audits committed to data/recertification/, and what each was checked against</em></h2>
-          <div class="table-wrap">
-            <table id="recert-table">
-              <thead><tr><th>Record</th><th>Date</th><th>Source audited</th><th>Status</th><th>Checked against the repository data</th></tr></thead>
-              <tbody></tbody>
-            </table>
-          </div>
-        </section>
-
-        <section class="nested-section">
-          <h2>III. Divus Thomas Module Progress<em>Original treatises digitized alongside the 1926 edition</em></h2>
+          <h2>II. Divus Thomas Module Progress<em>Original treatises digitized alongside the 1926 edition</em></h2>
           <div class="table-wrap">
             <table id="dt-table">
               <thead><tr><th>ID</th><th>Treatise</th><th>Modules</th><th>Status</th></tr></thead>
@@ -188,31 +196,53 @@
     <!-- Primary Branch 3: Treatises, Articles & Books -->
     <section class="panel" id="panel-texts" hidden>
       <div class="subtabs" role="tablist" aria-label="Treatises, articles, and books sub-tabs">
-        <button type="button" class="subtab" role="tab" data-texts-tab="mensura-treatise" aria-selected="true">Mensura Treatise (PDF)</button>
-        <button type="button" class="subtab" role="tab" data-texts-tab="bilingual-editions" aria-selected="false">Books &amp; Articles (ES / EN)</button>
+        <button type="button" class="subtab" role="tab" data-texts-tab="bilingual-editions" aria-selected="true">E-Book Reader (Books, Articles &amp; Mensura)</button>
         <button type="button" class="subtab" role="tab" data-texts-tab="treatise-apparatus" aria-selected="false">Treatise &amp; Thomist Dossiers</button>
       </div>
 
-      <div class="subpanel" id="subpanel-mensura-treatise">
+      <div class="subpanel" id="subpanel-bilingual-editions">
         <section class="nested-section">
-          <h2>I. Mensura, Numerus, Pondus<em>The two Parts as last built from <code>treatise/</code></em></h2>
-          <div class="kpi-grid" id="treatise-kpis"></div>
-          <div id="treatise-host"></div>
-        </section>
-      </div>
-
-      <div class="subpanel" id="subpanel-bilingual-editions" hidden>
-        <section class="nested-section">
-          <h2>I. Books &amp; Articles Reader<em>Spanish and English side by side: the 1926 book, the Divus Thomas articles, and the collation extracts</em></h2>
+          <h2>I. Inline E-Book Reader<em>Switch chapters/works, step through chapters, jump via collapsible contents sidebar, and attach reading/editorial placeholders</em></h2>
           <div class="controls">
-            <select id="reader-article" aria-label="Select article or treatise"></select>
+            <select id="reader-article" aria-label="Select work, book section, or treatise"></select>
             <select id="reader-lang" aria-label="Language view">
               <option value="both">Spanish &amp; English</option>
               <option value="en">English only</option>
               <option value="es">Spanish only</option>
             </select>
+            <button type="button" class="theme-btn" id="prev-chapter-btn">← Prev Chapter</button>
+            <button type="button" class="theme-btn" id="next-chapter-btn">Next Chapter →</button>
+            <button type="button" class="theme-btn" id="toggle-toc-drawer">Contents Drawer</button>
           </div>
-          <div id="reader-host"></div>
+          <div id="reader-status-bar"></div>
+          <div class="ebook-shell" id="ebook-shell">
+            <aside class="ebook-toc" id="ebook-toc" aria-label="Chapters, sections, and equations contents">
+              <div class="ebook-toc-head">
+                <strong>Contents (Chapters, Sections &amp; Equations)</strong>
+                <button type="button" class="theme-btn" id="collapse-toc-btn" title="Collapse contents">Hide</button>
+              </div>
+              <div id="ebook-toc-body"></div>
+            </aside>
+            <div class="ebook-main" id="ebook-main">
+              <div id="reader-host"></div>
+              <section class="placeholder-panel" id="reader-placeholders" aria-label="Reader placeholders and notes">
+                <h3>Reading &amp; Editorial Placeholders</h3>
+                <p style="font-size:0.9rem;color:var(--soft);margin:0 0 10px;">Add anchors/placeholders tied to the current work, paragraph, or equation (e.g., missing OCR pass, Latin/Greek collation check, or treatise derivation note).</p>
+                <div class="placeholder-form">
+                  <select id="ph-kind" class="marker-select" aria-label="Placeholder type">
+                    <option value="Recertification Gap">Recertification Gap</option>
+                    <option value="Translation / OCR Check">Translation / OCR Check</option>
+                    <option value="Equation / Derivation Note">Equation / Derivation Note</option>
+                    <option value="Bookmark">Bookmark</option>
+                  </select>
+                  <input type="text" id="ph-anchor" placeholder="Section, page, or equation (e.g. Cap. II, §II.2, Eq. II.3)..." aria-label="Anchor reference">
+                  <input type="text" id="ph-note" placeholder="Placeholder note..." aria-label="Placeholder note">
+                  <button type="button" class="theme-btn" id="add-placeholder-btn">＋ Add Placeholder</button>
+                </div>
+                <div id="placeholder-list"></div>
+              </section>
+            </div>
+          </div>
         </section>
       </div>
 
