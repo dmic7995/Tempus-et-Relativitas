@@ -9,22 +9,10 @@
     "Mensura_Numerus_Pondus_Relativity_and_Quantum_Theory.pdf"
   ],
   "generated_at": "2026-11-28",
-  "recertification_workflow": {
-    "mode": "one-section-per-pull-request",
-    "target_file": "data/book_data.json",
-    "current_pr_branch": "recertify/dt-1925-ii-continuity",
-    "current_section": "DT-1925-II"
-  },
   "articles": [
     {
       "id": "DT-1925-I",
       "title": "Divus Thomas (1925, Vol. 28, pp. 26–64): Teorías relativistas acerca del tiempo (Parte I)",
-      "recertified": true,
-      "recertified_date": "2026-11-28",
-      "continuity_notes": [
-        "Rejoined Preámbulo sentence split across [Página 27] ('...porque' -> 'ofrecen a nuestra consideración...')",
-        "Repaired abrupt paragraph openings and page-break splits across Cap. I–III (pp. 26–64)"
-      ],
       "seq": [
         {
           "k": "h",
@@ -61,12 +49,6 @@
     {
       "id": "DT-1925-II",
       "title": "Divus Thomas (1925, Vol. 28, pp. 669–719): Doctrinas Tomistas, Conclusiones Harmónicas y Solución de las Objeciones",
-      "recertified": true,
-      "recertified_date": "2026-11-28",
-      "continuity_notes": [
-        "Unified continuous paragraphs across pp. 669–719 and restored full Greek/Latin Scholium notes",
-        "Structured IV. Las Doctrinas Tomistas, V. Conclusiones Harmónicas, and VI. Solución de las Objeciones with continuous prose"
-      ],
       "seq": [
         {
           "k": "h",
@@ -97,7 +79,6 @@
     {
       "id": "MENSURA-TREATISE",
       "title": "Mensura, Numerus, Pondus: Prolegomena & Cap. I–XIII (Relativity & Quantum Theory, 1600–1935)",
-      "recertified": false,
       "seq": [
         {
           "k": "h",
