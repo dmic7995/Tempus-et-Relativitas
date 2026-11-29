@@ -137,21 +137,21 @@ html, body {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 6px 14px;
+  gap: 8px 18px;
   border-top: 1.5px solid var(--ink);
   border-bottom: 1px solid var(--hair);
   padding: 10px 0;
-  margin-bottom: 26px;
+  margin-bottom: 24px;
 }
 .tab {
   font-family: "IM FELL English SC", Georgia, serif;
-  font-size: 1rem;
+  font-size: 1.02rem;
   letter-spacing: 0.05em;
   background: none;
   border: 0;
   border-bottom: 2px solid transparent;
   color: var(--soft);
-  padding: 4px 10px;
+  padding: 4px 12px;
   cursor: pointer;
 }
 .tab:hover { color: var(--ink); }
@@ -160,30 +160,67 @@ html, body {
   border-bottom-color: var(--red);
 }
 
-.panel[hidden] { display: none; }
+.subtabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px 12px;
+  margin-bottom: 20px;
+  background: var(--tint);
+  border: 1px solid var(--hair);
+  border-left: 3px solid var(--gold);
+}
+.subtab {
+  font-family: "IM FELL English SC", Georgia, serif;
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  background: var(--card);
+  color: var(--soft);
+  border: 1px solid var(--hair);
+  padding: 5px 14px;
+  cursor: pointer;
+}
+.subtab:hover { color: var(--ink); border-color: var(--gold); }
+.subtab[aria-selected="true"] {
+  background: var(--red);
+  color: var(--paper);
+  border-color: var(--red);
+}
+
+.panel[hidden], .subpanel[hidden] { display: none; }
+
+.nested-section {
+  background: var(--card);
+  border: 1px solid var(--hair);
+  padding: 18px 22px;
+  margin-bottom: 20px;
+}
 
 h2 {
   font-weight: 500;
-  font-size: 1.55rem;
+  font-size: 1.45rem;
   color: var(--red);
-  margin: 26px 0 4px;
+  margin: 0 0 12px;
+  border-bottom: 1px solid var(--hair);
+  padding-bottom: 6px;
 }
 h2 em {
   display: block;
   font-style: italic;
-  font-size: 1rem;
+  font-size: 0.98rem;
   color: var(--soft);
   font-weight: 400;
+  margin-top: 2px;
 }
 
 .kpi-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 14px;
-  margin: 16px 0 24px;
+  margin: 14px 0 18px;
 }
 .kpi {
-  background: var(--card);
+  background: var(--paper);
   border: 1px solid var(--hair);
   border-top: 3px solid var(--red);
   padding: 14px 16px;
@@ -195,7 +232,7 @@ h2 em {
   color: var(--soft);
 }
 .kpi-val {
-  font-size: 1.9rem;
+  font-size: 1.85rem;
   font-weight: 600;
   color: var(--ink);
   margin: 2px 0;
@@ -236,7 +273,7 @@ h2 em {
   background: var(--tint);
   border-left: 3px solid var(--gold);
   padding: 12px 18px;
-  margin: 16px 0;
+  margin: 14px 0;
 }
 
 .controls {
@@ -244,12 +281,12 @@ h2 em {
   flex-wrap: wrap;
   gap: 10px;
   align-items: center;
-  margin: 14px 0;
+  margin: 12px 0 16px;
 }
 .controls select, .controls input {
   font-family: inherit;
   font-size: 0.95rem;
-  background: var(--card);
+  background: var(--paper);
   color: var(--ink);
   border: 1px solid var(--hair);
   padding: 5px 10px;
@@ -259,7 +296,7 @@ h2 em {
 table {
   width: 100%;
   border-collapse: collapse;
-  margin: 10px 0 18px;
+  margin: 8px 0 12px;
   font-size: 0.96rem;
 }
 thead th {
@@ -300,7 +337,7 @@ tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap;
   margin-top: 14px;
 }
 .reader-col {
-  background: var(--card);
+  background: var(--paper);
   border: 1px solid var(--hair);
   padding: 16px 18px;
 }
@@ -310,6 +347,14 @@ tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap;
   color: var(--red);
   border-bottom: 1px solid var(--hair);
   padding-bottom: 4px;
+}
+
+.dossier-list {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+.dossier-list li {
+  margin-bottom: 6px;
 }
 
 .fin {

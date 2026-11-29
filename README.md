@@ -11,9 +11,9 @@ Modular scholarly workspace and GitHub Pages site collating:
 ```text
 Tempus-et-Relativitas/
 ├── docs/                           # GitHub Pages static site (Mensura & Nocturne themes)
-│   ├── index.html                  # Main SPA (Overview, Mensura Tracker, Urbano Reader, Recertification)
+│   ├── index.html                  # Main SPA (Domus, Tracking & Progress Analytics, Treatises/Articles/Books)
 │   ├── styles.css                  # Mensura parchment + Nocturne candlelit styles
-│   └── app.js                      # Interactive phase tracker, recertification matrix, bilingual reader
+│   └── app.js                      # Nested tabs, phase tracker, recertification matrix, bilingual reader
 ├── data/
 │   ├── book_data.json              # Full bilingual edition (intro / caps / apendice), from the artifact
 │   ├── divus_thomas.json           # The three Divus Thomas articles in modules

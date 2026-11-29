@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T22:17:00Z",
+  "updated_at": "2026-11-28T22:41:00Z",
   "purpose": "Recertification index and section status across Einstein y Santo Tomás (1926), Divus Thomas (1925–1927), and Mensura, Numerus, Pondus.",
   "criteria": [
     "Repair disjointed or abrupt paragraph openings across collated ES/EN texts and HTML/PDF exports",
@@ -8,6 +8,12 @@
     "Extract embedded footnotes into separate note items and restore missing Latin/Greek/Spanish passages",
     "Keep verbatim Latin/Greek quotes aligned between ES and EN",
     "Append [English translation] brackets on first occurrence of foreign-language titles in EN"
+  ],
+  "thomist_files_configured": [
+    "data/thomist/divus_thomas_1925_1927.json",
+    "data/thomist/urbano_1926_edition_ledger.json",
+    "data/thomist/mensura_thomist_notes.json",
+    "data/thomist/thomist_sources_index.json"
   ],
   "completed_files": [
     {

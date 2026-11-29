@@ -1,0 +1,78 @@
+{
+  "title": "Mensura, Numerus, Pondus",
+  "subtitle": "The Development of Relativity and the Quantum Theory, 1600–1935",
+  "as_of": "2026-11-28",
+  "total_phases": 27,
+  "completed_phases": 5,
+  "overall_complete_pct": 20.7,
+  "next_phase": "Phase 5: Chapter III: The Æther and Maxwell",
+  "runs": [
+    {
+      "run": 1,
+      "date": "2026-11-03",
+      "started": "10:26",
+      "finished": "11:00",
+      "phases": "Phases 0–1",
+      "delivered": "Pars Prima and Pars Secunda drafts; source backup v1; work log and sources ledger in the Project"
+    },
+    {
+      "run": 2,
+      "date": "2026-11-03",
+      "started": "12:31",
+      "finished": "14:02",
+      "phases": "Phase 2",
+      "delivered": "Pars Prima draft; source backup v2; ledger updated"
+    },
+    {
+      "run": 3,
+      "date": "2026-11-05",
+      "started": "",
+      "finished": "",
+      "phases": "Ad hoc: Prolegomena",
+      "delivered": "Kelvin's clouds corrected (Prolegomena §5, Fig. P.5)"
+    },
+    {
+      "run": 4,
+      "date": "2026-11-06",
+      "started": "",
+      "finished": "",
+      "phases": "Ad hoc: Electricity and Magnetism (Phase 4 in part)",
+      "delivered": "Gray, Leyden jar, Prop. 70, Cavendish, photon mass; Coulomb verified; potential theory; Volta; Gauss's law for magnetism; Ampère and the atom"
+    },
+    {
+      "run": 5,
+      "date": "2026-11-07",
+      "started": "17:14",
+      "finished": "17:45",
+      "phases": "Phase 3",
+      "delivered": "Chapter I, Galileo, Newton and the Calculus; renumbering I–XIV; Pars Prima and Secunda rebuilt"
+    },
+    {
+      "run": 6,
+      "date": "2026-11-13",
+      "started": "13:34",
+      "finished": "",
+      "phases": "Phase 4",
+      "delivered": "Chapter II completed with circuits, electrolysis, machines, wiring and 13 boxes of experiments and models; Urbano's Thomist material integrated; Pars Prima and Secunda rebuilt"
+    }
+  ],
+  "phases": [
+    {"phase": 0, "work": "Scaffolding", "part": "Setup", "weight": 8, "complete": 100, "status": "Done", "run": "1", "deliverable": "Two-volume scaffolding, regression & automated build pipeline, Epilogue slots"},
+    {"phase": 1, "work": "Front matter, first pass", "part": "Pars Prima", "weight": 8, "complete": 100, "status": "Done", "run": "1", "deliverable": "Covers, title pages, Proœmium, key, Admonitio for each volume"},
+    {"phase": 2, "work": "Prolegomena", "part": "Pars Prima", "weight": 30, "complete": 100, "status": "Done", "run": "2", "deliverable": "Prolegomena completed, Kelvin's clouds corrected (Fig. P.5), extended verification"},
+    {"phase": 3, "work": "Chapter I: Galileo, Newton and the Calculus", "part": "Pars Prima", "weight": 26, "complete": 100, "status": "Done", "run": "5", "deliverable": "New Chapter I with 9 equations, regression (slope 1.50), practicals & Usus; renumbering I–XIV"},
+    {"phase": 4, "work": "Chapter II: Electricity and Magnetism", "part": "Pars Prima", "weight": 34, "complete": 100, "status": "Done", "run": "6", "deliverable": "Faraday, circuits, electrolysis, potentiometers, dynamos, wiring, 13 experiment boxes, Urbano Thomist integration (Aquinas 'nullum agens'), Gray, Cavendish, Coulomb, Volta, Gauss, Ampère"},
+    {"phase": 5, "work": "Chapter III: The Æther and Maxwell", "part": "Pars Prima", "weight": 26, "complete": 0, "status": "Planned", "run": "", "deliverable": "Maxwell's equations, polarisation, Hertz's waves, measurement"},
+    {"phase": 6, "work": "Chapter IV: Lorentz, FitzGerald, Poincaré", "part": "Pars Prima", "weight": 6, "complete": 0, "status": "Planned", "run": "", "deliverable": "Section expansion, Thomson's work, Lorentz contraction"},
+    {"phase": 7, "work": "Chapter V: Einstein, 1905", "part": "Pars Prima", "weight": 10, "complete": 0, "status": "Planned", "run": "", "deliverable": "Special Relativity, mass-defect examples, applications"},
+    {"phase": 8, "work": "Chapter VI: Minkowski", "part": "Pars Prima", "weight": 5, "complete": 0, "status": "Planned", "run": "", "deliverable": "Spacetime geometry, light-cone links"},
+    {"phase": 9, "work": "Chapter VII: General Relativity", "part": "Pars Prima", "weight": 10, "complete": 0, "status": "Planned", "run": "", "deliverable": "Field equations, observational regression & tests"},
+    {"phase": 10, "work": "Chapter VIII: Planck", "part": "Pars Prima", "weight": 12, "complete": 0, "status": "Planned", "run": "", "deliverable": "Stefan–Boltzmann, blackbody radiation, pyrometer"},
+    {"phase": 11, "work": "Chapter IX: Light Quanta", "part": "Pars Prima", "weight": 26, "complete": 0, "status": "Planned", "run": "", "deliverable": "Photoelectric effect, electrons & molecules, Perrin, regression"},
+    {"phase": 12, "work": "Chapter X: Rutherford, Bohr, Sommerfeld", "part": "Pars Prima", "weight": 26, "complete": 0, "status": "Planned", "run": "", "deliverable": "Nuclear size & energy, periodic table, Geiger–Nuttall regression"},
+    {"phase": 13, "work": "Chapter XI: De Broglie", "part": "Pars Prima", "weight": 9, "complete": 0, "status": "Planned", "run": "", "deliverable": "Davisson–Germer, electron-matter waves"},
+    {"phase": 14, "work": "Chapter XII: Matrix Mechanics", "part": "Pars Prima", "weight": 10, "complete": 0, "status": "Planned", "run": "", "deliverable": "Hund's rule, magnetic moments, atomic clock applications"},
+    {"phase": 15, "work": "Chapter XIII: Wave Mechanics & Synthesis", "part": "Pars Prima", "weight": 19, "complete": 0, "status": "Planned", "run": "", "deliverable": "Schrödinger, chemical bond, Thomist natural philosophy synthesis"},
+    {"phase": 16, "work": "Pars Secunda — Phases 16–26 (Pending Ledger Sync)", "part": "Pars Secunda", "weight": 247, "complete": 0, "status": "Planned", "run": "", "deliverable": "Remaining 11 phases of Pars Secunda (to be populated from Project ledger)"}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "repository": "dmic7995/Tempus-et-Relativitas",
+  "updated_at": "2026-11-28",
+  "scope": "Consolidated index of Einstein-related Thomist sources, editions, and philosophical apparatus across the repository.",
+  "files": [
+    {
+      "path": "data/thomist/divus_thomas_1925_1927.json",
+      "role": "Structured record of Urbano's Divus Thomas articles on time, space, motion, and the 1927 reply to his critic"
+    },
+    {
+      "path": "data/thomist/urbano_1926_edition_ledger.json",
+      "role": "Madrid 1926 edition metadata, V28 verification metrics, and core Thomistic theses on realism, quantity, locus, void, and time"
+    },
+    {
+      "path": "data/thomist/mensura_thomist_notes.json",
+      "role": "Seven Prolegomena questions, three Thomist stances (1919–1955), and chapter-by-chapter Notanda pro Philosopho from Mensura, Numerus, Pondus"
+    },
+    {
+      "path": "data/book_data.json",
+      "role": "Canonical bilingual reader dataset consumed by the site and recertification workflow"
+    },
+    {
+      "path": "docs/data/book_data.json",
+      "role": "Published copy of book_data.json served under /docs for GitHub Pages"
+    }
+  ]
+}
