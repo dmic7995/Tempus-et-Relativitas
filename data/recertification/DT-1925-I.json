@@ -1,0 +1,15 @@
+{
+  "id": "DT-1925-I",
+  "source": "Relativity Text.html / Urbano-EinsteinSantoToms-1925.pdf (Divus Thomas, Vol. 28, 1925, pp. 26–64)",
+  "recertified_at": "2026-11-28",
+  "continuity_fixes": [
+    "Rejoined Preámbulo sentence split across [Página 27] ('...porque' + 'ofrecen a nuestra consideración...')",
+    "Normalized page-break continuation paragraphs across Cap. I–III and pp. 26–64"
+  ],
+  "sections_covered": [
+    "Preámbulo",
+    "I. Se plantea la cuestión (El tiempo de Newton; Dificultad de la cuestión)",
+    "II. Se exponen los argumentos en contrario (Primero a Séptimo)",
+    "III. Teorías relativistas acerca del tiempo (Tiempo propio/local, Minkowski, Simultaneidad, Cielo/Nova Persei, Pasado y Futuro)"
+  ]
+}

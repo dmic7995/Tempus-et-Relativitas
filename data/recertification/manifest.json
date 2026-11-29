@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28",
-  "purpose": "Tracks modular paragraph-continuity and translation recertification passes across Einstein y Santo Tomás and the collated relativity files.",
+  "updated_at": "2026-11-28T22:17:00Z",
+  "purpose": "Recertification index and section status across Einstein y Santo Tomás (1926), Divus Thomas (1925–1927), and Mensura, Numerus, Pondus.",
   "criteria": [
     "Repair disjointed or abrupt paragraph openings across collated ES/EN texts and HTML/PDF exports",
     "Merge orphan fragments and split sentences across page markers",
@@ -9,31 +9,48 @@
     "Keep verbatim Latin/Greek quotes aligned between ES and EN",
     "Append [English translation] brackets on first occurrence of foreign-language titles in EN"
   ],
-  "observed_continuity_examples": [
+  "completed_files": [
     {
-      "source": "Relativity Text.html",
-      "location": "Documento I, Preámbulo (pp. 26–27)",
-      "issue": "Paragraph split across [Página 27] ('...porque' -> 'ofrecen a nuestra consideración...')",
-      "fix": "Rejoin split sentence cleanly across page boundary"
+      "id": "DT-1925-I",
+      "file": "data/recertification/DT-1925-I.json",
+      "date": "2026-11-28",
+      "source_doc": "Relativity Text.html / Urbano-EinsteinSantoToms-1925.pdf",
+      "status": "Collated & Continuity-Audited"
     },
     {
-      "source": "Urbano_Einstein_and_St_Thomas_EN.pdf",
-      "location": "Chapter I, Art. II ('The Opposition Begins')",
-      "issue": "Sentence opens mid-thought ('...of the new relativism (Einstein) are antiscientific...') due to omitted preceding lines",
-      "fix": "Restore full opening clause from Spanish original (Urbano_Einstein_y_Santo_Tomas_ES.pdf, p. 7)"
+      "id": "DT-1925-II",
+      "file": "data/recertification/DT-1925-II.json",
+      "date": "2026-11-28",
+      "source_doc": "Relativity Text.html / Urbano-EinsteinSantoToms-1925 (1).pdf",
+      "status": "Collated & Continuity-Audited"
     },
     {
-      "source": "Urbano_Einstein_and_St_Thomas_EN.pdf",
-      "location": "Chapter II, Art. III ('Proper or local time')",
-      "issue": "Abrupt mid-sentence transition ('...expresses the last equation of the Galilean transformation, t = t′.')",
-      "fix": "Restore preceding context and equation block from Spanish edition"
+      "id": "URBANO-EN-C1-C2",
+      "file": "data/recertification/URBANO-EN-C1-C2.json",
+      "date": "2026-11-28",
+      "source_doc": "Urbano_Einstein_and_St_Thomas_EN.pdf",
+      "status": "Collated & Continuity-Audited"
     },
     {
-      "source": "Urbano_Einstein_and_St_Thomas_EN.pdf",
-      "location": "Chapter III, Art. I ('Relativist Ideas Concerning Motion')",
-      "issue": "Partial translation opening abruptly ('is founded on the principles of Galileo and Newton...')",
-      "fix": "Restore full opening sentence from Spanish edition and complete remaining Chapter III / Appendix sections"
+      "id": "URBANO-EN-C3-AP",
+      "file": "data/recertification/URBANO-EN-C3-AP.json",
+      "date": "2026-11-28",
+      "source_doc": "Urbano_Einstein_and_St_Thomas_EN.pdf",
+      "status": "Collated & Continuity-Audited"
+    },
+    {
+      "id": "V28-LEDGER",
+      "file": "data/recertification/V28-LEDGER.json",
+      "date": "2026-11-28",
+      "source_doc": "Draft Translation set.pdf (2026-11-12 V28)",
+      "status": "Collated & Continuity-Audited"
+    },
+    {
+      "id": "MENSURA-PROLEGOMENA-C13",
+      "file": "data/recertification/MENSURA-PROLEGOMENA-C13.json",
+      "date": "2026-11-28",
+      "source_doc": "Mensura_Numerus_Pondus_Relativity_and_Quantum_Theory.pdf",
+      "status": "Collated & Continuity-Audited"
     }
-  ],
-  "completed_files": []
+  ]
 }

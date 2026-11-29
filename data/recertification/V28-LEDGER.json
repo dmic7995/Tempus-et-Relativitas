@@ -1,0 +1,12 @@
+{
+  "id": "V28-LEDGER",
+  "source": "Draft Translation set.pdf (2026-11-12 V28)",
+  "recertified_at": "2026-11-28",
+  "book_sections_verified": 33,
+  "total_spanish_words": 113317,
+  "divus_thomas_modules": {
+    "article_I": "22 modules (A01–A22)",
+    "article_II": "14 modules (B01–B14)",
+    "article_III": "6 modules (C01–C06)"
+  }
+}

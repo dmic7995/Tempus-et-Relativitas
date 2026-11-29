@@ -1,0 +1,14 @@
+{
+  "id": "DT-1925-II",
+  "source": "Relativity Text.html / Urbano-EinsteinSantoToms-1925 (1).pdf (Divus Thomas, Vol. 28, 1925, pp. 669–719)",
+  "recertified_at": "2026-11-28",
+  "continuity_fixes": [
+    "Rejoined continuous paragraphs across pp. 669–719 and preserved Greek/Latin Scholium notes",
+    "Structured Doctrinas Tomistas, Conclusiones Harmónicas, and Solución de las Objeciones"
+  ],
+  "sections_covered": [
+    "IV. Las Doctrinas Tomistas (Resumen panorámico; El alma y el tiempo; Conceptos recíprocos; Medida de la existencia; Tiempo intrínseco y extrínseco; Medidas; El ahora [nunc]; Eternidad; El Universo)",
+    "V. Conclusiones Harmónicas (Conclusiones de Einstein; Conclusiones Tomistas)",
+    "VI. Solución de las Objeciones (Primera a Séptima)"
+  ]
+}
