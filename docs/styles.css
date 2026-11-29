@@ -1,0 +1,334 @@
+:root {
+  --paper: #F7F0DE;
+  --card: #FDF9EE;
+  --ink: #22190F;
+  --soft: #5A4E3E;
+  --grey: #8C7F68;
+  --hair: #D9CBAE;
+  --red: #A11A1E;
+  --red-hover: #7F1418;
+  --gold: #A97C36;
+  --tint: #F1E3CF;
+  --ok: #25643A;
+  --warn: #9E5E12;
+  --shadow: rgba(34, 25, 15, 0.08);
+}
+
+:root[data-theme="nocturne"] {
+  --paper: #120F0D;
+  --card: #1A1512;
+  --ink: #EFE5D1;
+  --soft: #C4B69C;
+  --grey: #8E806A;
+  --hair: #382E25;
+  --red: #C8443F;
+  --red-hover: #E05852;
+  --gold: #D4A652;
+  --tint: #231C17;
+  --ok: #58B878;
+  --warn: #E2A24B;
+  --shadow: rgba(0, 0, 0, 0.45);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "EB Garamond", Garamond, Georgia, serif;
+  font-size: 17px;
+  line-height: 1.55;
+  font-variant-numeric: oldstyle-nums tabular-nums;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.page-frame {
+  max-width: 1120px;
+  margin: 24px auto;
+  padding: 28px 36px 40px;
+  background: var(--paper);
+  border: 2.5px solid var(--red);
+  position: relative;
+  box-shadow: 0 10px 36px var(--shadow);
+}
+
+.page-frame::after {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border: 1px solid var(--red);
+  pointer-events: none;
+}
+
+.diamond {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: var(--red);
+  transform: rotate(45deg);
+  z-index: 2;
+}
+.d-tl { top: -6px; left: -6px; }
+.d-tr { top: -6px; right: -6px; }
+.d-bl { bottom: -6px; left: -6px; }
+.d-br { bottom: -6px; right: -6px; }
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-family: "IM FELL English SC", Georgia, serif;
+  font-size: 0.88rem;
+  letter-spacing: 0.06em;
+  color: var(--soft);
+  border-bottom: 1px solid var(--hair);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.theme-btn {
+  font-family: "IM FELL English SC", Georgia, serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  background: transparent;
+  color: var(--red);
+  border: 1px solid var(--red);
+  padding: 4px 12px;
+  border-radius: 2px;
+  cursor: pointer;
+}
+.theme-btn:hover { background: var(--red); color: var(--paper); }
+
+.masthead { text-align: center; margin-bottom: 24px; }
+.masthead svg { display: block; margin: 0 auto 8px; fill: none; stroke: var(--red); stroke-width: 1.4; }
+.masthead h1 {
+  font-family: "UnifrakturMaguntia", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  line-height: 1.08;
+  margin: 6px 0;
+}
+.masthead h1 .ini { color: var(--red); }
+.masthead .sub {
+  font-family: "IM FELL English SC", Georgia, serif;
+  font-size: 1.15rem;
+  letter-spacing: 0.05em;
+  color: var(--soft);
+}
+.masthead .epi {
+  font-style: italic;
+  margin: 12px auto 0;
+  max-width: 60ch;
+  font-size: 1.02rem;
+}
+.masthead .epi span {
+  display: block;
+  font-style: normal;
+  font-family: "IM FELL English SC", Georgia, serif;
+  font-size: 0.85rem;
+  color: var(--red);
+  margin-top: 2px;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 14px;
+  border-top: 1.5px solid var(--ink);
+  border-bottom: 1px solid var(--hair);
+  padding: 10px 0;
+  margin-bottom: 26px;
+}
+.tab {
+  font-family: "IM FELL English SC", Georgia, serif;
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: var(--soft);
+  padding: 4px 10px;
+  cursor: pointer;
+}
+.tab:hover { color: var(--ink); }
+.tab[aria-selected="true"] {
+  color: var(--red);
+  border-bottom-color: var(--red);
+}
+
+.panel[hidden] { display: none; }
+
+h2 {
+  font-weight: 500;
+  font-size: 1.55rem;
+  color: var(--red);
+  margin: 26px 0 4px;
+}
+h2 em {
+  display: block;
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--soft);
+  font-weight: 400;
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin: 16px 0 24px;
+}
+.kpi {
+  background: var(--card);
+  border: 1px solid var(--hair);
+  border-top: 3px solid var(--red);
+  padding: 14px 16px;
+}
+.kpi-label {
+  font-family: "IM FELL English SC", Georgia, serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  color: var(--soft);
+}
+.kpi-val {
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 2px 0;
+}
+.kpi-sub { font-size: 0.9rem; color: var(--soft); }
+
+.phase-strip {
+  display: flex;
+  height: 22px;
+  width: 100%;
+  border: 1px solid var(--ink);
+  background: var(--tint);
+  overflow: hidden;
+  margin: 12px 0 8px;
+}
+.phase-seg {
+  height: 100%;
+  border-right: 1px solid var(--paper);
+  transition: opacity 0.15s;
+}
+.phase-seg.done { background: var(--red); }
+.phase-seg.planned { background: transparent; }
+
+.box {
+  border: 3px double var(--red);
+  background: var(--card);
+  padding: 16px 20px;
+  margin: 18px 0;
+}
+.box h3 {
+  margin: 0 0 6px;
+  font-family: "IM FELL English SC", Georgia, serif;
+  font-size: 1.05rem;
+  color: var(--red);
+}
+
+.exemplum {
+  background: var(--tint);
+  border-left: 3px solid var(--gold);
+  padding: 12px 18px;
+  margin: 16px 0;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 14px 0;
+}
+.controls select, .controls input {
+  font-family: inherit;
+  font-size: 0.95rem;
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--hair);
+  padding: 5px 10px;
+}
+
+.table-wrap { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 18px;
+  font-size: 0.96rem;
+}
+thead th {
+  font-family: "IM FELL English SC", Georgia, serif;
+  font-weight: 400;
+  font-size: 0.9rem;
+  text-align: left;
+  border-top: 1.5px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  padding: 7px 8px;
+  white-space: nowrap;
+}
+tbody td {
+  padding: 7px 8px;
+  border-bottom: 1px solid var(--hair);
+  vertical-align: top;
+}
+tbody tr:last-child td { border-bottom: 1.5px solid var(--ink); }
+tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap; }
+
+.badge {
+  display: inline-block;
+  font-family: "IM FELL English SC", Georgia, serif;
+  font-size: 0.8rem;
+  padding: 1px 8px;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+.b-done { color: var(--ok); }
+.b-part { color: var(--warn); }
+.b-plan { color: var(--grey); }
+
+.reader-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 14px;
+}
+.reader-col {
+  background: var(--card);
+  border: 1px solid var(--hair);
+  padding: 16px 18px;
+}
+.reader-col h4 {
+  margin: 0 0 10px;
+  font-family: "IM FELL English SC", Georgia, serif;
+  color: var(--red);
+  border-bottom: 1px solid var(--hair);
+  padding-bottom: 4px;
+}
+
+.fin {
+  text-align: center;
+  color: var(--red);
+  font-size: 1.4rem;
+  margin-top: 32px;
+  padding-top: 12px;
+  border-top: 1px solid var(--hair);
+}
+.colophon {
+  text-align: center;
+  font-family: "IM FELL English SC", Georgia, serif;
+  font-size: 0.82rem;
+  color: var(--soft);
+  margin-top: 4px;
+}
+
+@media (max-width: 720px) {
+  .page-frame { margin: 8px; padding: 18px 16px 28px; }
+  .reader-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tempus et Relativitas — Mensura &amp; Urbano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=IM+FELL+English+SC&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-frame">
+    <i class="diamond d-tl"></i><i class="diamond d-tr"></i>
+    <i class="diamond d-bl"></i><i class="diamond d-br"></i>
+
+    <div class="topbar">
+      <span>tempus et relativitas · scriptorium marianum</span>
+      <button type="button" class="theme-btn" id="theme-toggle">Theme: Mensura</button>
+    </div>
+
+    <header class="masthead">
+      <svg width="130" height="34" viewBox="0 0 130 34" aria-hidden="true">
+        <path d="M65 4v26M58 10l7-6 7 6M60 26l5 4 5-4"/>
+        <path d="M62 17c-8-10-20-10-26-2 4 6 12 6 16 1-3-4-8-3-9 0M68 17c8-10 20-10 26-2-4 6-12 6-16 1 3-4 8-3 9 0"/>
+        <path d="M36 15c-8 0-14 2-22 2M94 15c8 0 14 2 22 2"/>
+        <circle cx="65" cy="17" r="2.2" fill="currentColor"/>
+        <circle cx="10" cy="17" r="1.6" fill="currentColor"/>
+        <circle cx="120" cy="17" r="1.6" fill="currentColor"/>
+      </svg>
+      <h1><span class="ini">T</span>empus et <span class="ini">R</span>elativitas</h1>
+      <div class="sub">Mensura, Numerus, Pondus &amp; Fr. Luis Urbano’s Einstein y Santo Tomás (1926)</div>
+      <p class="epi" id="epigraph">
+        Sed omnia in mensura, et numero, et pondere disposuisti.
+        <span>Sap. xi. 21</span>
+      </p>
+    </header>
+
+    <nav class="tabs" role="tablist" aria-label="Workspace sections">
+      <button type="button" class="tab" role="tab" data-tab="overview" aria-selected="true">Domus</button>
+      <button type="button" class="tab" role="tab" data-tab="mensura" aria-selected="false">Mensura Tracker</button>
+      <button type="button" class="tab" role="tab" data-tab="urbano" aria-selected="false">Urbano &amp; Recertification</button>
+      <button type="button" class="tab" role="tab" data-tab="reader" aria-selected="false">Bilingual Reader</button>
+    </nav>
+
+    <section class="panel" id="panel-overview">
+      <div class="kpi-grid" id="overview-kpis"></div>
+      <div class="box">
+        <h3>Modular Dual-Model Architecture</h3>
+        <p>This repository unifies your theological-physical treatise (<em>Mensura, Numerus, Pondus</em>, 1600–1935) with the bilingual critical edition of Fr. Luis Urbano, O.P., <em>Einstein y Santo Tomás</em> (1926) and his three <em>Divus Thomas</em> treatises. Both Claude and Gemini edit modular JSON/Markdown files in this repository under shared <code>CLAUDE.md</code> and <code>GEMINI.md</code> verification rules.</p>
+      </div>
+      <div class="exemplum">
+        <strong>Recertification Queue Active:</strong> Drop exported recertification outputs from Gemini’s daily task into <code>data/recertification/</code> and <code>data/book_data.json</code> to verify paragraph continuity with <code>tools/scan_recertify.py</code> and publish directly to the Bilingual Reader tab.
+      </div>
+    </section>
+
+    <section class="panel" id="panel-mensura" hidden>
+      <h2>I. Mensura Implementation Tracker<em>27-phase weighted build ledger (Pars Prima &amp; Pars Secunda)</em></h2>
+      <div class="kpi-grid" id="mensura-kpis"></div>
+      <div class="phase-strip" id="phase-strip" aria-label="Weighted completion by phase"></div>
+      <p style="font-size:0.9rem;color:var(--soft);margin-top:4px;">Crimson bars mark completed phases (Phases 0–4, 20.7% weighted). Hover any segment for details.</p>
+
+      <h2>II. Implementation Runs<em>Working sessions and deliverables</em></h2>
+      <div class="table-wrap">
+        <table id="runs-table">
+          <thead><tr><th>Run</th><th>Date</th><th>Window (ET)</th><th>Phases</th><th>Delivered</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <h2>III. All Phases &amp; Deliverables<em>Filter by status or volume</em></h2>
+      <div class="controls">
+        <select id="phase-filter" aria-label="Filter phases">
+          <option value="all">All phases</option>
+          <option value="Done">Completed only</option>
+          <option value="Planned">Planned only</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table id="phases-table">
+          <thead><tr><th>Phase</th><th>Work</th><th>Part</th><th>Weight</th><th>Status</th><th>Run</th><th>Deliverable</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-urbano" hidden>
+      <h2>I. Einstein y Santo Tomás (1926)<em>33 book sections &amp; paragraph-continuity recertification</em></h2>
+      <div class="kpi-grid" id="urbano-kpis"></div>
+      <div class="controls">
+        <select id="urbano-group" aria-label="Filter by chapter">
+          <option value="">All chapters</option>
+        </select>
+        <input type="search" id="urbano-search" placeholder="Filter section or title..." aria-label="Filter sections">
+      </div>
+      <div class="table-wrap">
+        <table id="urbano-table">
+          <thead><tr><th>ID</th><th>Chapter / Group</th><th>Title</th><th>Pages</th><th>EN Status</th><th>Recertification</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <h2>II. Divus Thomas Original Treatises<em>42 modules digitized alongside the 1926 monograph</em></h2>
+      <div class="table-wrap">
+        <table id="dt-table">
+          <thead><tr><th>ID</th><th>Treatise</th><th>Modules</th><th>Status</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-reader" hidden>
+      <h2>Bilingual Reader<em>Spanish–English side-by-side edition (auto-loads data/book_data.json)</em></h2>
+      <div class="controls">
+        <select id="reader-article" aria-label="Select article"></select>
+        <select id="reader-lang" aria-label="Language view">
+          <option value="both">Spanish &amp; English</option>
+          <option value="en">English only</option>
+          <option value="es">Spanish only</option>
+        </select>
+      </div>
+      <div id="reader-host"></div>
+    </section>
+
+    <div class="fin">✠</div>
+    <div class="colophon">Tempus et Relativitas · Anno Domini MMXXVI</div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

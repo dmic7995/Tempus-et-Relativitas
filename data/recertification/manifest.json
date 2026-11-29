@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-28",
+  "purpose": "Tracks modular paragraph-continuity and translation recertification passes across Einstein y Santo Tomás.",
+  "criteria": [
+    "No orphan fragments or lowercase-opening body paragraphs",
+    "No split sentences across page boundaries",
+    "Embedded footnotes extracted into k='fn' items",
+    "Truncated page-boundary lines completed from HathiTrust / Drive Urbano_seq scans",
+    "Verbatim Latin/Greek quotes preserved identically in ES and EN",
+    "Foreign titles accompanied by [English translation] brackets"
+  ],
+  "completed_files": []
+}
