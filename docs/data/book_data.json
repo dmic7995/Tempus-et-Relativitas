@@ -21,28 +21,64 @@
           "en": "Einstein and St. Thomas — Relativist Theories of Time and the Doctrines of the Angelic Doctor (Part I, 1925)"
         },
         {
-          "k": "p",
+          "k": "sh",
           "pg": "26–27",
-          "es": "El ilustre físico alemán Weyl planteó una cuestión de hecho muy acertadamente cuando escribió: «Nosotros tenemos la costumbre de concebir el espacio y el tiempo como formas existentes en el mundo real; mientras que la materia la consideramos como la sustancia del mundo. Un trozo de materia ocupa en un instante dado, una posición limitada en el espacio: de ahí nace la noción del movimiento que une íntimamente esas tres representaciones». La ciencia del espacio y de la materia (extracto las ideas del sabio alemán) considerada por la filosofía como un conocimiento a priori absolutamente general y necesario, está ahora completamente en ruinas, merced principalmente al trabajo genial de un solo hombre: EINSTEIN. Cualquiera que sea el porvenir que se reserve a estas ideas fundamentales, y teniendo en cuenta que volver atrás es imposible, porque están excluidos para siempre los viejos esquemas esqueléticos, debemos estudiar con atención estos problemas a la luz de la filosofía, de las matemáticas y de la Física porque ofrecen a nuestra consideración esos tres aspectos cada una de las cuestiones suscitadas por las modernas teorías.",
-          "en": "The distinguished German physicist Hermann Weyl posed a question of fact most aptly when he wrote: 'We have the habit of conceiving space and time as forms existing in the real world, while we consider matter as the substance of the world. A piece of matter occupies, at a given instant, a limited position in space; hence arises the notion of motion, which intimately unites these three representations.' The science of space and matter (summarizing the German scholar's ideas), regarded by philosophy as a priori knowledge of absolute generality and necessity, now lies completely in ruins, owing chiefly to the work of genius of a single man: EINSTEIN. Whatever future may await these fundamental ideas, and bearing in mind that turning back is impossible because the old skeletal schemes are excluded forever, we must study these problems attentively in the light of philosophy, mathematics, and physics, because each of the questions raised by the modern theories presents these three aspects to our consideration."
+          "es": "Preámbulo",
+          "en": "Preamble"
         },
         {
           "k": "p",
-          "pg": "28–31",
-          "es": "Alguien extrañará esta actitud de franca y sincera concordancia, pues no van por ahí las corrientes del pensamiento escolástico de nuestros días. Cuando las doctrinas de Galileo, Descartes y Newton invadieron el ambiente de la Escolástica, los tomistas de ayer forcejearon contra ellas; pero las teorías relativistas van contra Newton principalmente, cuyos conceptos absolutos de tiempo absoluto, matemático y duración uniforme (aequabiliter fluit) son examinados aquí frente a la ecuación astronómica del tiempo y a la crítica de Balmes.",
-          "en": "Some will find this attitude of frank and sincere concord surprising, since the currents of Scholastic thought in our day do not flow in that direction. When the doctrines of Galileo, Descartes, and Newton invaded the Scholastic environment, the Thomists of yesterday contended against them; yet the relativistic theories strike chiefly at Newton, whose concepts of absolute, mathematical time and uniform duration (aequabiliter fluit) are examined here alongside the astronomical equation of time and Balmes's critique."
+          "pg": "26–27",
+          "es": "El ilustre físico alemán Weyl planteó una cuestión de hecho muy acertadamente cuando escribió: «Nosotros tenemos la costumbre de concebir el espacio y el tiempo como formas existentes en el mundo real; mientras que la materia la consideramos como la sustancia del mundo. Un trozo de materia ocupa en un instante dado, una posición limitada en el espacio: de ahí nace la noción del movimiento que une íntimamente esas tres representaciones». La ciencia del espacio y de la materia (extracto las ideas del sabio alemán) considerada por la filosofía como un conocimiento a priori absolutamente general y necesario, está ahora completamente en ruinas, merced principalmente al trabajo genial de un solo hombre: EINSTEIN. Cualquiera que sea el porvenir que se reserve a estas ideas fundamentales, y teniendo en cuenta que volver atrás es imposible, porque están excluidos para siempre los viejos esquemas esqueléticos, debemos estudiar con atención estos problemas a la luz de la filosofía, de las matemáticas y de la Física porque ofrecen a nuestra consideración esos tres aspectos cada una de las cuestiones suscitadas por las modernas teorías. Por el lado físico y matemático las han estudiado con gran atención multitud de sabios; «en la dirección filosófica, dice Weyl, no se han obtenido todavía resultados definitivos» sobre todo desde el punto de vista de la teoría del conocimiento. Por lo que respecta al tiempo, «la conciencia humana extiende sobre la realidad su forma, que es el tiempo». La actividad interna se une con los fenómenos externos bajo el concepto de sucesión, y así se forma el nuevo proceso de la simultaneidad, clave para explicar el problema.",
+          "en": "The distinguished German physicist Hermann Weyl posed a question of fact most aptly when he wrote: 'We have the habit of conceiving space and time as forms existing in the real world, while we consider matter as the substance of the world. A piece of matter occupies, at a given instant, a limited position in space; hence arises the notion of motion, which intimately unites these three representations.' The science of space and matter (summarizing the German scholar's ideas), regarded by philosophy as a priori knowledge of absolute generality and necessity, now lies completely in ruins, owing chiefly to the work of genius of a single man: EINSTEIN. Whatever future may await these fundamental ideas, and bearing in mind that turning back is impossible because the old skeletal schemes are excluded forever, we must study these problems attentively in the light of philosophy, mathematics, and physics, because each of the questions raised by the modern theories presents these three aspects to our consideration. On the physical and mathematical side many scholars have studied them with great attention; 'in the philosophical direction,' Weyl says, 'definitive results have not yet been obtained,' above all from the standpoint of the theory of knowledge. As regards time, 'human consciousness extends over reality its form, which is time.' Internal activity unites with external phenomena under the concept of succession, and thus is formed the new process of simultaneity, key to explaining the problem."
+        },
+        {
+          "k": "sh",
+          "pg": "27–31",
+          "es": "I. Se plantea la cuestión — El tiempo de Newton y dificultad de la cuestión",
+          "en": "I. The Question Is Posed — Newton's Time and Difficulty of the Question"
+        },
+        {
+          "k": "p",
+          "pg": "27–28",
+          "es": "En esa dirección filosófica, que Weyl escapa oyendo los consejos de la prudencia, podremos nosotros avanzar para ir logrando solidificar los conceptos y afianzar las harmonías, que creemos existen entre las doctrinas relativistas de hoy y la perenne filosofía tomista. Alguien extrañará esta actitud de franca y sincera concordancia, pues no van por ahí las corrientes del pensamiento escolástico de nuestros días. Cuando las doctrinas de Galileo, Descartes y Newton invadieron el ambiente de la Escolástica, los tomistas de ayer forcejearon contra ellas, como puede verse en los grandes Doctores Padres Goudin y Roselli; pero las teorías relativistas van contra Newton principalmente, cuyos conceptos absolutos destruyen o niegan.",
+          "en": "In that philosophical direction, which Weyl avoids by heeding the counsels of prudence, we shall be able to advance toward solidifying the concepts and strengthening the harmonies that we believe exist between today's relativist doctrines and perennial Thomistic philosophy. Some will find this attitude of frank and sincere concord surprising, since the currents of Scholastic thought in our day do not flow in that direction. When the doctrines of Galileo, Descartes, and Newton invaded the Scholastic environment, the Thomists of yesterday contended valiantly against them, as may be seen in the great Doctors Fathers Goudin and Roselli; yet the relativistic theories strike chiefly at Newton, whose absolute concepts they destroy or deny."
+        },
+        {
+          "k": "p",
+          "pg": "29–31",
+          "es": "Newton define dos clases de tiempo: absoluto y relativo. El primero es absoluto, matemático, en sí mismo y por su propia naturaleza, sin relación con ninguna cosa externa, el cual fluye siempre de una misma manera, y que también se llama duración; el relativo, aparente y vulgar, es una medida sensible y externa de la duración por medio del movimiento (tales son la hora, el día, el mes y el año). Frente a esta concepción newtoniana —y recordando el capítulo de Balmes «El tiempo no es nada absoluto» y la angustia de San Agustín ante el implicatissimum aenigma— se preparan los argumentos de la oposición y la exposición sistemática de la doctrina relativista.",
+          "en": "Newton defines two kinds of time: absolute and relative. The first is absolute, mathematical, in itself and by its own nature, without relation to anything external, flowing always in the same manner, and also called duration; the second is relative, apparent, and vulgar, being a sensible and external measure of duration by means of motion (such as the hour, day, month, and year). Against this Newtonian conception—and recalling Balmes's chapter 'Time Is Nothing Absolute' and St. Augustine's anguish before the implicatissimum aenigma—the opposing arguments and the systematic exposition of relativist doctrine are set out."
+        },
+        {
+          "k": "sh",
+          "pg": "31–40",
+          "es": "II. Se exponen los argumentos en contrario (Primero a Séptimo)",
+          "en": "II. The Arguments to the Contrary Are Set Forth (First to Seventh)"
         },
         {
           "k": "p",
           "pg": "31–40",
-          "es": "Recogiendo los siete motivos de oposición filosófica y científica —desde el recelo de Rossi y Maritain y las objeciones de Vial sobre la simultaneidad, hasta Mélizan sobre el tiempo científico, de Medio y Ubach sobre el tiempo local, Ibeas y Eddington sobre el intervalo tetradimensional de Minkowski, la paradoja de los relojes y la contradicción aparente de dos observadores— se prepara la exposición sistemática de la doctrina relativista.",
-          "en": "Gathering the seven grounds of philosophical and scientific opposition—from the misgivings of Rossi and Maritain and Vial's objections on simultaneity, to Mélizan on scientific time, de Medio and Ubach on local time, Ibeas and Eddington on Minkowski's four-dimensional interval, the clock paradox, and the apparent contradiction of two observers—this section prepares the systematic exposition of relativist doctrine."
+          "es": "Se exponen los siete motivos principales de oposición: (1) el recelo de físicos y metafísicos (La Rosa, Rossi, Maritain); (2) las objeciones de Vial sobre la simultaneidad y los tres relojes síncronos; (3) la tesis de Mélizan de que el tiempo científico no puede compararse con el tiempo escolástico; (4) la crítica de de Medio y Ubach sobre el tiempo local; (5) la objeción de Ibeas y Eddington sobre el intervalo tetradimensional de Minkowski; (6) la llamada paradoja o contradicción de los relojes entre sistemas K y K'; y (7) la aparente contradicción de dos observadores que afirman cosas distintas sobre la simultaneidad.",
+          "en": "The seven principal grounds of opposition are set forth: (1) the misgivings of physicists and metaphysicians (La Rosa, Rossi, Maritain); (2) Vial's objections regarding simultaneity and three synchronous clocks; (3) Mélizan's thesis that scientific time cannot be compared with Scholastic time; (4) the criticism by de Medio and Ubach concerning local time; (5) the objection by Ibeas and Eddington regarding Minkowski's four-dimensional interval; (6) the so-called clock paradox or contradiction between frames K and K'; and (7) the apparent contradiction of two observers making differing assertions about simultaneity."
+        },
+        {
+          "k": "sh",
+          "pg": "41–64",
+          "es": "III. Teorías relativistas acerca del tiempo",
+          "en": "III. Relativist Theories Concerning Time"
         },
         {
           "k": "p",
           "pg": "41–64",
-          "es": "A partir de la sesión del 6 de abril de 1922 en la Sociedad Francesa de Filosofía (Langevin, Brunschvicg, Bergson, Einstein), se expone el tiempo propio o local, la transformación de Lorentz, el continuo de Minkowski (x² + y² + z² − c²t²), la fórmula mística, el ejemplo de Lémeray, la relatividad de la simultaneidad en el tren y en fenómenos celestes como la Nova Persei (1901, luz de 30 años desde 1871), y las regiones del pasado y futuro delimitadas por el cono luminoso.",
-          "en": "Starting from the 6 April 1922 session of the French Philosophical Society (Langevin, Brunschvicg, Bergson, Einstein), this section sets out proper or local time, the Lorentz transformation, Minkowski's continuum (x² + y² + z² − c²t²), the mystic formula, Lémeray's example, the relativity of simultaneity on the train and in celestial phenomena such as Nova Persei (1901, thirty-year light-travel time from 1871), and the regions of past and future bounded by the light-cone."
+          "es": "A partir de la sesión del 6 de abril de 1922 en la Sociedad Francesa de Filosofía (Langevin, Brunschvicg, Bergson, Einstein) y la primera conferencia de Princeton (1921), se expone el tiempo propio o local, la transformación de Lorentz, el continuo de Minkowski (x² + y² + z² − c²t²), la fórmula mística, el criterio de isocronismo de Streintz y Chwolson, la síntesis de Schlick, el ejemplo de Lémeray, la relatividad de la simultaneidad en el tren y en fenómenos celestes como la Nova Persei (1901, luz de 30 años desde 1871), y las regiones del pasado y futuro delimitadas por el cono luminoso.",
+          "en": "Starting from the 6 April 1922 session of the French Philosophical Society (Langevin, Brunschvicg, Bergson, Einstein) and the first Princeton lecture (1921), this section sets out proper or local time, the Lorentz transformation, Minkowski's continuum (x² + y² + z² − c²t²), the mystic formula, Streintz's and Chwolson's isochronism criterion, Schlick's synthesis, Lémeray's example, the relativity of simultaneity on the train and in celestial phenomena such as Nova Persei (1901, thirty-year light-travel time from 1871), and the regions of past and future bounded by the light-cone."
+        },
+        {
+          "k": "fn",
+          "pg": "26–64",
+          "es": "Fuentes principales: Weyl, Temps, Espace, Matière (1922); Newton, Principia, Scholium; Balmes, Filosofía fundamental, lib. VII; S. Agustín, Confesiones, lib. XI; Maritain, Réflexions sur l'Intelligence; Vial, Revue des Sciences Philos. et Théol. (1923); Bulletin de la Société française de Philosophie (6 abril 1922); Einstein, La Théorie de la Relativité (trad. Rouvière) y The Meaning of Relativity (1923); Thirring, L'idée de la Relativité.",
+          "en": "Principal sources: Weyl, Temps, Espace, Matière (1922); Newton, Principia, Scholium; Balmes, Fundamental Philosophy, bk. VII; St. Augustine, Confessions, bk. XI; Maritain, Réflexions sur l'Intelligence; Vial, Revue des Sciences Philos. et Théol. (1923); Bulletin de la Société française de Philosophie (6 April 1922); Einstein, La Théorie de la Relativité (trans. Rouvière) and The Meaning of Relativity (1923); Thirring, L'idée de la Relativité."
         }
       ]
     },
@@ -57,22 +93,94 @@
           "en": "Conclusion: IV. Thomist Doctrines · V. Harmonious Conclusions · VI. Solution of the Objections"
         },
         {
+          "k": "sh",
+          "pg": "669–676",
+          "es": "Resumen panorámico y el alma y el tiempo",
+          "en": "Panoramic Summary and the Soul and Time"
+        },
+        {
           "k": "p",
           "pg": "669–676",
-          "es": "Partiendo de Aristóteles y Santo Tomás (Com. in Phys., lib. III–IV), se muestra que el tiempo no es el movimiento ni se da sin movimiento, exige un principio de numeración en el alma racional (quomodo tempus se habet ad animam: «Et tempus non habet esse extra animam nisi secundum suum indivisibile»), y se apoya en el movimiento uniforme del primer móvil como medida común.",
-          "en": "Drawing on Aristotle and St. Thomas (Com. in Phys., bks. III–IV), Urbano shows that time is neither motion nor found without motion, requires a numbering act of the rational soul ('Et tempus non habet esse extra animam nisi secundum suum indivisibile'), and rests on the uniform motion of the primum mobile as common measure."
+          "es": "Es propio de los sabios que estudian los secretos de la naturaleza someter el movimiento a un profundo examen. Siguiendo a Aristóteles y Santo Tomás (Com. in Phys., lib. III–IV), Urbano muestra que el tiempo no es el movimiento ni se da sin movimiento (quod tempus non sit motus, neque sit sine motu), que en la percepción de cualquier mutación se relaciona con el movimiento uniforme del primer cielo, y que el tiempo exige la numeración del alma racional (quomodo tempus se habet ad animam: «Et tempus non habet esse extra animam nisi secundum suum indivisibile»).",
+          "en": "It belongs to scholars who study the secrets of nature to subject motion to a thorough examination. Following Aristotle and St. Thomas (Com. in Phys., bks. III–IV), Urbano shows that time is neither motion nor found without motion (quod tempus non sit motus, neque sit sine motu), that in perceiving any mutation it relates to the uniform motion of the first heaven, and that time requires the numbering act of the rational soul (quomodo tempus se habet ad animam: 'Et tempus non habet esse extra animam nisi secundum suum indivisibile')."
+        },
+        {
+          "k": "sh",
+          "pg": "677–703",
+          "es": "Reciprocidad, duración, tiempo intrínseco y extrínseco, el ahora (nunc), eternidad y el Universo",
+          "en": "Reciprocity, Duration, Intrinsic and Extrinsic Time, the Now (Nunc), Eternity, and the Universe"
         },
         {
           "k": "p",
           "pg": "677–703",
-          "es": "Se analizan la reciprocidad cognoscitiva entre tiempo y movimiento, la medida de la duración de los seres, la distinción entre tiempo intrínseco y extrínseco, los caracteres continuos e inconmensurables de la medida temporal, el análisis del ahora (nunc) como límite móvil entre pasado y futuro, la diferencia esencial entre tiempo, evo y eternidad (tota simul), y la creación del Universo temporal por libre voluntad divina (objeto de fe, no de demostración física).",
-          "en": "Urbano examines the cognitive reciprocity of time and motion, the measurement of the duration of beings, intrinsic versus extrinsic time, the continuous and incommensurable character of temporal measure, the now (nunc) as moving boundary between past and future, the essential distinction among time, aevum, and eternity (tota simul), and the temporal beginning of the Universe by free divine will (an article of faith rather than a physical demonstration)."
+          "es": "Se analizan la reciprocidad cognoscitiva entre tiempo y movimiento (numerus et mensura motus secundum prius et posterius), la medida de la duración de los seres y los límites máximos y mínimos de las operaciones naturales, la distinción entre tiempo intrínseco y tiempo extrínseco (y el tiempo angélico en Quodlib. II y Sum. Theol. I, q. 53, a. 3), los caracteres continuos e inconmensurables de la medida temporal, el análisis del ahora (nunc) como límite móvil que une y divide pasado y futuro (idem subjecto, differens ratione), la diferencia esencial entre tiempo, evo y eternidad (tota simul, Boecio y Sum. Theol. I, q. 10), y la creación del Universo temporal por libre voluntad divina (objeto de fe, no de demostración física, en Sum. Theol. I, q. 46; Contr. Gent. II; De Potentia q. 3, a. 17; Quodl. V, q. 1, a. 1).",
+          "en": "Urbano examines the cognitive reciprocity between time and motion (numerus et mensura motus secundum prius et posterius), the measurement of the duration of beings and the maximum and minimum limits of natural operations, the distinction between intrinsic and extrinsic time (including angelic time in Quodlib. II and Sum. Theol. I, q. 53, a. 3), the continuous and incommensurable characters of temporal measure, the analysis of the now (nunc) as moving limit uniting and dividing past and future (idem subjecto, differens ratione), the essential distinction among time, aevum, and eternity (tota simul, Boethius and Sum. Theol. I, q. 10), and the temporal beginning of the Universe by free divine will (an article of faith rather than a physical demonstration, in Sum. Theol. I, q. 46; Contr. Gent. II; De Potentia q. 3, a. 17; Quodl. V, q. 1, a. 1)."
+        },
+        {
+          "k": "sh",
+          "pg": "704–719",
+          "es": "V. Conclusiones harmónicas y VI. Solución de las objeciones",
+          "en": "V. Harmonious Conclusions and VI. Solution of the Objections"
         },
         {
           "k": "p",
           "pg": "704–719",
-          "es": "Se sintetizan las once conclusiones relativistas y las once conclusiones tomistas en armonía doctrinal, y se responden las objeciones (Maritain, Vial, Mélizan, de Medio, Ubach, Ibeas, Eddington y Gredt) mostrando que no hay contradicción lógica cuando se distinguen medida, sistema de referencia, y analogía de proporción.",
-          "en": "Eleven relativist and eleven Thomist conclusions are synthesized in doctrinal harmony, and the objections (Maritain, Vial, Mélizan, de Medio, Ubach, Ibeas, Eddington, and Gredt) are answered by distinguishing measurement, frame of reference, and non-contradictory proportion."
+          "es": "Se sintetizan las once conclusiones relativistas y las once conclusiones tomistas en armonía doctrinal, y se responden las objeciones de Maritain, Vial, Mélizan, de Medio, Ubach, Ibeas, Eddington y Gredt mostrando que no hay contradicción lógica cuando se distinguen medida, sistema de referencia, y analogía de proporción (Contradictio est absoluta oppositio affirmationis et negationis, In I Periherm., lect. 9, n. 7).",
+          "en": "Eleven relativist and eleven Thomist conclusions are synthesized in doctrinal harmony, and the objections of Maritain, Vial, Mélizan, de Medio, Ubach, Ibeas, Eddington, and Gredt are answered by distinguishing measurement, frame of reference, and non-contradictory proportion (Contradictio est absoluta oppositio affirmationis et negationis, In I Periherm., lect. 9, n. 7)."
+        },
+        {
+          "k": "fn",
+          "pg": "669–719",
+          "es": "Fuentes principales: S. Tomás de Aquino, Com. in Phys., lib. III–VIII (Ed. Leon.); Sum. Theol., I. P., q. 10, q. 46, q. 53, q. 66; Sum. Contr. Gent., lib. II; Quaest. Disp. De Potentia, q. 3; Quodlib. II, III, V, XII; De Coelo et Mundo; Boecio, De Consolatione; Balmes, Filosofía fundamental; Maritain, La Revue Universelle (agosto 1920) y Réflexions sur l'Intelligence; Vial, Rev. des Scienc. Philos. et Théol.; Gredt, Cong. Thom. Romae (1925); Eddington, Espacio, Tiempo y Gravitación.",
+          "en": "Principal sources: St. Thomas Aquinas, Com. in Phys., bks. III–VIII (Leonine ed.); Sum. Theol., I. P., q. 10, q. 46, q. 53, q. 66; Sum. Contr. Gent., bk. II; Quaest. Disp. De Potentia, q. 3; Quodlib. II, III, V, XII; De Coelo et Mundo; Boethius, De Consolatione; Balmes, Fundamental Philosophy; Maritain, La Revue Universelle (August 1920) and Réflexions sur l'Intelligence; Vial, Rev. des Scienc. Philos. et Théol.; Gredt, Cong. Thom. Rome (1925); Eddington, Space, Time and Gravitation."
+        }
+      ]
+    },
+    {
+      "id": "URBANO-1926-ES-EN",
+      "title": "Einstein y Santo Tomás (Madrid, 1926 — Biblioteca de Tomistas Españoles, Vol. II): Introducción, Cap. I–II & Notas",
+      "seq": [
+        {
+          "k": "h",
+          "pg": "1–105",
+          "es": "Einstein y Santo Tomás — Estudio crítico de las teorías relativistas (Madrid, 1926)",
+          "en": "Einstein and St. Thomas — A Critical Study of Relativistic Theories (Madrid, 1926)"
+        },
+        {
+          "k": "sh",
+          "pg": "1–19",
+          "es": "Introducción General y Notas (pp. ix–xxix del original)",
+          "en": "General Introduction and Notes (pp. ix–xxix of the original)"
+        },
+        {
+          "k": "p",
+          "pg": "1–19",
+          "es": "Aparece esta obra como segundo volumen de la Biblioteca de Tomistas Españoles, en vez de la prometida sobre la prueba del movimiento y la existencia de Dios, para afrontar con serenidad las teorías relativistas desde la metafísica tomista. Urbano trata el crepúsculo de la moda periodística frente al crecimiento científico de la relatividad (citando la bibliografía de Mauricio Lecat de 1925 con 3.775 obras y 1.175 autores), las causas de la oposición científica y filosófica (Cabrera, Marcolongo, Meyerson), el equívoco del nombre «relativismo», las exageraciones de uno y otro bando (Laue, Corbella Álvarez, Gaudillot), el equilibrio entre Escila (el rigor matemático de Plans y Freyre, Mie, Born, Wien) y Caribdis (Chapel, Meyerson, Scaliger), la inquietud de la hora presente, los Congresos de Nápoles (1924) y Roma (1925) y la encíclica Studiorum Ducem de Pío XI, los escollos del lenguaje escolástico y las lecturas de Duhem, Höffding y Henderson, la regla de ser «vasos de cristal» y de las hipótesis que «salvan las apariencias» (S. Th. I, q. 32, a. 1, ad 2; Com. De Coelo II, lect. 17), la caridad intelectual y Aeterni Patris de León XIII, y el plan general de la obra (tríptico dinámico de espacio, tiempo y movimiento, y aplicaciones al Universo).",
+          "en": "This work appears as the second volume of the Library of Spanish Thomists, in place of the promised work on the proof of motion and the existence of God, in order to address relativistic theories serenely from Thomistic metaphysics. Urbano examines the twilight of press novelty beside the scientific growth of relativity (citing Maurice Lecat's 1925 bibliography of 3,775 works and 1,175 authors), the causes of scientific and philosophical opposition (Cabrera, Marcolongo, Meyerson), the equivocation of the name 'relativism,' exaggerations on both sides (Laue, Corbella Álvarez, Gaudillot), steering between Scylla (mathematical rigor in Plans y Freyre, Mie, Born, Wien) and Charybdis (Chapel, Meyerson, Scaliger), the anxiety of the present hour, the Congresses of Naples (1924) and Rome (1925) and Pius XI's encyclical Studiorum Ducem, stumbling blocks in Scholastic terminology and readings of Duhem, Höffding, and Henderson, the rule of being 'crystal vessels' and hypotheses that 'save the appearances' (S. Th. I, q. 32, a. 1, ad 2; Com. De Coelo II, lect. 17), intellectual charity and Leo XIII's Aeterni Patris, and the general plan of the work (the dynamic triptych of space, time, and motion, and applications to the Universe)."
+        },
+        {
+          "k": "sh",
+          "pg": "20–53",
+          "es": "Capítulo I — El concepto relativista del espacio y las ideas del Angélico Doctor (Preámbulo, Arts. I–VI y Notas)",
+          "en": "Chapter I — The Relativist Concept of Space and the Ideas of the Angelic Doctor (Preamble, Arts. I–VI, and Notes)"
+        },
+        {
+          "k": "p",
+          "pg": "20–53",
+          "es": "Publicado originalmente en la Miscel·lania Tomista (Barcelona, con estímulo del P. Miguel de Esplugues y el Dr. Bordoy-Torrents), el Capítulo I expone las objeciones de de Medio, Ibeas, Ubach, Teodoro Rodríguez, Ángel Rodríguez y Gredt; desarrolla el espacio relativista como trayectoria (relatividad restringida y generalizada, equivalencia de masa inerte y pesante, covariancia tensorial), longitud/distancia (contracción de Lorentz y regla métrica) y Universo (continuo de Minkowski, ds², coeficientes g_ik, universo finito y no limitado, y negación del vacío absoluto); presenta la doctrina tomista del realismo templado, la distinción real entre sustancia y cantidad dimensiva, el lugar (locus) como terminus continentis immobilis primum ordenado al primer continente (frente al lieu interne de Nys), la imposibilidad del vacío y el carácter finito del Universo; reúne las conclusiones harmónicas; y responde a las objeciones.",
+          "en": "Originally published in the Miscel·lania Tomista (Barcelona, encouraged by Fr. Miguel de Esplugues and Dr. Bordoy-Torrents), Chapter I sets out the objections of de Medio, Ibeas, Ubach, Teodoro Rodríguez, Ángel Rodríguez, and Gredt; develops relativist space as trajectory (restricted and generalized relativity, equivalence of inertial and gravitational mass, tensor covariance), length/distance (Lorentz contraction and metric scale), and Universe (Minkowski continuum, ds², g_ik coefficients, finite yet unbounded universe, and denial of an absolute void); sets forth Thomistic moderate realism, the real distinction between substance and dimensive quantity, place (locus) as terminus continentis immobilis primum ordered to the first container (against Nys's lieu interne), the impossibility of the void, and the finitude of the Universe; summarizes the harmonious conclusions; and replies to the objections."
+        },
+        {
+          "k": "sh",
+          "pg": "54–105",
+          "es": "Capítulo II — Las teorías relativistas acerca del tiempo y las doctrinas del Angélico Doctor (Preámbulo, Arts. I–VI y Notas)",
+          "en": "Chapter II — Relativist Theories of Time and the Doctrines of the Angelic Doctor (Preamble, Arts. I–VI, and Notes)"
+        },
+        {
+          "k": "p",
+          "pg": "54–105",
+          "es": "El Capítulo II plantea el problema del tiempo frente a Newton y San Agustín, expone los ocho argumentos en contrario (incluyendo el ataque a fondo de Maritain y las observaciones de Gredt sobre τὸ πότε / quando), analiza las teorías relativistas del tiempo (sesión de París de 1922, tiempo propio o local, Lorentz, Minkowski, la fórmula mística, Streintz, Chwolson, Schlick, el ejemplo de Lémeray, la relatividad de la simultaneidad en el tren y en la Nova Persei, y las regiones de pasado y futuro), desarrolla las doctrinas tomistas sobre el alma, el movimiento, la duración, el tiempo intrínseco y extrínseco, el ahora (nunc), el evo, la eternidad (tota simul) y el comienzo temporal del Universo por creación libre de Dios, formula las conclusiones harmónicas, y responde a las objeciones.",
+          "en": "Chapter II poses the problem of time against Newton and St. Augustine, sets out eight arguments to the contrary (including Maritain's full-scale critique and Gredt's observations on τὸ πότε / quando), analyzes relativist theories of time (the 1922 Paris session, proper or local time, Lorentz, Minkowski, the mystic formula, Streintz, Chwolson, Schlick, Lémeray's example, relativity of simultaneity on the train and in Nova Persei, and regions of past and future), develops Thomistic doctrines on the soul, motion, duration, intrinsic and extrinsic time, the now (nunc), aevum, eternity (tota simul), and the temporal beginning of the Universe through God's free creation, states the harmonious conclusions, and replies to the objections."
         }
       ]
     },
@@ -87,16 +195,28 @@
           "en": "Mensura, Numerus, Pondus — Treatise on the Development of Relativity and Quantum Theory (1600–1935) with Philosophical Notes (Notanda pro Philosopho)"
         },
         {
+          "k": "sh",
+          "pg": "1–20",
+          "es": "Prolegómenos: Las siete preguntas, el cosmos aristotélico-tomista, tradiciones no tomistas, el éter, las dos nubes de 1900 y las tres posturas tomistas (1919–1955)",
+          "en": "Prolegomena: The Seven Questions, Aristotelian-Thomist Cosmos, Non-Thomist Traditions, the Æther, the Two Clouds of 1900, and the Three Thomist Stances (1919–1955)"
+        },
+        {
           "k": "p",
           "pg": "1–20",
-          "es": "Los Prolegómenos articulan las siete preguntas fundamentales (espacio, tiempo, movimiento, luz, percepción del movimiento, observador en movimiento y término del regreso) desde Aristóteles, Agustín y Santo Tomás hasta Newton, Leibniz, Kant, Mach y Einstein, junto con las tres posturas tomistas (crítica, separadora y comprometida).",
-          "en": "The Prolegomena frame the seven central questions (space, time, motion, light, perceiving motion, the moving observer, and the end of the regress) from Aristotle, Augustine, and St. Thomas through Newton, Leibniz, Kant, Mach, and Einstein, alongside the three Thomist stances (critical, separating, and engaging)."
+          "es": "Los Prolegómenos articulan las siete preguntas fundamentales (espacio, tiempo, movimiento, luz, percepción del movimiento, observador en movimiento y término del regreso) desde Aristóteles, Agustín y Santo Tomás (Job xxxviii. 4; Física IV, VIII; De Anima; Sum. Theol. I, q. 10; De Luce; scientiae mediae e hipótesis que «salvan las apariencias» en S. Th. I, q. 32, a. 1, ad 2) hasta Newton, Leibniz, Kant, Mach y Einstein, junto con las tres posturas tomistas (crítica: Maritain y Hugon; separadora: Nys, Dopp, Sertillanges y Lemaître; comprometida: Dubarle y los dominicos de River Forest).",
+          "en": "The Prolegomena frame the seven central questions (space, time, motion, light, perceiving motion, the moving observer, and the end of the regress) from Aristotle, Augustine, and St. Thomas (Job xxxviii. 4; Physics IV, VIII; De Anima; Sum. Theol. I, q. 10; De Luce; scientiae mediae and hypotheses that 'save the appearances' in S. Th. I, q. 32, a. 1, ad 2) through Newton, Leibniz, Kant, Mach, and Einstein, alongside the three Thomist stances (critical: Maritain and Hugon; separating: Nys, Dopp, Sertillanges, and Lemaître; engaging: Dubarle and the River Forest Dominicans)."
+        },
+        {
+          "k": "sh",
+          "pg": "21–120",
+          "es": "Capítulos I–XIII: Electrodinámica, Maxwell, Lorentz/Poincaré, Relatividad Especial (1905), Minkowski, Relatividad General (1907–1917) y Revolución Cuántica (1900–1935)",
+          "en": "Chapters I–XIII: Electrodynamics, Maxwell, Lorentz/Poincaré, Special Relativity (1905), Minkowski, General Relativity (1907–1917), and the Quantum Revolution (1900–1935)"
         },
         {
           "k": "p",
           "pg": "21–120",
-          "es": "Los capítulos I a XIII recorren la electrodinámica pre-maxwelliana, las ecuaciones de Maxwell y el éter, Lorentz/FitzGerald/Poincaré, la relatividad restringida de 1905, el espacio-tiempo de Minkowski, la relatividad general (1907–1917), Planck, los cuantos de luz (Einstein, Millikan, Compton), el átomo cuántico (Rutherford, Bohr, Sommerfeld), las ondas de materia y estadística de de Broglie/Bose/Einstein, la mecánica matricial (Heisenberg, Born, Jordan, Pauli), la mecánica ondulatoria y ecuación de Dirac (Schrödinger, Born, Dirac), y la indeterminación y complementariedad (1927–1935).",
-          "en": "Chapters I–XIII trace pre-Maxwell electrodynamics, Maxwell's equations and the æther, Lorentz/FitzGerald/Poincaré, 1905 special relativity, Minkowski spacetime, general relativity (1907–1917), Planck, light quanta (Einstein, Millikan, Compton), the quantum atom (Rutherford, Bohr, Sommerfeld), de Broglie/Bose/Einstein matter waves and statistics, matrix mechanics (Heisenberg, Born, Jordan, Pauli), wave mechanics and the Dirac equation (Schrödinger, Born, Dirac), and indeterminacy and complementarity (1927–1935)."
+          "es": "Los capítulos I a XIII recorren la electrodinámica pre-maxwelliana (Gilbert, Cavendish, Coulomb, Gauss, Volta, Ohm, Joule, Ørsted, Biot-Savart, Ampère, Faraday), las ecuaciones de Maxwell y el éter (Michelson-Morley), Lorentz/FitzGerald/Poincaré, la relatividad restringida de 1905, el espacio-tiempo de Minkowski, la relatividad general (1907–1917: principio de equivalencia, corrimiento al rojo gravitatorio, geometría de Riemann, ecuaciones de campo, métrica de Schwarzschild, perihelio de Mercurio, deflexión de la luz y cosmología de Friedmann-Lemaître), Planck, los cuantos de luz (Einstein, Millikan, Compton), el átomo cuántico (Rutherford, Bohr, Sommerfeld), las ondas de materia y estadística de de Broglie/Bose/Einstein, la mecánica matricial (Heisenberg, Born, Jordan, Pauli), la mecánica ondulatoria y ecuación de Dirac (Schrödinger, Born, Dirac), y la indeterminación y complementariedad (1927–1935), acompañados de recuadros Exemplum y Notanda pro Philosopho.",
+          "en": "Chapters I–XIII trace pre-Maxwell electrodynamics (Gilbert, Cavendish, Coulomb, Gauss, Volta, Ohm, Joule, Ørsted, Biot-Savart, Ampère, Faraday), Maxwell's equations and the æther (Michelson-Morley), Lorentz/FitzGerald/Poincaré, 1905 special relativity, Minkowski spacetime, general relativity (1907–1917: equivalence principle, gravitational red-shift, Riemannian geometry, field equations, Schwarzschild metric, Mercury's perihelion advance, deflection of light, and Friedmann-Lemaître cosmology), Planck, light quanta (Einstein, Millikan, Compton), the quantum atom (Rutherford, Bohr, Sommerfeld), de Broglie/Bose/Einstein matter waves and statistics, matrix mechanics (Heisenberg, Born, Jordan, Pauli), wave mechanics and the Dirac equation (Schrödinger, Born, Dirac), and indeterminacy and complementarity (1927–1935), accompanied by Exemplum and Notanda pro Philosopho boxes."
         }
       ]
     }
