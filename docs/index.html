@@ -72,8 +72,18 @@
         <section class="nested-section">
           <h2>I. Mensura Progress &amp; Weighted Ledger<em>27-phase build progress across Pars Prima &amp; Pars Secunda</em></h2>
           <div class="kpi-grid" id="mensura-kpis"></div>
+          <div class="realtime-progress-wrap" id="realtime-progress-wrap" aria-live="polite">
+            <div class="realtime-progress-header">
+              <span class="realtime-progress-title" id="realtime-progress-label">Real-Time Phase Completion Meter</span>
+              <span class="realtime-progress-pct" id="realtime-progress-pct">0%</span>
+            </div>
+            <div class="realtime-progress-track" role="progressbar" id="realtime-progress-bar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div class="realtime-progress-fill" id="realtime-progress-fill" style="width:0%"></div>
+            </div>
+            <div class="realtime-progress-meta" id="realtime-progress-meta"></div>
+          </div>
           <div class="phase-strip" id="phase-strip" aria-label="Weighted completion by phase"></div>
-          <p style="font-size:0.9rem;color:var(--soft);margin-top:4px;">Crimson bars mark completed phases (Phases 0–4, 20.7% weighted). Hover any segment for details.</p>
+          <p style="font-size:0.9rem;color:var(--soft);margin-top:4px;">Filled segments mark completed phases and update dynamically as you complete phases or trigger skipped-ahead verification resets. Hover any segment for details.</p>
         </section>
 
         <section class="nested-section">

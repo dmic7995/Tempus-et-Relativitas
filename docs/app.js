@@ -15,7 +15,7 @@
   };
   const savedTheme = (() => { try { return localStorage.getItem('ter-theme'); } catch (_) { return null; } })();
   if (savedTheme === 'nocturne') applyTheme('nocturne');
-  themeBtn.addEventListener('click', () => applyTheme(document.documentElement.dataset.theme === 'nocturne' ? 'mensura' : 'nocturne'));
+  themeBtn?.addEventListener('click', () => applyTheme(document.documentElement.dataset.theme === 'nocturne' ? 'mensura' : 'nocturne'));
 
   // Primary branch tabs
   const tabs = [...document.querySelectorAll('.tab')];
@@ -106,6 +106,8 @@
     if (overrides.phases[idx]) return overrides.phases[idx] === 'Done';
     return p.status === 'Done';
   };
+
+  const getPhaseStatus = (p, idx) => overrides.phases[idx] || p.status;
 
   const setPhaseCompletion = (phasesList, idx, markDone) => {
     const target = phasesList[idx];
@@ -209,6 +211,8 @@
   }
   mensuraChapters.forEach((mc) => arts.push(mc));
 
+  let activeArticleIdx = 0;
+
   const getArticleState = (art, idx) => {
     const saved = overrides.articles[idx];
     if (saved) {
@@ -226,6 +230,7 @@
   };
 
   const setArticleStatus = (idx, field, value) => {
+    activeArticleIdx = idx;
     const cur = getArticleState(arts[idx], idx);
     const next = { translation: cur.translation, recertification: cur.recertification, ...cur };
     next[field] = value;
@@ -254,18 +259,24 @@
     renderAllViews();
   };
 
-  const renderOverview = () => {
-    if (!mensura || !urbano) return;
-    const phases = mensura.phases || [];
+  const computeMensuraStats = () => {
+    const phases = mensura?.phases || [];
     const doneCount = phases.filter((p, i) => isPhaseDone(p, i)).length;
+    const verifyCount = phases.filter((p, i) => getPhaseStatus(p, i) === 'Needs Verification').length;
     const totalW = phases.reduce((a, p) => a + (p.weight || 0), 0) || 1;
     const doneW = phases.reduce((a, p, i) => a + (isPhaseDone(p, i) ? (p.weight || 0) : 0), 0);
-    const pct = Object.keys(overrides.phases).length === 0
-      ? mensura.overall_complete_pct
-      : ((doneW / totalW) * 100).toFixed(1);
+    const pctNum = Object.keys(overrides.phases).length === 0
+      ? Number(mensura?.overall_complete_pct || 0)
+      : Number(((doneW / totalW) * 100).toFixed(1));
+    return { phases, doneCount, verifyCount, totalW, doneW, pctNum };
+  };
+
+  const renderOverview = () => {
+    if (!mensura || !urbano) return;
+    const { pctNum, doneCount } = computeMensuraStats();
 
     $('#overview-kpis').innerHTML = [
-      kpi('Mensura Complete', `${pct}%`, `${doneCount} of ${mensura.total_phases} phases done`),
+      kpi('Mensura Complete', `${pctNum}%`, `${doneCount} of ${mensura.total_phases} phases done`),
       kpi('Next Treatise Phase', 'Phase 5', 'Chapter III: The Æther and Maxwell'),
       kpi('Urbano Book Coverage', `${urbano.summary.verified_sections_in_v28_report} / ${urbano.summary.book_sections_total}`, `${urbano.summary.divus_thomas_modules} Divus Thomas modules`),
       kpi('Reader Chapters', `${arts.length}`, 'Books, Articles & Mensura Inline')
@@ -274,25 +285,35 @@
 
   const renderMensura = () => {
     if (!mensura) return;
-    const phases = mensura.phases || [];
-    const doneCount = phases.filter((p, i) => isPhaseDone(p, i)).length;
-    const totalW = phases.reduce((a, p) => a + (p.weight || 0), 0) || 1;
-    const doneW = phases.reduce((a, p, i) => a + (isPhaseDone(p, i) ? (p.weight || 0) : 0), 0);
-    const pct = Object.keys(overrides.phases).length === 0
-      ? mensura.overall_complete_pct
-      : ((doneW / totalW) * 100).toFixed(1);
+    const { phases, doneCount, verifyCount, totalW, pctNum } = computeMensuraStats();
 
     $('#mensura-kpis').innerHTML = [
-      kpi('Overall Complete', `${pct}%`, 'Weighted by estimated pages'),
+      kpi('Overall Complete', `${pctNum}%`, 'Weighted by estimated pages'),
       kpi('Phases Complete', `${doneCount} / ${mensura.total_phases}`, 'Phases 0 to 26'),
       kpi('Implementation Runs', `${mensura.runs.length}`, `Latest run: ${mensura.runs[mensura.runs.length - 1]?.date || '—'}`),
       kpi('Next Up', 'Phase 5', 'Chapter III: The Æther and Maxwell')
     ].join('');
 
+    const pctLabelEl = $('#realtime-progress-pct');
+    const fillEl = $('#realtime-progress-fill');
+    const barEl = $('#realtime-progress-bar');
+    const metaEl = $('#realtime-progress-meta');
+    if (pctLabelEl) pctLabelEl.textContent = `${pctNum}%`;
+    if (fillEl) fillEl.style.width = `${Math.max(0, Math.min(100, pctNum))}%`;
+    if (barEl) barEl.setAttribute('aria-valuenow', String(pctNum));
+    if (metaEl) {
+      metaEl.innerHTML = `
+        <span>Completed: <strong>${doneCount}</strong> / ${mensura.total_phases} phases</span>
+        <span>Pending Verification: <strong>${verifyCount}</strong></span>
+        <span>Weighted Progress: <strong>${pctNum}%</strong></span>
+      `;
+    }
+
     $('#phase-strip').innerHTML = phases.map((p, i) => {
       const wPct = ((p.weight || 0) / totalW) * 100;
-      const cls = isPhaseDone(p, i) ? 'done' : 'planned';
-      return `<div class="phase-seg ${cls}" style="width:${wPct.toFixed(2)}%" title="Phase ${p.phase}: ${esc(p.work)} (${isPhaseDone(p, i) ? 'Done' : 'Planned'})"></div>`;
+      const st = getPhaseStatus(p, i);
+      const cls = isPhaseDone(p, i) ? 'done' : st === 'Needs Verification' ? 'verify' : 'planned';
+      return `<div class="phase-seg ${cls}" style="width:${wPct.toFixed(2)}%" title="Phase ${p.phase}: ${esc(p.work)} (${esc(st)})"></div>`;
     }).join('');
 
     $('#runs-table tbody').innerHTML = mensura.runs.map((r) => `
@@ -314,7 +335,7 @@
 
     $('#phases-table tbody').innerHTML = rows.map(({ p, idx }) => {
       const done = isPhaseDone(p, idx);
-      const currentStatus = overrides.phases[idx] || p.status;
+      const currentStatus = getPhaseStatus(p, idx);
       const badgeCls = done ? 'b-done' : currentStatus === 'Needs Verification' ? 'b-part' : 'b-plan';
       const note = overrides.phaseNotes[idx] || '';
       return `
@@ -340,14 +361,6 @@
           <td>${esc(p.deliverable)}</td>
         </tr>`;
     }).join('');
-
-    [...document.querySelectorAll('.phase-action-select')].forEach((sel) => {
-      sel.addEventListener('change', (e) => {
-        const idx = Number(e.target.dataset.phaseIdx);
-        if (e.target.value === 'complete') setPhaseCompletion(phases, idx, true);
-        else if (e.target.value === 'reopen') setPhaseCompletion(phases, idx, false);
-      });
-    });
   };
 
   const renderUrbano = () => {
@@ -403,6 +416,17 @@
   const tocBody = $('#ebook-toc-body');
   const phListEl = $('#placeholder-list');
 
+  let mathJaxTimer = null;
+  const typesetReaderMath = () => {
+    if (!host) return;
+    if (mathJaxTimer) clearTimeout(mathJaxTimer);
+    mathJaxTimer = setTimeout(() => {
+      if (window.MathJax?.typesetPromise) {
+        window.MathJax.typesetPromise([host]).catch(() => {});
+      }
+    }, 60);
+  };
+
   const renderPlaceholders = (chapterId) => {
     const items = placeholders.filter((item) => item.chapterId === chapterId);
     if (!items.length) {
@@ -417,14 +441,6 @@
         </div>
         <button type="button" class="theme-btn del-ph-btn" data-ph-id="${esc(item.id)}">Remove</button>
       </div>`).join('');
-
-    [...document.querySelectorAll('.del-ph-btn')].forEach((btn) => {
-      btn.addEventListener('click', () => {
-        placeholders = placeholders.filter((x) => x.id !== btn.dataset.phId);
-        savePlaceholders();
-        renderPlaceholders(chapterId);
-      });
-    });
   };
 
   const renderReader = () => {
@@ -435,19 +451,21 @@
       host.innerHTML = `<div class="box"><h3>Awaiting Reader Data</h3><p>No compiled sections found.</p></div>`;
       return;
     }
-    const prevVal = artSel.value;
-    artSel.innerHTML = arts.map((a, i) => `<option value="${i}">${esc(a.id)} — ${esc(a.title || a.id)}</option>`).join('');
-    if (prevVal !== '' && arts[Number(prevVal)]) artSel.value = prevVal;
 
-    const idx = Number(artSel.value || 0);
-    const a = arts[idx] || arts[0];
-    const st = getArticleState(a, idx);
+    if (activeArticleIdx < 0) activeArticleIdx = 0;
+    if (activeArticleIdx >= arts.length) activeArticleIdx = arts.length - 1;
+
+    artSel.innerHTML = arts.map((a, i) => `<option value="${i}">${esc(a.id)} — ${esc(a.title || a.id)}</option>`).join('');
+    artSel.value = String(activeArticleIdx);
+
+    const a = arts[activeArticleIdx] || arts[0];
+    const st = getArticleState(a, activeArticleIdx);
     const mode = langSel.value;
 
     const prevBtn = $('#prev-chapter-btn');
     const nextBtn = $('#next-chapter-btn');
-    if (prevBtn) prevBtn.disabled = idx <= 0;
-    if (nextBtn) nextBtn.disabled = idx >= arts.length - 1;
+    if (prevBtn) prevBtn.disabled = activeArticleIdx <= 0;
+    if (nextBtn) nextBtn.disabled = activeArticleIdx >= arts.length - 1;
 
     const trCls = st.translation === 'Completed' ? 'b-done' : st.translation === 'Needs Verification' ? 'b-part' : 'b-plan';
     const rcCls = st.recertification === 'Recertified & Verified' ? 'b-done' : st.recertification === 'Needs Verification' ? 'b-part' : 'b-plan';
@@ -483,19 +501,13 @@
         ${st.note ? `<div class="marker-note">${esc(st.note)}</div>` : ''}
       </div>`;
 
-    const trSel = $('#art-translation-select');
-    const rcSel = $('#art-recert-select');
-    if (trSel) trSel.addEventListener('change', (e) => { if (e.target.value) setArticleStatus(idx, 'translation', e.target.value); });
-    if (rcSel) rcSel.addEventListener('change', (e) => { if (e.target.value) setArticleStatus(idx, 'recertification', e.target.value); });
-
     const body = (a.seq || []).filter((x) => x.k !== 'fn');
     const fns = (a.seq || []).filter((x) => x.k === 'fn');
     const eqs = Array.isArray(a.equations) ? a.equations : [];
 
-    // Populate collapsible contents sidebar with chapters, sections, and equations
     const chapItemsHtml = arts.map((item, i) => `
       <li>
-        <button type="button" class="toc-link ${i === idx ? 'active' : ''}" data-jump-chapter="${i}">
+        <button type="button" class="toc-link ${i === activeArticleIdx ? 'active' : ''}" data-jump-chapter="${i}">
           ${esc(item.id)} · ${esc(item.title || item.id)}
         </button>
       </li>`).join('');
@@ -518,19 +530,6 @@
       ${secAnchors.length ? `<div class="toc-group-title">Sections in Current Chapter</div><ul class="toc-list">${secAnchors.join('')}</ul>` : ''}
       ${eqAnchors ? `<div class="toc-group-title">Equations in Chapter (${eqs.length})</div><ul class="toc-list">${eqAnchors}</ul>` : ''}
     `;
-
-    [...tocBody.querySelectorAll('[data-jump-chapter]')].forEach((btn) => {
-      btn.addEventListener('click', () => {
-        artSel.value = btn.dataset.jumpChapter;
-        renderReader();
-      });
-    });
-    [...tocBody.querySelectorAll('[data-jump-anchor]')].forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const target = document.getElementById(btn.dataset.jumpAnchor);
-        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      });
-    });
 
     const colHtml = (lang) => body.map((x, sIdx) => {
       const txt = x[lang] || (lang === 'en' ? '[Translation pending]' : '');
@@ -556,9 +555,7 @@
     }
 
     renderPlaceholders(a.id);
-    if (window.MathJax?.typesetPromise) {
-      window.MathJax.typesetPromise([host]).catch(() => {});
-    }
+    typesetReaderMath();
   };
 
   const renderDossiers = () => {
@@ -603,29 +600,33 @@
     renderDossiers();
   };
 
-  $('#phase-filter')?.addEventListener('change', renderMensura);
-  $('#reset-local-overrides')?.addEventListener('click', () => {
-    overrides = defaultOverrides();
-    saveOverrides();
-    renderAllViews();
-  });
-  $('#urbano-group')?.addEventListener('change', renderUrbano);
-  $('#urbano-search')?.addEventListener('input', renderUrbano);
-  artSel?.addEventListener('change', renderReader);
-  langSel?.addEventListener('change', renderReader);
-
-  $('#prev-chapter-btn')?.addEventListener('click', () => {
-    const cur = Number(artSel.value || 0);
-    if (cur > 0) {
-      artSel.value = String(cur - 1);
+  // Delegated listeners so re-renders never stall or leave stale bindings
+  document.addEventListener('change', (e) => {
+    const target = e.target;
+    if (!target) return;
+    if (target.id === 'phase-filter') {
+      renderMensura();
+    } else if (target.classList?.contains('phase-action-select')) {
+      const idx = Number(target.dataset.phaseIdx);
+      if (target.value === 'complete') setPhaseCompletion(mensura?.phases || [], idx, true);
+      else if (target.value === 'reopen') setPhaseCompletion(mensura?.phases || [], idx, false);
+    } else if (target.id === 'urbano-group') {
+      renderUrbano();
+    } else if (target.id === 'reader-article') {
+      activeArticleIdx = Number(target.value || 0);
       renderReader();
+    } else if (target.id === 'reader-lang') {
+      renderReader();
+    } else if (target.id === 'art-translation-select') {
+      if (target.value) setArticleStatus(activeArticleIdx, 'translation', target.value);
+    } else if (target.id === 'art-recert-select') {
+      if (target.value) setArticleStatus(activeArticleIdx, 'recertification', target.value);
     }
   });
-  $('#next-chapter-btn')?.addEventListener('click', () => {
-    const cur = Number(artSel.value || 0);
-    if (cur < arts.length - 1) {
-      artSel.value = String(cur + 1);
-      renderReader();
+
+  document.addEventListener('input', (e) => {
+    if (e.target?.id === 'urbano-search') {
+      renderUrbano();
     }
   });
 
@@ -636,31 +637,87 @@
     const togBtn = $('#toggle-toc-drawer');
     if (togBtn) togBtn.textContent = collapsed ? 'Show Contents Drawer' : 'Contents Drawer';
   };
-  $('#toggle-toc-drawer')?.addEventListener('click', () => {
-    const shell = $('#ebook-shell');
-    setTocCollapsed(!shell.classList.contains('toc-collapsed'));
-  });
-  $('#collapse-toc-btn')?.addEventListener('click', () => setTocCollapsed(true));
 
-  $('#add-placeholder-btn')?.addEventListener('click', () => {
-    if (!arts.length) return;
-    const idx = Number(artSel.value || 0);
-    const activeArt = arts[idx] || arts[0];
-    const kind = $('#ph-kind')?.value || 'Bookmark';
-    const anchor = ($('#ph-anchor')?.value || '').trim();
-    const note = ($('#ph-note')?.value || '').trim();
-    if (!anchor && !note) return;
-    placeholders.push({
-      id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
-      chapterId: activeArt.id,
-      kind,
-      anchor,
-      note
-    });
-    savePlaceholders();
-    if ($('#ph-anchor')) $('#ph-anchor').value = '';
-    if ($('#ph-note')) $('#ph-note').value = '';
-    renderPlaceholders(activeArt.id);
+  document.addEventListener('click', (e) => {
+    const target = e.target;
+    if (!target) return;
+
+    if (target.id === 'reset-local-overrides') {
+      overrides = defaultOverrides();
+      saveOverrides();
+      renderAllViews();
+      return;
+    }
+
+    if (target.id === 'prev-chapter-btn') {
+      if (activeArticleIdx > 0) {
+        activeArticleIdx -= 1;
+        renderReader();
+      }
+      return;
+    }
+
+    if (target.id === 'next-chapter-btn') {
+      if (activeArticleIdx < arts.length - 1) {
+        activeArticleIdx += 1;
+        renderReader();
+      }
+      return;
+    }
+
+    if (target.id === 'toggle-toc-drawer') {
+      const shell = $('#ebook-shell');
+      if (shell) setTocCollapsed(!shell.classList.contains('toc-collapsed'));
+      return;
+    }
+
+    if (target.id === 'collapse-toc-btn') {
+      setTocCollapsed(true);
+      return;
+    }
+
+    const jumpChapBtn = target.closest?.('[data-jump-chapter]');
+    if (jumpChapBtn) {
+      activeArticleIdx = Number(jumpChapBtn.dataset.jumpChapter || 0);
+      renderReader();
+      return;
+    }
+
+    const jumpAnchorBtn = target.closest?.('[data-jump-anchor]');
+    if (jumpAnchorBtn) {
+      const el = document.getElementById(jumpAnchorBtn.dataset.jumpAnchor);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+
+    if (target.id === 'add-placeholder-btn') {
+      if (!arts.length) return;
+      const activeArt = arts[activeArticleIdx] || arts[0];
+      const kind = $('#ph-kind')?.value || 'Bookmark';
+      const anchor = ($('#ph-anchor')?.value || '').trim();
+      const note = ($('#ph-note')?.value || '').trim();
+      if (!anchor && !note) return;
+      placeholders.push({
+        id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+        chapterId: activeArt.id,
+        kind,
+        anchor,
+        note
+      });
+      savePlaceholders();
+      if ($('#ph-anchor')) $('#ph-anchor').value = '';
+      if ($('#ph-note')) $('#ph-note').value = '';
+      renderPlaceholders(activeArt.id);
+      return;
+    }
+
+    const delBtn = target.closest?.('.del-ph-btn');
+    if (delBtn) {
+      const activeArt = arts[activeArticleIdx] || arts[0];
+      placeholders = placeholders.filter((x) => x.id !== delBtn.dataset.phId);
+      savePlaceholders();
+      if (activeArt) renderPlaceholders(activeArt.id);
+    }
   });
 
   renderAllViews();
