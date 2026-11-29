@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-28T22:17:00Z",
+  "purpose": "Recertification index and section status across Einstein y Santo Tomás (1926), Divus Thomas (1925–1927), and Mensura, Numerus, Pondus.",
+  "criteria": [
+    "Repair disjointed or abrupt paragraph openings across collated ES/EN texts and HTML/PDF exports",
+    "Merge orphan fragments and split sentences across page markers",
+    "Extract embedded footnotes into separate note items and restore missing Latin/Greek/Spanish passages",
+    "Keep verbatim Latin/Greek quotes aligned between ES and EN",
+    "Append [English translation] brackets on first occurrence of foreign-language titles in EN"
+  ],
+  "completed_files": [
+    {
+      "id": "DT-1925-I",
+      "file": "data/recertification/DT-1925-I.json",
+      "date": "2026-11-28",
+      "source_doc": "Relativity Text.html / Urbano-EinsteinSantoToms-1925.pdf",
+      "status": "Collated & Continuity-Audited"
+    },
+    {
+      "id": "DT-1925-II",
+      "file": "data/recertification/DT-1925-II.json",
+      "date": "2026-11-28",
+      "source_doc": "Relativity Text.html / Urbano-EinsteinSantoToms-1925 (1).pdf",
+      "status": "Collated & Continuity-Audited"
+    },
+    {
+      "id": "URBANO-EN-C1-C2",
+      "file": "data/recertification/URBANO-EN-C1-C2.json",
+      "date": "2026-11-28",
+      "source_doc": "Urbano_Einstein_and_St_Thomas_EN.pdf",
+      "status": "Collated & Continuity-Audited"
+    },
+    {
+      "id": "URBANO-EN-C3-AP",
+      "file": "data/recertification/URBANO-EN-C3-AP.json",
+      "date": "2026-11-28",
+      "source_doc": "Urbano_Einstein_and_St_Thomas_EN.pdf",
+      "status": "Collated & Continuity-Audited"
+    },
+    {
+      "id": "V28-LEDGER",
+      "file": "data/recertification/V28-LEDGER.json",
+      "date": "2026-11-28",
+      "source_doc": "Draft Translation set.pdf (2026-11-12 V28)",
+      "status": "Collated & Continuity-Audited"
+    },
+    {
+      "id": "MENSURA-PROLEGOMENA-C13",
+      "file": "data/recertification/MENSURA-PROLEGOMENA-C13.json",
+      "date": "2026-11-28",
+      "source_doc": "Mensura_Numerus_Pondus_Relativity_and_Quantum_Theory.pdf",
+      "status": "Collated & Continuity-Audited"
+    }
+  ]
+}

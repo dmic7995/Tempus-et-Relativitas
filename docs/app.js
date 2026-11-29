@@ -29,19 +29,22 @@
   };
   tabs.forEach((b) => b.addEventListener('click', () => showTab(b.dataset.tab)));
 
-  // Load JSON datasets
-  const loadJson = async (path) => {
-    try {
-      const r = await fetch(path);
-      return r.ok ? await r.json() : null;
-    } catch (_) { return null; }
+  // Load JSON datasets (prefer ./data/... for GitHub Pages /docs publishing, fallback to ../data/...)
+  const loadJson = async (relPath) => {
+    for (const candidate of ['./' + relPath, '../' + relPath]) {
+      try {
+        const r = await fetch(candidate);
+        if (r.ok) return await r.json();
+      } catch (_) {}
+    }
+    return null;
   };
 
   const [mensura, urbano, recert, bookData] = await Promise.all([
-    loadJson('../data/mensura_phases.json'),
-    loadJson('../data/urbano_status.json'),
-    loadJson('../data/recertification/manifest.json'),
-    loadJson('../data/book_data.json')
+    loadJson('data/mensura_phases.json'),
+    loadJson('data/urbano_status.json'),
+    loadJson('data/recertification/manifest.json'),
+    loadJson('data/book_data.json')
   ]);
 
   const kpi = (label, val, sub) =>
@@ -52,8 +55,8 @@
     $('#overview-kpis').innerHTML = [
       kpi('Mensura Complete', `${mensura.overall_complete_pct}%`, `${mensura.completed_phases} of ${mensura.total_phases} phases done`),
       kpi('Next Treatise Phase', 'Phase 5', 'Chapter III: The Æther and Maxwell'),
-      kpi('Urbano Book Coverage', `${urbano.summary.english_coverage_pct_gemini_tracker}%`, `${urbano.summary.book_sections_total} sections + ${urbano.summary.divus_thomas_modules} Divus Thomas modules`),
-      kpi('Recertified Files', `${(recert?.completed_files || []).length}`, 'Drop outputs into data/recertification/')
+      kpi('Urbano Book Coverage', `${urbano.summary.verified_sections_in_v28_report} / ${urbano.summary.book_sections_total}`, `${urbano.summary.divus_thomas_modules} Divus Thomas modules`),
+      kpi('Recertified Files', `${(recert?.completed_files || []).length}`, 'Audited & ready for PR merge')
     ].join('');
   }
 
@@ -106,7 +109,7 @@
     $('#urbano-kpis').innerHTML = [
       kpi('Book Sections', `${urbano.summary.book_sections_total}`, 'INTRO, Cap. I–III, Apéndice'),
       kpi('Divus Thomas Modules', `${urbano.summary.divus_thomas_modules}`, '3 original treatises digitized'),
-      kpi('Backlog Tasks', `${urbano.summary.backlog_tasks_remaining}`, 'Cap. III pp. 163–218'),
+      kpi('V28 Verified Words', `${Number(urbano.summary.book_spanish_words_v28 || 0).toLocaleString()}`, 'Spanish text audited in V28'),
       kpi('Recertified in Repo', `${recertMap.size}`, 'Verified via tools/scan_recertify.py')
     ].join('');
 
@@ -123,7 +126,7 @@
       $('#urbano-table tbody').innerHTML = rows.map((s) => {
         const rc = recertMap.get(s.id);
         const rcLabel = rc ? `Recertified (${rc.date})` : s.recert_status;
-        const enCls = /Complete/i.test(s.en_status) ? 'b-done' : /Partial|Backlog/i.test(s.en_status) ? 'b-part' : 'b-plan';
+        const enCls = /Complete|Verified/i.test(s.en_status) ? 'b-done' : /Partial|Backlog/i.test(s.en_status) ? 'b-part' : 'b-plan';
         const rcCls = rc ? 'b-done' : 'b-plan';
         return `
           <tr>
@@ -167,6 +170,7 @@
     if (bookData.intro) arts.push({id: 'INTRO', title: 'Introducción General', seq: bookData.intro.seq || []});
     (bookData.caps || []).forEach((c) => (c.arts || []).forEach((a) => arts.push(a)));
     if (bookData.apendice?.arts) bookData.apendice.arts.forEach((a) => arts.push(a));
+    if (Array.isArray(bookData.articles)) bookData.articles.forEach((a) => arts.push(a));
 
     artSel.innerHTML = arts.map((a) => `<option value="${esc(a.id)}">${esc(a.id)} — ${esc(a.title || a.id)}</option>`).join('');
     const renderReader = () => {
