@@ -68,7 +68,7 @@ jobs:
       - name: Assemble the site
         run: |
           cp -r docs/. _site/
-          cp -r data _site/data
+          mkdir -p _site/data && cp -r data/. _site/data/   # canonical data/ only; docs/ keeps no data copies
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
