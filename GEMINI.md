@@ -13,3 +13,7 @@ This repository hosts the modular **Tempus et Relativitas** project (*Mensura, N
    - Update `data/mensura_phases.json` after each phase run (incrementing run history and weighted completion).
    - Follow `skills/scan-to-classical-pdf.md` for all US Letter XeLaTeX/Pandoc PDF builds (`#F7F0DE`, `#22190F`, `#A11A1E`, EB Garamond, UnifrakturMaguntia, IM FELL English SC).
 5. **Urbano Pipeline:** Follow all 9 stages in `skills/search-identify-translate.md` (preserve verbatim Latin/Greek quotes, MathJax `$...$` delimiters, natural English word order, superlatives, and `[English translation]` brackets for foreign titles).
+
+## Urbano work queue (shared with Claude)
+- The remaining Urbano work is in `data/urbano_phases.json` (phases U0–U21, weighted ledger) and `data/recertification/worklist.json` (every open item, by phase). Read `data/recertification/WORKPLAN.md` before starting.
+- Take the phase in `next_phase`, claim it (`claimed_by`, `branch`, draft PR), work only on its sections, and run `python3 tools/urbano_ledger.py` before committing. One phase per pull request; never merge straight into `main`.

@@ -1,0 +1,604 @@
+{
+ "title": "Einstein y Santo Tomás (1926) and the Divus Thomas articles (1925–1927)",
+ "subtitle": "Urbano edition: transcription, translation and recertification ledger",
+ "as_of": "2026-11-28",
+ "weighting": "Weights are thousands of Spanish words handled by each phase (book words where a phase covers both the book and the identical Divus Thomas text); U3, U17, U18, U21 have fixed weights. % complete of a pending phase = share of its baseline open items now closed (tools/urbano_ledger.py).",
+ "total_phases": 22,
+ "completed_phases": 4,
+ "overall_complete_pct": 76.2,
+ "next_phase": "U4: Cap. II, Art. 4 + Divus Thomas II B01–B11",
+ "open_items_total": 2051,
+ "open_by_kind": {
+  "TRUNCATED_OR_SPLIT_ES": 385,
+  "ABRUPT_OPEN_ES": 380,
+  "ABRUPT_OPEN_EN": 370,
+  "TRUNCATED_OR_SPLIT_EN": 328,
+  "ORPHAN_FRAGMENT": 312,
+  "MISALIGNED_EN": 65,
+  "TITLE_NO_BRACKET": 47,
+  "INDEX_EN_MISSING": 41,
+  "HIGH_WC_RATIO": 39,
+  "WORD_SPLIT": 32,
+  "EMBEDDED_FN": 29,
+  "SHORT_JUNK": 13,
+  "LOW_WC_RATIO": 7,
+  "CITE_ARTIFACT": 2,
+  "UNTRANSLATED": 1
+ },
+ "runs": [
+  {
+   "run": 1,
+   "date": "2026-11-12",
+   "by": "Claude (artifact)",
+   "phases": "U0–U2",
+   "delivered": "Artifact versions up to V28: book and Divus Thomas transcribed and translated; V28 progress report"
+  },
+  {
+   "run": 2,
+   "date": "2026-11-28",
+   "by": "Claude",
+   "phases": "U3",
+   "delivered": "Repository data import, markup-aware scanner, scan_report.json, site tables (PR #1)"
+  },
+  {
+   "run": 3,
+   "date": "2026-11-28",
+   "by": "Gemini",
+   "phases": "—",
+   "delivered": "Recertification audits DT-1925-I, DT-1925-II, MENSURA-PROLEGOMENA-C13 on the collated exports (PRs #2–#4); repository data unchanged"
+  },
+  {
+   "run": 4,
+   "date": "2026-11-28",
+   "by": "Claude",
+   "phases": "—",
+   "delivered": "Site repaired after the PR #1 merge (PR #5)"
+  },
+  {
+   "run": 5,
+   "date": "2026-11-28",
+   "by": "Claude",
+   "phases": "U3",
+   "delivered": "This ledger, tools/urbano_ledger.py, worklist.json and WORKPLAN.md"
+  }
+ ],
+ "phases": [
+  {
+   "phase": "U0",
+   "work": "Transcription of the 1926 book",
+   "part": "Libro",
+   "weight": 116.7,
+   "complete": 100,
+   "status": "Done",
+   "run": "1",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "INTRO, Cap. I–III, Apéndice (33 sections) set from the HathiTrust scan into data/book_data.json",
+   "weight_basis": "words",
+   "weight_scope": {
+    "all_book": true
+   },
+   "open": 0
+  },
+  {
+   "phase": "U1",
+   "work": "Transcription of the three Divus Thomas articles",
+   "part": "Divus Thomas",
+   "weight": 35.5,
+   "complete": 100,
+   "status": "Done",
+   "run": "1",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "42 modules (A01–A22, B01–B14, C01–C06) in data/divus_thomas.json",
+   "weight_basis": "words",
+   "weight_scope": {
+    "all_dt": true
+   },
+   "notes": "DT II pp. 679–719 and DT III were set from the book reprint; see U19, U20.",
+   "open": 0
+  },
+  {
+   "phase": "U2",
+   "work": "First-pass English translation",
+   "part": "Libro + Divus Thomas",
+   "weight": 152.2,
+   "complete": 100,
+   "status": "Done",
+   "run": "1",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "English for every item of the book and the 42 modules (V28 report, 2026-11-12)",
+   "weight_basis": "words",
+   "weight_scope": {
+    "all_book": true,
+    "all_dt": true
+   },
+   "open": 0
+  },
+  {
+   "phase": "U3",
+   "work": "Repository, scanner and grading",
+   "part": "Setup",
+   "weight": 5,
+   "complete": 100,
+   "status": "Done",
+   "run": "2, 5",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "data/ in the repository; tools/scan_recertify.py; scan_report.json grading 15 clean / 6 minor / 12 restructure; this ledger",
+   "open": 0
+  },
+  {
+   "phase": "U4",
+   "work": "Cap. II, Art. 4 + Divus Thomas II B01–B11",
+   "part": "Libro, Cap. II",
+   "weight": 11.8,
+   "complete": 0,
+   "status": "Planned",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4); then copy the repaired text into B05–B11, which reprint the same pages",
+   "weight_basis": "words",
+   "scope": {
+    "book": [
+     "C2A4"
+    ],
+    "dt": [
+     "B01",
+     "B02",
+     "B03",
+     "B04",
+     "B05",
+     "B06",
+     "B07",
+     "B08",
+     "B09",
+     "B10",
+     "B11"
+    ]
+   },
+   "weight_scope": {
+    "book": [
+     "C2A4"
+    ]
+   },
+   "reference": "B01–B04 are the journal text (pp. 669–678) of the same passage: use them as the clean parallel.",
+   "baseline_open": 690,
+   "open": 690
+  },
+  {
+   "phase": "U5",
+   "work": "Cap. II, Art. 3 + Divus Thomas I A12–A22",
+   "part": "Libro, Cap. II",
+   "weight": 7.5,
+   "complete": 0,
+   "status": "Planned",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4); remove the 14 \"[cite: N]\" tags",
+   "weight_basis": "words",
+   "scope": {
+    "book": [
+     "C2A3"
+    ],
+    "dt": [
+     "A12",
+     "A13",
+     "A14",
+     "A15",
+     "A16",
+     "A17",
+     "A18",
+     "A19",
+     "A20",
+     "A21",
+     "A22"
+    ]
+   },
+   "weight_scope": {
+    "book": [
+     "C2A3"
+    ]
+   },
+   "reference": "A12–A22 are the journal text (pp. 41–64) of this article; they are largely clean and are the best guide to paragraphing and to the English.",
+   "baseline_open": 206,
+   "open": 206
+  },
+  {
+   "phase": "U6",
+   "work": "Cap. III, Art. 4",
+   "part": "Libro, Cap. III",
+   "weight": 13.7,
+   "complete": 0,
+   "status": "Planned",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4)",
+   "weight_basis": "words",
+   "scope": {
+    "book": [
+     "C3A4"
+    ]
+   },
+   "baseline_open": 404,
+   "open": 404
+  },
+  {
+   "phase": "U7",
+   "work": "Cap. III, Art. 1",
+   "part": "Libro, Cap. III",
+   "weight": 8.2,
+   "complete": 0,
+   "status": "Planned",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4)",
+   "weight_basis": "words",
+   "scope": {
+    "book": [
+     "C3A1"
+    ]
+   },
+   "baseline_open": 182,
+   "open": 182
+  },
+  {
+   "phase": "U8",
+   "work": "Cap. III, Art. 2",
+   "part": "Libro, Cap. III",
+   "weight": 6.2,
+   "complete": 0,
+   "status": "Planned",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4)",
+   "weight_basis": "words",
+   "scope": {
+    "book": [
+     "C3A2"
+    ]
+   },
+   "baseline_open": 172,
+   "open": 172
+  },
+  {
+   "phase": "U9",
+   "work": "Cap. II, Art. 6 + Divus Thomas II B13–B14",
+   "part": "Libro, Cap. II",
+   "weight": 4.6,
+   "complete": 0,
+   "status": "Planned",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4); copy the repaired text into B13–B14",
+   "weight_basis": "words",
+   "scope": {
+    "book": [
+     "C2A6"
+    ],
+    "dt": [
+     "B13",
+     "B14"
+    ]
+   },
+   "weight_scope": {
+    "book": [
+     "C2A6"
+    ]
+   },
+   "baseline_open": 64,
+   "open": 64
+  },
+  {
+   "phase": "U10",
+   "work": "Cap. III, Art. 3",
+   "part": "Libro, Cap. III",
+   "weight": 2.7,
+   "complete": 0,
+   "status": "Planned",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4)",
+   "weight_basis": "words",
+   "scope": {
+    "book": [
+     "C3A3"
+    ]
+   },
+   "baseline_open": 69,
+   "open": 69
+  },
+  {
+   "phase": "U11",
+   "work": "Cap. II, Art. 2 + Divus Thomas I A05–A11",
+   "part": "Libro, Cap. II",
+   "weight": 3.0,
+   "complete": 0,
+   "status": "Planned",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4)",
+   "weight_basis": "words",
+   "scope": {
+    "book": [
+     "C2A2"
+    ],
+    "dt": [
+     "A05",
+     "A06",
+     "A07",
+     "A08",
+     "A09",
+     "A10",
+     "A11"
+    ]
+   },
+   "weight_scope": {
+    "book": [
+     "C2A2"
+    ]
+   },
+   "reference": "A05–A11 are the journal text (pp. 33–41) of this article.",
+   "baseline_open": 36,
+   "open": 36
+  },
+  {
+   "phase": "U12",
+   "work": "Cap. II, Art. 1 + Divus Thomas I A02–A04",
+   "part": "Libro, Cap. II",
+   "weight": 1.9,
+   "complete": 0,
+   "status": "Planned",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4)",
+   "weight_basis": "words",
+   "scope": {
+    "book": [
+     "C2A1"
+    ],
+    "dt": [
+     "A02",
+     "A03",
+     "A04"
+    ]
+   },
+   "weight_scope": {
+    "book": [
+     "C2A1"
+    ]
+   },
+   "reference": "A02–A04 are the journal text (pp. 27–32) of this article.",
+   "baseline_open": 30,
+   "open": 30
+  },
+  {
+   "phase": "U13",
+   "work": "Cap. II, Art. 5 + Divus Thomas II B12",
+   "part": "Libro, Cap. II",
+   "weight": 1.9,
+   "complete": 0,
+   "status": "Planned",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4); copy the repaired text into B12",
+   "weight_basis": "words",
+   "scope": {
+    "book": [
+     "C2A5"
+    ],
+    "dt": [
+     "B12"
+    ]
+   },
+   "weight_scope": {
+    "book": [
+     "C2A5"
+    ]
+   },
+   "baseline_open": 44,
+   "open": 44
+  },
+  {
+   "phase": "U14",
+   "work": "Cap. III, Prologue",
+   "part": "Libro, Cap. III",
+   "weight": 1.2,
+   "complete": 0,
+   "status": "Planned",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4)",
+   "weight_basis": "words",
+   "scope": {
+    "book": [
+     "C3P"
+    ]
+   },
+   "baseline_open": 10,
+   "open": 10
+  },
+  {
+   "phase": "U15",
+   "work": "Cap. II, Prologue + Divus Thomas I A01",
+   "part": "Libro, Cap. II",
+   "weight": 0.2,
+   "complete": 0,
+   "status": "Planned",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4)",
+   "weight_basis": "words",
+   "scope": {
+    "book": [
+     "C2P"
+    ],
+    "dt": [
+     "A01"
+    ]
+   },
+   "weight_scope": {
+    "book": [
+     "C2P"
+    ]
+   },
+   "reference": "A01 is the journal text (pp. 26–27) of this prologue.",
+   "baseline_open": 6,
+   "open": 6
+  },
+  {
+   "phase": "U16",
+   "work": "Hand check of the minor sections",
+   "part": "Libro",
+   "weight": 5.7,
+   "complete": 0,
+   "status": "Planned",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "Check each flag by hand: fix it, or record it in accepted_flags.json with the reason",
+   "scope": {
+    "book": [
+     "INTRO",
+     "C1P",
+     "C1A3",
+     "C1A4",
+     "C1A6",
+     "C3A5",
+     "C3A5b"
+    ]
+   },
+   "baseline_open": 49,
+   "open": 49,
+   "notes": "Weight = Spanish words of the flagged items only (the rest of these sections is clean)."
+  },
+  {
+   "phase": "U17",
+   "work": "Index and remaining untranslated items",
+   "part": "Apparatus",
+   "weight": 1,
+   "complete": 0,
+   "status": "Planned",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "English for the 41 entries of the Índice Analítico (back_matter.indice, as *_en fields) and the heading of Divus Thomas I A01",
+   "scope": {
+    "all": true
+   },
+   "kinds": [
+    "INDEX_EN_MISSING",
+    "UNTRANSLATED"
+   ],
+   "baseline_open": 42,
+   "open": 42
+  },
+  {
+   "phase": "U18",
+   "work": "Bracketed translations of foreign titles",
+   "part": "Apparatus",
+   "weight": 1,
+   "complete": 0,
+   "status": "Planned",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "[English translation] after the first occurrence of each French, German, Italian and Spanish title in the English (Stage 5)",
+   "scope": {
+    "all": true
+   },
+   "kinds": [
+    "TITLE_NO_BRACKET"
+   ],
+   "baseline_open": 47,
+   "open": 47
+  },
+  {
+   "phase": "U19",
+   "work": "Collate Divus Thomas II against the journal, pp. 679–719",
+   "part": "Divus Thomas",
+   "weight": 14.9,
+   "complete": 0,
+   "status": "Blocked",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "Compare B05–B14 with the 1925 journal pages and record the variants; needs the scans of Divus Thomas 28, pp. 679–719",
+   "weight_basis": "words",
+   "weight_scope": {
+    "dt": [
+     "B05",
+     "B06",
+     "B07",
+     "B08",
+     "B09",
+     "B10",
+     "B11",
+     "B12",
+     "B13",
+     "B14"
+    ]
+   },
+   "notes": "Blocked: journal pages not in the repository.",
+   "manual": true,
+   "open": null
+  },
+  {
+   "phase": "U20",
+   "work": "Collate Divus Thomas III against the journal (vol. 30, 1927, pp. 125–140)",
+   "part": "Divus Thomas",
+   "weight": 6.1,
+   "complete": 0,
+   "status": "Blocked",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "Compare C01–C06 with the 1927 journal and record the variants; needs the scans",
+   "weight_basis": "words",
+   "weight_scope": {
+    "dt": [
+     "C01",
+     "C02",
+     "C03",
+     "C04",
+     "C05",
+     "C06"
+    ]
+   },
+   "notes": "Blocked: journal pages not in the repository.",
+   "manual": true,
+   "open": null
+  },
+  {
+   "phase": "U21",
+   "work": "Final recertification and edition PDF",
+   "part": "Edition",
+   "weight": 5,
+   "complete": 0,
+   "status": "Planned",
+   "run": "",
+   "claimed_by": "",
+   "branch": "",
+   "deliverable": "Whole scan clean; manifest and urbano_status closed; Urbano_Einstein_y_Santo_Tomas.pdf regenerated from the repository data",
+   "scope": {
+    "all": true
+   },
+   "baseline_open": 1,
+   "open": 0,
+   "after_all": true
+  }
+ ]
+}

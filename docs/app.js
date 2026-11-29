@@ -56,7 +56,7 @@
     return null;
   };
 
-  const [mensura, urbano, recert, bookData, dtMods, dtDossier, urbanoLedger, mensuraNotes, collation, build] = await Promise.all([
+  const [mensura, urbano, recert, bookData, dtMods, dtDossier, urbanoLedger, mensuraNotes, collation, build, uplan] = await Promise.all([
     loadJson('data/mensura_phases.json'),
     loadJson('data/urbano_status.json'),
     loadJson('data/recertification/manifest.json'),
@@ -66,7 +66,8 @@
     loadJson('data/thomist/urbano_1926_edition_ledger.json'),
     loadJson('data/thomist/mensura_thomist_notes.json'),
     loadJson('data/divus_thomas_collation.json'),
-    (async () => { try { const r = await fetch('pdf/build.json'); return r.ok ? await r.json() : null; } catch (_) { return null; } })()
+    (async () => { try { const r = await fetch('pdf/build.json'); return r.ok ? await r.json() : null; } catch (_) { return null; } })(),
+    loadJson('data/urbano_phases.json')
   ]);
 
   // The edition's own markup (note numbers, formulas, italics, figures) is kept; everything else is shown as text.
@@ -100,8 +101,8 @@
     $('#overview-kpis').innerHTML = [
       kpi('Mensura Complete', `${mensura.overall_complete_pct}%`, `${mensura.completed_phases} of ${mensura.total_phases} phases done`),
       kpi('Next Treatise Phase', nextLabel, nextWork),
-      kpi('Urbano English Coverage', `${urbano.summary.english_coverage_pct ?? '—'}%`, `${urbano.summary.book_sections_total} sections + ${urbano.summary.divus_thomas_modules} Divus Thomas modules`),
-      kpi('Sections to Restructure', `${urbano.summary.sections_to_restructure ?? '—'}`, 'From the scan of data/book_data.json')
+      kpi('Urbano Edition', uplan ? `${uplan.overall_complete_pct}%` : `${urbano.summary.english_coverage_pct ?? '—'}%`, uplan ? `${uplan.completed_phases} of ${uplan.total_phases} phases done · ${Number(uplan.open_items_total).toLocaleString()} open items` : 'English coverage'),
+      kpi('Next Urbano Phase', uplan ? uplan.next_phase.split(':')[0] : '—', uplan ? uplan.next_phase.split(': ').slice(1).join(': ') : '')
     ].join('');
   }
 
@@ -173,6 +174,67 @@
   }
 
   // Urbano & Recertification Tab
+  // Branch 1: Tracking & Progress Analytics -> Urbano Phase Ledger (data/urbano_phases.json)
+  if (uplan && $('#uledger-kpis')) {
+    const ph = uplan.phases || [];
+    const pending = ph.filter((p) => p.status !== 'Done');
+    const claimed = ph.filter((p) => p.claimed_by);
+    $('#uledger-kpis').innerHTML = [
+      kpi('Overall Complete', `${uplan.overall_complete_pct}%`, 'Weighted by Spanish words handled'),
+      kpi('Phases Complete', `${uplan.completed_phases} / ${uplan.total_phases}`, `${ph.filter((p) => p.status === 'Blocked').length} blocked on source pages`),
+      kpi('Open Items', Number(uplan.open_items_total).toLocaleString(), `Across ${pending.filter((p) => p.open).length} phases`),
+      kpi('Next Up', uplan.next_phase.split(':')[0], claimed.length ? `In hand: ${claimed.map((p) => `${p.phase} (${p.claimed_by})`).join(', ')}` : uplan.next_phase.split(': ').slice(1).join(': '))
+    ].join('');
+    const totalW = ph.reduce((a, p) => a + (p.weight || 0), 0) || 1;
+    $('#uledger-strip').innerHTML = ph.map((p) => {
+      const cls = p.status === 'Done' ? 'done' : p.status === 'Blocked' ? 'blocked' : p.complete > 0 ? 'partial' : 'planned';
+      return `<div class="phase-seg ${cls}" style="width:${((p.weight / totalW) * 100).toFixed(2)}%;--pct:${p.complete}%" title="${esc(p.phase)}: ${esc(p.work)} (${p.complete}%, ${p.status})"></div>`;
+    }).join('');
+    $('#uledger-note').textContent = `Crimson marks completed work (${uplan.overall_complete_pct}% weighted, as of ${uplan.as_of}); hatched phases wait for journal scans. ${uplan.weighting || ''}`;
+    const stCls = (s) => s === 'Done' ? 'b-done' : s === 'In progress' ? 'b-part' : 'b-plan';
+    const renderU = () => {
+      const f = $('#uledger-filter').value;
+      const rows = ph.filter((p) => f === 'all' || (f === 'open' ? p.status !== 'Done' : p.status === f));
+      $('#uledger-table tbody').innerHTML = rows.map((p) => `
+        <tr>
+          <td>${esc(p.phase)}</td>
+          <td>${esc(p.work)}${p.reference ? `<div style="font-size:0.85rem;color:var(--soft)">${esc(p.reference)}</div>` : ''}</td>
+          <td>${esc(p.part)}</td>
+          <td>${esc(p.weight)}</td>
+          <td><span class="badge ${stCls(p.status)}">${esc(p.status)}</span></td>
+          <td>${esc(p.complete)}%</td>
+          <td>${p.open == null ? '—' : esc(p.open)}</td>
+          <td>${esc(p.claimed_by || '—')}${p.branch ? `<div style="font-size:0.85rem;color:var(--soft)">${esc(p.branch)}</div>` : ''}</td>
+          <td>${esc(p.deliverable)}${p.notes ? `<div style="font-size:0.85rem;color:var(--soft)">${esc(p.notes)}</div>` : ''}</td>
+        </tr>`).join('');
+    };
+    $('#uledger-filter').addEventListener('change', renderU);
+    renderU();
+    const MEANING = {
+      ABRUPT_OPEN_ES: 'Spanish paragraph begins mid-sentence (page-break split)',
+      ABRUPT_OPEN_EN: 'English paragraph begins mid-sentence',
+      TRUNCATED_OR_SPLIT_ES: 'Spanish paragraph breaks off without ending',
+      TRUNCATED_OR_SPLIT_EN: 'English paragraph breaks off without ending',
+      ORPHAN_FRAGMENT: 'Fragment to merge with the next item',
+      WORD_SPLIT: 'Word split by a hyphen across items',
+      EMBEDDED_FN: 'Footnote embedded in body text',
+      SHORT_JUNK: 'Page number or running head left in the text',
+      HIGH_WC_RATIO: 'English much longer than the Spanish',
+      LOW_WC_RATIO: 'English much shorter than the Spanish',
+      MISALIGNED_EN: 'English renders a different passage; translate again',
+      CITE_ARTIFACT: 'Stray “[cite: N]” tag',
+      UNTRANSLATED: 'No English yet',
+      INDEX_EN_MISSING: 'Analytical index entry without English',
+      TITLE_NO_BRACKET: 'Foreign title without [English translation]',
+      UNTRANSLATED_ES: 'Spanish words left in the English',
+      DUPLICATE: 'Item repeated'
+    };
+    $('#uledger-kinds tbody').innerHTML = Object.entries(uplan.open_by_kind || {}).map(([k, n]) =>
+      `<tr><td>${esc(k)}</td><td>${esc(n)}</td><td>${esc(MEANING[k] || '')}</td></tr>`).join('');
+    $('#uledger-runs tbody').innerHTML = (uplan.runs || []).map((r) => `
+      <tr><td>Run ${esc(r.run)}</td><td>${esc(r.date)}</td><td>${esc(r.by)}</td><td>${esc(r.phases)}</td><td>${esc(r.delivered)}</td></tr>`).join('');
+  }
+
   // Branch 1: Tracking & Progress Analytics -> Urbano Coverage & Recertification
   if (urbano) {
     const recertMap = new Map((recert?.completed_files || []).map((x) => [x.id, x]));

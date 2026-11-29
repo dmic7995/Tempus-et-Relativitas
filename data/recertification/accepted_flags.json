@@ -1,0 +1,4 @@
+{
+ "about": "Flags checked by hand and found not to be defects. key = SECTION|KIND|first 48 characters of the Spanish (tools/urbano_ledger.py item_key). Give a reason and who checked it.",
+ "accepted": []
+}
