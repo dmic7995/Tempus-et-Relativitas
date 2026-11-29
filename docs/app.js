@@ -193,6 +193,16 @@
     $('#urbano-search').addEventListener('input', renderUrbano);
     renderUrbano();
 
+    const recTable = $('#recert-table tbody');
+    if (recTable) recTable.innerHTML = (recert?.completed_files || []).map((f) => `
+      <tr>
+        <td>${esc(f.id)}</td>
+        <td>${esc(f.date)}</td>
+        <td>${esc(f.source_doc)}</td>
+        <td><span class="badge b-part">${esc(f.status)}</span></td>
+        <td>${esc(f.checked_against_repo_data || '—')}</td>
+      </tr>`).join('') || '<tr><td colspan="5">No records yet.</td></tr>';
+
     $('#dt-table tbody').innerHTML = urbano.divus_thomas.map((d) => `
       <tr>
         <td>${esc(d.id)}</td>
