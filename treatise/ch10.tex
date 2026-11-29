@@ -1,0 +1,274 @@
+\caput{Matrix Mechanics: Heisenberg, Born, Jordan, Pauli}{Matrix Mechanics: Heisenberg, Born, Jordan, Dirac and Pauli, 1925--1927}
+{Invisibilia enim ipsius, a creatura mundi, per ea quae facta sunt, intellecta, conspiciuntur.}
+{For the invisible things of him, from the creation of the world, are clearly seen, being understood by the things that are made.}
+{Rom.\ i.\ 20}
+\label{ch:matrix}
+
+\quaestio{What happens when we see things moving?}{---Heisenberg's answer: physics should speak only of what can be observed, and the observables do not commute.}
+\initium{I}{n June 1925} Werner Heisenberg, aged twenty-three and Born's assistant at Göttingen, went to the North Sea island of Helgoland to recover from hay fever. There, by his own account late one night, he saw the first terms of a new mechanics fall into place. The paper ``Über quantentheoretische Umdeutung kinematischer und mechanischer Beziehungen'' (\emph{Z.\ Phys.}\ 33, 879) was received on 29 July 1925.
+
+\section{Heisenberg's Reinterpretation}
+Heisenberg's programme, stated in the abstract, was to found quantum mechanics exclusively upon relations between quantities that are in principle observable. The orbit of the electron, its position and period, are never observed; only the frequencies and intensities of spectral lines are, and each of these belongs not to one state but to a \emph{pair} of states $(n,m)$.
+
+Classically, a periodic coordinate is a Fourier series, $x(t) = \sum_\alpha X_\alpha(n)\,\ee^{\ii\alpha\omega(n)t}$, each harmonic labelled by the orbit $n$ and the overtone $\alpha$. Heisenberg replaced the harmonic $X_\alpha(n)\ee^{\ii\alpha\omega(n)t}$ by a ``transition amplitude''
+\[
+X(n,m)\,\ee^{\ii\omega(n,m)t},\qquad \omega(n,m) = \frac{E_n - E_m}{\hbar},
+\]
+indexed by two states, since by Bohr's frequency condition and Ritz's combination principle the observed frequencies are differences of terms: $\omega(n,k) + \omega(k,m) = \omega(n,m)$. The question was then: what is the amplitude for $x^2$, or for the product $xy$? The combination principle dictates the answer. A term of $xy$ with frequency $\omega(n,m)$ can arise only from products of a term of $x$ with frequency $\omega(n,k)$ and a term of $y$ with frequency $\omega(k,m)$, summed over all intermediate states $k$:
+
+\begin{aeq}{Heisenberg's Multiplication Rule}{Heisenberg, July 1925}\label{box:heisenberg-s-multiplication-rule}
+\begin{equation}
+(xy)(n,m) = \sum_k x(n,k)\,y(k,m).\label{eq:matmul}
+\end{equation}
+\fs{\cite{heisenberg1925}, \S1, derived from the Ritz combination principle . Recognized as matrix multiplication in \cite{bornjordan1925}, \S1.}{In the quantum theory a physical quantity such as position $x$ is represented not by a single number but by an array of numbers $x(n,m)$, one for each pair of stationary states $n, m$, each associated with the radiation frequency of the transition between them. This rule says how to multiply two such quantities: the $(n,m)$ entry of the product is found by summing, over every intermediate state $k$, the product of the amplitude for $n \to k$ in $x$ and $k \to m$ in $y$. It is precisely the rule for multiplying matrices, and it implies that, in general, $xy \neq yx$: the order of multiplication matters.}
+\end{aeq}
+\begin{exemplum}{two matrices whose product depends on order}
+Take $x = \begin{pmatrix}0&1\\1&0\end{pmatrix}$ and $y = \begin{pmatrix}1&0\\0&-1\end{pmatrix}$. Then
+\[
+xy = \begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad yx = \begin{pmatrix}0&1\\-1&0\end{pmatrix} = -xy.
+\]
+Each entry of the product is a sum over the intermediate index, exactly as Heisenberg's rule sums over intermediate states. These two matrices are, up to a factor, components of spin (Pauli's $\sigma_x$ and $\sigma_z$): the order in which their quantities are ``multiplied'' changes the result.
+\end{exemplum}
+
+Heisenberg noticed with unease that this multiplication was not commutative: $xy \neq yx$ in general. Max Born, reading the manuscript, recognized after some days the rule for the multiplication of \emph{matrices}, which he had learned as a student from Rosanes at Breslau. Heisenberg had never heard of matrices.
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[scale=0.72]
+\fill[rubric!25] (0,0) rectangle ++(1,-1); \node[font=\tiny] at (0.5,-0.5) {$x_{11}$};
+\fill[gilt!25] (1,0) rectangle ++(1,-1); \node[font=\tiny] at (1.5,-0.5) {$x_{12}$};
+\fill[white!60!parchment] (2,0) rectangle ++(1,-1); \node[font=\tiny] at (2.5,-0.5) {$x_{13}$};
+\fill[white!60!parchment] (3,0) rectangle ++(1,-1); \node[font=\tiny] at (3.5,-0.5) {$x_{14}$};
+\fill[white!60!parchment] (4,0) rectangle ++(1,-1); \node[font=\tiny] at (4.5,-0.5) {$x_{15}$};
+\fill[gilt!25] (0,-1) rectangle ++(1,-1); \node[font=\tiny] at (0.5,-1.5) {$x_{21}$};
+\fill[rubric!25] (1,-1) rectangle ++(1,-1); \node[font=\tiny] at (1.5,-1.5) {$x_{22}$};
+\fill[gilt!25] (2,-1) rectangle ++(1,-1); \node[font=\tiny] at (2.5,-1.5) {$x_{23}$};
+\fill[white!60!parchment] (3,-1) rectangle ++(1,-1); \node[font=\tiny] at (3.5,-1.5) {$x_{24}$};
+\fill[white!60!parchment] (4,-1) rectangle ++(1,-1); \node[font=\tiny] at (4.5,-1.5) {$x_{25}$};
+\fill[white!60!parchment] (0,-2) rectangle ++(1,-1); \node[font=\tiny] at (0.5,-2.5) {$x_{31}$};
+\fill[gilt!25] (1,-2) rectangle ++(1,-1); \node[font=\tiny] at (1.5,-2.5) {$x_{32}$};
+\fill[rubric!25] (2,-2) rectangle ++(1,-1); \node[font=\tiny] at (2.5,-2.5) {$x_{33}$};
+\fill[gilt!25] (3,-2) rectangle ++(1,-1); \node[font=\tiny] at (3.5,-2.5) {$x_{34}$};
+\fill[white!60!parchment] (4,-2) rectangle ++(1,-1); \node[font=\tiny] at (4.5,-2.5) {$x_{35}$};
+\fill[white!60!parchment] (0,-3) rectangle ++(1,-1); \node[font=\tiny] at (0.5,-3.5) {$x_{41}$};
+\fill[white!60!parchment] (1,-3) rectangle ++(1,-1); \node[font=\tiny] at (1.5,-3.5) {$x_{42}$};
+\fill[gilt!25] (2,-3) rectangle ++(1,-1); \node[font=\tiny] at (2.5,-3.5) {$x_{43}$};
+\fill[rubric!25] (3,-3) rectangle ++(1,-1); \node[font=\tiny] at (3.5,-3.5) {$x_{44}$};
+\fill[gilt!25] (4,-3) rectangle ++(1,-1); \node[font=\tiny] at (4.5,-3.5) {$x_{45}$};
+\fill[white!60!parchment] (0,-4) rectangle ++(1,-1); \node[font=\tiny] at (0.5,-4.5) {$x_{51}$};
+\fill[white!60!parchment] (1,-4) rectangle ++(1,-1); \node[font=\tiny] at (1.5,-4.5) {$x_{52}$};
+\fill[white!60!parchment] (2,-4) rectangle ++(1,-1); \node[font=\tiny] at (2.5,-4.5) {$x_{53}$};
+\fill[gilt!25] (3,-4) rectangle ++(1,-1); \node[font=\tiny] at (3.5,-4.5) {$x_{54}$};
+\fill[rubric!25] (4,-4) rectangle ++(1,-1); \node[font=\tiny] at (4.5,-4.5) {$x_{55}$};
+ \draw[ink,thick] (0,0) rectangle (5,-5);
+ \foreach \i in {1,...,4}{\draw[ink!40] (\i,0) -- (\i,-5); \draw[ink!40] (0,-\i) -- (5,-\i);}
+ \node[font=\scriptsize] at (2.5,0.55) {final state $m$}; \node[font=\scriptsize,rotate=90] at (-0.55,-2.5) {initial state $n$};
+ \node[font=\tiny,align=left,anchor=west] at (5.4,-0.8) {\textcolor{rubric}{diagonal}: time-averaged values,\\no radiation (frequency $\omega_{nn}=0$)};
+ \node[font=\tiny,align=left,anchor=west] at (5.4,-2.2) {\textcolor{gilt!80!black}{adjacent}: for the oscillator, the\\only non-zero amplitudes, $\omega_{n,n\pm1} = \pm\omega$};
+ \node[font=\tiny,align=left,anchor=west] at (5.4,-3.6) {each entry: amplitude and phase of the\\radiation in the jump $n \to m$,\\with frequency $\omega_{nm} = (E_n - E_m)/\hbar$};
+\end{tikzpicture}
+\caption{Heisenberg's ``quantum-theoretical quantity'': the coordinate $x$ represented as an array of transition amplitudes $x_{nm}$, one for every pair of stationary states. The squares $|x_{nm}|^2$ govern the intensities of spectral lines; the frequencies are fixed by the energy differences. Multiplication of two such arrays according to \eqref{eq:matmul} is matrix multiplication, which is not commutative.}
+\label{fig:matrix}
+\end{figure}
+
+\section{The Commutation Relation}
+Born and his student Pascual Jordan (``Zur Quantenmechanik,'' \emph{Z.\ Phys.}\ 34, 858, received 27 September 1925) reformulated Heisenberg's theory in matrix language. They took the coordinate $q$ and momentum $p$ to be infinite Hermitian matrices, and showed that the quantum condition Heisenberg had used---a form of the Thomas--Reiche--Kuhn sum rule, itself derived from the Sommerfeld condition by the correspondence principle---is equivalent to a single matrix equation. Born later recalled the excitement of seeing that the whole of the quantum condition could be written in this one line.
+
+\begin{aeq}{Canonical Commutation Relation}{Born \& Jordan, 1925; Dirac, 1925}\label{box:canonical-commutation-relation}
+\begin{equation}
+pq - qp = \frac{h}{2\pi\ii}\,\mathbf 1,\qquad\text{i.e.}\qquad [q,p] = \ii\hbar.\label{eq:ccr}
+\end{equation}
+\fs{\cite{bornjordan1925}, \S3, eq.~(38), the ``verschärfte Quantenbedingung''; independently \cite{dirac1925}, via the Poisson-bracket correspondence. The sum rule from which it was obtained: W.~Kuhn, \emph{Z.\ Phys.}\ 33, 408 (1925); W.~Thomas, \emph{Naturwiss.}\ 13, 627 (1925).}{The position $q$ and the momentum $p$ of a particle are represented by operators (matrices) that do not commute: the difference between multiplying them in the two orders is a fixed imaginary number $\ii\hbar$ times the identity. In classical mechanics $pq - qp = 0$; the whole departure of quantum from classical mechanics can be traced to this one non-zero commutator. It contains the quantum conditions of Bohr and Sommerfeld, determines the energy levels of every system, and implies the uncertainty relation $\sigma_q\sigma_p \ge \hbar/2$ \eqref{eq:robertson}.}
+\end{aeq}
+\paragraph{Foundation.} The diagonal elements follow from the old quantum condition $\oint p\,\dd q = nh$: differentiating with respect to $n$ and replacing derivatives by differences between adjacent states in the manner of the correspondence principle yields $\sum_k[p(n,k)q(k,n) - q(n,k)p(k,n)] = h/2\pi\ii$. Born and Jordan proved the off-diagonal elements vanish by showing, from the equations of motion, that $pq - qp$ is constant in time and diagonal. Independently, Paul Dirac at Cambridge, reading Heisenberg's proof sheets, found the same relation by analogy with the classical Poisson bracket (``The fundamental equations of quantum mechanics,'' \emph{Proc.\ R.\ Soc.}\ A 109, 642, received 7 November 1925):
+\[
+\{u, v\}_{\text{classical}} = \sum_k\Big(\pd{u}{q_k}\pd{v}{p_k} - \pd{u}{p_k}\pd{v}{q_k}\Big)\;\longrightarrow\;\frac{1}{\ii\hbar}\,[u,v].
+\]
+Since $\{q,p\} = 1$, this gives \eqref{eq:ccr}. The relation is thus partly \emph{derived} from the old quantum rules, partly \emph{postulated} by analogy; in the developed theory it is taken as a fundamental axiom.
+\begin{exemplum}{why atoms have a size}
+From $[q,p] = \ii\hbar$ follows $\sigma_q\sigma_p \ge \hbar/2$. An electron confined within $r$ of the nucleus has momentum of order $\hbar/r$ and kinetic energy $\hbar^2/(2mr^2)$, while its potential energy is $-e^2/(4\pi\varepsilon_0r)$. The total is least when $r = 4\pi\varepsilon_0\hbar^2/(me^2) = a_0 = 0.053$\,nm, with energy $-13.6$\,eV. Squeezing the electron closer raises its kinetic energy faster than it lowers its potential energy: the commutation relation is why the atom does not collapse.
+\end{exemplum}
+
+
+\begin{aeq}{Heisenberg Equation of Motion}{Born, Heisenberg \& Jordan, 1926}\label{box:heisenberg-equation-of-motion}
+\begin{equation}
+\tdiff{A}{t} = \frac{\ii}{\hbar}[H, A] + \pd{A}{t}.\label{eq:heq}
+\end{equation}
+\fs{\cite{bhj1926}, ch.~1, \S1--2; foreshadowed in \cite{bornjordan1925}, \S2, and in \cite{dirac1925}, \S5, as the quantum form of Hamilton's equations $\dot u = \{u, H\}$.}{This equation tells how any physical quantity $A$, represented by an operator, changes in time: its rate of change is the commutator of $A$ with the Hamiltonian $H$ (the energy operator), divided by $\ii\hbar$, plus any explicit time-dependence. It is the exact quantum counterpart of Hamilton's classical equation $\dot A = \{A, H\}$, with the Poisson bracket replaced by the commutator. Two consequences: any quantity that commutes with $H$ is conserved; and for position and momentum the equation reproduces Newton's laws in operator form, guaranteeing correspondence with classical mechanics.}
+\end{aeq}
+\begin{exemplum}{a free particle and a conserved quantity}
+For a free particle, $H = p^2/2m$. Using $[q,p] = \ii\hbar$, $[H, q] = (1/2m)[p^2, q] = -\ii\hbar p/m$, so $\dot q = (\ii/\hbar)[H,q] = p/m$; and $[H,p] = 0$, so $\dot p = 0$. The momentum is conserved because it commutes with the Hamiltonian, and the position advances uniformly at the rate $p/m$, as in Newton's first law---now as a relation between operators.
+\end{exemplum}
+
+For $A = q$ and $A = p$ with $H = p^2/2m + V(q)$, using \eqref{eq:ccr} one finds $\dot q = p/m$ and $\dot p = -V'(q)$: Hamilton's equations, now as relations among matrices. Energy is conserved, $\dot H = 0$, because $H$ commutes with itself. The full theory, including perturbation theory and systems of many degrees of freedom, appeared in the ``three-man paper'' of Born, Heisenberg and Jordan (\emph{Z.\ Phys.}\ 35, 557, received 16 November 1925).
+
+\section{The Harmonic Oscillator}
+Heisenberg's first application was the oscillator $H = p^2/2m + \tfrac12 m\omega^2q^2$. The algebraic method below, due essentially to Dirac (\emph{Principles of Quantum Mechanics}, 1930), shows how the whole spectrum follows from \eqref{eq:ccr} alone.
+
+\begin{aeq}{Quantum Oscillator Energy Levels}{Heisenberg, 1925}\label{box:quantum-oscillator-energy-levels}
+\begin{equation}
+E_n = \hbar\omega\Big(n + \frac12\Big),\qquad n = 0, 1, 2, \ldots\label{eq:oscillator}
+\end{equation}
+\fs{\cite{heisenberg1925}, \S3, where the half-quantum appears; rigorously in \cite{bornjordan1925}, \S4. The raising-and-lowering-operator method: \cite{dirac1930}. Zero-point energy anticipated by Planck (\emph{Ann.\ Phys.}\ 37, 642, 1912) and evidenced by R.~S.~Mulliken, \emph{Nature} 114, 349 (1924).}{A harmonic oscillator of angular frequency $\omega$---a mass on a spring, a vibrating molecule, a mode of the electromagnetic field---can have only the energies $\hbar\omega(n + \tfrac12)$, $n = 0, 1, 2, \ldots$. The levels are evenly spaced by $\hbar\omega = h\nu$, which is why Planck's assumption of energy quanta $h\nu$ worked. But the lowest energy is $\tfrac12\hbar\omega$, not zero: the \emph{zero-point energy}. An oscillator can never be completely at rest, because that would give both its position and its momentum the sharp value zero, forbidden by the commutation relation.}
+\end{aeq}
+\begin{proof}[Derivatio]
+Define $a = (m\omega q + \ii p)/\sqrt{2m\hbar\omega}$ and its adjoint $a^\dagger = (m\omega q - \ii p)/\sqrt{2m\hbar\omega}$. From $[q,p] = \ii\hbar$ one computes $[a, a^\dagger] = 1$ and
+\[
+H = \hbar\omega\Big(a^\dagger a + \tfrac12\Big).
+\]
+Let $N = a^\dagger a$ and let $\ket{\nu}$ be an eigenvector with $N\ket\nu = \nu\ket\nu$. Then $[N, a] = -a$ implies $N(a\ket\nu) = (\nu - 1)\,a\ket\nu$: the operator $a$ lowers the eigenvalue by one, and $a^\dagger$ similarly raises it. But $\nu = \bra\nu a^\dagger a\ket\nu/\braket\nu\nu = \|a\ket\nu\|^2/\|\ket\nu\|^2 \ge 0$. Repeated lowering would produce negative eigenvalues unless the sequence terminates, which happens only if some $a\ket{\nu_0} = 0$, giving $\nu_0 = 0$. Hence the eigenvalues of $N$ are exactly $0, 1, 2, \ldots$
+\end{proof}
+\begin{exemplum}{why the vibrations of molecules are frozen}
+The HCl molecule vibrates at $\nu = 8.66\times10^{13}$\,Hz, so $\hbar\omega = h\nu = 0.358$\,eV and the zero-point energy is $0.179$\,eV. At room temperature $kT = 0.026$\,eV, fourteen times smaller than the spacing; the fraction of molecules in the first excited state is $\ee^{-13.8} \approx 10^{-6}$. The vibrational degree of freedom therefore contributes nothing to the specific heat---explaining the ``wrong'' specific heats of diatomic gases that Kelvin counted among his clouds.
+\end{exemplum}
+
+Two results were new. The levels are equally spaced, as Planck had assumed; but the lowest energy is not zero. The \emph{zero-point energy} $\tfrac12\hbar\omega$ had been conjectured by Planck in his ``second theory'' (1911) and was confirmed by Mulliken in 1924 from the isotope shifts of molecular band spectra. A quantum oscillator can never be entirely at rest.
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}
+\begin{axis}[width=0.82\textwidth,height=6.2cm,xmin=-4,xmax=4,ymin=0,ymax=4.4,axis lines=left,
+  xlabel={position $q$ (units of $\sqrt{\hbar/m\omega}$)},ylabel={energy ($\hbar\omega$)},tick label style={font=\scriptsize},label style={font=\small},
+  axis background/.style={fill=white!40!parchment},ytick={0.5,1.5,2.5,3.5},yticklabels={$\tfrac12$,$\tfrac32$,$\tfrac52$,$\tfrac72$}]
+\addplot[ink,very thick,domain=-3:3] {x^2/2};
+\addplot[rubric,thick,domain=-4:4,samples=160] {0+0.5 + 0.38*0.7511*(1)*exp(-x^2/2)};
+\addplot[ink!35,thin,domain=-1.000:1.000] {0+0.5};
+\addplot[ink,thick,domain=-4:4,samples=160] {1+0.5 + 0.38*0.5311*(2*x)*exp(-x^2/2)};
+\addplot[ink!35,thin,domain=-1.732:1.732] {1+0.5};
+\addplot[gilt!80!black,thick,domain=-4:4,samples=160] {2+0.5 + 0.38*0.2656*(4*x^2-2)*exp(-x^2/2)};
+\addplot[ink!35,thin,domain=-2.236:2.236] {2+0.5};
+\addplot[faded,thick,domain=-4:4,samples=160] {3+0.5 + 0.38*0.1084*(8*x^3-12*x)*exp(-x^2/2)};
+\addplot[ink!35,thin,domain=-2.646:2.646] {3+0.5};
+\node[font=\scriptsize,anchor=west,fill=white!40!parchment,inner sep=1pt] at (axis cs:-3.9,4.15) {$V = \tfrac12 m\omega^2q^2$};
+\end{axis}
+\end{tikzpicture}
+\caption{The quantum harmonic oscillator. The parabola is the potential energy; the horizontal lines are the allowed energies $\hbar\omega(n + \tfrac12)$ \eqref{eq:oscillator}; on each is drawn the corresponding Schrödinger wave function (Hermite function) $\psi_n$, which has $n$ nodes. The lowest state is not at the bottom of the well: the zero-point energy $\tfrac12\hbar\omega$. The wave functions extend slightly beyond the classical turning points, where a classical particle could never be found.}
+\label{fig:oscillator}
+\end{figure}
+
+\section{Pauli: the Hydrogen Atom and the Exclusion Principle}
+The decisive test was hydrogen, whose matrix solution seemed intractable. Wolfgang Pauli solved it in October 1925 (\emph{Z.\ Phys.}\ 36, 336, 1926) by an elegant algebraic device: the Kepler problem possesses, beyond angular momentum $\vect L$, a second conserved vector, the Laplace--Runge--Lenz vector $\vect A$, pointing along the major axis. Pauli constructed its quantum form and showed that $\vect L$ and a suitably scaled $\vect A$ satisfy the commutation relations of the rotation group in four dimensions. From the algebra alone he obtained Bohr's levels $E_n = -\mathrm{Ry}/n^2$ with degeneracy $n^2$, together with the Stark effect.
+
+Earlier that year, Pauli had resolved a different puzzle: why the electrons of an atom do not all fall into the lowest state, and why the shells of the periodic table close at $2, 8, 18, 32$ electrons.
+
+\begin{aeq}{Pauli Exclusion Principle}{Pauli, 1925}\label{box:pauli-exclusion-principle}
+\begin{equation}
+\psi(\ldots,\xi_i,\ldots,\xi_j,\ldots) = -\psi(\ldots,\xi_j,\ldots,\xi_i,\ldots),\label{eq:pauli}
+\end{equation}
+\begin{equation*}
+N_{\text{shell}}(n) = \sum_{\ell=0}^{n-1}2(2\ell + 1) = 2n^2.
+\end{equation*}
+\fs{\cite{pauli1925} (four quantum numbers and the exclusion rule; ``klassisch nicht beschreibbare Zweideutigkeit''); antisymmetric formulation: W.~Heisenberg, \emph{Z.\ Phys.}\ 38, 411 (1926), and \cite{dirac1926}. Proof from relativistic field theory: W.~Pauli, \emph{Phys.\ Rev.}\ 58, 716 (1940).}{No two electrons (or other particles of half-integer spin) in a system can occupy the same quantum state. In wave-mechanical form, the joint wave function of several electrons must change sign when any two of them are interchanged ($\xi_i$ stands for the position and spin of electron $i$); if two were in the same state, the function would equal its own negative and so vanish. The second formula counts the states available in the shell of principal quantum number $n$: $2n^2$, giving $2, 8, 18, 32$---the lengths of the periods of the periodic table. The principle is why matter is extended and stable and why chemistry exists.}
+\end{aeq}
+\paragraph{Foundation.} Inferred from spectroscopic data. Pauli (``Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren,'' \emph{Z.\ Phys.}\ 31, 765, 1925) found that the observed term structures and shell closures follow if each electron is described by \emph{four} quantum numbers---$n$, $\ell$, $m_\ell$, and a fourth he called a ``classically non-describable two-valuedness''---and if no two electrons in an atom have all four the same. For given $n$, $\ell$ runs from $0$ to $n - 1$, $m_\ell$ takes $2\ell + 1$ values, and the fourth number two: summing gives $2n^2$. Heisenberg and Dirac (1926) showed that the principle is equivalent to requiring the many-electron wave function to be \emph{antisymmetric} under exchange of any two electrons, as written above; such particles obey the statistics of Fermi (1926) and Dirac, as photons obey those of Bose and Einstein. Pauli later proved the connection between spin and statistics from relativistic quantum field theory (1940).
+\begin{exemplum}{neon, sodium and the periodic table}
+Neon ($Z = 10$) has the configuration $1s^2\,2s^2\,2p^6$: the shells $n = 1$ ($2$ states) and $n = 2$ ($8$ states) are exactly filled, and the atom is chemically inert. Sodium ($Z = 11$) must place its eleventh electron in the $3s$ state, farther from the nucleus and weakly bound ($5.1$\,eV), so sodium readily gives it up and is a reactive metal, like lithium ($1s^2\,2s$) and potassium before it. Without the exclusion principle all electrons would crowd into the $1s$ level and every element would behave alike.
+\end{exemplum}
+
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[scale=0.95]
+\node[font=\scriptsize\fellsc,rubric,anchor=east] at (-0.2,-0.20) {$n=1$};
+\node[font=\tiny,anchor=south west] at (0.00,0.00) {1s};
+\draw[ink] (0.00,0.00) rectangle ++(0.42,-0.42);
+\draw[rubric,-{Stealth[length=1mm]}] (0.13,-0.36) -- ++(0,0.3);
+\draw[ink,-{Stealth[length=1mm]}] (0.29,-0.06) -- ++(0,-0.3);
+\node[font=\scriptsize,anchor=west] at (5.40,-0.20) {$2n^2 = 2$};
+\node[font=\scriptsize\fellsc,rubric,anchor=east] at (-0.2,-1.15) {$n=2$};
+\node[font=\tiny,anchor=south west] at (0.00,-0.95) {2s};
+\draw[ink] (0.00,-0.95) rectangle ++(0.42,-0.42);
+\draw[rubric,-{Stealth[length=1mm]}] (0.13,-1.31) -- ++(0,0.3);
+\draw[ink,-{Stealth[length=1mm]}] (0.29,-1.01) -- ++(0,-0.3);
+\node[font=\tiny,anchor=south west] at (0.92,-0.95) {2p};
+\draw[ink] (0.92,-0.95) rectangle ++(0.42,-0.42);
+\draw[rubric,-{Stealth[length=1mm]}] (1.05,-1.31) -- ++(0,0.3);
+\draw[ink,-{Stealth[length=1mm]}] (1.21,-1.01) -- ++(0,-0.3);
+\draw[ink] (1.34,-0.95) rectangle ++(0.42,-0.42);
+\draw[rubric,-{Stealth[length=1mm]}] (1.47,-1.31) -- ++(0,0.3);
+\draw[ink,-{Stealth[length=1mm]}] (1.63,-1.01) -- ++(0,-0.3);
+\draw[ink] (1.76,-0.95) rectangle ++(0.42,-0.42);
+\draw[rubric,-{Stealth[length=1mm]}] (1.89,-1.31) -- ++(0,0.3);
+\draw[ink,-{Stealth[length=1mm]}] (2.05,-1.01) -- ++(0,-0.3);
+\node[font=\scriptsize,anchor=west] at (5.40,-1.15) {$2n^2 = 8$};
+\node[font=\scriptsize\fellsc,rubric,anchor=east] at (-0.2,-2.10) {$n=3$};
+\node[font=\tiny,anchor=south west] at (0.00,-1.90) {3s};
+\draw[ink] (0.00,-1.90) rectangle ++(0.42,-0.42);
+\draw[rubric,-{Stealth[length=1mm]}] (0.13,-2.26) -- ++(0,0.3);
+\draw[ink,-{Stealth[length=1mm]}] (0.29,-1.96) -- ++(0,-0.3);
+\node[font=\tiny,anchor=south west] at (0.92,-1.90) {3p};
+\draw[ink] (0.92,-1.90) rectangle ++(0.42,-0.42);
+\draw[rubric,-{Stealth[length=1mm]}] (1.05,-2.26) -- ++(0,0.3);
+\draw[ink,-{Stealth[length=1mm]}] (1.21,-1.96) -- ++(0,-0.3);
+\draw[ink] (1.34,-1.90) rectangle ++(0.42,-0.42);
+\draw[rubric,-{Stealth[length=1mm]}] (1.47,-2.26) -- ++(0,0.3);
+\draw[ink,-{Stealth[length=1mm]}] (1.63,-1.96) -- ++(0,-0.3);
+\draw[ink] (1.76,-1.90) rectangle ++(0.42,-0.42);
+\draw[rubric,-{Stealth[length=1mm]}] (1.89,-2.26) -- ++(0,0.3);
+\draw[ink,-{Stealth[length=1mm]}] (2.05,-1.96) -- ++(0,-0.3);
+\node[font=\tiny,anchor=south west] at (2.68,-1.90) {3d};
+\draw[ink] (2.68,-1.90) rectangle ++(0.42,-0.42);
+\draw[rubric,-{Stealth[length=1mm]}] (2.81,-2.26) -- ++(0,0.3);
+\draw[ink,-{Stealth[length=1mm]}] (2.97,-1.96) -- ++(0,-0.3);
+\draw[ink] (3.10,-1.90) rectangle ++(0.42,-0.42);
+\draw[rubric,-{Stealth[length=1mm]}] (3.23,-2.26) -- ++(0,0.3);
+\draw[ink,-{Stealth[length=1mm]}] (3.39,-1.96) -- ++(0,-0.3);
+\draw[ink] (3.52,-1.90) rectangle ++(0.42,-0.42);
+\draw[rubric,-{Stealth[length=1mm]}] (3.65,-2.26) -- ++(0,0.3);
+\draw[ink,-{Stealth[length=1mm]}] (3.81,-1.96) -- ++(0,-0.3);
+\draw[ink] (3.94,-1.90) rectangle ++(0.42,-0.42);
+\draw[rubric,-{Stealth[length=1mm]}] (4.07,-2.26) -- ++(0,0.3);
+\draw[ink,-{Stealth[length=1mm]}] (4.23,-1.96) -- ++(0,-0.3);
+\draw[ink] (4.36,-1.90) rectangle ++(0.42,-0.42);
+\draw[rubric,-{Stealth[length=1mm]}] (4.49,-2.26) -- ++(0,0.3);
+\draw[ink,-{Stealth[length=1mm]}] (4.65,-1.96) -- ++(0,-0.3);
+\node[font=\scriptsize,anchor=west] at (5.40,-2.10) {$2n^2 = 18$};
+\end{tikzpicture}
+\caption{Pauli's exclusion principle and the closing of shells. Each box is one orbital state $(n, \ell, m_\ell)$; it can hold at most two electrons, with opposite values of the fourth quantum number (spin up, red; spin down, black). Counting the boxes for $\ell = 0, \ldots, n - 1$ gives $2, 8, 18$ states for $n = 1, 2, 3$, the capacities of the shells that underlie the periodic table (in the real elements the $3d$ states fill after $4s$, for reasons of energy, not of counting).}
+\label{fig:shells}
+\end{figure}
+
+\section{Spin and the Pauli Matrices}
+In October 1925 George Uhlenbeck and Samuel Goudsmit, students at Leiden, proposed that Pauli's two-valuedness is an intrinsic angular momentum of the electron, $\tfrac12\hbar$, with magnetic moment one Bohr magneton (\emph{Naturwiss.}\ 13, 953). Pauli objected that a spinning sphere of classical electron radius would have a surface speed far exceeding $c$---a relativistic objection---but was persuaded when L.~H.~Thomas (1926) showed that a relativistic kinematic effect (Thomas precession) removed a troublesome factor of $2$ from the spin--orbit splitting. Pauli then incorporated spin into wave mechanics (\emph{Z.\ Phys.}\ 43, 601, 1927).
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[scale=0.95]
+ \draw[ink,thick,fill=ink!15] (-0.9,-0.2) rectangle (-0.4,0.2); \node[font=\tiny,align=center] at (-0.65,-0.55) {oven\\(silver)};
+ \draw[ink,thick] (0.0,-0.35) -- (0.0,-0.08); \draw[ink,thick] (0.0,0.08) -- (0.0,0.35); \node[font=\tiny] at (0,0.55) {slit};
+ \fill[ink!55] (1.4,0.45) -- (3.4,0.45) -- (3.1,0.15) -- (2.4,0.12) -- (1.7,0.15) -- cycle; \node[font=\tiny,anchor=south] at (2.4,0.48) {N (pointed)};
+ \fill[ink!35] (1.4,-0.5) rectangle (3.4,-0.25); \node[font=\tiny,anchor=north] at (2.4,-0.52) {S (flat)};
+ \draw[rubric,thick] (-0.4,0) -- (1.4,0);
+ \draw[rubric,thick] (1.4,0) .. controls (2.6,0.0) and (3.6,0.4) .. (5.6,0.9);
+ \draw[ink,thick] (1.4,0) .. controls (2.6,0.0) and (3.6,-0.4) .. (5.6,-0.9);
+ \draw[ink,thick] (5.7,-1.4) -- (5.7,1.4); \node[font=\tiny,anchor=west] at (5.8,1.3) {glass plate};
+ \fill[rubric] (5.7,0.9) ellipse (0.06 and 0.22); \fill[ink] (5.7,-0.9) ellipse (0.06 and 0.22);
+ \node[font=\tiny,rubric,anchor=west] at (5.8,0.9) {$+\hbar/2$}; \node[font=\tiny,anchor=west] at (5.8,-0.9) {$-\hbar/2$};
+ \draw[faded,dashed] (5.7,0) ellipse (0.06 and 0.85); \node[font=\tiny,faded,anchor=west] at (5.8,0.0) {classical expectation};
+\end{tikzpicture}
+\caption{The Stern--Gerlach experiment (Frankfurt, 1922). A beam of silver atoms passes through a strongly inhomogeneous magnetic field, which pushes each atom up or down according to the component of its magnetic moment along the field. Classically the moments point in all directions and the beam should spread into a continuous band; instead it splits into exactly two. The atom's angular momentum along any chosen axis takes only two values---later identified as the electron's spin $\pm\hbar/2$, represented by the eigenvalues of $\tfrac{\hbar}{2}\sigma_z$.}
+\label{fig:sterngerlach}
+\end{figure}
+
+\begin{aeq}{Pauli Spin Matrices}{Pauli, 1927}\label{box:pauli-spin-matrices}
+\begin{equation}
+\sigma_x = \begin{pmatrix}0&1\\1&0\end{pmatrix},\quad \sigma_y = \begin{pmatrix}0&-\ii\\ \ii&0\end{pmatrix},\quad \sigma_z = \begin{pmatrix}1&0\\0&-1\end{pmatrix};\label{eq:sigma}
+\end{equation}
+\begin{equation*}
+\sigma_j\sigma_k = \delta_{jk}\mathbf 1 + \ii\,\epsilon_{jkl}\,\sigma_l.
+\end{equation*}
+\fs{\cite{pauli1927}; the hypothesis of spin: \cite{uhlenbeck1925}; the experimental two-valuedness: O.~Stern and W.~Gerlach, \emph{Z.\ Phys.}\ 9, 349 (1922); Thomas precession: L.~H.~Thomas, \emph{Nature} 117, 514 (1926).}{These three $2\times2$ matrices represent the three components of the electron's intrinsic angular momentum, $\vect S = \tfrac{\hbar}{2}\vect\sigma$. Each has eigenvalues $+1$ and $-1$, so a measurement of spin along any axis yields only $+\hbar/2$ or $-\hbar/2$. The product rule shows that each squares to the identity, that different components anticommute, and that their commutators reproduce the algebra of rotations---so spin behaves as angular momentum although it is not a rotation of anything. The two-component objects on which they act, \emph{spinors}, change sign under a full turn of $360^\circ$.}
+\end{aeq}
+\paragraph{Foundation.} The spin $\vect S = \tfrac{\hbar}{2}\vect\sigma$ must satisfy the angular-momentum algebra $[S_j, S_k] = \ii\hbar\,\epsilon_{jkl}S_l$ (which follows from the commutation relations of rotations) and have only the two eigenvalues $\pm\hbar/2$ along any axis, as the Stern--Gerlach experiment (1922) showed. The smallest Hermitian matrices satisfying these conditions are $2\times2$, and up to a change of basis they are unique. The product rule is verified by direct multiplication. An electron's state is a two-component \emph{spinor}; under a rotation by $2\pi$ it changes sign, returning to itself only after $4\pi$---a property with no classical analogue.
+\begin{exemplum}{verifying the algebra, and measuring spin}
+Multiplying, $\sigma_x\sigma_y = \begin{pmatrix}0&1\\1&0\end{pmatrix}\begin{pmatrix}0&-\ii\\\ii&0\end{pmatrix} = \begin{pmatrix}\ii&0\\0&-\ii\end{pmatrix} = \ii\sigma_z$, while $\sigma_y\sigma_x = -\ii\sigma_z$; and $\sigma_x^2 = \mathbf 1$. An electron prepared with spin up along $z$, $\psi = \binom{1}{0}$, has the definite value $+\hbar/2$ for $S_z$. Written in the eigenvectors of $\sigma_x$, $\psi = \tfrac{1}{\sqrt2}\big[\tfrac{1}{\sqrt2}\binom11\big] + \tfrac{1}{\sqrt2}\big[\tfrac{1}{\sqrt2}\binom{1}{-1}\big]$, so a measurement of $S_x$ gives $\pm\hbar/2$ each with probability $\tfrac12$: a second Stern--Gerlach magnet turned through $90^\circ$ splits the beam again in two.
+\end{exemplum}
+
+
+\begin{notanda}
+Heisenberg's positivist programme---to admit only observable quantities---proved a powerful heuristic, though the finished theory did not adhere to it: the matrices themselves, and later the wave function, are not observable. Einstein told Heisenberg in 1926 that it is the theory which decides what can be observed. The non-commutativity of $p$ and $q$ is the formal root of every later difficulty: it means there is no state in which both possess sharp values (Chapter~\ref{ch:copenhagen}). Pauli's ``non-describable two-valuedness'' is the first quantum property explicitly acknowledged to have no picture in space and time; spin is not literally a rotation, though it obeys the algebra of rotations.
+\end{notanda}

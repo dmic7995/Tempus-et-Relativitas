@@ -1,0 +1,9 @@
+# source: Kepler, Harmonices Mundi (1619), Book V, ch. 3: mean distances (Earth = 1000, here in AU) and periodic times (days and sixtieths), as tabulated by J. J. Madden, "The Origins of Kepler's Third Law", Table 7
+# status: verified
+planet,a,T
+Mercury,0.388,87.9667
+Venus,0.724,224.7000
+Earth,1.000,365.2500
+Mars,1.524,686.9833
+Jupiter,5.200,4332.6167
+Saturn,9.510,10759.2000

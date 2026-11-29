@@ -1,0 +1,10 @@
+*.aux
+*.log
+*.out
+*.toc
+*.eql
+*.exl
+*.lastpage
+*.pdf
+.check/
+__pycache__/

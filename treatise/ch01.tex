@@ -1,0 +1,146 @@
+\caput{The Æther and the Equations of Maxwell}{The Luminiferous Æther and the Equations of Maxwell}
+{Amictus lumine sicut vestimento; extendens caelum sicut pellem.}
+{Who art clothed with light as with a garment: who stretchest out the heaven like a pavilion.}
+{Ps.\ ciii.\ 2}
+\label{ch:maxwell}
+
+\quaestio{What happens when we see things moving?}{---Light is a wave; but a wave in what, and moving relative to whom?}
+\initium{B}{y the middle} of the nineteenth century the wave theory of light, established by Young (1801) and Fresnel (1818), required a medium in which the waves travel, as sound travels in air. This medium, the \emph{luminiferous æther}, was conceived as filling all space, at rest in some absolute sense, and transparent to the motion of the planets. The question that dominated physics from 1880 to 1905 was simple to state: \emph{how fast is the Earth moving through the æther?}
+
+\section{Maxwell's Field Equations}
+In 1865 James Clerk Maxwell united electricity, magnetism and optics in a single set of field equations (``A Dynamical Theory of the Electromagnetic Field''), later reduced by Heaviside and Hertz to the four vector equations now universal. In a vacuum containing charge density $\rho$ and current density $\vect J$:
+
+\begin{aeq}{Maxwell's Equations}{Maxwell, 1865; Heaviside form, 1885}\label{box:maxwell-s-equations}
+\begin{align}
+\nabla\cdot\vect E &= \frac{\rho}{\varepsilon_0}, & \nabla\cdot\vect B &= 0,\label{eq:max1}\\
+\nabla\times\vect E &= -\pd{\vect B}{t}, & \nabla\times\vect B &= \mu_0\vect J + \mu_0\varepsilon_0\pd{\vect E}{t}.\label{eq:max2}
+\end{align}
+\fs{\cite{maxwell1865}, Part III, where the field equations are given as twenty scalar equations in twenty unknowns, including the displacement current (anticipated in Maxwell's ``On physical lines of force,'' \emph{Phil.\ Mag.}\ 1861--62). The compact four-equation vector form is due to Heaviside (1885) and Hertz (1890), see \cite{maxwell1865}.}{The four equations govern how the electric field $\vect E$ and the magnetic field $\vect B$ vary in space and time. The divergence equations say how much field ``flows out'' of a point: electric field lines begin and end on charges ($\rho$), while magnetic field lines never begin or end (there is no magnetic charge). The curl equations say how the fields circulate: a changing magnetic field produces a circulating electric field (induction), and a current or a changing electric field produces a circulating magnetic field. Together with the Lorentz force they are the complete classical theory of electromagnetism; their importance for this history is that they contain a fixed speed, $c$, and so seem to single out a frame of reference.}
+\end{aeq}
+
+\paragraph{Foundation.} Three of the four are the differential form of experimental laws described in Chapter~\ref{ch:em}: Coulomb's law (via Gauss's divergence theorem, Appendix~\ref{app:gauss}), the absence of magnetic poles, and Faraday's law of induction (1831, via Stokes's theorem). The fourth is Ampère's law (1826) \emph{corrected} by Maxwell. Ampère's law alone, $\nabla\times\vect B = \mu_0 \vect J$, is inconsistent: taking its divergence gives $\nabla\cdot\vect J = 0$, contradicting the conservation of charge $\partial\rho/\partial t + \nabla\cdot\vect J = 0$ whenever charge accumulates. Maxwell added the \emph{displacement current} $\mu_0\varepsilon_0\,\partial\vect E/\partial t$; then, using Gauss's law,
+\[
+\nabla\cdot(\nabla\times\vect B) = 0 = \mu_0\nabla\cdot\vect J + \mu_0\varepsilon_0\pd{}{t}\nabla\cdot\vect E = \mu_0\Big(\nabla\cdot\vect J + \pd{\rho}{t}\Big),
+\]
+and consistency is restored. The term was thus introduced on grounds of mathematical coherence before it was directly observed---a pattern that recurs throughout this history.
+\begin{exemplum}{the field of a charged sphere and of a long wire}
+By Gauss's law, the flux of $\vect E$ through a sphere of radius $r$ around a charge $Q$ is $4\pi r^2E = Q/\varepsilon_0$, so $E = Q/(4\pi\varepsilon_0r^2)$: Coulomb's law recovered. A charge of $1\,\mu$C gives $E = 9.0\times10^3$\,V/m at $1$\,m. By Ampère's law, a steady current $I$ in a long straight wire gives $2\pi rB = \mu_0I$; for $I = 10$\,A at $r = 1$\,cm, $B = 2.0\times10^{-4}$\,T, about four times the Earth's magnetic field.
+\end{exemplum}
+
+
+\section{The Electromagnetic Wave Equation}
+
+\begin{aeq}{Electromagnetic Wave Equation}{Maxwell, 1865}\label{box:electromagnetic-wave-equation}
+\begin{equation}
+\nabla^2\vect E - \frac{1}{c^2}\pd{^2\vect E}{t^2} = 0,\qquad c = \frac{1}{\sqrt{\mu_0\varepsilon_0}}.\label{eq:wave}
+\end{equation}
+\fs{\cite{maxwell1865}, Part VI (``Electromagnetic theory of light''), where Maxwell compares $1/\sqrt{\mu_0\varepsilon_0}$ with the measured velocity of light. Hertz's experimental confirmation: \emph{Ann.\ Phys.}\ 34, 551 (1888).}{This is a \emph{wave equation}: its solutions are disturbances of any shape that travel without change at the speed $c$. The second derivative in space ($\nabla^2$, the curvature of the field profile) is balanced against the second derivative in time (the field's acceleration). The coefficient $1/c^2$ is fixed entirely by two constants measured in static laboratory experiments with capacitors and coils, $\varepsilon_0$ and $\mu_0$; that it equals the speed of light identified light as an electromagnetic wave. Because the equation contains $c$ but no velocity of the observer, it holds in only one frame under Newtonian kinematics---the root of the æther problem.}
+\end{aeq}
+
+\begin{proof}[Derivatio]
+In empty space ($\rho = 0$, $\vect J = 0$) take the curl of Faraday's law and use the vector identity $\nabla\times(\nabla\times\vect E) = \nabla(\nabla\cdot\vect E) - \nabla^2\vect E$:
+\[
+\nabla(\nabla\cdot\vect E) - \nabla^2\vect E = -\pd{}{t}(\nabla\times\vect B) = -\mu_0\varepsilon_0\pd{^2\vect E}{t^2}.
+\]
+Since $\nabla\cdot\vect E = 0$, the first term vanishes and \eqref{eq:wave} follows. The same holds for $\vect B$. A plane wave $\vect E = \vect E_0\cos(kx - \omega t)$ satisfies it if $\omega/k = 1/\sqrt{\mu_0\varepsilon_0}$.
+\end{proof}
+\begin{exemplum}{computing $c$, and the size of radio and light waves}
+With $\mu_0 = 4\pi\times10^{-7}$\,H/m and $\varepsilon_0 = 8.854\times10^{-12}$\,F/m, $c = 1/\sqrt{\mu_0\varepsilon_0} = 2.998\times10^8$\,m/s. For a wave $\lambda = c/\nu$: a broadcast signal of $1$\,MHz has $\lambda = 300$\,m; Hertz's oscillators of about $5\times10^8$\,Hz gave waves of $0.6$\,m, which he reflected and focused like light; yellow light of $5.1\times10^{14}$\,Hz has $\lambda = 590$\,nm. All are solutions of the same equation, differing only in scale.
+\end{exemplum}
+
+
+Whether this constant really is the speed of light was a question for experiment, and the evidence came by two independent roads, set out in \S\ref{sec:cmeasure} below.
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[x={(0.62cm,0cm)},y={(0cm,1cm)},z={(-0.42cm,-0.32cm)},scale=1]
+ \draw[arr,thick,ink] (0,0,0) -- (13.6,0,0) node[right,font=\scriptsize] {direction of travel, $x$};
+ \draw[arr,ink!60] (0,0,0) -- (0,1.6,0) node[above,font=\scriptsize] {$\vect E$};
+ \draw[arr,ink!60] (0,0,0) -- (0,0,2.0) node[below left,font=\scriptsize] {$\vect B$};
+ \draw[rubric,thick,domain=0:12.566,samples=120,smooth,variable=\t] plot (\t,{1.15*sin(\t r)},0);
+ \draw[ink,thick,domain=0:12.566,samples=120,smooth,variable=\t] plot (\t,0,{1.4*sin(\t r)});
+ \foreach \t in {0.4,0.8,...,12.4}{\draw[rubric!70,-{Stealth[length=1mm]}] (\t,0,0) -- (\t,{1.15*sin(\t r)},0);
+   \draw[ink!45,-{Stealth[length=1mm]}] (\t,0,0) -- (\t,0,{1.4*sin(\t r)});}
+ \draw[|<->|,faded] (1.571,1.45,0) -- (7.854,1.45,0) node[midway,above,font=\scriptsize] {wavelength $\lambda$};
+ \draw[arr,rubric,thick] (10.6,1.5,0) -- (12.6,1.5,0) node[right,font=\scriptsize,rubric] {$c$};
+\end{tikzpicture}
+\caption{A plane electromagnetic wave, the solution of \eqref{eq:wave}. The electric field $\vect E$ (red) and magnetic field $\vect B$ (black) oscillate in phase, at right angles to each other and to the direction of propagation: the wave is \emph{transverse}. Each field regenerates the other through the two curl equations, and the disturbance advances at $c = 1/\sqrt{\mu_0\varepsilon_0}$. The question of the nineteenth century was: transverse vibrations \emph{of what?}}
+\label{fig:emwave}
+\end{figure}
+
+\input{cmeasure}
+
+\section{The Difficulty: Galilean Non-invariance}
+Under the Galilean transformation $x' = x - vt$, $t' = t$, which relates frames in uniform relative motion in Newtonian mechanics, the derivatives transform as $\partial/\partial x = \partial/\partial x'$ and $\partial/\partial t = \partial/\partial t' - v\,\partial/\partial x'$. The one-dimensional wave operator becomes
+\[
+\pd{^2}{x^2} - \frac{1}{c^2}\pd{^2}{t^2} \;\longrightarrow\; \Big(1 - \frac{v^2}{c^2}\Big)\pd{^2}{x'^2} + \frac{2v}{c^2}\pd{^2}{x'\partial t'} - \frac{1}{c^2}\pd{^2}{t'^2},
+\]
+which is not of the same form. Maxwell's equations therefore appeared to hold in one privileged frame only---the frame of the æther---and in any other frame light should travel at $c \pm v$. It followed that optical or electrical experiments on Earth ought to reveal the Earth's velocity through the æther.
+
+\section{The Experiment of Michelson and Morley}
+Albert A.~Michelson (1881) and then Michelson with Edward W.~Morley (1887, \emph{American Journal of Science} 34, 333) attempted to detect this ``æther wind'' with an interferometer of unprecedented sensitivity (Figura~\ref{fig:mm}).
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.95,line cap=round]
+  % table
+  \fill[gilt!15] (-1.2,-2.9) rectangle (5.6,3.6);
+  \draw[gilt!70,line width=0.5pt] (-1.2,-2.9) rectangle (5.6,3.6);
+  % source
+  \draw[fill=ink!10] (-1.0,-0.25) rectangle (-0.3,0.25); \node[font=\scriptsize,below] at (-0.65,-0.3) {source $S$};
+  % beam splitter
+  \draw[line width=2pt,rubric!70] (1.6,-0.55) -- (2.4,0.55); \node[font=\scriptsize,anchor=north west] at (2.35,-0.2) {half-silvered plate $P$};
+  % mirrors
+  \draw[line width=3pt] (5.2,-0.55) -- (5.2,0.55); \node[font=\scriptsize,right] at (4.55,-0.85) {mirror $M_1$};
+  \draw[line width=3pt] (1.45,3.2) -- (2.55,3.2); \node[font=\scriptsize,anchor=south] at (2,3.3) {mirror $M_2$};
+  % telescope
+  \draw[fill=ink!10] (1.75,-2.6) rectangle (2.25,-1.9); \node[font=\scriptsize,right] at (2.3,-2.3) {telescope $T$};
+  % beams
+  \draw[rubric,thick,arr] (-0.3,0) -- (1.2,0);
+  \draw[rubric,thick] (1.2,0) -- (2,0);
+  \draw[rubric,thick,arr] (2,0.07) -- (3.9,0.07); \draw[rubric,thick] (3.9,0.07)--(5.2,0.07);
+  \draw[rubric,thick,arr] (5.2,-0.07) -- (3.4,-0.07); \draw[rubric,thick](3.4,-0.07)--(2.0,-0.07);
+  \draw[rubric,thick,dashed,arr] (2.07,0) -- (2.07,1.9); \draw[rubric,thick,dashed](2.07,1.9)--(2.07,3.2);
+  \draw[rubric,thick,dashed,arr] (1.93,3.2) -- (1.93,1.4); \draw[rubric,thick,dashed](1.93,1.4)--(1.93,0);
+  \draw[ink,thick,arr] (2,-0.1) -- (2,-1.9);
+  % arms labels
+  \draw[|<->|,faded] (2,-1.25) -- (5.2,-1.25) node[midway,fill=gilt!15,font=\scriptsize] {$L_1$};
+  \draw[|<->|,faded] (0.9,0) -- (0.9,3.2) node[midway,fill=gilt!15,font=\scriptsize] {$L_2$};
+  % aether wind
+  \foreach \y in {1.4,1.8,2.2}{\draw[faded,-{Stealth},decorate,decoration={snake,amplitude=0.6pt,segment length=6pt}] (5.4,\y)--(3.2,\y);}
+  \node[font=\scriptsize\itshape,faded] at (4.3,2.6) {supposed æther wind};
+  \draw[arr,thick] (-0.9,1.6) -- (0.1,1.6) node[above,font=\scriptsize] {$\vect v$ (Earth)};
+\end{tikzpicture}
+\caption{Michelson's interferometer of 1887. Light from $S$ is divided at $P$; one beam runs along the arm parallel to the Earth's motion to $M_1$, the other across it to $M_2$. On recombining in $T$ the beams interfere. In the actual apparatus the paths were folded by multiple mirrors to an effective length of about 11\,m, and the stone slab floated on mercury so that it could be turned smoothly.}
+\label{fig:mm}
+\end{figure}
+
+\begin{aeq}{Michelson--Morley Expected Fringe Shift}{Michelson \& Morley, 1887}\label{box:michelson-morley-expected-fringe-shift}
+\begin{equation}
+\Delta N \;\approx\; \frac{2L}{\lambda}\,\frac{v^2}{c^2}.\label{eq:mm}
+\end{equation}
+\fs{\cite{michelson1887}, where the two path times and the expected displacement of 0.4 fringe are calculated before the observations are reported. The 1881 version, with an error in the transverse path corrected by Lorentz, is in \emph{Am.\ J.\ Sci.}\ (3) 22, 120 (1881).}{$\Delta N$ is the number of interference fringes by which the pattern should shift when the instrument is turned through $90^\circ$; $L$ is the arm length, $\lambda$ the wavelength of the light, and $v/c$ the ratio of the Earth's speed through the æther to the speed of light. The effect is of \emph{second order} in $v/c$---proportional to $(v/c)^2 \approx 10^{-8}$---because to first order the delays on the outward and return journeys cancel. Michelson's achievement was an instrument able to detect this tiny quantity; the prediction rests only on Galilean addition of velocities in a stationary æther, and its failure therefore tested that assumption directly.}
+\end{aeq}
+
+\begin{proof}[Derivatio]
+Let the apparatus move with velocity $v$ through a stationary æther along arm 1 (length $L_1$). Going out, light approaches the receding mirror at relative speed $c - v$; returning, at $c + v$. The round trip takes
+\[
+t_1 = \frac{L_1}{c-v} + \frac{L_1}{c+v} = \frac{2L_1}{c}\,\frac{1}{1-\beta^2},\qquad \beta = \frac{v}{c}.
+\]
+Along arm 2, perpendicular to the motion, the light must be aimed slightly upstream; in the æther frame it traverses the hypotenuse of a right triangle whose sides are $L_2$ and $v t_2/2$. Hence $(ct_2/2)^2 = L_2^2 + (vt_2/2)^2$, giving
+\[
+t_2 = \frac{2L_2}{c}\,\frac{1}{\sqrt{1-\beta^2}}.
+\]
+With $L_1 = L_2 = L$ and expanding to second order in $\beta$,
+\[
+\Delta t = t_1 - t_2 = \frac{2L}{c}\Big[(1 + \beta^2 + \dots) - (1 + \tfrac12\beta^2 + \dots)\Big] \approx \frac{L}{c}\beta^2.
+\]
+Rotating the apparatus through $90^\circ$ exchanges the roles of the arms, so the total change of path difference is $2c\,\Delta t = 2L\beta^2$, and the number of fringes passing the crosshair is $\Delta N = 2L\beta^2/\lambda$.
+\end{proof}
+
+With $L \approx 11$\,m, $\lambda \approx 5.9\times10^{-7}$\,m (sodium light), and $v \approx 3\times10^{4}$\,m/s (the Earth's orbital speed, so that $\beta^2 \approx 10^{-8}$), one expects $\Delta N \approx 0.37$, which Michelson rounded to $0.4$ of a fringe. The observed displacement was less than a twentieth of this, and probably less than a fortieth, with no regular dependence on the orientation or on the time of day or season. The æther wind was not there.
+
+\begin{notanda}
+The null result is a \emph{negative} experimental fact: it shows that a predicted effect of absolute motion is absent. It does not, by itself, tell which premise of the prediction to abandon. Three answers were proposed in turn: (i) the Earth drags the æther with it (Stokes; refuted by stellar aberration); (ii) bodies moving through the æther are physically shortened by just the amount required (FitzGerald, Lorentz: Chapter~\ref{ch:lorentz}); (iii) the notion of a privileged rest frame is to be abandoned altogether, together with absolute simultaneity (Einstein: Chapter~\ref{ch:einstein}). The second preserves an absolute frame that is in principle undetectable; the third removes it. The choice between them is not compelled by this experiment alone, and is partly a matter of the principle of economy.
+\end{notanda}

@@ -21,42 +21,91 @@
       "file": "data/recertification/DT-1925-I.json",
       "date": "2026-11-28",
       "source_doc": "Relativity Text.html / Urbano-EinsteinSantoToms-1925.pdf",
-      "status": "Collated & Continuity-Audited"
+      "status": "Collated & Continuity-Audited",
+      "checked_against_repo_data": "Fix applies to the collated export (Relativity Text.html); the canonical data/divus_thomas.json already has the sentence whole."
     },
     {
       "id": "DT-1925-II",
       "file": "data/recertification/DT-1925-II.json",
       "date": "2026-11-28",
       "source_doc": "Relativity Text.html / Urbano-EinsteinSantoToms-1925 (1).pdf",
-      "status": "Collated & Continuity-Audited"
+      "status": "Collated & Continuity-Audited",
+      "checked_against_repo_data": "Audit of the collated export; data/divus_thomas.json unchanged."
     },
     {
       "id": "URBANO-EN-C1-C2",
       "file": "data/recertification/URBANO-EN-C1-C2.json",
       "date": "2026-11-28",
       "source_doc": "Urbano_Einstein_and_St_Thomas_EN.pdf",
-      "status": "Collated & Continuity-Audited"
+      "status": "Collated & Continuity-Audited",
+      "checked_against_repo_data": "Audit of the English PDF export; data/book_data.json unchanged."
     },
     {
       "id": "URBANO-EN-C3-AP",
       "file": "data/recertification/URBANO-EN-C3-AP.json",
       "date": "2026-11-28",
       "source_doc": "Urbano_Einstein_and_St_Thomas_EN.pdf",
-      "status": "Collated & Continuity-Audited"
+      "status": "Collated & Continuity-Audited",
+      "checked_against_repo_data": "Based on the early-November English PDF (pp. 1-113): in data/book_data.json every item of Cap. III Arts. II-VI and the Apéndice has English."
     },
     {
       "id": "V28-LEDGER",
       "file": "data/recertification/V28-LEDGER.json",
       "date": "2026-11-28",
       "source_doc": "Draft Translation set.pdf (2026-11-12 V28)",
-      "status": "Collated & Continuity-Audited"
+      "status": "Collated & Continuity-Audited",
+      "checked_against_repo_data": "Agrees with data/book_data.json (33 sections; 22 + 14 + 6 Divus Thomas modules). Word totals differ slightly by counting method (scan: 113,435)."
     },
     {
       "id": "MENSURA-PROLEGOMENA-C13",
       "file": "data/recertification/MENSURA-PROLEGOMENA-C13.json",
       "date": "2026-11-28",
       "source_doc": "Mensura_Numerus_Pondus_Relativity_and_Quantum_Theory.pdf",
-      "status": "Collated & Continuity-Audited"
+      "status": "Collated & Continuity-Audited",
+      "checked_against_repo_data": "Audits the 2 November treatise PDF (Cap. I-XIII, before the new Chapter I and renumbering); the current sources are in treatise/."
     }
-  ]
+  ],
+  "scan_report": "data/recertification/scan_report.json",
+  "scan_summary": {
+    "clean": [
+      "C1A1",
+      "C1A2",
+      "C1A5",
+      "C3A5",
+      "C3A6",
+      "APENDICE",
+      "AP1",
+      "AP2",
+      "AP3",
+      "AP4",
+      "AP5",
+      "AP6",
+      "AP7",
+      "AP8",
+      "AP9"
+    ],
+    "minor": [
+      "INTRO",
+      "C1P",
+      "C1A3",
+      "C1A4",
+      "C1A6",
+      "C3A5b"
+    ],
+    "restructure": [
+      "C2P",
+      "C2A1",
+      "C2A2",
+      "C2A3",
+      "C2A4",
+      "C2A5",
+      "C2A6",
+      "C3P",
+      "C3A1",
+      "C3A2",
+      "C3A3",
+      "C3A4"
+    ]
+  },
+  "scan_note": "Structural scan of data/book_data.json (tools/scan_recertify.py, 2026-11-28). The records in completed_files describe audits of exported copies; the sections listed under scan_summary.restructure still need restructuring in data/book_data.json itself."
 }

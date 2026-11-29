@@ -1,0 +1,113 @@
+\caput{De Broglie: Waves of Matter}{De Broglie, 1923--1924: The Waves of Matter, Deduced from Relativity}
+{Ipse enim dedit mihi horum quae sunt scientiam veram: ut sciam dispositionem orbis terrarum, et virtutes elementorum.}
+{For he hath given me the true knowledge of the things that are: to know the disposition of the whole world, and the virtues of the elements.}
+{Sap.\ vii.\ 17}
+\label{ch:debroglie}
+
+\quaestio{What is it that moves?}{---Matter itself has a wave nature; and identical particles cannot be told apart.}
+\initium{L}{ouis de Broglie}, a younger son of a ducal family, turned from history to physics and, after wartime service at the radio station of the Eiffel Tower, reasoned in reverse from Einstein: if light waves have particle properties, should not particles have wave properties? His notes in the \emph{Comptes Rendus} of September and October 1923 and his doctoral thesis \emph{Recherches sur la théorie des quanta} (Paris, 25 November 1924; \emph{Annales de Physique} 3, 22, 1925) built this symmetry directly on the special theory of relativity.
+
+\section{The Argument from Relativity}
+De Broglie supposed that every particle of rest mass $m$ possesses an internal periodic phenomenon of frequency $\nu_0$ given by
+\[
+h\nu_0 = mc^2,
+\]
+combining Planck's quantum with Einstein's rest energy. To an observer who sees the particle move with speed $v$ two things happen. By time dilation the internal clock runs slow: its frequency appears as $\nu_1 = \nu_0/\gamma$. But by $E = \gamma mc^2$ the energy, and so the frequency associated with it, appears as $\nu = \gamma\nu_0$. The two conflict.
+
+De Broglie resolved the conflict by associating with the particle a \emph{wave} of frequency $\nu = \gamma\nu_0$ extended through space, whose phase in the observer's frame is $\nu(t - x/V)$, and requiring that the internal clock remain in phase with the wave at the particle's position $x = vt$:
+\[
+\nu_1 t = \nu\Big(t - \frac{vt}{V}\Big)\;\Longrightarrow\;\frac{\nu_0}{\gamma} = \gamma\nu_0\Big(1 - \frac{v}{V}\Big)\;\Longrightarrow\;V = \frac{c^2}{v}.
+\]
+He called this the \emph{harmony of phases}. The wave travels faster than light, but carries no energy; the particle's speed is that of the wave-group, as shown below.
+
+\begin{aeq}{De Broglie Relations}{de Broglie, 1923--1924}\label{box:de-broglie-relations}
+\begin{equation}
+E = h\nu = \hbar\omega,\qquad \vect p = \frac{h}{\lambda}\,\hat{\vect n} = \hbar\vect k.\label{eq:debroglie}
+\end{equation}
+\fs{\cite{debroglie1924}, ch.~I (``L'onde de phase'') and ch.~II; first in de Broglie, \emph{C.\ R.\ Acad.\ Sci.}\ 177, 507 (1923). Confirmation: \cite{davisson1927}; G.~P.~Thomson and A.~Reid, \emph{Nature} 119, 890 (1927).}{The energy $E$ of a particle is proportional to the frequency $\nu$ of an associated wave, and its momentum $p$ is inversely proportional to the wavelength $\lambda$, the constant of proportionality in both being Planck's constant. For light these relations were already known (Planck--Einstein); de Broglie asserted them for all matter. In four-dimensional form they say that the four-momentum is $\hbar$ times the wave four-vector, so they hold in every inertial frame. The wavelength of an electron accelerated through $100$\,V is about $1.2\times10^{-10}$\,m, the spacing of atoms in a crystal---which is why crystals diffract electrons.}
+\end{aeq}
+\begin{proof}[Derivatio]
+The wavelength is $\lambda = V/\nu = (c^2/v)/(\gamma mc^2/h) = h/(\gamma mv) = h/p$. In four-dimensional form, the four-momentum $P^\mu = (E/c,\vect p)$ and the wave four-vector $K^\mu = (\omega/c, \vect k)$ are proportional, $P^\mu = \hbar K^\mu$, a relation that holds in every frame if it holds in one. The phase $K_\mu x^\mu = \vect k\cdot\vect x - \omega t$ is a Lorentz scalar.
+\end{proof}
+\begin{exemplum}{electrons, neutrons and cricket balls}
+An electron accelerated through $100$\,V has $p = \sqrt{2meV} = 5.40\times10^{-24}$\,kg\,m/s and $\lambda = h/p = 0.123$\,nm, comparable to atomic spacings in crystals. A neutron at thermal speed ($2200$\,m/s) has $\lambda = 0.18$\,nm and is likewise diffracted. A cricket ball of $0.16$\,kg at $30$\,m/s has $\lambda = 1.4\times10^{-34}$\,m, some $10^{19}$ times smaller than a nucleus: the wave nature of everyday bodies is utterly unobservable.
+\end{exemplum}
+
+
+\begin{aeq}{Group Velocity Equals Particle Velocity}{de Broglie, 1924}\label{box:group-velocity-equals-particle-velocity}
+\begin{equation}
+v_{\text{group}} = \tdiff{\omega}{k} = \tdiff{E}{p} = \frac{pc^2}{E} = v,\qquad v_{\text{phase}} = \frac{\omega}{k} = \frac{E}{p} = \frac{c^2}{v}.\label{eq:group}
+\end{equation}
+\fs{\cite{debroglie1924}, ch.~I, where the theorem is stated as the identity of the particle's velocity with Rayleigh's group velocity. The concept of group velocity: W.~R.~Hamilton (1839); Lord Rayleigh, \emph{The Theory of Sound} (London, 1877).}{A wave of a single frequency has a \emph{phase velocity} $\omega/k$, the speed of its crests; a localized packet formed from many waves moves with the \emph{group velocity} $\dd\omega/\dd k$. For de Broglie waves the phase velocity is $c^2/v$, faster than light, but carries no energy or signal. The group velocity, which does carry energy, equals exactly the velocity $v$ of the particle. This removes the apparent conflict with relativity and identifies the particle with the moving wave-packet: the particle travels where the waves reinforce one another.}
+\end{aeq}
+\begin{proof}
+From \eqref{eq:Ep}, $E\,\dd E = c^2p\,\dd p$, so \[\tdiff{E}{p} = \frac{pc^2}{E} = \frac{\gamma mvc^2}{\gamma mc^2} = v.\] A localized packet formed by superposing waves of neighbouring $k$ moves with the group velocity $\dd\omega/\dd k$ (Hamilton, 1839; Rayleigh, 1877), which by \eqref{eq:debroglie} equals $\dd E/\dd p$. The product $v_{\text{phase}}\,v_{\text{group}} = c^2$.
+\end{proof}
+\begin{exemplum}{the $54$\,eV electrons of Davisson and Germer}
+An electron of $54$\,eV moves at $v = \sqrt{2K/m} = 4.36\times10^6$\,m/s. Its de Broglie wave-crests move at $c^2/v = 2.06\times10^{10}$\,m/s, sixty-nine times faster than light, but the packet---and with it the electron's charge, energy and probability---moves at the group velocity $4.36\times10^6$\,m/s.
+\end{exemplum}
+
+
+\section{Bohr's Orbits Explained}
+If the electron in a Bohr orbit is accompanied by a wave, the wave must return in phase after one revolution: the circumference must hold an integral number of wavelengths,
+\begin{equation}
+2\pi r = n\lambda = n\frac{h}{mv}\;\Longrightarrow\; mvr = n\hbar.\label{eq:standing}
+\end{equation}
+Bohr's arbitrary quantization condition becomes a condition of \emph{resonance}, like that of a vibrating string. More generally, the Sommerfeld condition $\oint p\,\dd q = nh$ is $\oint \dd q/\lambda = n$. The integers of the quantum theory now appear for the same reason they appear in the overtones of a violin.
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[scale=0.95]
+ \begin{scope}
+  \draw[faded,dashed] (0,0) circle (1.6); \fill[ink] (0,0) circle (0.07);
+  \draw[rubric,thick,domain=0:360,samples=300,smooth,variable=\t] plot ({(1.6+0.28*sin(5*\t))*cos(\t)},{(1.6+0.28*sin(5*\t))*sin(\t)});
+  \node[font=\scriptsize,align=center] at (0,-2.4) {(a) $2\pi r = 5\lambda$: the wave\\closes on itself, $n = 5$};
+ \end{scope}
+ \begin{scope}[xshift=5.2cm]
+  \draw[faded,dashed] (0,0) circle (1.6); \fill[ink] (0,0) circle (0.07);
+  \draw[ink,thick,domain=0:700,samples=400,smooth,variable=\t] plot ({(1.6+0.28*exp(-\t/500)*sin(4.5*\t))*cos(\t)},{(1.6+0.28*exp(-\t/500)*sin(4.5*\t))*sin(\t)});
+  \node[font=\scriptsize,align=center] at (0,-2.4) {(b) $2\pi r = 4.5\lambda$: successive\\circuits interfere destructively};
+ \end{scope}
+\end{tikzpicture}
+\caption{De Broglie's explanation of Bohr's quantum condition. (a) When the circumference of the orbit is a whole number of wavelengths, the electron's wave meets itself in phase after each revolution and forms a stable standing wave; this gives $mvr = n\hbar$ \eqref{eq:standing}. (b) For any other radius the wave arrives out of phase on each circuit and cancels itself: no stationary state exists. The integers of the quantum theory become the integers of resonance.}
+\label{fig:standing}
+\end{figure}
+
+\section{Experimental Confirmation}
+De Broglie suggested that electrons passing through a small aperture should show diffraction. In 1927 Clinton Davisson and Lester Germer at the Bell Telephone Laboratories, scattering $54$\,eV electrons from a single crystal of nickel, found a sharp intensity maximum at $50^\circ$ (\emph{Phys.\ Rev.}\ 30, 705). Treating the surface rows of atoms ($d = 2.15$\,Å) as a grating, $d\sin\theta = \lambda$ gives $\lambda = 1.65$\,Å; de Broglie's formula gives
+\[
+\lambda = \frac{h}{\sqrt{2mK}} = \frac{6.63\times10^{-34}}{\sqrt{2(9.11\times10^{-31})(54\times1.60\times10^{-19})}} = 1.67\ \text{Å}.
+\]
+In the same year George Paget Thomson and Alexander Reid at Aberdeen obtained Debye--Scherrer rings by passing fast electrons through thin metal films (\emph{Nature} 119, 890). Stern and Estermann diffracted helium atoms and hydrogen molecules from crystals of lithium fluoride (1929--30). De Broglie received the Nobel Prize in 1929; Davisson and Thomson shared it in 1937. It has been remarked that J.~J.~Thomson received the prize for showing the electron to be a particle, and his son for showing it to be a wave.
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[scale=1]
+ \begin{scope}
+  \fill[ink!25] (-1.6,-0.25) rectangle (1.6,0); \node[font=\tiny] at (0,-0.45) {nickel crystal};
+  \foreach \x in {-1.4,-1.0,...,1.4}{\fill[ink] (\x,-0.05) circle (0.05);}
+  \draw[rubric,thick,arr] (0,2.6) -- (0,0.05) node[pos=0.1,right,font=\tiny,rubric] {54 eV electrons};
+  \foreach \a in {20,35,50,65}{\draw[ink!40,arr] (0,0.05) -- ({1.9*sin(\a)},{0.05+1.9*cos(\a)});}
+  \draw[rubric,very thick,arr] (0,0.05) -- ({2.4*sin(50)},{0.05+2.4*cos(50)}) node[right,font=\tiny,rubric] {$50^\circ$};
+  \node[font=\scriptsize,align=center] at (0,-1.15) {(a) normal incidence on the\\$(111)$ face};
+ \end{scope}
+ \begin{scope}[xshift=4.6cm,yshift=-0.2cm]
+  \foreach \r in {0.85,1.7}{\draw[ink!30] (0,0) -- (0,\r) arc (90:0:\r);}
+  \foreach \a in {0,30,60,90}{\draw[ink!30] (0,0) -- ({1.9*sin(\a)},{1.9*cos(\a)}); \node[font=\tiny,ink!60] at ({2.15*sin(\a)},{2.15*cos(\a)}) {$\a^\circ$};}
+  \draw[rubric,very thick] plot[smooth] coordinates {(0.000,0.760) (0.026,0.759) (0.053,0.758) (0.079,0.754) (0.106,0.750) (0.131,0.745) (0.157,0.738) (0.182,0.730) (0.207,0.721) (0.231,0.712) (0.255,0.701) (0.278,0.688) (0.301,0.676) (0.322,0.662) (0.344,0.647) (0.364,0.631) (0.384,0.615) (0.406,0.601) (0.431,0.593) (0.471,0.603) (0.540,0.644) (0.657,0.730) (0.830,0.859) (1.037,1.001) (1.222,1.100) (1.318,1.106) (1.286,1.005) (1.146,0.832) (0.959,0.647) (0.790,0.493) (0.673,0.388) (0.609,0.324) (0.581,0.283) (0.571,0.254) (0.568,0.230) (0.568,0.207) (0.567,0.184) (0.565,0.162) (0.563,0.140) (0.559,0.119) (0.555,0.098) (0.550,0.077) (0.544,0.057) (0.538,0.037) (0.530,0.018) (0.522,0.000)};
+  \fill[ink] (0,0) circle (1.2pt);
+  \node[font=\scriptsize,align=center] at (0.9,-0.95) {(b) intensity against angle:\\a ``spur'' at $50^\circ$};
+ \end{scope}
+\end{tikzpicture}
+\caption{The Davisson--Germer experiment (1927). (a) A beam of $54$\,eV electrons strikes a nickel crystal perpendicularly; the rows of surface atoms, $2.15$\,Å apart, act as a diffraction grating. (b) A polar plot of scattered intensity against angle (drawn schematically after Davisson and Germer's curves) shows a sharp maximum at $50^\circ$, where $d\sin\theta = \lambda$ with $\lambda = 1.65$\,Å---agreeing with de Broglie's $h/p = 1.67$\,Å. Particles of matter interfere as waves do.}
+\label{fig:davisson}
+\end{figure}
+
+\begin{notanda}
+The matter wave was introduced by an argument of mathematical harmony---the demand that Planck's relation and Einstein's relativity be mutually consistent---rather than by any experiment. What the wave \emph{is} de Broglie did not decide: at first a ``fictitious'' wave guiding the particle, later (1927) a ``pilot wave'' in a ``double solution''. The question of the ontological status of the wave was thereby bequeathed to Schrödinger, who took it for a real vibration of matter, and to Born, who took it for a wave of probability (Chapter~\ref{ch:wave}).
+\end{notanda}
+
+\input{bose}
+

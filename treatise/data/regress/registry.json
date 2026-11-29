@@ -1,0 +1,137 @@
+{
+ "kepler": {
+  "file": "kepler.csv",
+  "x": "a",
+  "y": "T",
+  "xtransform": "log10",
+  "ytransform": "log10",
+  "sig": 4,
+  "xrange": [
+   -0.5,
+   1.05
+  ],
+  "derived": {
+   "T1": "10**intercept",
+   "k": "slope"
+  }
+ },
+ "spec_p1_convex_uv": {
+  "file": "spec_p1_convex_uv.csv",
+  "x": "u",
+  "y": "v",
+  "sig": 3,
+  "xtransform": "hinv",
+  "ytransform": "hinv",
+  "xrange": [
+   0,
+   5.5
+  ],
+  "derived": {
+   "f": "100/intercept",
+   "xint": "-intercept/slope"
+  }
+ },
+ "spec_p4_concave_lens": {
+  "file": "spec_p4_concave_lens.csv",
+  "x": "u",
+  "y": "v",
+  "sig": 3,
+  "xtransform": "hinv",
+  "ytransform": "hinv",
+  "xrange": [
+   6,
+   13
+  ],
+  "derived": {
+   "f": "100/intercept"
+  }
+ },
+ "spec_p5_concave_mirror": {
+  "file": "spec_p5_concave_mirror.csv",
+  "x": "u",
+  "y": "v",
+  "sig": 3,
+  "xtransform": "hinv",
+  "ytransform": "hinv",
+  "xrange": [
+   2,
+   9
+  ],
+  "derived": {
+   "f": "100/intercept",
+   "xint": "-intercept/slope"
+  }
+ },
+ "coulomb1785": {
+  "file": "coulomb1785.csv",
+  "x": "sep",
+  "y": "tors",
+  "xtransform": "log10",
+  "ytransform": "log10",
+  "sig": 3,
+  "xrange": [
+   0.85,
+   1.65
+  ],
+  "derived": {
+   "expo": "-slope"
+  }
+ },
+ "ohm1826": {
+  "file": "ohm1826.csv",
+  "x": "x",
+  "y": "X",
+  "ytransform": "inv",
+  "sig": 4,
+  "xrange": [
+   0,
+   140
+  ],
+  "derived": {
+   "a": "1/slope",
+   "b": "intercept/slope"
+  }
+ },
+ "spec_p8_ohm": {
+  "file": "spec_p8_ohm.csv",
+  "x": "I",
+  "y": "V",
+  "sig": 3,
+  "xrange": [
+   0,
+   0.45
+  ],
+  "derived": {
+   "Rcm": "slope/60"
+  }
+ },
+ "spec_p10_gradient": {
+  "file": "spec_p10_gradient.csv",
+  "x": "l",
+  "y": "V",
+  "sig": 3,
+  "xrange": [
+   0,
+   380
+  ],
+  "derived": {
+   "k": "slope*100",
+   "rho": "slope*100*1.963e-7/0.300"
+  }
+ },
+ "spec_pd6_discharge": {
+  "file": "spec_pd6_discharge.csv",
+  "x": "t",
+  "y": "V",
+  "sig": 3,
+  "ytransform": "ln",
+  "xrange": [
+   0,
+   125
+  ],
+  "derived": {
+   "tau": "-1/slope",
+   "V0": "math.exp(intercept)"
+  }
+ }
+}

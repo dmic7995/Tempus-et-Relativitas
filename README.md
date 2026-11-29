@@ -15,10 +15,16 @@ Tempus-et-Relativitas/
 │   ├── styles.css                  # Mensura parchment + Nocturne candlelit styles
 │   └── app.js                      # Nested tabs, phase tracker, recertification matrix, bilingual reader
 ├── data/
+│   ├── book_data.json              # Full bilingual edition (intro / caps / apendice), from the artifact
+│   ├── divus_thomas.json           # The three Divus Thomas articles in modules
+│   ├── book_apparatus.json         # Per-section QA, glossary, syllogisms
+│   ├── divus_thomas_collation.json # Collation extracts (formerly book_data.json)
 │   ├── mensura_phases.json         # 27-phase Mensura implementation ledger & run history
 │   ├── urbano_status.json          # 33-section book coverage & Divus Thomas module manifest
 │   └── recertification/
 │       └── manifest.json           # Per-section recertification status (disjointed/abrupt paragraph QA)
+├── treatise/                       # Mensura LaTeX sources, data, tools and fonts (see treatise/README.md)
+├── .github/workflows/site.yml      # Builds both Parts, runs the checks, deploys docs/ + data/ + PDFs to Pages
 ├── tools/
 │   └── scan_recertify.py           # Stage 2 & 4 structural/semantic recertification scanner
 ├── skills/
@@ -30,10 +36,13 @@ Tempus-et-Relativitas/
 
 ## Enabling GitHub Pages
 
+The site is deployed by the *Treatise and site* workflow, which adds `data/` and the freshly built PDFs to `docs/`
+(Pages serving `/docs` from a branch cannot reach `data/`, which lies outside it).
+
 1. Open **Settings → Pages** in `dmic7995/Tempus-et-Relativitas`.
-2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-3. Select branch **`main`** and folder **`/docs`**, then click **Save**.
-4. Your site will publish at **`https://dmic7995.github.io/Tempus-et-Relativitas/`**.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Push to `main` (or run the workflow by hand from the Actions tab).
+4. The site publishes at **`https://dmic7995.github.io/Tempus-et-Relativitas/`**.
 
 ## Importing `book_data.json` & Daily Recertification Files
 

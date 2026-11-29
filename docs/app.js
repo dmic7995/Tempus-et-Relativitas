@@ -46,25 +46,67 @@
   wireSubtabs('data-texts-tab', 'subpanel');
 
   // Load JSON datasets
+<<<<<<< HEAD
+  // On Pages the workflow copies data/ beside the site (data/...); opened from the repo it is one level up (../data/...).
+  const loadJson = async (path) => {
+    for (const p of [path, '../' + path]) {
+      try {
+        const r = await fetch(p);
+        if (r.ok) return await r.json();
+      } catch (_) { /* try the next location */ }
+=======
   const loadJson = async (relPath) => {
     for (const candidate of ['./' + relPath, '../' + relPath]) {
       try {
         const r = await fetch(candidate);
         if (r.ok) return await r.json();
       } catch (_) {}
+>>>>>>> main
     }
     return null;
   };
 
+<<<<<<< HEAD
+  const [mensura, urbano, recert, bookData, dtData, build] = await Promise.all([
+=======
   const [mensura, urbano, recert, bookData, dtData, urbanoLedger, mensuraNotes] = await Promise.all([
+>>>>>>> main
     loadJson('data/mensura_phases.json'),
     loadJson('data/urbano_status.json'),
     loadJson('data/recertification/manifest.json'),
     loadJson('data/book_data.json'),
+<<<<<<< HEAD
+    loadJson('data/divus_thomas.json'),
+    (async () => { try { const r = await fetch('pdf/build.json'); return r.ok ? await r.json() : null; } catch (_) { return null; } })()
+=======
     loadJson('data/thomist/divus_thomas_1925_1927.json'),
     loadJson('data/thomist/urbano_1926_edition_ledger.json'),
     loadJson('data/thomist/mensura_thomist_notes.json')
+>>>>>>> main
   ]);
+
+  // The edition's own markup (note numbers, formulas, italics, figures) is kept; everything else is shown as text.
+  const ALLOWED = /^(sup|sub|i|b|em|strong|br|span|small)$/i;
+  const richText = (html) => {
+    const src = String(html ?? '');
+    if (/^\s*<svg[\s>]/i.test(src)) return src;              // figures redrawn for the edition (repository data)
+    const tpl = document.createElement('template');
+    tpl.innerHTML = src;
+    const walk = (node) => {
+      [...node.childNodes].forEach((ch) => {
+        if (ch.nodeType === 1) {
+          if (!ALLOWED.test(ch.tagName)) { ch.replaceWith(document.createTextNode(ch.textContent)); return; }
+          [...ch.attributes].forEach((a) => { if (!(a.name === 'class' && /^(eq|fn)$/.test(a.value))) ch.removeAttribute(a.name); });
+          walk(ch);
+        } else if (ch.nodeType !== 3) ch.remove();
+      });
+    };
+    walk(tpl.content);
+    return tpl.innerHTML;
+  };
+  const nextPhase = mensura ? (mensura.phases || []).find((p) => p.status !== 'Done') : null;
+  const nextLabel = nextPhase ? `Phase ${nextPhase.phase}` : '—';
+  const nextWork = nextPhase ? nextPhase.work : 'All phases complete';
 
   const kpi = (label, val, sub) =>
     `<div class="kpi"><div class="kpi-label">${esc(label)}</div><div class="kpi-val">${esc(val)}</div><div class="kpi-sub">${esc(sub)}</div></div>`;
@@ -73,9 +115,15 @@
   if (mensura && urbano) {
     $('#overview-kpis').innerHTML = [
       kpi('Mensura Complete', `${mensura.overall_complete_pct}%`, `${mensura.completed_phases} of ${mensura.total_phases} phases done`),
+<<<<<<< HEAD
+      kpi('Next Treatise Phase', nextLabel, nextWork),
+      kpi('Urbano English Coverage', `${urbano.summary.english_coverage_pct ?? '—'}%`, `${urbano.summary.book_sections_total} sections + ${urbano.summary.divus_thomas_modules} Divus Thomas modules`),
+      kpi('Sections to Restructure', `${urbano.summary.sections_to_restructure ?? '—'}`, 'From the scan of data/book_data.json')
+=======
       kpi('Next Treatise Phase', 'Phase 5', 'Chapter III: The Æther and Maxwell'),
       kpi('Urbano Book Coverage', `${urbano.summary.verified_sections_in_v28_report} / ${urbano.summary.book_sections_total}`, `${urbano.summary.divus_thomas_modules} Divus Thomas modules`),
       kpi('Recertified Ledgers', `${(recert?.completed_files || []).length}`, 'Audited across ES/EN & Divus Thomas')
+>>>>>>> main
     ].join('');
   }
 
@@ -85,9 +133,11 @@
       kpi('Overall Complete', `${mensura.overall_complete_pct}%`, 'Weighted by estimated pages'),
       kpi('Phases Complete', `${mensura.completed_phases} / ${mensura.total_phases}`, 'Phases 0 to 26'),
       kpi('Implementation Runs', `${mensura.runs.length}`, `Latest run: ${mensura.runs[mensura.runs.length - 1]?.date || '—'}`),
-      kpi('Next Up', 'Phase 5', 'Chapter III: The Æther and Maxwell')
+      kpi('Next Up', nextLabel, nextWork)
     ].join('');
 
+    const strip = $('#phase-strip-note');
+    if (strip) strip.textContent = `Crimson bars mark completed phases (${mensura.completed_phases} of ${mensura.total_phases}, ${mensura.overall_complete_pct}% weighted). Hover any segment for details.`;
     const totalW = mensura.phases.reduce((a, p) => a + (p.weight || 0), 0) || 1;
     $('#phase-strip').innerHTML = mensura.phases.map((p) => {
       const pct = (p.weight / totalW) * 100;
@@ -122,14 +172,45 @@
     renderPhases();
   }
 
+<<<<<<< HEAD
+  // Treatise Tab (pdf/build.json is written by the workflow after each build)
+  const tHost = $('#treatise-host');
+  if (tHost) {
+    if (!build) {
+      tHost.innerHTML = `<div class="box"><h3>Awaiting the first build</h3><p>The PDFs are compiled from <code>treatise/</code> by the <em>Treatise and site</em> workflow and published here with each push to <code>main</code>.</p></div>`;
+    } else {
+      const P = build.pars_prima, S = build.pars_secunda;
+      $('#treatise-kpis').innerHTML = [
+        kpi('Pars Prima', `${P.pages ?? '—'} pp.`, 'Prolegomena, Chapters I–XIV, Fontes'),
+        kpi('Pars Secunda', `${S.pages ?? '—'} pp.`, 'Epilogue, Appendices A–G'),
+        kpi('Experiments & Models', `${(P.experiments_and_models || 0) + (S.experiments_and_models || 0)}`, 'Experimenta, Opera, Usus'),
+        kpi('Last Build', build.built_at.slice(0, 10), build.commit ? `commit ${build.commit}` : '')
+      ].join('');
+      const list = (part, file, name) => `
+        <div class="box"><h3><a href="pdf/${esc(file)}">${esc(name)}</a> <span style="font-size:0.85rem;color:var(--soft)">(PDF, ${esc(part.pages ?? '?')} pages)</span></h3>
+        <div class="table-wrap"><table><thead><tr><th></th><th>Chapter</th><th>Page</th></tr></thead><tbody>
+        ${part.chapters.map((c) => `<tr><td>${esc(c.label)}</td><td>${esc(c.title)}</td><td>${esc(c.page)}</td></tr>`).join('')}
+        </tbody></table></div></div>`;
+      tHost.innerHTML = list(P, build.files.pars_prima, 'Pars Prima: Doctrina') + list(S, build.files.pars_secunda, 'Pars Secunda: Fructus et Instrumenta');
+    }
+  }
+
+  // Urbano & Recertification Tab
+=======
   // Branch 1: Tracking & Progress Analytics -> Urbano Coverage & Recertification
+>>>>>>> main
   if (urbano) {
     const recertMap = new Map((recert?.completed_files || []).map((x) => [x.id, x]));
     $('#urbano-kpis').innerHTML = [
       kpi('Book Sections', `${urbano.summary.book_sections_total}`, 'INTRO, Cap. I–III, Apéndice'),
       kpi('Divus Thomas Modules', `${urbano.summary.divus_thomas_modules}`, '3 original treatises digitized'),
+<<<<<<< HEAD
+      kpi('Scan Clean', `${urbano.summary.sections_scan_clean ?? '—'}`, 'No flags from tools/scan_recertify.py'),
+      kpi('To Restructure', `${urbano.summary.sections_to_restructure ?? '—'}`, 'Page-chunked OCR items; see the report')
+=======
       kpi('V28 Verified Words', `${Number(urbano.summary.book_spanish_words_v28 || 0).toLocaleString()}`, 'Spanish text audited in V28'),
       kpi('Recertified Ledgers', `${recertMap.size}`, 'Verified via scan_recertify.py')
+>>>>>>> main
     ].join('');
 
     const groups = [...new Set(urbano.sections.map((s) => s.group))];
@@ -146,7 +227,11 @@
         const rc = recertMap.get(s.id);
         const rcLabel = rc ? `Recertified (${rc.date})` : s.recert_status;
         const enCls = /Complete|Verified/i.test(s.en_status) ? 'b-done' : /Partial|Backlog/i.test(s.en_status) ? 'b-part' : 'b-plan';
+<<<<<<< HEAD
+        const rcCls = rc || /clean/i.test(s.recert_status) ? 'b-done' : /Check by hand/i.test(s.recert_status) ? 'b-part' : 'b-plan';
+=======
         const rcCls = rc ? 'b-done' : 'b-plan';
+>>>>>>> main
         return `
           <tr>
             <td>${esc(s.id)}</td>
@@ -161,6 +246,16 @@
     $('#urbano-group').addEventListener('change', renderUrbano);
     $('#urbano-search').addEventListener('input', renderUrbano);
     renderUrbano();
+
+    const recTable = $('#recert-table tbody');
+    if (recTable) recTable.innerHTML = (recert?.completed_files || []).map((f) => `
+      <tr>
+        <td>${esc(f.id)}</td>
+        <td>${esc(f.date)}</td>
+        <td>${esc(f.source_doc)}</td>
+        <td><span class="badge b-part">${esc(f.status)}</span></td>
+        <td>${esc(f.checked_against_repo_data || '—')}</td>
+      </tr>`).join('') || '<tr><td colspan="5">No records yet.</td></tr>';
 
     $('#dt-table tbody').innerHTML = urbano.divus_thomas.map((d) => `
       <tr>
@@ -183,10 +278,20 @@
     const arts = [];
     if (bookData.intro) arts.push({id: 'INTRO', title: 'Introducción General', seq: bookData.intro.seq || []});
     (bookData.caps || []).forEach((c) => (c.arts || []).forEach((a) => arts.push(a)));
+    if (bookData.apendice) arts.push({id: 'APENDICE', title: bookData.apendice.title || 'Apéndice', seq: bookData.apendice.seq || []});
     if (bookData.apendice?.arts) bookData.apendice.arts.forEach((a) => arts.push(a));
+<<<<<<< HEAD
+    const dtArts = [];
+    (dtData?.docs || []).forEach((doc) => (doc.mods || []).forEach((m) =>
+      dtArts.push({id: `DT${doc.key}-${m.id}`, title: `Divus Thomas ${doc.key}, ${m.id}: ${m.t || m.es_t || ''}`, seq: m.seq || []})));
+    arts.push(...dtArts);
+=======
     if (Array.isArray(bookData.articles)) bookData.articles.forEach((a) => arts.push(a));
+>>>>>>> main
 
-    artSel.innerHTML = arts.map((a) => `<option value="${esc(a.id)}">${esc(a.id)} — ${esc(a.title || a.id)}</option>`).join('');
+    artSel.innerHTML = '<optgroup label="Einstein y Santo Tomás (1926)">' +
+      arts.filter((a) => !a.id.startsWith('DT')).map((a) => `<option value="${esc(a.id)}">${esc(a.id)} — ${esc(a.title || a.id)}</option>`).join('') + '</optgroup>' +
+      (dtArts.length ? '<optgroup label="Divus Thomas (1925–1927)">' + dtArts.map((a) => `<option value="${esc(a.id)}">${esc(a.title)}</option>`).join('') + '</optgroup>' : '');
     const renderReader = () => {
       const a = arts.find((x) => x.id === artSel.value) || arts[0];
       if (!a) return;
@@ -195,14 +300,16 @@
       const fns = (a.seq || []).filter((x) => x.k === 'fn');
       const colHtml = (lang) => body.map((x) => {
         const txt = x[lang] || (lang === 'en' ? '[Translation pending]' : '');
-        return x.k === 'sh' ? `<h4>${esc(txt)}</h4>` : `<p>${esc(txt)}</p>`;
+        if (x.k === 'sh') return `<h4>${richText(txt)}</h4>`;
+        if (x.k === 'h') return `<div class="reader-h">${richText(txt)}</div>`;
+        return `<p>${richText(txt)}</p>`;
       }).join('');
       host.innerHTML = mode === 'both'
         ? `<div class="reader-grid"><div class="reader-col"><h4>Español (1926)</h4>${colHtml('es')}</div><div class="reader-col"><h4>English</h4>${colHtml('en')}</div></div>`
         : `<div class="reader-col"><h4>${mode === 'en' ? 'English' : 'Español (1926)'}</h4>${colHtml(mode)}</div>`;
       if (fns.length) {
         host.innerHTML += `<div class="exemplum"><strong>${mode === 'en' ? 'Notes' : 'Notas'} (${fns.length}):</strong>` +
-          fns.map((f) => `<p style="font-size:0.9rem;margin:6px 0;">${esc(mode === 'en' ? (f.en || f.es) : f.es)}</p>`).join('') + '</div>';
+          fns.map((f) => `<p style="font-size:0.9rem;margin:6px 0;">${f.n ? `<b>${esc(f.n)}</b> ` : ''}${richText(mode === 'en' ? (f.en || f.es) : f.es)}</p>`).join('') + '</div>';
       }
     };
     artSel.addEventListener('change', renderReader);

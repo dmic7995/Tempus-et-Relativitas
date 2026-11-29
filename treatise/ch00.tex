@@ -1,0 +1,708 @@
+\caput{Electricity and Magnetism before Maxwell}{Electricity and Magnetism before Maxwell: From Gilbert to Faraday, 1600--1855}
+{Numquid mittes fulgura, et ibunt, et revertentia dicent tibi: Adsumus?}
+{Canst thou send lightnings, and will they go, and will they return and say to thee: Here we are?}
+{Job xxxviii.\ 35}
+\label{ch:em}
+
+\quaestio{What is light?}{---Before light could be known for what Maxwell said it was, electricity and magnetism had first to be measured, as Galileo and Newton had measured motion and weight (Chapter~\ref{ch:newton}).}
+\initium{T}{he equations} that Maxwell published in 1865 were not invented at a desk. Each of them compresses into a line the result of decades of experiment: the attraction of rubbed amber, the turning of the compass needle, the sparks of the Leyden jar, the heat of a wire carrying a current, the momentary current induced when a magnet is moved. This chapter follows those experiments in two distinct strands---electricity and magnetism---which ran side by side, almost without contact, for two centuries, until in 1820 a compass needle trembled beside a wire in Copenhagen and the two began to merge. It ends where Chapter~\ref{ch:maxwell} begins, with Faraday's lines of force waiting for Maxwell's mathematics.
+
+The method throughout was the one Galileo had applied to falling bodies and Newton to the planets: to find, for each phenomenon, a \emph{force law} that could be stated in numbers and tested by measurement. Newton's law of gravitation, $F = Gm_1m_2/r^2$ (Prolegomena, \eqref{eq:newton}; Chapter~\ref{ch:newton}, \S\ref{sec:principia}), was the model every early investigator of electricity and magnetism had before him; and it is no accident that the first exact law of electricity has the same form.
+
+% =====================================================================
+\section{Electricity: From Amber to the Measured Charge}\label{sec:electricity}
+
+\subsection{The electrical phenomena, 1600--1750}
+That amber (\textgreek{ἤλεκτρον}, \emph{electrum}) rubbed with fur attracts chaff was known to Thales. William Gilbert, physician to Queen Elizabeth, showed in \emph{De Magnete} (1600) that many substances---glass, sulphur, resins, precious stones---share the property, named them \emph{electrica}, and distinguished their attraction carefully from that of the lodestone \cite{gilbert1600}. Stephen Gray, a pensioner of the Charterhouse in London, noticed that the cork stopping a rubbed glass tube attracted chaff as the tube did, and that the ``electric virtue'' passed on along a fir stick, an ivory ball and a length of packthread pushed into the cork. In the summer of 1729, working with Granville Wheler at Otterden Place in Kent, he carried it along packthread through a long gallery, down from the house to the garden, and finally some 765~feet across the grounds. The line had to hang from loops of silk: when he hung it from fine wire instead, the virtue ``leaked away'' at the supports. Gray had found the distinction between \emph{conductors} and \emph{insulators}, and with it the possibility of carrying electricity from one place to another. He reported the work in a letter to the Royal Society, printed in the \emph{Philosophical Transactions} for 1731--32 \cite{gray1731}, and received the Society's first Copley Medal in 1731. Charles François de Cisternay du Fay, repeating Gray's experiments in Paris, showed in 1733 that there are two kinds of electricity, which he called \emph{vitreous} and \emph{resinous}, with like kinds repelling and unlike attracting \cite{dufay1733}.
+
+\subsection{The Leyden jar, 1745--1749}
+The first means of \emph{storing} electricity was found twice within a few months. On 11~October 1745 Ewald Georg von Kleist, dean of the cathedral at Cammin in Pomerania, charged a medicine bottle of alcohol through a nail pushed into its cork, and received a severe shock when he touched the nail with one hand while holding the bottle in the other. At Leiden early in 1746 Andreas Cunaeus, a lawyer trying at home an experiment he had learned from Pieter van Musschenbroek, held a jar of water in his hand while charging it through a wire from a friction machine, and was struck in the same way; Musschenbroek and J.~N.~S. Allamand then repeated it on themselves. Musschenbroek's letter to Réaumur of 20~January 1746 was read to the Paris Academy by the Abbé Nollet, who named the device the \emph{Leyden jar} and made it famous: before Louis~XV he discharged a jar through a chain of 180 of the royal guards, who leapt together, and afterwards through a far longer line of Carthusian monks \cite{heilbron1979}.
+
+The jar was soon reduced to its essentials. In 1747 John Bevis found that the outside could be coated with metal foil in place of the experimenter's hand, and that a flat pane of glass coated with foil on both sides acted in the same way; William Watson lined a jar with foil inside and out and did away with the water. Franklin, in letters of 1747--49, showed that the two coatings acquire equal and opposite charges, and with a ``dissectible'' jar---a glass cup nested between two metal cups, which could be taken apart after charging and handled without harm, and reassembled to give the spark---concluded that the charge resides in the glass \cite{franklin1751}. (Later work, by Addenbrooke in 1922 and Zeleny in 1944, showed that what Franklin saw was charge carried onto the surfaces of the glass by the discharge, not charge stored within it.) The Leyden jar is the first \emph{condenser}, or capacitor: two conductors separated by an insulator, storing equal and opposite charges.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.95]
+ % glass jar
+ \draw[ink,thick,fill=white!60!parchment] (-1.1,0) -- (-1.1,3.0) arc (180:0:1.1 and 0.25) -- (1.1,0) arc (0:-180:1.1 and 0.25);
+ % outer foil
+ \fill[gilt!65] (-1.1,0.05) -- (-1.1,1.9) arc (180:360:1.1 and 0.25) -- (1.1,0.05) arc (0:-180:1.1 and 0.25);
+ \draw[ink!70] (-1.1,1.9) arc (180:360:1.1 and 0.25);
+ % inner foil (dashed: seen through the glass)
+ \draw[ink!60,dashed] (-0.95,0.2) -- (-0.95,1.95); \draw[ink!60,dashed] (0.95,0.2) -- (0.95,1.95);
+ % stopper, rod, ball, chain
+ \fill[ink!60] (-0.35,3.0) rectangle (0.35,3.25);
+ \draw[ink,thick] (0,3.25) -- (0,4.2); \shade[ball color=gilt!40] (0,4.4) circle (0.22);
+ \draw[ink,decorate,decoration={coil,aspect=0.5,segment length=2.5pt,amplitude=1.5pt}] (0,3.0) -- (0,0.35);
+ % labels
+ \node[font=\scriptsize,anchor=west] at (1.25,1.0) {outer coating (foil): $-Q$};
+ \node[font=\scriptsize,anchor=west] at (1.25,1.75) {glass: the insulator};
+ \node[font=\scriptsize,anchor=east] at (-1.25,1.2) {inner coating (foil): $+Q$};
+ \node[font=\scriptsize,anchor=west] at (0.3,4.4) {knob and rod};
+ \node[font=\scriptsize,anchor=east] at (-0.15,2.6) {chain};
+ \foreach \y in {0.45,0.95,1.45}{\node[font=\tiny,rubric] at (-0.75,\y) {$+$}; \node[font=\tiny,ink] at (1.28,\y-0.25) {$-$};}
+\end{tikzpicture}
+\caption{The Leyden jar in the form Watson and Bevis gave it (1747): a glass jar coated inside and out with metal foil, the inner coating reached by a chain hung from a rod. Charged from a friction machine, the two coatings hold equal and opposite charges across the glass; joining them gives the spark.}
+\label{fig:leyden}
+\end{figure}
+
+\begin{exemplum}{the charge and energy of a Leyden jar}
+Treat a pint jar as two parallel plates: foil of area $A \approx 0.06$\,m$^2$ on each side of glass $d \approx 2.5$\,mm thick, of dielectric constant $\kappa \approx 6$. Its capacitance is $C = \kappa\varepsilon_0 A/d = 6 \times 8.85\times10^{-12} \times 0.06/0.0025 \approx 1.3\times10^{-9}$\,F, a little over one nanofarad. Charged to $20$\,kV by a friction machine it holds $Q = CV \approx 25\,\mu$C and stores $\tfrac12 CV^2 \approx 0.25$\,J: a modest energy, but delivered in a microsecond through the body, which is why Cunaeus and Musschenbroek felt it as a blow. (The formula $C = \kappa\varepsilon_0A/d$ follows from Gauss's law, \S\ref{sec:gauss}; the dielectric constant was introduced by Faraday in 1837.)
+\end{exemplum}
+
+
+
+Benjamin Franklin, in letters from Philadelphia published in London as \emph{Experiments and Observations on Electricity} (1751), proposed that there is a single electrical ``fluid'', an excess of which makes a body \emph{positive} and a deficit \emph{negative}, and that it is neither created nor destroyed but only transferred \cite{franklin1751}. This is the first statement of the \emph{conservation of charge}, the principle Maxwell's displacement current was later introduced to preserve (Chapter~\ref{ch:maxwell}). Franklin's kite (1752) showed that lightning is electrical.
+
+\subsection{The inverse square: Priestley and Cavendish}
+In 1766 Franklin told Joseph Priestley that a cork ball lowered into a charged metal cup is not attracted to its sides. Priestley saw the significance at once. Newton had proved (\emph{Principia}, Book~I, Prop.~70; Chapter~\ref{ch:newton}, \S\ref{sec:principia}) that a body inside a uniform spherical shell feels no gravitational force from it, \emph{because} gravity falls off as the inverse square of distance \cite{newton1687}:
+
+\begin{center}\begin{minipage}{0.86\textwidth}\small\itshape
+If to every point of a spherical surface there tend equal centripetal forces decreasing as the square of the distances from those points, I say, that a corpuscle placed within that surface will not be attracted by those forces any way.
+\par\upshape\raggedleft\footnotesize\fellsc\color{rubric}Principia, Book I, Prop.\ LXX, Theor.\ XXX
+\end{minipage}\end{center}
+
+\begin{proof}[Demonstratio (Newton's)]
+Let the corpuscle be at any point $P$ inside the shell, and draw through $P$ a thin double cone of small solid angle $\dd\Omega$ (Figura~\ref{fig:shell}). It cuts the shell in two small patches, at distances $r_1$ and $r_2$ from $P$. Because the chord through $P$ meets the sphere at equal angles $\alpha$ at both ends, the areas of the patches are
+\[ \dd S_1 = \frac{r_1^2\,\dd\Omega}{\cos\alpha},\qquad \dd S_2 = \frac{r_2^2\,\dd\Omega}{\cos\alpha}. \]
+With surface density $\sigma$ and a force falling off as $1/r^2$, the two patches pull on $P$ in opposite directions with forces
+\[ \dd F_1 \propto \frac{\sigma\,\dd S_1}{r_1^2} = \frac{\sigma\,\dd\Omega}{\cos\alpha} ,\qquad \dd F_2 \propto \frac{\sigma\,\dd S_2}{r_2^2} = \frac{\sigma\,\dd\Omega}{\cos\alpha}, \]
+which are equal. The nearer patch is smaller in exactly the proportion that its pull is stronger. Since the whole shell is made up of such pairs, the total force on $P$ is zero. With a force law $1/r^{2+\delta}$ the pulls would be in the ratio $(r_2/r_1)^{\delta}$, the nearer patch would win, and a body inside the shell would be drawn toward the nearer wall.
+\end{proof}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.05]
+ \draw[ink,thick] (0,0) circle (2);
+ \coordinate (P) at (0.85,0.35);
+ \fill[rubric] (P) circle (1.4pt);
+ % double cone along a chord through P
+ \def\ang{152} \def\w{5}
+ \path (P) ++(\ang-\w:4) coordinate (a1); \path (P) ++(\ang+\w:4) coordinate (a2);
+ \path (P) ++(\ang-\w+180:4) coordinate (b1); \path (P) ++(\ang+\w+180:4) coordinate (b2);
+ \begin{scope}
+  \clip (0,0) circle (2);
+  \fill[gilt!45] (P) -- (a1) -- (a2) -- cycle; \fill[gilt!45] (P) -- (b1) -- (b2) -- cycle;
+  \draw[ink!70] (a1) -- (b1); \draw[ink!70] (a2) -- (b2);
+ \end{scope}
+ \draw[rubric,line width=2.2pt] (124.78:2) arc (124.78:137.90:2);
+ \draw[rubric,line width=2.2pt] (349.22:2) arc (349.22:356.10:2);
+ \node[font=\scriptsize,rubric] at (-2.35,1.15) {$\dd S_1$};
+ \node[font=\scriptsize,rubric] at (1.85,-1.35) {$\dd S_2$};
+ \node[font=\scriptsize] at (-0.65,1.05) {$r_1$};
+ \node[font=\scriptsize] at (1.45,-0.15) {$r_2$};
+ \fill[rubric] (P) circle (1.4pt); \node[font=\scriptsize,fill=white!60!parchment,inner sep=1pt,anchor=south] at ($(P)+(0.05,0.12)$) {$P$};
+ \node[font=\scriptsize,align=left,anchor=west] at (2.3,0.6) {nearer patch: smaller,\\but pulls harder;};
+ \node[font=\scriptsize,align=left,anchor=west] at (2.3,-0.3) {with $1/r^2$ the two\\pulls cancel exactly};
+\end{tikzpicture}
+\caption{Newton's proof that there is no force inside a uniform spherical shell (\emph{Principia}, Book~I, Prop.~70). A thin double cone through $P$ cuts the shell in two patches whose areas grow as the square of their distances from $P$; under an inverse-square law their opposite pulls are equal.}
+\label{fig:shell}
+\end{figure}
+
+``May we not infer,'' Priestley wrote in 1767, ``that the attraction of electricity is subject to the same laws with that of gravitation\ldots?'' \cite{priestley1767} If the electrical force, like gravity, fell off exactly as the inverse square, a charged conductor would exert no force on a charge within it, and Franklin's cork ball would feel nothing.
+
+Henry Cavendish turned the inference into an experiment of extraordinary precision in 1773 \cite{cavendish1879}. An insulated conducting globe was set inside two hollow conducting hemispheres, also insulated, carried on a hinged frame so that they could be closed around the globe and opened again (Figura~\ref{fig:cavendish}). The experiment went in five steps:
+\begin{enumerate}[label=\Rx{\roman*.},itemsep=1pt]
+\item the frame was closed, so that the hemispheres formed a complete sphere about the globe, and a fine wire was passed through a small hole to join the globe to the outer sphere;
+\item the whole apparatus was electrified, so that globe and sphere, joined by the wire, formed a single conductor;
+\item the wire was drawn out by a silk thread, leaving the globe insulated within the closed sphere;
+\item the frame was opened and the hemispheres were drawn away and discharged;
+\item the globe was then tested with a pith-ball electrometer.
+\end{enumerate}
+If the electrical force fell off exactly as $1/r^2$, the charge in step~ii would have gone entirely to the outer surface, and the globe would be found uncharged; if it fell off as $1/r^{2+\delta}$, a charge proportional to $\delta$ would be left behind on it. Cavendish found no charge. He then calculated the charge the globe would carry for a force law $1/r^{2+n}$, and judged that he would have detected it if $n$ were as large as $\pm1/50$: the exponent is $2$ to within one part in fifty.
+
+\begin{aeq}{Cavendish's Test of the Inverse-Square Law}{Cavendish, 1773; publ.\ Maxwell, 1879}\label{box:cavendish-s-test-of-the-inverse-square-law}
+\begin{equation}
+\begin{gathered}F \propto \frac{1}{r^{2+\delta}},\qquad \frac{q_{\text{inner}}}{q_{\text{outer}}} \approx \delta\cdot f\Big(\frac{a}{b}\Big),\\ |\delta| < \frac{1}{50}\ \ (\text{Cavendish, 1773}),\qquad |\delta| < \frac{1}{21\,600}\ \ (\text{Maxwell and MacAlister, }c.\ 1877).\end{gathered}\label{eq:cavendish}
+\end{equation}
+\fs{\cite{cavendish1879}, the experiments of 1773; Maxwell's account of the repetition by his student Donald MacAlister, with a quadrant electrometer, is in the same volume, pp.~417--422, and in the second edition of his \emph{Treatise} (1881), vol.~1, pp.~77--82. The theorem on shells: \cite{newton1687}, Book~I, Prop.~70.}
+{$\delta$ is the departure of the exponent of the electrical force law from exactly $2$; $a$ and $b$ are the radii of the inner globe and the outer shell, and $f$ is a calculable geometric factor of order unity. The argument is that of Newton's shell theorem: with an exact inverse-square law, the forces on a charge inside a charged sphere from the nearer and farther parts of the sphere cancel exactly, so that no charge is driven onto the inner globe. Any charge found there measures $\delta$. Because the experiment looks for an effect that should be \emph{zero}, it is a ``null'' test, and its sensitivity is limited only by the electrometer. It is equivalent to testing Gauss's law \eqref{eq:gausslaw} below.}
+\end{aeq}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.9]
+ \begin{scope}
+  \shade[ball color=gilt!35] (0,0) circle (0.8);
+  \draw[ink,thick] (-1.6,0) arc (180:20:1.6); \draw[ink,thick] (-1.6,0) arc (180:340:1.6);
+  \draw[ink,thick] (1.6,0) ++(20:0) ;
+  \draw[ink,thick] (0.8,0) -- (1.55,0); \node[font=\tiny,anchor=south] at (1.15,0.05) {wire};
+  \foreach \a in {0,30,...,330}{\node[font=\scriptsize,rubric] at (\a:1.85) {$+$};}
+  \node[font=\scriptsize,align=center] at (0,-3.15) {(a) globe enclosed by the\\hemispheres, joined by a wire, charged};
+ \end{scope}
+ \begin{scope}[xshift=5.2cm]
+  \shade[ball color=gilt!35] (0,0) circle (0.8);
+  \draw[ink,thick] (-0.35,0) ++(-1.6,0) arc (180:270:1.6) ; \draw[ink,thick] (-1.95,0) arc (180:90:1.6);
+  \draw[ink,thick] (0.35,0) ++(1.6,0) arc (0:90:1.6) ; \draw[ink,thick] (1.95,0) arc (0:-90:1.6);
+  \foreach \a in {100,130,...,250}{\node[font=\scriptsize,rubric] at ($(-0.35,0)+(\a:1.85)$) {$+$};}
+  \foreach \a in {-70,-40,...,80}{\node[font=\scriptsize,rubric] at ($(0.35,0)+(\a:1.85)$) {$+$};}
+  \node[font=\scriptsize,align=center] at (0,0) {$q_{\text{inner}}$\\$= 0$?};
+  \draw[ink,thick] (0,-0.8) -- (0,-2.35); \draw[ink,thick] (-0.25,-2.35) -- (0.25,-2.35);
+  \draw[ink] (-0.2,-2.35) -- (-0.3,-2.6); \draw[ink] (0.2,-2.35) -- (0.3,-2.6);
+  \fill[ink!50] (-0.3,-2.62) circle (0.05); \fill[ink!50] (0.3,-2.62) circle (0.05);
+  \node[font=\tiny,anchor=west] at (0.45,-2.45) {pith-ball electrometer};
+  \node[font=\scriptsize,align=center] at (0,-3.15) {(b) wire removed, hemispheres opened:\\is any charge left on the globe?};
+ \end{scope}
+\end{tikzpicture}
+\caption{Cavendish's concentric-sphere experiment (1773), schematically. If the electrical force is exactly inverse-square, all the charge resides on the outer shell and the inner globe, tested afterwards, is found uncharged. Cavendish's pith balls showed no charge to within his sensitivity, fixing the exponent as $2$ to within $1/50$. His notes lay unpublished for a century until Maxwell edited them in 1879.}
+\label{fig:cavendish}
+\end{figure}
+
+Cavendish kept the result to himself, and it was a century before it was taken further. About 1877 Maxwell had the experiment repeated at the Cavendish Laboratory by his student Donald MacAlister. In the improved version the outer sphere was earthed after the connecting wire was withdrawn, and the inner globe was tested with a quadrant electrometer, far more sensitive than pith balls. No charge was found to within the sensitivity of the electrometer, and the exponent was fixed as $2$ to within $1/21\,600$, an improvement of about four hundred times on Cavendish's bound. Maxwell printed the account in his edition of Cavendish's papers (1879), and in the second edition of his \emph{Treatise} (1881) \cite{cavendish1879}.
+
+\begin{exemplum}{what a small $\delta$ means}
+Suppose the force between two charges is measured at $1$\,m and then at $10$\,m. An exact inverse-square law predicts that it falls to $1/100$ of its value. With an exponent $2+\delta$ it falls instead by $10^{-(2+\delta)}$, so the ratio of the actual force at $10$\,m to the inverse-square prediction is
+\[ \frac{F_{\text{actual}}}{F_{\text{inverse square}}} = 10^{-\delta}. \]
+For Cavendish's bound $\delta = 1/50$, this ratio is $10^{-0.02} = 0.955$: a deviation of $4.5\%$, which his apparatus would have revealed. For Maxwell's bound $\delta = 1/21\,600 = 4.63\times10^{-5}$, it is $10^{-4.63\times10^{-5}} = 0.999\,893$: a deviation of $0.011\%$, about one part in ten thousand, over the same range. (Twentieth-century versions of the experiment have pushed $|\delta|$ below $10^{-15}$.)
+\end{exemplum}
+
+\paragraph{Why the test is still refined: the mass of the photon.} In modern terms an exact inverse-square law is equivalent to a photon of exactly zero mass. In 1936 Alexandru Proca wrote down the equations that Maxwell's would become if the quantum of light had a rest mass $m_\gamma$ \cite{proca1936}; Louis de Broglie had already, from 1922, considered light quanta of a very small mass. In Proca's equations the static potential of a point charge is no longer the Coulomb potential but falls off faster, exponentially, beyond a distance $1/\mu$:
+
+\begin{aeq}{The Potential of a Point Charge with a Massive Photon}{Proca, 1936}\label{box:proca}
+\begin{equation}
+\phi(r) = \frac{q}{4\pi\varepsilon_0}\,\frac{e^{-\mu r}}{r},\qquad \mu = \frac{m_\gamma c}{\hbar},\qquad \nabla\cdot\mathbf E = \frac{\rho}{\varepsilon_0} - \mu^2\phi .\label{eq:proca}
+\end{equation}
+\fs{\cite{proca1936}. The laboratory bound: \cite{williams1971}; the first very precise twentieth-century test: \cite{plimpton1936}.}
+{$\mu$ is the inverse of a length, the range of the electrical force; $m_\gamma$ would be the rest mass of the photon. For $\mu = 0$, that is $m_\gamma = 0$, the potential is exactly Coulomb's $q/4\pi\varepsilon_0 r$, the force is exactly inverse-square, and Gauss's law holds exactly. For $\mu > 0$ the extra term $-\mu^2\phi$ in Gauss's law means that a charged conducting shell no longer leaves the space inside it free of field: a small field, proportional to $\mu^2$, reaches the inside. A Cavendish experiment, which looks for a charge or a voltage inside a charged shell, therefore measures $\mu$ directly.}
+\end{aeq}
+
+\noindent This is why the test continues to be refined. The zero mass of the photon is tied to the principle on which the whole of electrodynamics now rests, the invariance of the equations under a change of the potentials (gauge invariance), and so to the exact conservation of charge. A photon with mass would have three states of polarization instead of two, and light of different frequencies would travel at different speeds in a vacuum, so that $c$ would be only a limiting speed. Every improvement in the Cavendish experiment is therefore a test of the foundations. Plimpton and Lawton (1936) found the exponent to be $2$ to within about two parts in $10^9$ \cite{plimpton1936}; Williams, Faller and Hill (1971), with five concentric shells, put the photon's mass below about $2\times10^{-47}$\,g, about $5\times10^{19}$ times smaller than the electron's \cite{williams1971}.
+
+Cavendish, a man of legendary reticence, published almost none of his electrical work. In 1798 he did publish his other great null-sensitive measurement, the torsion-balance determination of the density of the Earth, which first measured Newton's constant $G$ in the laboratory \cite{cavendish1798} and so gave the masses of the Earth and the Sun (Chapter~\ref{ch:newton}, \eqref{eq:kepler3}). The method of that experiment---the torsion balance---had been applied to electricity a decade earlier by Coulomb.
+
+\subsection{Coulomb's torsion balance, 1785}
+Charles-Augustin de Coulomb, a military engineer, had studied the twisting of wires and found that the restoring torque of a twisted fibre is exactly proportional to the angle of twist. A light horizontal needle hung from such a fibre is therefore a balance of exquisite sensitivity for horizontal forces. In the first of his seven memoirs on electricity and magnetism (1785) \cite{coulomb1785}, Coulomb hung a needle bearing a small pith ball inside a glass cylinder and brought a second, fixed ball near it (Figura~\ref{fig:coulomb}). Both balls were charged alike; the movable ball was repelled until the torsion of the fibre balanced the electrical force. By twisting the top of the fibre further, Coulomb could force the balls closer and read off the torque required.
+
+\begin{aeq}{Coulomb's Law}{Coulomb, 1785}\label{box:coulomb-s-law}
+\begin{equation}
+F = \frac{1}{4\pi\varepsilon_0}\,\frac{q_1q_2}{r^2},\qquad \vect F_{12} = \frac{q_1q_2}{4\pi\varepsilon_0r^2}\,\hat{\vect r}_{12},\qquad \frac{1}{4\pi\varepsilon_0} = 8.99\times10^{9}\ \text{N\,m}^2/\text{C}^2.\label{eq:coulomb}
+\end{equation}
+\fs{\cite{coulomb1785}, Premier Mémoire (repulsion) and Second Mémoire (attraction, and the magnetic law; 1785, publ.\ 1788). The torsion law: C.-A.~Coulomb, \emph{Mém.\ Acad.\ Sci.}\ (1784), 229. Anticipations: \cite{priestley1767}; \cite{cavendish1879}; J.~Robison (1769).}
+{The force between two small charged bodies acts along the line joining them, is proportional to the product of their charges $q_1q_2$, and falls off as the inverse square of their separation $r$---repulsive for like charges, attractive for unlike. It has the same mathematical form as Newton's law of gravitation, but it can be either attractive or repulsive, and it is vastly stronger: between two protons the electric repulsion exceeds the gravitational attraction by a factor of about $10^{36}$. In Gaussian units the constant is $1$ and the law \emph{defines} the unit of charge; in SI units it is written with $\varepsilon_0$, the constant that reappears in Maxwell's equations and in $c = 1/\sqrt{\mu_0\varepsilon_0}$.}
+\end{aeq}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.92]
+ \begin{scope}
+  \draw[ink,thick,fill=white!50!parchment] (-1.6,0) rectangle (1.6,1.9);
+  \draw[ink,thick] (-0.18,1.9) rectangle (0.18,4.1);
+  \draw[ink,thick,fill=gilt!35] (-0.3,4.1) rectangle (0.3,4.35); \node[font=\tiny,anchor=west] at (0.35,4.22) {torsion head (graduated)};
+  \draw[ink] (0,4.1) -- (0,1.05); \node[font=\tiny,anchor=west] at (0.2,3.0) {silver wire};
+  \draw[ink,thick] (-1.25,1.05) -- (1.25,1.05);
+  \fill[gilt!70!black] (1.25,1.05) circle (0.09); \fill[ink!60] (-1.3,1.05) circle (0.06);
+  \draw[ink,thick] (0.92,1.9) -- (0.92,1.18); \fill[gilt!70!black] (0.92,1.12) circle (0.09);
+  \node[font=\tiny,anchor=south west] at (0.95,1.9) {fixed ball};
+  \draw[faded] (-1.6,0.55) -- (1.6,0.55); \node[font=\tiny,anchor=north] at (0,0.5) {scale of degrees round the cylinder};
+  \node[font=\scriptsize,align=center] at (0,-0.55) {(a) the torsion balance};
+ \end{scope}
+ \begin{scope}[xshift=5.6cm,yshift=1.2cm]
+  \draw[faded] (0,0) circle (1.6);
+  \fill[ink] (0,0) circle (1.5pt);
+  \draw[ink,thick] (0,0) -- (-30:1.6); \fill[gilt!70!black] (-30:1.6) circle (0.09);
+  \fill[gilt!70!black] (0:1.6) circle (0.09);
+  \draw[rubric,arr] (-30:1.6) -- ++(-120:0.6) node[below,font=\tiny,rubric] {$F$};
+  \draw[faded] (0:0.6) arc (0:-30:0.6); \node[font=\tiny] at (-15:0.85) {$\theta$};
+  \node[font=\scriptsize,align=center] at (0,-2.3) {(b) seen from above: repulsion\\balanced by torsion $\kappa(\theta + \psi)$};
+ \end{scope}
+\end{tikzpicture}
+\caption{Coulomb's electrical torsion balance (1785). A light needle carrying a gilded pith ball hangs from a fine silver wire; a second ball is fixed. Charged alike, the balls repel and the needle turns through an angle $\theta$, until the electrical torque is balanced by the twist of the wire. Turning the torsion head through a further angle $\psi$ drives the balls closer, and the total twist $\theta + \psi$ measures the force at the new separation.}
+\label{fig:coulomb}
+\end{figure}
+
+\begin{proof}[Derivatio (of Coulomb's inference)]
+The torsion law gives a restoring torque $\kappa\Theta$ for a total twist $\Theta$. At equilibrium the electrical force, acting at the end of the needle of length $\ell$, satisfies $F\ell \approx \kappa\Theta$; and for small angles the separation of the balls is $r \approx \ell\theta$. If $F \propto 1/r^2 \propto 1/\theta^2$, then halving the separation must quadruple the total twist. Coulomb's published readings were: separation $36^\circ$ with total twist $36^\circ$; separation $18^\circ$ with total twist $126 + 18 = 144^\circ$; separation $8\tfrac12^\circ$ with total twist $567 + 8\tfrac12 = 575\tfrac12^\circ$. The ratios of twist, $1 : 4 : 16$, against separations $1 : \tfrac12 : \tfrac14$ (nearly), are those of the inverse square, and this is how Coulomb read them.
+\end{proof}
+
+\begin{exemplum}{testing Coulomb's three readings}
+The third separation was $8\tfrac12^\circ$, not $9^\circ$, so the separations are in fact $1 : 0.5 : 0.236$, and an exact inverse square would require the twist to grow by $(36/8.5)^2 = 17.9$, not $16$. A fuller account of the geometry makes the gap larger rather than smaller. The balls are separated by the chord $2\ell\sin(\theta/2)$, and the repulsion acts along that chord, so its turning moment about the wire is $F\ell\cos(\theta/2)$. With $F \propto 1/r^{\,n}$ the total twist should vary as $\cos(\theta/2)/\sin^n(\theta/2)$. Taking the first reading as given, an exact law $n = 2$ predicts total twists of $146^\circ$ at $18^\circ$ (Coulomb found $144^\circ$) and $656^\circ$ at $8\tfrac12^\circ$ (Coulomb found $575\tfrac12^\circ$). Fitted to each pair of readings in turn, the exponent comes out as $1.98$ from the first two, but $1.84$ from the last two. The first two readings bear the inverse square out well; the third falls short of it by about twelve per cent.
+\end{exemplum}
+
+\noindent Coulomb published only this one series of three readings, and treated it as a confirmation of the law. Whether results like his can be obtained with his apparatus has been disputed. Heering (1992), rebuilding the balance, could not reproduce them, and Shech and Hatleback (2014) \cite{shech2014} found that the experiment ``degenerates quickly when parameters are altered by small amounts''; Martínez (2006), in a careful replication, argued that the experiment can be made to work and that Coulomb's procedure was sound \cite{heering1992,martinez2006}. The law itself did not rest on Coulomb's three numbers. Cavendish's null experiment, far more sensitive, had already fixed the exponent to within one part in fifty, and every later test has confirmed it (p.~\pageref{box:cavendish-s-test-of-the-inverse-square-law}).
+
+
+\paragraph{Coulomb's readings as a regression.} If the torsion $\theta$ needed to hold the balls at a separation $s$ varies as $s^{-n}$, then $\log\theta = \log K - n\log s$, and Coulomb's three readings (II, App.~\ref{app:A12}) should lie on a straight line of slope $-n$. A least-squares fit to his own numbers, taking the separation as the angle he read and making no correction for the geometry of the balance, gives
+\[
+n = \regval{coulomb1785}{expo}\pm\regval{coulomb1785}{se_slope},\qquad r = \regval{coulomb1785}{r}
+\]
+(Figura~\ref{fig:coulombfit}). With three points and one free parameter the standard error means little, and the exact geometry of the preceding Exemplum gives much the same result. Coulomb's experiment establishes that the force falls off steeply with distance, close to the inverse square; that it falls off \emph{exactly} as the inverse square was shown by Cavendish's null method and its successors (Proca box, p.~\pageref{box:proca}), not by the torsion balance.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[labgraph,width=0.62\textwidth,height=0.42\textwidth,xlabel={$\log_{10}(s/\text{degree})$},ylabel={$\log_{10}(\theta/\text{degree})$},xmin=0.85,xmax=1.65,ymin=1.4,ymax=2.9]
+ \addplot[labfit] table {figdata/coulomb1785_fit.dat};
+ \addplot[labpoints] table {figdata/coulomb1785_pts.dat};
+ \addplot[ink!50,dashed,domain=0.85:1.65] {log10(36)+2*log10(36)-2*x};
+\end{axis}
+\end{tikzpicture}
+\caption{Coulomb's three readings of 1785 on logarithmic axes: separation $s$ and total torsion $\theta$, with the least-squares line (slope $-\regval{coulomb1785}{expo}$) and, dashed, the inverse square through the first reading.}
+\label{fig:coulombfit}
+\end{figure}
+
+\begin{exemplum}{electrical and gravitational forces compared}
+Two protons ($q = 1.60\times10^{-19}$\,C, $m = 1.67\times10^{-27}$\,kg) at any separation $r$ repel electrically with $F_e = 8.99\times10^9\,q^2/r^2$ and attract gravitationally with $F_g = 6.67\times10^{-11}\,m^2/r^2$. The ratio $F_e/F_g = 1.2\times10^{36}$ does not depend on $r$. Two $1$\,g balls each carrying a charge of $1\,\mu$C, $10$\,cm apart, repel with $0.90$\,N---about ninety times the weight of each ball. That electrical forces nevertheless go unnoticed in daily life is because ordinary matter is neutral to extraordinary precision.
+\end{exemplum}
+
+\subsection{Potential and the theorem of Gauss}\label{sec:gauss}
+With Coulomb's law established, electrostatics became a branch of the mathematics already built for gravitation. Laplace (1782) and Lagrange had shown that Newton's attraction is the gradient of a \emph{potential} function satisfying a simple partial differential equation; the potential itself, as the function whose negative slope is the force, was introduced in Chapter~\ref{ch:newton} (\S\ref{sec:energy}, \eqref{eq:energy}).
+
+\paragraph{What this means.} The attraction of a body at a point has three components, and to compute the pull of an extended body such as the Earth, which is not quite a sphere, one must add up the pulls of all its parts, component by component: three separate integrals. Lagrange noticed in the 1770s that the three components are the partial derivatives of a \emph{single} function. For one attracting mass $M$ at the origin that function is
+\[ V(\vect r) = -\frac{GM}{r},\qquad\text{and}\qquad \vect g = -\nabla V = -\Big(\frac{\partial V}{\partial x},\frac{\partial V}{\partial y},\frac{\partial V}{\partial z}\Big) = -\frac{GM}{r^2}\,\hat{\vect r}, \]
+which is Newton's law. Since the pulls of separate masses simply add, so do their functions $V$, and the whole problem reduces to one integral of a scalar, $V(\vect r) = -G\int\rho(\vect r')\,\dd^3r'/|\vect r - \vect r'|$, from which the force follows by differentiation. (The function was later called the \emph{potential} by Green in 1828, and independently by Gauss in 1840; it is the potential energy per unit mass, and the work done in moving a body from one point to another depends only on the difference of $V$ between them, not on the path.)
+
+Laplace's step, in his memoir of 1782 on the attraction of spheroids, was to show that this function obeys a differential equation of its own. Away from the attracting matter,
+\[ \nabla^2 V \equiv \frac{\partial^2V}{\partial x^2} + \frac{\partial^2V}{\partial y^2} + \frac{\partial^2V}{\partial z^2} = 0. \]
+For one point mass this is a short calculation: with $r^2 = x^2+y^2+z^2$, $\partial^2(1/r)/\partial x^2 = (3x^2 - r^2)/r^5$, and adding the three such terms gives $(3r^2 - 3r^2)/r^5 = 0$. By superposition it holds for any distribution of matter outside it. Laplace wrote the equation in polar coordinates, in which the problem of a spheroid is naturally posed, and the solutions he found there are the spherical harmonics (II, App.~\ref{app:C11}). The equation does not say what the potential is at any particular point. It says that the potential at a point is the average of its values on any small sphere drawn around that point. Given the values on a boundary, it fixes the potential everywhere inside, which is why it became the central equation of the mathematical physics of the nineteenth century. Poisson showed in 1813 that \emph{inside} matter of density $\rho$ the right-hand side is not zero but $4\pi G\rho$.
+
+The electrical version is the same with a change of constants. The electric potential $\phi$ gives the field by $\vect E = -\nabla\phi$; for a point charge $\phi = q/(4\pi\varepsilon_0 r)$. Siméon-Denis Poisson extended this to electricity in 1812--13, adding the equation $\nabla^2\phi = -\rho/\varepsilon_0$ for regions containing charge (Appendix~\ref{app:identities}); George Green, a self-taught miller's son of Nottingham, published in 1828 the general theory of the potential and the integral theorem that bears his name \cite{green1828}. Carl Friedrich Gauss, studying terrestrial magnetism with Weber, gave in 1839--40 the theorem that is now the first of Maxwell's equations \cite{gauss1840}.
+
+\begin{aeq}{Gauss's Law (Integral Form)}{Gauss, 1835; publ.\ 1840, 1867}\label{box:gauss-s-law-integral-form}
+\begin{equation}
+\oint_{S}\vect E\cdot\dd\vect S = \frac{Q_{\text{enc}}}{\varepsilon_0}\qquad\Longleftrightarrow\qquad \nabla\cdot\vect E = \frac{\rho}{\varepsilon_0}.\label{eq:gausslaw}
+\end{equation}
+\fs{\cite{gauss1840} (potential theory for inverse-square forces); the flux theorem itself was found by Gauss in 1835 in an unpublished note printed in his \emph{Werke}, vol.~5 (Göttingen, 1867). Differential form via the divergence theorem: \cite{gauss1813}; Appendix~\ref{app:div}.}
+{The total flux of the electric field through any closed surface---the sum over the surface of the outward component of $\vect E$ times the area---equals the total charge enclosed, divided by $\varepsilon_0$. Charges outside the surface contribute nothing, however close. The law is equivalent to Coulomb's law together with the principle that fields of separate charges add, and it holds because the inverse-square fall-off is exactly compensated by the $r^2$ growth of the area of a sphere. It is the statement that field lines begin and end only on charges.}
+\end{aeq}
+\begin{proof}[Derivatio]
+For a point charge $q$ at the origin and any closed surface $S$ around it, the flux through a small patch $\dd\vect S$ is $\vect E\cdot\dd\vect S = (q/4\pi\varepsilon_0)\,\hat{\vect r}\cdot\dd\vect S/r^2$. But $\hat{\vect r}\cdot\dd\vect S/r^2 = \dd\Omega$ is the solid angle the patch subtends at the charge. The total solid angle around a point is $4\pi$, so $\oint\vect E\cdot\dd\vect S = (q/4\pi\varepsilon_0)\cdot4\pi = q/\varepsilon_0$, independently of the shape of $S$ (Figura~\ref{fig:gausssurf}). For a charge outside $S$, every cone of directions from it enters and leaves the surface once, contributing equal and opposite solid angles, and the net flux is zero. By superposition the result holds for any distribution of charge.
+\end{proof}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.95]
+ \draw[ink,thick,fill=rubric!6] plot[smooth cycle,tension=0.8] coordinates {(-2.2,0.2) (-1.4,1.6) (0.4,1.9) (2.0,1.2) (2.3,-0.6) (0.8,-1.7) (-1.3,-1.5)};
+ \node[font=\scriptsize,anchor=west] at (2.35,0.6) {closed surface $S$};
+ \fill[rubric] (-0.2,0.1) circle (0.08); \node[font=\scriptsize,rubric,anchor=north] at (-0.2,0.0) {$q$};
+ \foreach \a in {0,30,...,330}{\draw[rubric!70,-{Stealth[length=1.3mm]}] (-0.2,0.1) ++(\a:0.15) -- ++(\a:1.1);}
+ \draw[gilt!80!black,thick] (-0.2,0.1) -- (1.85,1.25); \draw[gilt!80!black,thick] (-0.2,0.1) -- (2.15,0.85);
+ \draw[gilt!80!black,thick] (1.85,1.25) -- (2.15,0.85);
+ \node[font=\tiny,gilt!70!black,anchor=south] at (1.2,1.25) {$\dd\Omega$};
+ \fill[ink] (4.2,-1.0) circle (0.07); \node[font=\scriptsize,anchor=west] at (4.3,-1.0) {$q'$ outside};
+ \draw[ink!60] (4.2,-1.0) -- (-1.6,0.95); \draw[ink!60] (4.2,-1.0) -- (-1.5,0.3);
+ \node[font=\tiny,align=left,anchor=west] at (2.6,-1.8) {each cone from $q'$ enters and\\leaves $S$: net flux zero};
+\end{tikzpicture}
+\caption{Gauss's law. The flux of the field of an enclosed charge $q$ through the patch subtending solid angle $\dd\Omega$ is $(q/4\pi\varepsilon_0)\,\dd\Omega$, whatever the distance or tilt of the patch; summing over the whole surface gives $q/\varepsilon_0$. The flux from the external charge $q'$ enters and leaves, and cancels.}
+\label{fig:gausssurf}
+\end{figure}
+
+\begin{exemplum}{the field of a charged sphere, and of a charged plane}
+For a sphere of radius $R$ carrying charge $Q$ uniformly, take $S$ a concentric sphere of radius $r > R$: by symmetry $E$ is radial and constant on $S$, so $E\cdot4\pi r^2 = Q/\varepsilon_0$ and $E = Q/(4\pi\varepsilon_0r^2)$---the sphere acts as if all its charge were at its centre (Newton's theorem, now in one line). For $r < R$ on a charged \emph{shell} the enclosed charge is zero and $E = 0$: Priestley's and Cavendish's empty cup. For a large plane sheet with charge $\sigma$ per unit area, a ``pill-box'' surface straddling it gives $2EA = \sigma A/\varepsilon_0$, so $E = \sigma/(2\varepsilon_0)$, independent of distance.
+\end{exemplum}
+
+\subsection{The current: Volta, Ohm and Joule}
+Until 1800, electricity meant electricity at rest or discharged in a spark. The way to the steady current lay through a dispute over frogs. In 1791 Luigi Galvani of Bologna reported that the legs of a dissected frog twitched when a nerve and a muscle were joined by an arc of two different metals, and concluded that the animal possessed an electricity of its own, an ``animal electricity'' \cite{galvani1791}. Alessandro Volta, professor of natural philosophy at Pavia, at first accepted the claim and then reversed it: the frog, he argued, was only a very sensitive detector, and the electricity arose from the \emph{contact of the two different metals} themselves.
+
+To prove it he built a source of electricity with no animal in it. In a letter to Sir Joseph Banks, President of the Royal Society, dated from Como on 20~March 1800 and read to the Society on 26~June, he described two arrangements \cite{volta1800}. The first was the \emph{pile} (Figura~\ref{fig:volta}, a): a column of pairs of discs, one of silver or copper and one of zinc or tin, each pair separated from the next by a disc of cardboard, leather or cloth soaked in water or, better, in brine. The second was the \emph{crown of cups} (\emph{couronne de tasses}, b): a row of thirty to sixty cups of salt water or lye, each joined to the next by a bent strip that was copper at one end and zinc at the other. A pile of about twenty pairs gave a shock that could be felt to the elbow, and, unlike the Leyden jar, it went on giving it: it recharged itself as fast as it was discharged. Volta called it an \emph{electromotor}, and his title named the cause as he saw it: ``On the electricity excited by the mere contact of conducting substances of different kinds.''
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.9]
+ \begin{scope}
+  \foreach \i in {0,...,7}{
+   \pgfmathsetmacro\y{0.42*\i}
+   \fill[gilt!70!black] (-0.7,\y) rectangle (0.7,\y+0.12);
+   \fill[ink!45] (-0.7,\y+0.12) rectangle (0.7,\y+0.24);
+   \fill[rubric!25] (-0.7,\y+0.24) rectangle (0.7,\y+0.42);}
+  \draw[ink] (-0.7,0) rectangle (0.7,3.36);
+  \foreach \x in {-0.85,0.85}{\draw[ink!60] (\x,-0.1) -- (\x,3.5);}
+  \draw[ink,thick] (0,3.36) -- (0,3.9) -- (1.6,3.9); \draw[ink,thick] (0,0) -- (0,-0.4) -- (1.6,-0.4);
+  \node[font=\scriptsize,anchor=west] at (1.6,3.9) {$+$};
+  \node[font=\scriptsize,anchor=west] at (1.6,-0.4) {$-$};
+  \node[font=\tiny,anchor=west] at (1.0,0.06) {copper (or silver)};
+  \node[font=\tiny,anchor=west] at (1.0,0.48) {zinc};
+  \node[font=\tiny,anchor=west] at (1.0,0.9) {cloth soaked in brine};
+  \draw[ink!50] (0.7,0.06) -- (1.0,0.06); \draw[ink!50] (0.7,0.18) -- (1.0,0.48); \draw[ink!50] (0.7,0.33) -- (1.0,0.9);
+  \node[font=\scriptsize,align=center] at (0.6,-1.05) {(a) the pile: one couple\\repeated up the column};
+ \end{scope}
+ \begin{scope}[xshift=5.2cm,yshift=0.6cm]
+  \foreach \i in {0,1,2,3}{
+   \pgfmathsetmacro\x{1.45*\i}
+   \draw[ink,thick,fill=white!60!parchment] (\x-0.45,0) -- (\x-0.38,1.1) -- (\x+0.38,1.1) -- (\x+0.45,0) -- cycle;
+   \fill[rubric!20] (\x-0.42,0.05) -- (\x-0.39,0.8) -- (\x+0.39,0.8) -- (\x+0.42,0.05) -- cycle;}
+  \foreach \i in {0,1,2}{
+   \pgfmathsetmacro\x{1.45*\i}
+   \draw[gilt!70!black,line width=1.6pt] (\x+0.2,0.3) -- (\x+0.2,1.5) -- (\x+0.72,1.5);
+   \draw[ink!55,line width=1.6pt] (\x+0.72,1.5) -- (\x+1.25,1.5) -- (\x+1.25,0.3);}
+  \node[font=\tiny,anchor=south] at (0.46,1.55) {copper};
+  \node[font=\tiny,anchor=south] at (0.98,1.55) {zinc};
+  \node[font=\tiny,anchor=north] at (2.2,-0.05) {cups of salt water};
+  \node[font=\scriptsize,align=center] at (2.2,-1.05) {(b) the crown of cups:\\each bent strip is copper at one end, zinc at the other};
+ \end{scope}
+\end{tikzpicture}
+\caption{Volta's two electromotors, from his letter to Banks of 20 March 1800. (a) The pile: pairs of copper and zinc discs, each pair parted from the next by cloth soaked in brine, so that the same couple is repeated up the column and the tensions add. (b) The crown of cups: the same couples, with cups of salt water in place of the soaked cloth.}
+\label{fig:volta}
+\end{figure}
+
+Volta's explanation was wrong, though his device was right. The electromotive force does not come from the mere contact of the metals but from chemical reactions at their surfaces with the brine. The zinc dissolves, each atom giving up two electrons ($\mathrm{Zn}\to\mathrm{Zn^{2+}}+2e^-$), which travel through the outer circuit to the copper, where they are taken up, chiefly by releasing hydrogen from the solution. Each couple gives a little under a volt, and a column of couples connected in series gives the sum. The hydrogen collecting on the copper soon weakens the current, a defect John Frederic Daniell cured in 1836 by placing each metal in its own solution (II, App.~\ref{app:B3}). The chemical account was urged from the first by Davy, and established by Faraday's laws of electrolysis in 1833--34; Volta held to his contact theory to the end.
+
+The pile was taken up at once. Within weeks of reading Volta's letter, Nicholson and Carlisle in London had decomposed water with it into hydrogen and oxygen. In 1801 Volta demonstrated it in Paris before the Institut and Napoleon, who had a gold medal struck in his honour and later made him a count; within a decade Davy had used a great battery at the Royal Institution to isolate sodium and potassium. The unit of electromotive force was named the \emph{volt} by the International Electrical Congress of 1881. In 1827 Georg Simon Ohm, a schoolmaster in Cologne, published the mathematical theory of the circuit \cite{ohm1827}.
+
+\begin{aeq}{Ohm's Law}{Ohm, 1827}\label{box:ohm-s-law}
+\begin{equation}
+V = IR,\qquad R = \frac{\rho_{\text{el}}\,\ell}{A};\qquad \vect J = \sigma_{\text{el}}\vect E\ \ (\text{local form}).\label{eq:ohm}
+\end{equation}
+\fs{\cite{ohm1827}; local form: G.~Kirchhoff, \emph{Ann.\ Phys.}\ 78, 506 (1849), who also identified Ohm's ``electroscopic force'' with Poisson's potential.}
+{The current $I$ through a conductor is proportional to the potential difference $V$ across it, the constant being the resistance $R$, which for a uniform wire is proportional to its length $\ell$ and inversely to its cross-section $A$. Ohm reached the law by analogy with Fourier's theory of the flow of heat, in which heat flux is proportional to temperature gradient. In local form, the current density $\vect J$ is proportional to the electric field, with conductivity $\sigma_{\text{el}}$. It is an empirical law of materials, not a law of the field; in Maxwell's equations $\vect J$ appears as the source, and Ohm's law relates it to $\vect E$ inside conductors.}
+\end{aeq}
+
+\paragraph{Ohm's measurements of 1826.} Ohm's law was found with a thermocouple, not a pile, because the e.m.f.\ of the pile drifted. A junction of bismuth and copper with one end in boiling water and the other in ice gave a steady e.m.f.; eight copper wires of the same thickness and different lengths $x$ were joined in turn into the circuit, and the current was measured by the torsion $X$ needed to hold a magnetized needle against it \cite{ohm1826}. Ohm found that $X = a/(b+x)$, where $b$ is the resistance of the rest of the circuit expressed as a length of the same wire: in modern terms $I = \mathcal E/(R_{\text{int}}+R)$. Written as $1/X = b/a + x/a$, the law is a straight line, and a least-squares fit to Ohm's first series gives
+\[
+a = \regval{ohm1826}{a},\qquad b = \regval{ohm1826}{b}\ \text{inches},\qquad r = \regval{ohm1826}{r},
+\]
+against Ohm's own $a = 7285$ and $b = 20\tfrac14$ (Figura~\ref{fig:ohmfit}). The measurements were made with the most primitive of instruments and are good to about half a per cent.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[labgraph,width=0.62\textwidth,height=0.42\textwidth,xlabel={length of wire $x$ (inches)},ylabel={$1/X$},xmin=0,xmax=140,ymin=0,ymax=0.024,scaled y ticks=false,yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=3}]
+ \addplot[labfit] table {figdata/ohm1826_fit.dat};
+ \addplot[labpoints] table {figdata/ohm1826_pts.dat};
+\end{axis}
+\end{tikzpicture}
+\caption{Ohm's first series of 1826: the reciprocal of the force $X$ on the needle against the length $x$ of the wire in the circuit, with the least-squares line. Its intercept and slope give $b$ and $a$ of Ohm's law $X = a/(b+x)$.}
+\label{fig:ohmfit}
+\end{figure}
+
+James Prescott Joule, son of a Salford brewer, measured in 1840--41 the heat developed in wires by a current and found it proportional to the square of the current and to the resistance \cite{joule1841}. Pursuing the question of where this heat came from, he set out to measure how much \emph{mechanical} work produces a given quantity of heat. His definitive experiment (1845--49) let falling weights turn a paddle-wheel in an insulated vessel of water, and measured the rise in temperature (Figura~\ref{fig:joule}) \cite{joule1850}.
+
+\begin{aeq}{Joule's Law and the Mechanical Equivalent of Heat}{Joule, 1841, 1850}\label{box:joule-s-law-and-the-mechanical-equivalent-of-heat}
+\begin{equation}
+\begin{gathered}P = I^2R = IV,\qquad W = J\,Q_{\text{heat}},\\ J = 4.186\ \text{J/cal}\qquad(\text{Joule, 1850: } 772\ \text{ft-lbf per Btu} = 4.16\ \text{J/cal}).\end{gathered}\label{eq:joule}
+\end{equation}
+\fs{\cite{joule1841} (electrical heating); \cite{joule1850} (paddle-wheel determination). The general principle: H.~von Helmholtz, \emph{Über die Erhaltung der Kraft} (Berlin, 1847) \cite{helmholtz1847}; independently J.~R.~Mayer (1842).}
+{The first relation states that the rate at which a current $I$ generates heat in a resistance $R$ is $I^2R$, which equals the current times the potential difference: electrical energy is converted into heat at exactly the rate at which the field does work on the moving charges. The second states that a definite quantity of mechanical work $W$ always produces the same quantity of heat $Q_{\text{heat}}$, the ratio $J$ being a universal constant. Together they establish that electrical energy, mechanical work and heat are interconvertible forms of one conserved quantity, energy. The unit of energy in SI is named the joule.}
+\end{aeq}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.92]
+ \draw[ink,thick,fill=gilt!20] (-1.4,0) rectangle (1.4,2.0);
+ \fill[blue!10] (-1.35,0.05) rectangle (1.35,1.7);
+ \draw[ink,thick] (0,2.0) -- (0,3.3);
+ \foreach \y in {0.45,0.95,1.45}{\draw[ink,thick] (-1.0,\y) -- (1.0,\y); \draw[ink] (-0.9,\y-0.18) rectangle (-0.6,\y+0.18); \draw[ink] (0.6,\y-0.18) rectangle (0.9,\y+0.18);}
+ \draw[ink] (0,0.25) -- (0,2.0);
+ \node[font=\tiny,anchor=north] at (0,-0.05) {insulated vessel of water with paddle-wheel};
+ \draw[ink,thick,fill=ink!20] (-0.35,3.3) rectangle (0.35,3.6); \node[font=\tiny,anchor=south] at (0,3.65) {drum};
+ \draw[ink] (-0.35,3.45) -- (-2.6,3.45); \draw[ink] (0.35,3.45) -- (2.6,3.45);
+ \draw[ink,thick] (-2.6,3.45) circle (0.22); \draw[ink,thick] (2.6,3.45) circle (0.22);
+ \draw[ink] (-2.82,3.45) -- (-2.82,1.4); \draw[ink] (2.82,3.45) -- (2.82,1.4);
+ \draw[ink,thick,fill=ink!45] (-3.05,0.9) rectangle (-2.59,1.4); \draw[ink,thick,fill=ink!45] (2.59,0.9) rectangle (3.05,1.4);
+ \draw[rubric,arr] (-3.3,1.4) -- (-3.3,0.5) node[midway,left,font=\scriptsize,rubric] {$h$};
+ \draw[rubric,arr] (3.3,1.4) -- (3.3,0.5) node[midway,right,font=\scriptsize,rubric] {$h$};
+ \node[font=\tiny,anchor=north] at (-2.82,0.85) {weight $m$}; \node[font=\tiny,anchor=north] at (2.82,0.85) {weight $m$};
+ \draw[ink] (0.7,1.9) -- (0.7,2.7); \draw[ink,fill=rubric!40] (0.7,2.7) circle (0.06); \node[font=\tiny,anchor=west] at (0.8,2.55) {thermometer};
+ \node[font=\scriptsize,align=left,anchor=west] at (4.0,2.0) {work done: $W = 2mgh$\\heat produced: $Q = C\,\Delta T$\\ratio: $J = W/Q$};
+\end{tikzpicture}
+\caption{Joule's paddle-wheel apparatus (1845--49), simplified. Two weights descending through a height $h$ turn, by cords over pulleys and a drum, a brass paddle-wheel inside an insulated copper vessel of water. Fixed vanes in the vessel churn the water, and friction converts the work of the falling weights into heat, measured by the rise of a sensitive thermometer.}
+\label{fig:joule}
+\end{figure}
+
+\begin{exemplum}{an electric kettle, and Joule's water}
+A kettle element of resistance $24$\,$\Omega$ on a $240$\,V supply carries $10$\,A and dissipates $I^2R = 2400$\,W. To heat $1$\,kg of water ($4180$\,J per kelvin) from $15^\circ$C to $100^\circ$C requires $3.55\times10^5$\,J, or $148$\,s. In Joule's experiment, weights totalling about $26$\,kg falling $1.6$\,m twenty times did roughly $8200$\,J of work, raising some $6$\,kg of water and vessel by only about $0.3$\,K---which is why Joule needed thermometers reading to a few thousandths of a degree.
+\end{exemplum}
+
+\begin{notanda}
+Joule's work, together with Mayer's and Helmholtz's, established the conservation of energy as a universal principle by 1850. It is worth noting for the translator that the German \emph{Kraft} in Helmholtz's title meant what is now called energy, not force; and that the principle was put forward as a law of nature verified by measurement, not as a metaphysical axiom. Its later history in this treatise is remarkable: in 1905 Einstein extended it to include mass (Chapter~\ref{ch:einstein}, \eqref{eq:emc2}); in 1924 Bohr, Kramers and Slater proposed to abandon it for individual atomic events, and Compton's and Bothe and Geiger's experiments vindicated it (Chapter~\ref{ch:photo}); and Noether showed in 1918 that it follows from the invariance of physical laws under translation in time (Appendix~\ref{app:noether}).
+\end{notanda}
+
+\input{ch00_circuits}
+
+% =====================================================================
+\section{Magnetism: From the Lodestone to the Lines of Force}\label{sec:magnetism}
+
+\subsection{Poles, the Earth, and the inverse square}
+The lodestone, a naturally magnetized iron ore, and its power to orient an iron needle were known in China by the eleventh century and in Europe by the twelfth. Petrus Peregrinus de Maricourt, a soldier-scholar in the army besieging Lucera, wrote in 1269 the \emph{Epistola de magnete}, the first experimental treatise on the subject: he named the two \emph{poles} of a magnet, showed that like poles repel and unlike attract, and that a broken magnet yields two complete magnets, each with two poles \cite{peregrinus1269}. Gilbert's \emph{De Magnete} (1600), the first book of experimental physics in the modern sense, explained the compass by showing that \emph{the Earth itself is a great magnet}: a sphere of lodestone, his \emph{terrella}, reproduced on its surface the dip and direction of the compass observed on the globe \cite{gilbert1600}.
+
+John Michell (1750) and Coulomb (1785), the latter with his torsion balance and long thin magnetized needles whose poles could be treated as concentrated at their ends, found that the force between magnetic poles also falls off as the inverse square of distance \cite{coulomb1785}. Magnetism thus had a ``Coulomb's law'' of its own, $F = \mu_0 p_1p_2/(4\pi r^2)$ for pole strengths $p_1$, $p_2$. But there was one profound difference from electricity: no one could ever isolate a single pole. Break a magnet, and each piece has a north and a south pole. In Maxwell's equations this becomes $\nabla\cdot\vect B = 0$: magnetic field lines have no beginning and no end. Why the equation says this, and why it follows from the law of Biot and Savart, is shown below (p.~\pageref{box:gauss-magnetism}).
+
+\subsection{Oersted, 1820: the union of electricity and magnetism}
+For two centuries electricity and magnetism were treated as separate sciences, and the analogy between them (both attract and repel, both obey inverse squares) was regarded as superficial. On 21 July 1820 Hans Christian Ørsted of Copenhagen circulated, in Latin, a four-page pamphlet: \emph{Experimenta circa effectum conflictus electrici in acum magneticam} \cite{oersted1820}. A wire carrying the current of a voltaic pile, held above a compass needle and parallel to it, deflected the needle. The effect was not an attraction or repulsion along the line joining wire and needle, as every known force had been, but a turning \emph{around} the wire: the ``electric conflict,'' he wrote, performs circles (\emph{gyros peragere}). The magnetic action of a current circulates about it (Figura~\ref{fig:oersted}).
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.9]
+ \begin{scope}
+  \draw[ink,thick] (-2.2,1.0) -- (2.2,1.0); \draw[rubric,arr,thick] (-1.0,1.15) -- (0.2,1.15) node[right,font=\scriptsize,rubric] {$I$};
+  \node[font=\tiny,anchor=south] at (-1.8,1.05) {wire};
+  \draw[ink,thick] (0,0) ellipse (1.0 and 0.35);
+  \draw[ink,thick,fill=rubric!60,rotate=-35] (0,0) -- (0.85,0) -- (0,0.08) -- cycle; \draw[ink,thick,fill=ink!30,rotate=-35] (0,0) -- (-0.85,0) -- (0,-0.08) -- cycle;
+  \draw[faded,dashed] (-1.2,0) -- (1.2,0); \node[font=\tiny,faded,anchor=west] at (1.2,0) {N--S before};
+  \node[font=\scriptsize,align=center] at (0,-2.05) {(a) the needle swings across the wire};
+ \end{scope}
+ \begin{scope}[xshift=5.6cm]
+  \fill[ink!20] (0,0) circle (0.18); \node[font=\tiny] at (0,0) {$\odot$};
+  \foreach \r in {0.55,0.95,1.35}{\draw[rubric,thick,-{Stealth[length=1.6mm]}] (\r,0) arc (0:350:\r);}
+  \foreach \a in {45,165,285}{\begin{scope}[shift={(\a:1.15)},rotate=\a+90]
+     \fill[rubric!80] (0,0.05) -- (0.24,0) -- (0,-0.05) -- cycle; \fill[ink!45] (0,0.05) -- (-0.24,0) -- (0,-0.05) -- cycle;\end{scope}}
+  \node[font=\scriptsize,align=center] at (0,-2.05) {(b) the magnetic field circles the wire;\\compass needles align with the circles};
+ \end{scope}
+\end{tikzpicture}
+\caption{Ørsted's discovery (1820). (a) A compass needle placed below a wire turns across it when a current flows. (b) The magnetic field of a straight current (here flowing out of the page at $\odot$) forms closed circles around it, its direction given by the right-hand rule. Ørsted's ``whirling'' action was the first force known that did not act along the line joining its sources---the germ of the curl in Maxwell's equations (Appendix~\ref{app:curl}).}
+\label{fig:oersted}
+\end{figure}
+
+Within weeks the news reached Paris. On 30 October 1820 Jean-Baptiste Biot and Félix Savart reported the law of the magnetic field produced by a current \cite{biot1820}; in the same autumn André-Marie Ampère showed that two currents exert forces on each other, without any magnet present.
+
+\begin{aeq}{Biot--Savart Law}{Biot \& Savart, 1820; Laplace}\label{box:biot-savart-law}
+\begin{equation}
+\dd\vect B = \frac{\mu_0}{4\pi}\,\frac{I\,\dd\vect l\times\hat{\vect r}}{r^2},\qquad B_{\text{wire}} = \frac{\mu_0I}{2\pi d},\qquad \frac{\mu_0}{4\pi} = 10^{-7}\ \text{T\,m/A}.\label{eq:biotsavart}
+\end{equation}
+\fs{\cite{biot1820}; the differential form, inferred from their measurements, is due to Laplace. The vector form: \cite{maxwell1873}, vol.~2, Part~IV, ch.~II.}
+{Each short element $\dd\vect l$ of a wire carrying current $I$ contributes to the magnetic field at a distance $r$ an amount perpendicular both to the element and to the line joining it to the field point, and falling off as $1/r^2$. Summed along an infinite straight wire it gives a field circling the wire, of strength inversely proportional to the distance $d$. The cross product expresses Ørsted's ``whirling'': the field is directed around the current, not toward it.}
+\end{aeq}
+\begin{exemplum}{the field at the centre of a loop, and the Earth's field}
+For a circular loop of radius $a$ carrying current $I$, every element $\dd\vect l$ is perpendicular to the radius, so at the centre each contributes $\mu_0I\,\dd l/(4\pi a^2)$, all in the same direction. Summing around the circumference $2\pi a$ gives $B = \mu_0I/(2a)$. With $I = 1$\,A and $a = 5$\,cm, $B = 1.26\times10^{-5}$\,T---about a quarter of the Earth's field at middle latitudes ($\approx 5\times10^{-5}$\,T). A compass at the centre of such a loop is therefore visibly deflected, which is the principle of the \emph{tangent galvanometer} used by Weber, Kohlrausch and every electrician of the nineteenth century.
+\end{exemplum}
+
+\paragraph{Why magnetic lines have no ends.} The law of Biot and Savart has a consequence that Peregrinus's broken magnet had already shown in the workshop: there is no isolated magnetic pole. In the language of Gauss's theorem (\S\ref{sec:gauss}), the flux of $\vect E$ out of a closed surface measures the charge inside it; the flux of $\vect B$ out of \emph{any} closed surface is zero.
+
+\begin{aeq}{Gauss's Law for Magnetism}{Maxwell, 1861--1873}\label{box:gauss-magnetism}
+\begin{equation}
+\oint_S\vect B\cdot\dd\vect S = 0\quad\Longleftrightarrow\quad\nabla\cdot\vect B = 0;\label{eq:divB}
+\end{equation}
+\[
+\text{compare}\qquad\oint_S\vect E\cdot\dd\vect S = \frac{Q_{\text{enc}}}{\varepsilon_0}\quad\Longleftrightarrow\quad\nabla\cdot\vect E = \frac{\rho}{\varepsilon_0}.
+\]
+\fs{\cite{maxwell1861}, Part~I; \cite{maxwell1873}, vol.~2, Part~IV, ch.~I. The vector potential: \cite{maxwell1873}, vol.~2, arts.~405, 616.}
+{Every line of magnetic field that enters a closed surface must leave it again. Since this holds for every surface, however small, no point of space is a source or a sink of $\vect B$: there is no ``magnetic charge.'' Lines of $\vect B$ therefore either close on themselves, as around Ørsted's wire, or run off to infinity; they never begin or end. Lines of $\vect E$, by contrast, begin on positive charges and end on negative ones.}
+\end{aeq}
+
+\begin{proof}[Derivatio]
+Write the law of Biot and Savart for a current spread through space with density $\vect J$ (so that $I\,\dd\vect l$ becomes $\vect J\,\dd V'$), at a field point $\vect r$ a distance $R = |\vect r-\vect r'|$ from the source point $\vect r'$:
+\[
+\vect B(\vect r) = \frac{\mu_0}{4\pi}\int\frac{\vect J(\vect r')\times(\vect r-\vect r')}{R^3}\,\dd V'.
+\]
+Since $\nabla(1/R) = -(\vect r-\vect r')/R^3$, the integrand is $-\vect J\times\nabla(1/R) = \nabla\times(\vect J/R)$, because $\vect J(\vect r')$ does not depend on $\vect r$. The curl can be taken outside the integral:
+\[
+\vect B = \nabla\times\vect A,\qquad \vect A(\vect r) = \frac{\mu_0}{4\pi}\int\frac{\vect J(\vect r')}{R}\,\dd V'.
+\]
+$\vect A$ is the \emph{vector potential}; it is built from the currents exactly as the electric potential $\phi$ is built from the charges, with $\vect J$ in place of $\rho$. Now the divergence of any curl is zero: in components,
+\[
+\nabla\cdot(\nabla\times\vect A) = \pd{}{x}\Bigl(\pd{A_z}{y}-\pd{A_y}{z}\Bigr)+\pd{}{y}\Bigl(\pd{A_x}{z}-\pd{A_z}{x}\Bigr)+\pd{}{z}\Bigl(\pd{A_y}{x}-\pd{A_x}{y}\Bigr) = 0,
+\]
+the six mixed derivatives cancelling in pairs. Hence $\nabla\cdot\vect B = 0$ everywhere, and by Gauss's theorem $\oint\vect B\cdot\dd\vect S = \int\nabla\cdot\vect B\,\dd V = 0$ for every closed surface. The electric field of a static charge is, instead, a \emph{gradient}, $\vect E = -\nabla\phi$, and its divergence is $-\nabla^2\phi = \rho/\varepsilon_0$, which is not zero where there is charge. The two fields differ because one is a gradient and the other a curl.
+\end{proof}
+
+So the impossibility of separating north from south is not a fact about iron but a property of the field of every current. A bar magnet behaves as a short solenoid (Figura~\ref{fig:dipolelines}): the lines that leave its north end outside the bar return through its interior and emerge again, each one a closed curve. Cut the bar in two and each piece is a shorter solenoid, with its own two ends. Maxwell's equations would allow a magnetic charge to be added, with $\nabla\cdot\vect B$ equal to its density, and P.~A.~M. Dirac showed in 1931 that the existence of even one such \emph{monopole} anywhere would explain why electric charge comes only in whole multiples of the electron's \cite{dirac1931}. None has ever been found.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.85]
+ \begin{scope}
+  \foreach \h in {0.45,0.9,1.4}{
+   \draw[rubric,thick] (1.1,0) .. controls (2.2,\h*1.9) and (-2.2,\h*1.9) .. (-1.1,0);
+   \draw[rubric,thick] (1.1,0) .. controls (2.2,-\h*1.9) and (-2.2,-\h*1.9) .. (-1.1,0);}
+  \fill[ink!15] (-1.1,-0.3) rectangle (1.1,0.3); \draw[ink] (-1.1,-0.3) rectangle (1.1,0.3);
+  \draw[rubric,thick,arr] (-1.0,0) -- (1.0,0);
+  \node[font=\scriptsize] at (1.35,-0.45) {N}; \node[font=\scriptsize] at (-1.35,-0.45) {S};
+  \draw[rubric,thick,-{Stealth[length=1.6mm]}] (0.05,1.33) -- (-0.05,1.33);
+  \node[font=\scriptsize,align=center] at (0,-2.55) {(a) bar magnet: the lines leave N,\\return to S, and close inside the bar};
+ \end{scope}
+ \begin{scope}[xshift=6.2cm]
+  \foreach \x in {-0.9,-0.6,...,0.9}{\draw[ink,thick] (\x,0) ellipse (0.07 and 0.42);}
+  \foreach \h in {0.6,1.15}{
+   \draw[rubric,thick] (1.1,0.05) .. controls (2.2,\h*1.9) and (-2.2,\h*1.9) .. (-1.1,0.05);
+   \draw[rubric,thick] (1.1,-0.05) .. controls (2.2,-\h*1.9) and (-2.2,-\h*1.9) .. (-1.1,-0.05);}
+  \draw[rubric,thick,arr] (-1.2,0) -- (1.2,0);
+  \node[font=\scriptsize,align=center] at (0,-2.55) {(b) solenoid: the same closed lines,\\made by a current wound in loops};
+ \end{scope}
+\end{tikzpicture}
+\caption{The lines of $\vect B$ have no ends. (a) Outside a bar magnet they run from the north end to the south; inside, they run back from south to north, so that each line is closed. (b) A solenoid, a current wound in a helix, produces the same pattern. Ampère's hypothesis was that a magnet \emph{is} such a coil, on the scale of its molecules.}
+\label{fig:dipolelines}
+\end{figure}
+
+\subsection{Ampère: electrodynamics}
+Ampère, a mathematician of the École Polytechnique, worked with a feverish intensity through the autumn of 1820. He showed that parallel wires carrying currents in the same direction attract, and in opposite directions repel (Figura~\ref{fig:ampere}), and over six years derived from four ingenious ``null'' experiments a general force law between current elements, published in 1826 as \emph{Théorie des phénomènes électro-dynamiques, uniquement déduite de l'expérience} \cite{ampere1826}. Maxwell called him ``the Newton of electricity''; Duhem, in a phrase that Urbano took up in 1926, said that Ampère ``conquers a new empire for Newton's physics, subjecting to its laws the electrodynamic and electromagnetic forces'' \cite{duhem1903,urbano1926}. Ampère proposed, further, that all magnetism is due to electric currents: that a magnet is an assembly of molecular current loops. Magnetism became, in his word, \emph{electrodynamics}.
+
+\paragraph{Molecular currents and the atom.} Ampère at first imagined large currents circling the axis of a magnet. His friend Augustin Fresnel objected that such currents would heat the iron, and suggested in 1821 that they flow instead around each separate particle; Ampère adopted the idea. A piece of unmagnetized iron, on this view, is full of tiny current loops pointing every way, whose fields cancel; magnetizing it turns them into line, so that their fields add (Figura~\ref{fig:molecular}). The currents had to flow without resistance and without end, which no known current did, and for this reason the hypothesis remained a speculation for almost a century. Wilhelm Weber (1852) used it to explain why the magnetization of iron reaches a limit (saturation, when every molecule has been turned), and Paul Langevin (1905) and Pierre Weiss (1907) built on it the first theories of paramagnetism and ferromagnetism.
+
+Then the atom supplied the currents. An electron in a circular orbit of radius $r$, travelling at speed $v$, passes any point of its orbit $v/(2\pi r)$ times a second; it is therefore a current $I = ev/(2\pi r)$ round a loop of area $\pi r^2$, and its magnetic moment (current times area) is
+\[
+\mu = I\,\pi r^2 = \tfrac12 evr = \frac{e}{2m_e}\,L,
+\]
+where $L = m_evr$ is its angular momentum---the quantity whose constancy, for a planet, is Kepler's law of equal areas (Chapter~\ref{ch:newton}, \S\ref{sec:principia}). In Bohr's atom (Chapter~\ref{ch:bohr}) $L$ is a whole multiple of $\hbar$, so the moment comes in whole multiples of the \emph{Bohr magneton} $\mu_B = e\hbar/(2m_e) = 9.27\times10^{-24}$\,J/T. Ampère's frictionless, endless molecular currents were the stationary orbits of the electrons, which Bohr had postulated do not radiate. The theory needed them: Niels Bohr in his doctoral thesis (1911) and Hendrika van Leeuwen (1919) proved independently that in classical statistical mechanics a system of moving charges in thermal equilibrium can have no magnetization at all \cite{vanleeuwen1921}. Magnetism is, at bottom, a quantum effect.
+
+The relation $\mu = (e/2m_e)L$ can be tested: if the molecular currents carry angular momentum, magnetizing an iron rod must set it turning, as a skater spins when she draws in her arms. Einstein and Wander de Haas observed this in 1915 and announced an ``experimental proof of Ampère's molecular currents'' \cite{einsteindehaas1915}. But later measurements of greater care showed that the ratio of magnetization to angular momentum in iron is about \emph{twice} the orbital value. The extra factor was explained only in 1925, when Uhlenbeck and Goudsmit proposed that the electron itself spins (Chapter~\ref{ch:matrix}) \cite{uhlenbeck1925}: the magnetism of iron comes mostly from the electrons' spin, whose moment is about one Bohr magneton for an angular momentum of only $\hbar/2$. The spin is not a literal current loop---no model of a spinning ball of charge gives the right value---but Ampère's identification stands in the form Maxwell's equations give it: every magnetic field arises from moving charge or from the intrinsic magnetic moments of the elementary particles, and none from a magnetic charge.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.85]
+ \begin{scope}
+  \draw[ink] (-1.6,-0.95) rectangle (1.6,0.95);
+  \foreach \x/\y/\a in {-1.1/0.5/20,-0.4/0.55/150,0.35/0.45/260,1.1/0.5/80,-1.1/-0.45/300,-0.35/-0.5/200,0.4/-0.45/40,1.1/-0.5/120}{
+   \begin{scope}[shift={(\x,\y)},rotate=\a]
+    \draw[rubric,thick] (0,0) ellipse (0.26 and 0.12); \draw[rubric,-{Stealth[length=1.2mm]}] (0.02,-0.12) -- (0.05,-0.12);
+    \draw[ink,-{Stealth[length=1.2mm]}] (0,0) -- (0,0.3);
+   \end{scope}}
+  \node[font=\scriptsize,align=center] at (0,-1.45) {(a) unmagnetized: loops point every way};
+ \end{scope}
+ \begin{scope}[xshift=4.3cm]
+  \draw[ink] (-1.6,-0.95) rectangle (1.6,0.95);
+  \foreach \x in {-1.1,-0.37,0.37,1.1}{\foreach \y in {0.48,-0.48}{
+   \begin{scope}[shift={(\x,\y)},rotate=-90]
+    \draw[rubric,thick] (0,0) ellipse (0.26 and 0.12); \draw[rubric,-{Stealth[length=1.2mm]}] (0.02,-0.12) -- (0.05,-0.12);
+    \draw[ink,-{Stealth[length=1.2mm]}] (0,0) -- (0,0.3);
+   \end{scope}}}
+  \node[font=\scriptsize,align=center] at (0,-1.45) {(b) magnetized: loops in line};
+ \end{scope}
+ \begin{scope}[xshift=8.5cm]
+  \fill[ink] (0,0) circle (0.1); \node[font=\tiny,anchor=north] at (0,-0.1) {nucleus};
+  \draw[rubric,thick] (0,0) circle (0.85);
+  \fill[ink!60] (0.6,0.6) circle (0.07); \node[font=\tiny,anchor=south west] at (0.62,0.62) {$e^-$};
+  \draw[rubric,-{Stealth[length=1.5mm]}] (0.85,0.02) -- (0.85,0.1);
+  \draw[ink,thick,-{Stealth[length=1.6mm]}] (0,0) -- (0,0.55) node[left,font=\tiny] {$\vect\mu$};
+  \node[font=\scriptsize,align=center] at (0,-1.45) {(c) the Bohr orbit as a current loop};
+ \end{scope}
+\end{tikzpicture}
+\caption{Ampère's molecular currents and their modern reading. (a) In unmagnetized iron the molecular loops, each with its moment (black arrow), point at random and their fields cancel. (b) Magnetization brings them into line. (c) An electron in an orbit is such a loop, with moment $\mu = (e/2m_e)L$; the electron's spin contributes a moment of the same size, and in iron most of the magnetism comes from the spin.}
+\label{fig:molecular}
+\end{figure}
+
+\begin{notanda}
+St.~Thomas, commenting on Aristotle's account of pulling (\emph{Physics} VII.2), distinguished three ways in which one thing draws another to itself: as an end draws what desires it; by altering it, so that the altered thing then moves; and by local motion. Of the second he gave the magnet as the example: \emph{magnes dicitur trahere ferrum\ldots\ magnes dat aliquam qualitatem ferro, per quam movetur ad ipsum}---``the magnet is said to pull iron\ldots\ the magnet confers some quality on the iron by which it is moved toward itself'' (\emph{In VII Phys.}, lect.~3, n.~7 Leon.; n.~903 Marietti) \cite{aquinasphys}. Fr.~Luis Urbano, O.P., quoting the passage in 1926, glossed the quality as ``magnetization'' \cite{urbano1926}. The physics of this chapter gives the quality a name and a measure: the iron is magnetized by the alignment of its molecular currents and, after 1925, of its electron spins, and only the magnetized iron is drawn into the stronger field. Whether that alignment is the \emph{qualitas} of the commentary, or the commentary's word fits the phenomenon only analogically, is the kind of question the reader of the Prolegomena (\S2, (vi)) will recognize; it is marked here, not decided.
+\end{notanda}
+
+\begin{aeq}{Ampère's Force between Currents and Circuital Law}{Ampère, 1820--1826}\label{box:amp-re-s-force-between-currents-and-circuital-law}
+\begin{equation}
+\frac{F}{\ell} = \frac{\mu_0}{2\pi}\,\frac{I_1I_2}{d},\qquad \oint_C\vect B\cdot\dd\vect l = \mu_0I_{\text{enc}}\quad\Longleftrightarrow\quad\nabla\times\vect B = \mu_0\vect J.\label{eq:ampere}
+\end{equation}
+\fs{\cite{ampere1826}; the circuital form was given by Maxwell, ``On Faraday's lines of force'' \cite{maxwell1855}, and in \cite{maxwell1861}, Part~I. The definition of the ampere by this force: International Electrical Congress, 1881, and CIPM, 1948.}
+{Two long parallel wires a distance $d$ apart, carrying currents $I_1$ and $I_2$, attract (if the currents are in the same direction) with a force per unit length proportional to the product of the currents and inversely to the distance. The second relation, Ampère's circuital law, states that the circulation of the magnetic field around any closed loop equals $\mu_0$ times the current threading the loop. It is the magnetic counterpart of Gauss's law, with circulation in place of flux. Maxwell's correction of 1861--65, the displacement current $\mu_0\varepsilon_0\,\partial\vect E/\partial t$, was added to this equation (Chapter~\ref{ch:maxwell}, \eqref{eq:max2}).}
+\end{aeq}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.9]
+ \begin{scope}
+  \draw[ink,thick] (0,-1.3) -- (0,1.3); \draw[ink,thick] (1.2,-1.3) -- (1.2,1.3);
+  \draw[rubric,thick,arr] (-0.2,-0.6) -- (-0.2,0.6) node[left,font=\scriptsize,rubric] {$I_1$};
+  \draw[rubric,thick,arr] (1.4,-0.6) -- (1.4,0.6) node[right,font=\scriptsize,rubric] {$I_2$};
+  \draw[ink,arr] (0.1,0) -- (0.5,0); \draw[ink,arr] (1.1,0) -- (0.7,0);
+  \node[font=\scriptsize,align=center] at (0.6,-1.85) {(a) same direction:\\attraction};
+ \end{scope}
+ \begin{scope}[xshift=3.6cm]
+  \draw[ink,thick] (0,-1.3) -- (0,1.3); \draw[ink,thick] (1.2,-1.3) -- (1.2,1.3);
+  \draw[rubric,thick,arr] (-0.2,-0.6) -- (-0.2,0.6) node[left,font=\scriptsize,rubric] {$I_1$};
+  \draw[rubric,thick,arr] (1.4,0.6) -- (1.4,-0.6) node[right,font=\scriptsize,rubric] {$I_2$};
+  \draw[ink,arr] (-0.05,0) -- (-0.45,0); \draw[ink,arr] (1.25,0) -- (1.65,0);
+  \node[font=\scriptsize,align=center] at (0.6,-1.85) {(b) opposite directions:\\repulsion};
+ \end{scope}
+ \begin{scope}[xshift=8.2cm]
+  \draw[ink,thick] (0,0) circle (1.2); \node[font=\tiny,anchor=south] at (0,1.25) {loop $C$};
+  \fill[ink!25] (0,0) circle (0.16); \node[font=\tiny] at (0,0) {$\odot$};
+  \foreach \a in {0,60,...,300}{\draw[rubric,thick,-{Stealth[length=1.5mm]}] (\a:1.2) -- ++(\a+90:0.45);}
+  \node[font=\scriptsize,align=center] at (0,-1.85) {(c) $\oint\vect B\cdot\dd\vect l = \mu_0I$};
+ \end{scope}
+\end{tikzpicture}
+\caption{Ampère's electrodynamics. Parallel currents attract (a) and antiparallel currents repel (b), with no magnet present: magnetism is a force between moving charges. (c) The circulation of $\vect B$ around any loop equals $\mu_0$ times the current threading it.}
+\label{fig:ampere}
+\end{figure}
+
+\begin{exemplum}{the definition of the ampere}
+Two parallel wires $1$\,m apart, each carrying $1$\,A, attract with $F/\ell = (\mu_0/2\pi)(1)(1)/1 = 2\times10^{-7}$\,N per metre of length. This was, from 1948 until 2019, the legal definition of the ampere, and it is the electromagnetic unit of current used by Weber and Kohlrausch (Chapter~\ref{ch:maxwell}, \S\ref{sec:cmeasure}). Two wires in a household cable, $3$\,mm apart and carrying $10$\,A in opposite directions, repel with $6.7\times10^{-3}$\,N per metre---small, but in the bus-bars of a power station carrying tens of thousands of amperes, large enough to require strong mountings.
+\end{exemplum}
+
+\subsection{Gauss and Weber: absolute measurement}
+In 1832 Gauss, with Wilhelm Weber at Göttingen, showed how to measure the strength of the Earth's magnetic field in \emph{absolute} units---millimetres, milligrams and seconds---by timing the oscillations of a suspended magnet and comparing its deflecting effect on a second needle \cite{gauss1832}. This reduction of electrical and magnetic quantities to the mechanical units of length, mass and time was the foundation of all later electrical metrology, and in particular of the electrostatic and electromagnetic systems of units whose ratio Weber and Kohlrausch measured in 1856 (Chapter~\ref{ch:maxwell}). Gauss and Weber founded the \emph{Magnetischer Verein}, a network of observatories recording the Earth's field simultaneously across Europe, and in 1833 strung a telegraph wire over the roofs of Göttingen between the observatory and the physics laboratory.
+
+\subsection{Faraday: induction and the lines of force}\label{sec:faraday}
+Michael Faraday, a bookbinder's apprentice who became Davy's assistant and then his successor at the Royal Institution, reasoned that if a current produces magnetism, magnetism should produce a current. On 29 August 1831 he wound two coils of insulated wire on opposite sides of an iron ring (Figura~\ref{fig:faradayring}). When the circuit of the first coil was made or broken, a galvanometer in the circuit of the second gave a momentary kick; while the current flowed steadily, nothing. In October he produced the same effect by thrusting a bar magnet into a coil, and constructed the first electrical generator, a copper disc turning between the poles of a magnet \cite{faraday1832}.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.92]
+ \draw[ink!60,line width=7pt] (0,0) circle (1.3);
+ \draw[gilt!40,line width=5pt] (0,0) circle (1.3);
+ \foreach \a in {140,150,...,220}{\draw[rubric,thick] (\a:1.05) -- (\a:1.55);}
+ \foreach \a in {-40,-30,...,40}{\draw[ink,thick] (\a:1.05) -- (\a:1.55);}
+ \node[font=\tiny,rubric,anchor=south east] at (-1.25,1.3) {coil A};
+ \node[font=\tiny,anchor=south west] at (1.25,1.3) {coil B};
+ \draw[rubric,thick] (160:1.55) -- (-2.6,0.55) -- (-2.6,-1.6) -- (-1.9,-1.6); \draw[rubric,thick] (200:1.55) -- (-1.75,-0.9) -- (-1.75,-1.35);
+ \draw[ink,thick] (-1.9,-1.75) -- (-1.9,-1.45); \draw[ink,thick] (-1.75,-1.68) -- (-1.75,-1.52);
+ \node[font=\tiny,anchor=north] at (-1.85,-1.8) {battery, key};
+ \draw[ink,thick] (20:1.55) -- (2.6,0.55) -- (2.6,-1.5); \draw[ink,thick] (-20:1.55) -- (1.9,-0.9) -- (1.9,-1.5);
+ \draw[ink,thick,fill=white!50!parchment] (2.25,-1.85) circle (0.35); \node[font=\tiny] at (2.25,-1.85) {G};
+ \draw[ink] (1.9,-1.5) -- (2.05,-1.6); \draw[ink] (2.6,-1.5) -- (2.45,-1.6);
+ \node[font=\tiny,anchor=north] at (2.25,-2.25) {galvanometer};
+ \draw[gilt!80!black,thick,-{Stealth[length=1.6mm]}] (0,1.3) ++(180:0.0) arc (90:30:1.3);
+ \node[font=\tiny,gilt!70!black,anchor=south] at (0,1.55) {magnetic flux $\Phi_B$ in the iron};
+ \begin{scope}[xshift=5.4cm,yshift=-0.3cm]
+  \draw[faded,arr] (0,-0.2) -- (0,1.9) node[above,font=\tiny] {current in A};
+  \draw[faded,arr] (-0.1,0) -- (3.2,0) node[right,font=\tiny] {$t$};
+  \draw[rubric,thick] (0,0.05) -- (0.6,0.05) -- (0.75,1.4) -- (2.0,1.4) -- (2.15,0.05) -- (3.0,0.05);
+  \draw[faded,arr] (0,-2.4) -- (0,-0.5) node[above,font=\tiny] {current in B};
+  \draw[faded,arr] (-0.1,-1.45) -- (3.2,-1.45);
+  \draw[ink,thick] (0,-1.45) -- (0.6,-1.45) -- (0.68,-0.75) -- (0.82,-1.45) -- (2.0,-1.45) -- (2.08,-2.15) -- (2.22,-1.45) -- (3.0,-1.45);
+  \node[font=\tiny,align=center] at (1.4,-2.65) {kicks only when A is switched};
+ \end{scope}
+\end{tikzpicture}
+\caption{Faraday's induction ring (29 August 1831). Two coils, A and B, are wound on an iron ring. Closing or opening the battery circuit of A produces a brief current in B, in opposite directions on making and breaking; a steady current in A produces none. It is the \emph{change} of magnetic flux through B that induces a current.}
+\label{fig:faradayring}
+\end{figure}
+
+\begin{aeq}{Faraday's Law of Induction}{Faraday, 1831; Lenz, 1834; Neumann, 1845}\label{box:faraday-s-law-of-induction}
+\begin{equation}
+\mathcal E = \oint_C\vect E\cdot\dd\vect l = -\tdiff{\Phi_B}{t},\qquad \Phi_B = \int_S\vect B\cdot\dd\vect S\quad\Longleftrightarrow\quad\nabla\times\vect E = -\pd{\vect B}{t}.\label{eq:faraday}
+\end{equation}
+\fs{\cite{faraday1832}, First Series, \S\S1--139; the sign (the induced current opposes the change that produces it): H.~F.~E.~Lenz, \emph{Ann.\ Phys.}\ 31, 483 (1834); the mathematical formulation: F.~E.~Neumann, \emph{Abh.\ Kgl.\ Akad.\ Wiss.\ Berlin} (1845), 1. Differential form: \cite{maxwell1861}, Part~II.}
+{The electromotive force $\mathcal E$ around a closed circuit---the work done per unit charge carried once around it---equals minus the rate of change of the magnetic flux $\Phi_B$ through any surface bounded by the circuit. Whether the flux changes because a magnet moves, because the current producing it changes, or because the circuit itself moves or deforms, the result is the same. The minus sign (Lenz's law) means the induced current always opposes the change that caused it, as conservation of energy requires. Because the circulation of $\vect E$ is not zero, the induced electric field is not conservative and has no potential (Appendix~\ref{app:fields}).}
+\end{aeq}
+\begin{exemplum}{a simple generator}
+A coil of $N = 100$ turns and area $A = 0.01$\,m$^2$ spins at $\omega = 2\pi\times50$\,rad/s in a uniform field $B = 0.2$\,T. The flux through it is $\Phi_B = NBA\cos\omega t$, so $\mathcal E = NBA\omega\sin\omega t$, with peak value $100\times0.2\times0.01\times314 = 63$\,V, alternating fifty times a second. Every power station since 1882 has been an application of this line. Faraday's own disc generator of 1831 produced a few millivolts.
+\end{exemplum}
+
+Faraday, who had no mathematics beyond arithmetic, thought about these phenomena in pictures. Around every magnet and every current he imagined \emph{lines of force}, made visible by iron filings scattered on paper, filling the space around them; induction occurred when a conductor \emph{cut} these lines. He came increasingly to regard the lines not as a geometrical aid but as physically real, the seat of the action, so that electric and magnetic forces were transmitted through the medium and not across empty space at a distance. In 1845 he found that a strong magnetic field rotates the plane of polarization of light passing through heavy glass along the field---the first demonstrated connection between magnetism and light, which he announced under the title ``On the magnetization of light and the illumination of magnetic lines of force'' \cite{faraday1846}. A year later, in ``Thoughts on Ray-Vibrations,'' he ventured that light itself might be a vibration of these lines of force, requiring no æther other than the lines themselves \cite{faraday1846b}.
+
+\input{ch00_machines}
+
+% =====================================================================
+\section{Toward Maxwell: Four Laws Awaiting a Synthesis}\label{sec:towardmaxwell}
+
+By 1855 the experimental laws of electricity and magnetism were complete in substance. William Thomson (later Lord Kelvin) had shown in 1842 that the mathematics of electrostatics is identical to that of the steady flow of heat, and in 1847 had represented electric and magnetic forces by the strains of an elastic solid. In 1855 the young James Clerk Maxwell, at Trinity College, Cambridge, read Faraday's \emph{Experimental Researches} and resolved to put Faraday's lines of force into mathematical form. His first paper, ``On Faraday's lines of force'' (read December 1855, February 1856), treated the lines as tubes of an incompressible fluid \cite{maxwell1855}. The second, ``On physical lines of force'' (1861--62), built the mechanical model of Prolegomena, Figura~\ref{fig:maxwellvortex}, and with it discovered the displacement current and the speed of electromagnetic waves. The third, ``A Dynamical Theory of the Electromagnetic Field'' (1865), discarded the model and kept the equations (Chapter~\ref{ch:maxwell}).
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  bx/.style={draw=rubric,thick,fill=white!40!parchment,align=center,font=\scriptsize,inner sep=3pt,text width=2.85cm,minimum height=1.0cm},
+  eq/.style={draw=ink,thick,fill=gilt!22,align=center,font=\scriptsize,inner sep=3pt,text width=2.85cm,minimum height=0.9cm}]
+ \node[bx] (c) at (-4.8,2.1) {Coulomb 1785, Cavendish 1773;\\Gauss 1835--40};
+ \node[bx] (m) at (-1.6,2.1) {Peregrinus 1269, Gilbert 1600;\\no isolated pole};
+ \node[bx] (f) at (1.6,2.1) {Faraday 1831;\\Lenz 1834, Neumann 1845};
+ \node[bx] (a) at (4.8,2.1) {Ørsted, Biot--Savart,\\Ampère 1820--26};
+ \node[eq] (e1) at (-4.8,0) {$\nabla\cdot\vect E = \rho/\varepsilon_0$};
+ \node[eq] (e2) at (-1.6,0) {$\nabla\cdot\vect B = 0$};
+ \node[eq] (e3) at (1.6,0) {$\nabla\times\vect E = -\partial_t\vect B$};
+ \node[eq] (e4) at (4.8,0) {$\nabla\times\vect B = \mu_0\vect J$\\$\textcolor{rubric}{{}+\mu_0\varepsilon_0\partial_t\vect E}$};
+ \foreach \x/\y in {c/e1,m/e2,f/e3,a/e4}{\draw[arr,ink] (\x) -- (\y);}
+ \node[draw=rubric,very thick,fill=rubric!8,align=center,font=\small,text width=7.5cm,inner sep=5pt] (mx) at (0,-1.85) {\fellsc Maxwell, 1861--65\\\scriptsize the displacement current (red); the wave equation; $c = 1/\sqrt{\mu_0\varepsilon_0}$};
+ \foreach \x in {e1,e2,e3,e4}{\draw[arr,rubric] (\x.south) -- (mx);}
+ \node[font=\scriptsize\itshape,align=center] at (0,-2.95) {light is an electromagnetic wave (Chapter~\ref{ch:maxwell})};
+\end{tikzpicture}
+\caption{From experiment to equation. Each of Maxwell's four equations is the differential form of a law established by experiment between 1773 and 1845. Maxwell's own addition---the displacement current, shown in red---was made not to fit a new experiment but to make the equations consistent with the conservation of charge; it completed the set and implied electromagnetic waves.}
+\label{fig:tomaxwell}
+\end{figure}
+
+\begin{center}\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}p{0.26\textwidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\fellsc Experimental law & \fellsc Integral form & \fellsc What Maxwell's equation adds\\
+\midrule
+Coulomb's law \eqref{eq:coulomb} & Gauss: $\oint\vect E\cdot\dd\vect S = Q/\varepsilon_0$ & holds at every point, for moving charges too\\
+No isolated pole & $\oint\vect B\cdot\dd\vect S = 0$ & holds for every closed surface, always\\
+Faraday's induction \eqref{eq:faraday} & $\oint\vect E\cdot\dd\vect l = -\dd\Phi_B/\dd t$ & holds in empty space, with no wire present\\
+Ampère's law \eqref{eq:ampere} & $\oint\vect B\cdot\dd\vect l = \mu_0I$ & a changing $\vect E$ also counts as current\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{The four experimental laws and the field equations they became.}
+\label{tab:tomaxwell}
+\end{center}
+
+\begin{notanda}
+The history of this chapter is the gradual replacement of \emph{action at a distance} by \emph{action through a medium}. Coulomb's and Ampère's laws were modelled on Newton's gravitation: forces acting instantaneously across empty space between bodies. Newton himself had written to Bentley (1693) that gravity acting at a distance ``without the mediation of anything else'' was ``so great an absurdity'' that no competent thinker could fall into it; and in the \emph{Principia}, where he gave ``the magnetic force'' with gravity as an example of a centripetal force (Definition~V), he warned that he considered such forces ``not physically but only mathematically,'' and that the reader should not take him to define ``the kind or manner of action, or the physical cause'' (Definition~VIII: \emph{unde caveat lector}) \cite{newton1687}.
+
+The Scholastic opponents of Newton were less patient. Fr.~Luis Urbano, O.P., in \emph{Einstein y Santo Tomás} (1926), took as their type the Dominican Salvatore Roselli, whose \emph{Summa philosophica} (1777--83) rejected universal attraction because it would require action across spaces ``devoid even of every corporeal fluid,'' against ``that common principle: \emph{nullum agens operatur in distans tam substantia quam virtute}''---no agent acts at a distance, either by its substance or by its power \cite{roselli1788,urbano1926}. Urbano judged Roselli's attack on the laws of motion mistaken, but saw in the principle itself a point at which the newest physics met the old. He quoted Blas Cabrera, the leading Spanish physicist of the day, on the very history of this chapter: if Faraday had not been ``so destitute of adequate mathematical preparation'' to appreciate the theory ``founded on the hypothesis of electromagnetic actions at a distance, whose elementary laws were modelled on Newton's law,'' he would not have sown the seed of the theory ``that his disciple Maxwell later developed, and which ended by completely sweeping away the ideas of Poisson and Gauss'' \cite{cabrera1923}; and the theory of Einstein, Cabrera added, was compensated for its complexity ``by the elimination of actions at a distance, which have always remained incomprehensible to all who have not dulled their philosophical sense'' by an excess of mathematical formalism.
+
+Faraday's lines of force restored the medium, and with it the principle the Scholastics would have recognized: that what acts must be present, by itself or by an intermediary, where it acts. Maxwell's field equations made that intermediary precise and gave it a finite speed. Whether the field is a \emph{substance}, an \emph{accident} of space, or a mathematical relation among bodies was debated through the century and remains a question for the philosophy of nature. Urbano himself insisted that the agreement did not depend on the æther, which Einstein rejected (\emph{Einstein y Santo Tomás}, ch.~III, art.~6; Chapter~\ref{ch:maxwell} and Chapter~\ref{ch:einstein} below); and relativity (Chapters~\ref{ch:einstein}--\ref{ch:minkowski}) and the quantum theory of fields both took the field itself as fundamental.
+\end{notanda}

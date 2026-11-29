@@ -1,0 +1,268 @@
+\caput{Uncertainty, Complementarity, Copenhagen}{Indeterminacy, Complementarity, and the Copenhagen Interpretation, 1927--1935}
+{Videmus nunc per speculum in aenigmate: tunc autem facie ad faciem.}
+{We see now through a glass in a dark manner; but then face to face.}
+{I Cor.\ xiii.\ 12}
+\label{ch:copenhagen}
+
+\quaestio{What happens when we see? Where does this end?}{---Every observation disturbs what is observed, and the description must include the means of observing.}
+\initium{B}{y the beginning} of 1927 the formalism of quantum mechanics was complete in its essentials; its meaning was not. At Bohr's Institute for Theoretical Physics in Copenhagen, Bohr and Heisenberg argued through the winter of 1926--27, often until they were exhausted and at odds. Bohr went skiing in Norway in February; in his absence Heisenberg wrote the paper on indeterminacy. On his return Bohr found it deficient in its account of the experiments, and the two reached agreement only after weeks of dispute---an agreement that each continued to state in his own way.
+
+\section{Heisenberg's Indeterminacy Relations}
+``Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik'' (\emph{Z.\ Phys.}\ 43, 172, received 23 March 1927) asked what it \emph{means} to say that an electron has a position. Following Einstein's analysis of simultaneity, Heisenberg insisted that a concept has meaning only through a specified procedure of measurement.
+
+\subsection{The $\gamma$-ray microscope}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.95]
+  \draw[ink,thick] (-2.2,2.2) .. controls (0,2.55) .. (2.2,2.2) .. controls (0,1.85) .. (-2.2,2.2);
+  \node[font=\scriptsize,right] at (2.25,2.2) {objective lens};
+  \draw[faded,dashed] (0,0) -- (-2.2,2.2); \draw[faded,dashed] (0,0) -- (2.2,2.2);
+  \draw[faded] (0,0.9) arc (90:135:0.9); \node[font=\scriptsize] at (-0.3,1.12) {$\varepsilon$};
+  \draw[faded,dotted] (0,0) -- (0,3.4);
+  \draw[rubric,thick,decorate,decoration={snake,amplitude=1.6pt,segment length=6pt,post length=2mm},arr] (-3.6,0) -- (-0.15,0);
+  \node[font=\scriptsize,rubric,above] at (-2.4,0.12) {$\gamma$-ray, wavelength $\lambda$};
+  \draw[rubric,thick,decorate,decoration={snake,amplitude=1.6pt,segment length=6pt,post length=2mm},arr] (0.05,0.1) -- (1.5,1.95);
+  \fill[ink] (0,0) circle (2.5pt); \node[font=\scriptsize,anchor=west] at (0.2,-0.25) {electron};
+  \draw[ink,thick,arr] (0,0) -- (0.0,0) -- (-0.9,-0.9); \node[font=\scriptsize,left] at (-0.9,-0.9) {recoil};
+  \draw[|<->|,gilt!80!black] (-0.6,-1.5) -- (0.6,-1.5) node[midway,below,font=\scriptsize] {$\Delta x \approx \lambda/2\sin\varepsilon$};
+  \draw[ink!50] (-1.6,3.5) -- (1.6,3.5); \node[font=\scriptsize,above] at (0,3.5) {image plane};
+\end{tikzpicture}
+\caption{Heisenberg's $\gamma$-ray microscope (1927; corrected after Bohr's criticism, and presented in this form in Heisenberg's Chicago lectures of 1929). To locate an electron one must scatter at least one quantum from it into the lens. The resolving power fixes the uncertainty of position; the unknown direction of the scattered quantum within the aperture fixes the uncertainty of the recoil momentum.}
+\label{fig:microscope}
+\end{figure}
+
+\begin{proof}[Derivatio (semi-classical)]
+By Abbe's theory of the microscope (1873), the smallest resolvable distance with light of wavelength $\lambda$ through an objective of half-angle $\varepsilon$ is $\Delta x \approx \lambda/(2\sin\varepsilon)$. To see the electron, at least one quantum of momentum $h/\lambda$ must be scattered into the lens, anywhere within the cone of half-angle $\varepsilon$. Its $x$-component therefore lies anywhere between $-(h/\lambda)\sin\varepsilon$ and $+(h/\lambda)\sin\varepsilon$, and by conservation of momentum (the Compton effect, Chapter~\ref{ch:photo}) the electron's recoil is uncertain by $\Delta p_x \approx (2h/\lambda)\sin\varepsilon$. The product
+\[
+\Delta x\,\Delta p_x \approx \frac{\lambda}{2\sin\varepsilon}\cdot\frac{2h\sin\varepsilon}{\lambda} = h
+\]
+is independent of the instrument. Shorter wavelength improves the position at the cost of the momentum, and conversely.
+\end{proof}
+
+\subsection{The exact relation}
+The precise inequality, with standard deviations $\sigma_x = \sqrt{\langle x^2\rangle - \langle x\rangle^2}$, was proved by E.~H.~Kennard (\emph{Z.\ Phys.}\ 44, 326, 1927) and generalized to any pair of observables by H.~P.~Robertson (\emph{Phys.\ Rev.}\ 34, 163, 1929).
+
+\begin{aeq}{Heisenberg--Kennard Uncertainty Relation}{Heisenberg, 1927; Kennard, 1927}\label{box:heisenberg-kennard-uncertainty-relation}
+\begin{equation}
+\sigma_x\,\sigma_p \ge \frac{\hbar}{2}.\label{eq:uncertainty}
+\end{equation}
+\fs{Order-of-magnitude form $p_1q_1 \sim h$: \cite{heisenberg1927}, \S1, eq.~(1). Exact inequality with standard deviations: \cite{kennard1927}. Weyl gave a proof in \emph{Gruppentheorie und Quantenmechanik} (Leipzig, 1928), Appendix 1, attributing it to Pauli.}{$\sigma_x$ and $\sigma_p$ are the standard deviations (spreads) of the position and momentum of a particle in a given quantum state---the scatter of results that would be obtained if each were measured on many identically prepared systems. Their product can never be smaller than $\hbar/2 \approx 5\times10^{-35}$\,J\,s. A state with sharply defined position therefore has widely spread momentum, and conversely. The relation is a theorem of quantum mechanics, following from the commutation relation; it constrains what states can exist, not merely what instruments can measure.}
+\end{aeq}
+\begin{exemplum}{an electron in an atom, and a grain of dust}
+An electron confined to $\sigma_x = 0.1$\,nm has $\sigma_p \ge \hbar/(2\sigma_x) = 5.3\times10^{-25}$\,kg\,m/s, hence a velocity spread of $5.8\times10^5$\,m/s and a kinetic energy of order $\sigma_p^2/2m \approx 1$\,eV---the scale of atomic binding. A dust grain of $10^{-15}$\,kg located to $1\,\mu$m has a velocity uncertainty of only $5\times10^{-14}$\,m/s, a displacement of $1.7$\,mm in a year: in everyday affairs the relation is never felt.
+\end{exemplum}
+
+\begin{aeq}{Robertson's General Uncertainty Relation}{Robertson, 1929}\label{box:robertson-s-general-uncertainty-relation}
+\begin{equation}
+\sigma_A\,\sigma_B \ge \frac12\,\big|\langle[A,B]\rangle\big|.\label{eq:robertson}
+\end{equation}
+\fs{\cite{robertson1929}, eq.~(1); generalized to include the anticommutator term by E.~Schrödinger, \emph{Sitzungsber.\ Preuss.\ Akad.\ Wiss.}\ (1930), 296, and H.~P.~Robertson, \emph{Phys.\ Rev.}\ 35, 667 (1930). The inequality used: \cite{cauchy1821}.}{For any two observables $A$ and $B$ represented by Hermitian operators, the product of their spreads in any state is at least half the magnitude of the expectation value of their commutator $[A,B] = AB - BA$. If the operators commute, the bound is zero and both can be sharp together; if they do not, they cannot. Position and momentum ($[x,p] = \ii\hbar$) give Kennard's relation; two components of angular momentum or spin ($[S_x, S_y] = \ii\hbar S_z$) give an analogous restriction. Indeterminacy is thereby shown to follow from the non-commutativity of the algebra of observables.}
+\end{aeq}
+\begin{proof}
+Let $A, B$ be Hermitian, $\psi$ a normalized state, and put $f = (A - \langle A\rangle)\psi$, $g = (B - \langle B\rangle)\psi$. Then $\sigma_A^2 = \braket ff$ and $\sigma_B^2 = \braket gg$. By the Cauchy--Schwarz inequality (Appendix~\ref{app:cs}),
+\[
+\sigma_A^2\sigma_B^2 = \braket ff\braket gg \ge |\braket fg|^2 \ge \big(\mathrm{Im}\braket fg\big)^2 = \Big|\frac{\braket fg - \braket gf}{2\ii}\Big|^2.
+\]
+Since $A$ and $B$ are Hermitian, $\braket fg = \langle AB\rangle - \langle A\rangle\langle B\rangle$ and $\braket gf = \langle BA\rangle - \langle A\rangle\langle B\rangle$. Their difference is $\langle[A,B]\rangle$, so $\sigma_A^2\sigma_B^2 \ge |\langle[A,B]\rangle|^2/4$. For $A = x$, $B = p$, the commutator \eqref{eq:ccr} gives $\ii\hbar$, and \eqref{eq:uncertainty} follows.
+\end{proof}
+\begin{exemplum}{two components of spin}
+For spin, $[S_x, S_y] = \ii\hbar S_z$, so $\sigma_{S_x}\sigma_{S_y} \ge \tfrac{\hbar}{2}|\langle S_z\rangle|$. For an electron with spin up along $z$, $\langle S_z\rangle = \hbar/2$, and the bound is $\hbar^2/4$; indeed $\sigma_{S_x} = \sigma_{S_y} = \hbar/2$ exactly, as the example of the Pauli matrices shows. In the same state $S_z$ itself is sharp ($\sigma_{S_z} = 0$), allowed because the bound for the pair $S_z$, $S_x$ involves $\langle S_y\rangle = 0$.
+\end{exemplum}
+
+
+The relation is a theorem of the formalism, not an additional postulate. It has a purely wave-theoretic counterpart: a wave train confined to a region $\Delta x$ must contain wave-numbers spread over $\Delta k \gtrsim 1/(2\Delta x)$ (Appendix~\ref{app:fourier}); with $p = \hbar k$ this is the uncertainty relation. The Gaussian packet achieves equality (Figura~\ref{fig:packet}).
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[name=a1,width=0.52\textwidth,height=4.4cm,xmin=-6,xmax=6,ymin=-1.1,ymax=1.1,
+  axis lines=middle,ticks=none,xlabel={$x$},samples=400,axis line style={ink},
+  title={\scriptsize position space $\psi(x)$},axis background/.style={fill=white!40!parchment}]
+\addplot[ink,domain=-6:6] {exp(-x^2/(2*1.4^2))*cos(deg(5*x))};
+\addplot[rubric,thick,domain=-6:6] {exp(-x^2/(2*1.4^2))};
+\addplot[rubric,thick,domain=-6:6] {-exp(-x^2/(2*1.4^2))};
+\end{axis}
+\begin{axis}[at={(a1.east)},anchor=west,xshift=0.4cm,width=0.52\textwidth,height=4.4cm,xmin=0,xmax=10,ymin=0,ymax=1.15,
+  axis lines=middle,ticks=none,xlabel={$k$},samples=200,axis line style={ink},
+  title={\scriptsize momentum space $|\tilde\psi(k)|$},axis background/.style={fill=white!40!parchment}]
+\addplot[rubric,thick,domain=0:10] {exp(-(x-5)^2*1.4^2/2)};
+\draw[gilt!80!black,|<->|] (axis cs:4.29,0.62) -- (axis cs:5.71,0.62);
+\node[font=\tiny,anchor=west] at (axis cs:5.8,0.62) {$\sim1/\sigma_x$};
+\end{axis}
+\end{tikzpicture}
+\caption{A Gaussian wave-packet of width $\sigma_x$ and mean wave-number $k_0$ (left) and its Fourier transform (right), a Gaussian of width $1/(2\sigma_x)$ in $k$. Narrowing the packet in space broadens it in momentum. For the Gaussian, $\sigma_x\sigma_p = \hbar/2$ exactly: the minimum permitted by \eqref{eq:uncertainty}.}
+\label{fig:packet}
+\end{figure}
+
+\subsection{Energy and time}
+Heisenberg also wrote $\Delta E\,\Delta t \gtrsim h$. Time is not an operator in quantum mechanics (Pauli showed in 1933 that no self-adjoint time operator can be conjugate to a Hamiltonian bounded below), so this relation has a different status: $\Delta t$ is the time over which a system changes appreciably, or the duration of a measurement, and the relation states that a state lasting time $\Delta t$ has an energy spread of order $\hbar/\Delta t$ (Mandelstam and Tamm gave a rigorous form in 1945). Its physical meaning was the subject of the most famous of the Bohr--Einstein exchanges (\S\ref{sec:photonbox}).
+
+\section{Bohr's Complementarity}
+Bohr presented his own synthesis on 16 September 1927 at the Volta centenary congress at Como (published as ``The quantum postulate and the recent development of atomic theory,'' \emph{Nature} 121, 580, 1928). He began from what he called the \emph{quantum postulate}: that every atomic process has an essential discontinuity, or rather individuality, symbolized by Planck's quantum of action. Its consequences, as Bohr stated them, may be summarized:
+
+\begin{enumerate}[label=\Rx{\roman*.}]
+\item Any observation of atomic phenomena involves an interaction with the agency of observation not to be neglected; hence an independent reality in the ordinary physical sense can be ascribed neither to the phenomena nor to the agencies of observation.
+\item The space-time co-ordination of a process and the claim of causality (the conservation of energy and momentum) are \emph{complementary} but mutually exclusive features of the description, which can be applied simultaneously only in the classical limit.
+\item The wave and particle pictures are likewise complementary: each is required for a complete account of the experimental facts, but they cannot be applied in one and the same experimental arrangement.
+\item The account of every experiment, including the description of the apparatus and of the results, must be given in the language of classical physics, suitably refined; for only so can results be communicated unambiguously.
+\end{enumerate}
+
+\begin{center}
+\begin{tikzpicture}[scale=1]
+\node[draw=rubric,thick,fill=white!40!parchment,minimum width=3.4cm,minimum height=1.3cm,align=center,font=\small] (A) at (-2.7,0) {space--time\\description\\[1pt]\scriptsize\itshape (waves; position; $\Delta x\to0$)};
+\node[draw=rubric,thick,fill=white!40!parchment,minimum width=3.4cm,minimum height=1.3cm,align=center,font=\small] (B) at (2.7,0) {causal (dynamical)\\description\\[1pt]\scriptsize\itshape (particles; momentum; $\Delta p\to0$)};
+\draw[rubric,thick,{Stealth}-{Stealth}] (A) -- (B) node[midway,above,font=\scriptsize\fellsc] {complementary} node[midway,below,font=\scriptsize] {$\Delta x\,\Delta p \gtrsim h$};
+\node[font=\scriptsize,align=center,faded] at (0,-1.25) {each demanded by some experimental arrangement; never both sharply in one};
+\end{tikzpicture}
+\end{center}
+
+\begin{scholium}[Liturgical]
+The Canticle of the Three Children, sung at Lauds on Sundays and feasts in the Roman Breviary, bids light and darkness alike to bless the Lord: \emph{Benedicite, lux et tenebrae, Domino} (Dan.\ iii.\ 72)---``O ye light and darkness, bless the Lord.'' Bohr himself, ennobled by Denmark in 1947, chose for his coat of arms the Chinese \emph{taijitu} of yin and yang with the motto \emph{Contraria sunt complementa}.
+\end{scholium}
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[scale=0.95]
+ \begin{scope}
+  \draw[rubric,thick,arr,decorate,decoration={snake,amplitude=1pt,segment length=5pt,post length=1mm}] (-1.4,0) -- (-0.15,0);
+  \fill[ink!70] (0,-1.5) rectangle (0.1,-0.45); \fill[ink!70] (0,-0.25) rectangle (0.1,0.25); \fill[ink!70] (0,0.45) rectangle (0.1,1.5);
+  \foreach \r in {0.5,1.0,1.5,2.0}{\draw[ink!30] (0.1,0.35) ++(-30:\r) arc (-30:30:\r); \draw[ink!30] (0.1,-0.35) ++(-30:\r) arc (-30:30:\r);}
+  \draw[ink,thick] (2.6,-1.5) -- (2.6,1.5);
+  \draw[rubric,thick] plot coordinates {(2.669,-1.400) (2.678,-1.391) (2.690,-1.381) (2.703,-1.372) (2.717,-1.363) (2.732,-1.353) (2.747,-1.344) (2.762,-1.334) (2.777,-1.325) (2.791,-1.316) (2.803,-1.306) (2.813,-1.297) (2.821,-1.288) (2.826,-1.278) (2.828,-1.269) (2.827,-1.260) (2.823,-1.250) (2.816,-1.241) (2.806,-1.231) (2.794,-1.222) (2.779,-1.213) (2.763,-1.203) (2.745,-1.194) (2.728,-1.185) (2.710,-1.175) (2.694,-1.166) (2.679,-1.157) (2.667,-1.147) (2.657,-1.138) (2.652,-1.128) (2.650,-1.119) (2.653,-1.110) (2.660,-1.100) (2.672,-1.091) (2.688,-1.082) (2.708,-1.072) (2.732,-1.063) (2.759,-1.054) (2.789,-1.044) (2.820,-1.035) (2.852,-1.025) (2.883,-1.016) (2.913,-1.007) (2.940,-0.997) (2.964,-0.988) (2.984,-0.979) (2.999,-0.969) (3.008,-0.960) (3.011,-0.951) (3.009,-0.941) (2.999,-0.932) (2.984,-0.922) (2.964,-0.913) (2.938,-0.904) (2.908,-0.894) (2.876,-0.885) (2.841,-0.876) (2.806,-0.866) (2.771,-0.857) (2.739,-0.847) (2.710,-0.838) (2.685,-0.829) (2.666,-0.819) (2.655,-0.810) (2.650,-0.801) (2.653,-0.791) (2.665,-0.782) (2.685,-0.773) (2.713,-0.763) (2.748,-0.754) (2.789,-0.744) (2.835,-0.735) (2.886,-0.726) (2.938,-0.716) (2.992,-0.707) (3.044,-0.698) (3.094,-0.688) (3.139,-0.679) (3.178,-0.670) (3.209,-0.660) (3.233,-0.651) (3.246,-0.641) (3.250,-0.632) (3.243,-0.623) (3.227,-0.613) (3.200,-0.604) (3.165,-0.595) (3.122,-0.585) (3.072,-0.576) (3.018,-0.567) (2.962,-0.557) (2.904,-0.548) (2.849,-0.538) (2.796,-0.529) (2.749,-0.520) (2.710,-0.510) (2.679,-0.501) (2.659,-0.492) (2.650,-0.482) (2.653,-0.473) (2.669,-0.464) (2.696,-0.454) (2.735,-0.445) (2.784,-0.435) (2.841,-0.426) (2.906,-0.417) (2.976,-0.407) (3.049,-0.398) (3.123,-0.389) (3.194,-0.379) (3.261,-0.370) (3.322,-0.361) (3.373,-0.351) (3.415,-0.342) (3.444,-0.332) (3.460,-0.323) (3.463,-0.314) (3.451,-0.304) (3.426,-0.295) (3.389,-0.286) (3.339,-0.276) (3.280,-0.267) (3.213,-0.258) (3.141,-0.248) (3.065,-0.239) (2.989,-0.229) (2.915,-0.220) (2.846,-0.211) (2.785,-0.201) (2.733,-0.192) (2.692,-0.183) (2.665,-0.173) (2.651,-0.164) (2.653,-0.155) (2.669,-0.145) (2.699,-0.136) (2.743,-0.126) (2.799,-0.117) (2.865,-0.108) (2.939,-0.098) (3.018,-0.089) (3.101,-0.080) (3.183,-0.070) (3.263,-0.061) (3.337,-0.052) (3.403,-0.042) (3.459,-0.033) (3.503,-0.023) (3.533,-0.014) (3.548,-0.005) (3.548,0.005) (3.533,0.014) (3.503,0.023) (3.459,0.033) (3.403,0.042) (3.337,0.052) (3.263,0.061) (3.183,0.070) (3.101,0.080) (3.018,0.089) (2.939,0.098) (2.865,0.108) (2.799,0.117) (2.743,0.126) (2.699,0.136) (2.669,0.145) (2.653,0.155) (2.651,0.164) (2.665,0.173) (2.692,0.183) (2.733,0.192) (2.785,0.201) (2.846,0.211) (2.915,0.220) (2.989,0.229) (3.065,0.239) (3.141,0.248) (3.213,0.258) (3.280,0.267) (3.339,0.276) (3.389,0.286) (3.426,0.295) (3.451,0.304) (3.463,0.314) (3.460,0.323) (3.444,0.332) (3.415,0.342) (3.373,0.351) (3.322,0.361) (3.261,0.370) (3.194,0.379) (3.123,0.389) (3.049,0.398) (2.976,0.407) (2.906,0.417) (2.841,0.426) (2.784,0.435) (2.735,0.445) (2.696,0.454) (2.669,0.464) (2.653,0.473) (2.650,0.482) (2.659,0.492) (2.679,0.501) (2.710,0.510) (2.749,0.520) (2.796,0.529) (2.849,0.538) (2.904,0.548) (2.962,0.557) (3.018,0.567) (3.072,0.576) (3.122,0.585) (3.165,0.595) (3.200,0.604) (3.227,0.613) (3.243,0.623) (3.250,0.632) (3.246,0.641) (3.233,0.651) (3.209,0.660) (3.178,0.670) (3.139,0.679) (3.094,0.688) (3.044,0.698) (2.992,0.707) (2.938,0.716) (2.886,0.726) (2.835,0.735) (2.789,0.744) (2.748,0.754) (2.713,0.763) (2.685,0.773) (2.665,0.782) (2.653,0.791) (2.650,0.801) (2.655,0.810) (2.666,0.819) (2.685,0.829) (2.710,0.838) (2.739,0.847) (2.771,0.857) (2.806,0.866) (2.841,0.876) (2.876,0.885) (2.908,0.894) (2.938,0.904) (2.964,0.913) (2.984,0.922) (2.999,0.932) (3.009,0.941) (3.011,0.951) (3.008,0.960) (2.999,0.969) (2.984,0.979) (2.964,0.988) (2.940,0.997) (2.913,1.007) (2.883,1.016) (2.852,1.025) (2.820,1.035) (2.789,1.044) (2.759,1.054) (2.732,1.063) (2.708,1.072) (2.688,1.082) (2.672,1.091) (2.660,1.100) (2.653,1.110) (2.650,1.119) (2.652,1.128) (2.657,1.138) (2.667,1.147) (2.679,1.157) (2.694,1.166) (2.710,1.175) (2.728,1.185) (2.745,1.194) (2.763,1.203) (2.779,1.213) (2.794,1.222) (2.806,1.231) (2.816,1.241) (2.823,1.250) (2.827,1.260) (2.828,1.269) (2.826,1.278) (2.821,1.288) (2.813,1.297) (2.803,1.306) (2.791,1.316) (2.777,1.325) (2.762,1.334) (2.747,1.344) (2.732,1.353) (2.717,1.363) (2.703,1.372) (2.690,1.381) (2.678,1.391) (2.669,1.400)};
+  \node[font=\scriptsize,align=center] at (1.1,-2.1) {(a) both slits open, path unknown:\\interference --- the \emph{wave} aspect};
+ \end{scope}
+ \begin{scope}[xshift=5.6cm]
+  \draw[rubric,thick,arr,decorate,decoration={snake,amplitude=1pt,segment length=5pt,post length=1mm}] (-1.4,0) -- (-0.15,0);
+  \fill[ink!70] (0,-1.5) rectangle (0.1,-0.45); \fill[ink!70] (0,-0.25) rectangle (0.1,0.25); \fill[ink!70] (0,0.45) rectangle (0.1,1.5);
+  \draw[gilt!80!black,thick] (0.4,0.35) circle (0.14); \node[font=\tiny,gilt!80!black,anchor=south west] at (0.5,0.95) {detector}; \draw[gilt!80!black,very thin] (0.48,0.46) -- (0.6,0.95);
+  \draw[ink!50] (0.1,0.35) -- (2.6,0.9); \draw[ink!50] (0.1,-0.35) -- (2.6,-0.9);
+  \draw[ink,thick] (2.6,-1.5) -- (2.6,1.5);
+  \draw[ink,thick] plot[smooth] coordinates {(2.663,-1.400) (2.667,-1.365) (2.671,-1.329) (2.676,-1.294) (2.682,-1.258) (2.690,-1.223) (2.699,-1.187) (2.709,-1.152) (2.721,-1.116) (2.735,-1.081) (2.751,-1.046) (2.768,-1.010) (2.788,-0.975) (2.809,-0.939) (2.832,-0.904) (2.857,-0.868) (2.884,-0.833) (2.912,-0.797) (2.941,-0.762) (2.970,-0.727) (3.001,-0.691) (3.031,-0.656) (3.061,-0.620) (3.090,-0.585) (3.118,-0.549) (3.145,-0.514) (3.170,-0.478) (3.193,-0.443) (3.214,-0.408) (3.232,-0.372) (3.249,-0.337) (3.263,-0.301) (3.275,-0.266) (3.285,-0.230) (3.293,-0.195) (3.299,-0.159) (3.304,-0.124) (3.307,-0.089) (3.309,-0.053) (3.310,-0.018) (3.310,0.018) (3.309,0.053) (3.307,0.089) (3.304,0.124) (3.299,0.159) (3.293,0.195) (3.285,0.230) (3.275,0.266) (3.263,0.301) (3.249,0.337) (3.232,0.372) (3.214,0.408) (3.193,0.443) (3.170,0.478) (3.145,0.514) (3.118,0.549) (3.090,0.585) (3.061,0.620) (3.031,0.656) (3.001,0.691) (2.970,0.727) (2.941,0.762) (2.912,0.797) (2.884,0.833) (2.857,0.868) (2.832,0.904) (2.809,0.939) (2.788,0.975) (2.768,1.010) (2.751,1.046) (2.735,1.081) (2.721,1.116) (2.709,1.152) (2.699,1.187) (2.690,1.223) (2.682,1.258) (2.676,1.294) (2.671,1.329) (2.667,1.365) (2.663,1.400)};
+  \node[font=\scriptsize,align=center] at (1.1,-2.1) {(b) which-slit determined:\\no fringes --- the \emph{particle} aspect};
+ \end{scope}
+\end{tikzpicture}
+\caption{Complementarity at the double slit, in the form debated at the Solvay Conference of 1927. (a) With both slits open and no record of which slit each quantum passed through, an interference pattern forms. (b) Any arrangement that determines the slit---Einstein proposed a movable first screen whose recoil would reveal the path---necessarily disturbs the momentum of the quantum by enough, Bohr showed, to wash out the fringes, as \eqref{eq:uncertainty} requires. The two arrangements are mutually exclusive, and each displays one aspect of the same entity.}
+\label{fig:complementarity}
+\end{figure}
+
+\section{The Solvay Conferences and the Bohr--Einstein Debate}
+At the Fifth Solvay Conference in Brussels (October 1927), on ``Electrons and Photons'', the new mechanics was presented as complete. Einstein attacked it at breakfast each morning with thought-experiments designed to show that a particle's position and momentum, or a process's energy and time, could after all be measured more precisely than the relations allow; Bohr, often with Pauli and Heisenberg, found the flaw by evening. Bohr later recorded these exchanges in ``Discussion with Einstein on epistemological problems in atomic physics'' (in P.~A.~Schilpp, ed., \emph{Albert Einstein: Philosopher-Scientist}, 1949).
+
+\subsection{The photon box (Sixth Solvay Conference, 1930)}\label{sec:photonbox}
+Einstein's most ingenious challenge was directed against $\Delta E\,\Delta t \gtrsim h$. A box full of radiation contains a clock which opens a shutter for a precisely known short interval $T$, letting out a single photon. Weighing the box before and after determines the mass lost and therefore, by $E = mc^2$, the photon's energy---to any accuracy, apparently, and independently of $T$. Bohr, according to Rosenfeld, spent a sleepless night; in the morning he answered with Einstein's own general relativity.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.85]
+  \fill[ink!25] (-2.2,4.3) rectangle (2.2,4.6); \draw[ink] (-2.2,4.3) -- (2.2,4.3);
+  \draw[ink,thick,decorate,decoration={coil,aspect=0.5,segment length=4pt,amplitude=4pt}] (0,4.3) -- (0,3.0);
+  \draw[ink,thick,fill=white!40!parchment] (-1.3,0) rectangle (1.3,3.0);
+  \draw[rubric] (-0.55,1.9) circle (0.45); \draw[rubric,thick] (-0.55,1.9)--(-0.55,2.25); \draw[rubric,thick](-0.55,1.9)--(-0.3,1.8);
+  \node[font=\tiny] at (-0.55,1.25) {clock};
+  \draw[ink,line width=2pt] (1.3,1.1) -- (1.3,1.7); \node[font=\tiny,right] at (1.35,1.65) {shutter};
+  \draw[rubric,thick,decorate,decoration={snake,amplitude=1.4pt,segment length=5pt,post length=2mm},arr] (1.4,1.3) -- (3.0,1.3) node[right,font=\scriptsize] {$h\nu$};
+  \draw[ink] (1.3,2.6) -- (2.2,2.6); \draw[ink] (2.2,2.0) -- (2.2,3.2);
+  \foreach \y in {2.1,2.3,...,3.1}{\draw[ink] (2.2,\y) -- (2.35,\y);}
+  \node[font=\tiny,right,align=left] at (2.4,2.6) {pointer and\\fixed scale};
+  \draw[ink] (0,0) -- (0,-0.6); \draw[fill=ink!40] (-0.3,-0.6) rectangle (0.3,-1.0); \node[font=\tiny,right] at (0.35,-0.8) {adjustable weight};
+  \draw[arr,faded] (-2.0,2.8) -- (-2.0,1.4) node[midway,left,font=\scriptsize] {$g$};
+\end{tikzpicture}
+\caption{Einstein's photon box, simplified after the drawing Bohr published in 1949. The box hangs on a spring balance; its position against the fixed scale measures its weight. The clock inside controls the shutter.}
+\label{fig:photonbox}
+\end{figure}
+
+\begin{aeq}{Bohr's Energy--Time Analysis of the Photon Box}{Bohr, 1930; published 1949}\label{box:bohr-s-energy-time-analysis-of-the-photon-box}
+\begin{equation}
+\Delta T\,\Delta E \gtrsim h.\label{eq:photonbox}
+\end{equation}
+\fs{\cite{bohr1949}, pp.\ 225--228, with Bohr's drawing of the apparatus; the debate took place at the Sixth Solvay Conference, Brussels, October 1930. The gravitational red-shift used: \cite{einstein1907}, \cite{einstein1911}.}{$\Delta T$ is the uncertainty in the time at which a photon leaves the box, read from a clock inside it; $\Delta E$ the uncertainty in the photon's energy, obtained by weighing the box before and after via $E = mc^2$. Bohr showed that weighing to precision $\Delta m$ forces an uncertainty in the box's vertical position, and that---by Einstein's own gravitational red-shift---this makes the clock's rate uncertain. The two effects combine to give exactly $\Delta T\,\Delta E \gtrsim h$. The argument is remarkable in using general relativity to defend the consistency of quantum mechanics.}
+\end{aeq}
+\begin{proof}[Derivatio (after Bohr)]
+\emph{Weighing.} To weigh the box to an accuracy $\Delta m$, one reads its position on the scale to some accuracy $\Delta q$. By \eqref{eq:uncertainty} its momentum is then uncertain by $\Delta p \gtrsim h/\Delta q$. The weighing must take some time $T$, during which gravity imparts an impulse $Tg\,\Delta m$ to an excess mass $\Delta m$; this impulse must exceed the momentum uncertainty if the excess is to be detected:
+\[
+Tg\,\Delta m \gtrsim \Delta p \gtrsim \frac{h}{\Delta q}.
+\]
+\emph{The clock.} By the gravitational red-shift \eqref{eq:redshift}, a clock displaced by $\Delta q$ in the vertical direction in a field $g$ changes its rate by $g\,\Delta q/c^2$. Since the box's vertical position is uncertain by $\Delta q$, the reading of the clock after time $T$ is uncertain by
+\[
+\Delta T = \frac{g\,\Delta q}{c^2}\,T.
+\]
+\emph{Combining.} Multiply the two relations: $\Delta T \gtrsim (g\Delta q/c^2)\cdot h/(g\Delta q\,\Delta m) = h/(c^2\Delta m)$. With $\Delta E = c^2\Delta m$,
+\[
+\Delta T\,\Delta E \gtrsim h.
+\]
+The more precisely one weighs the photon, the less precisely one knows when it left.
+\end{proof}
+\begin{exemplum}{the natural width of a spectral line}
+The same relation $\Delta E\,\Delta t \gtrsim \hbar$ fixes the sharpness of spectral lines. An excited atomic state of mean life $\tau = 10^{-8}$\,s has an energy spread $\Delta E \approx \hbar/\tau = 6.6\times10^{-8}$\,eV, so the emitted line has a natural width of $\Delta\nu = 1/(2\pi\tau) = 16$\,MHz---for a line at $5\times10^{14}$\,Hz, one part in thirty million. Weisskopf and Wigner derived this width from quantum mechanics in 1930.
+\end{exemplum}
+
+Einstein accepted the answer. Thereafter he no longer contended that quantum mechanics was inconsistent, but that it was \emph{incomplete}.
+
+\section{Einstein, Podolsky and Rosen, 1935}
+``Can quantum-mechanical description of physical reality be considered complete?'' (Einstein, Podolsky and Rosen, \emph{Phys.\ Rev.}\ 47, 777, 15 May 1935) laid down a sufficient criterion of physical reality:
+
+\begin{definitio}[Criterion of reality, EPR]
+If, without in any way disturbing a system, we can predict with certainty (with probability one) the value of a physical quantity, then there exists an element of physical reality corresponding to that quantity.
+\end{definitio}
+
+Two particles interact and separate. Quantum mechanics permits a joint state in which the \emph{difference} of their positions $x_1 - x_2$ and the \emph{sum} of their momenta $p_1 + p_2$ are both sharp, since these commute: $[x_1 - x_2,\,p_1 + p_2] = \ii\hbar - \ii\hbar = 0$. Measuring $x_1$ then allows one to predict $x_2$ with certainty; measuring $p_1$ instead allows one to predict $p_2$. If the measurement on particle 1 cannot disturb particle 2, which may be far away (the assumption of \emph{locality}, grounded in relativity), then both $x_2$ and $p_2$ are elements of reality. But quantum mechanics assigns no state with both sharp. Hence, EPR conclude, the quantum description is incomplete.
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[scale=0.95]
+ \fill[gilt!60] (0,0) circle (0.3); \node[font=\tiny] at (0,-0.55) {source};
+ \draw[rubric,thick,arr] (-0.32,0) -- (-3.3,0); \draw[rubric,thick,arr] (0.32,0) -- (3.3,0);
+ \fill[ink] (-2.0,0) circle (2.2pt) node[above,font=\scriptsize] {1}; \fill[ink] (2.0,0) circle (2.2pt) node[above,font=\scriptsize] {2};
+ \draw[ink,thick,fill=white!40!parchment] (-4.6,-0.55) rectangle (-3.4,0.55); \node[font=\tiny,align=center] at (-4.0,0) {measure\\$x_1$ \emph{or} $p_1$};
+ \draw[ink,thick,dashed] (3.4,-0.55) rectangle (4.6,0.55); \node[font=\tiny,align=center] at (4.0,0) {predict\\$x_2$ \emph{or} $p_2$};
+ \draw[faded,arr,densely dotted] (-3.4,-0.75) .. controls (-1,-1.6) and (1,-1.6) .. (3.4,-0.75);
+ \node[font=\tiny,faded,align=center] at (0,-1.75) {correlation: $x_1 - x_2$ and $p_1 + p_2$ both fixed};
+ \node[font=\tiny,align=center] at (0,1.0) {separated by any distance; no signal between them};
+\end{tikzpicture}
+\caption{The thought-experiment of Einstein, Podolsky and Rosen (1935). Two particles that have interacted fly apart in a joint state in which their separation and their total momentum are both sharp. Measuring the position of particle 1 lets one predict the position of particle 2 with certainty; measuring the momentum of 1 instead lets one predict the momentum of 2. Since the choice is made far away, EPR argued that particle 2 must possess both values all along, which quantum mechanics cannot represent. Bohr replied that the two measurements on particle 1 belong to incompatible experimental arrangements, which define different conditions for prediction.}
+\label{fig:epr}
+\end{figure}
+
+\subsection{Bohr's reply}
+Bohr replied under the same title (\emph{Phys.\ Rev.}\ 48, 696, 15 October 1935). He conceded that there is no \emph{mechanical} disturbance of the second particle; but there is, he said, an influence on the very conditions which define the possible types of predictions regarding the future behaviour of the system. The two measurements on particle 1 require mutually exclusive experimental arrangements; the phrase ``without in any way disturbing'' contains an ambiguity, because the reality to which EPR's criterion refers is not defined independently of the whole experimental arrangement. Within complementarity, therefore, the argument does not establish incompleteness.
+
+In the same year Schrödinger, in correspondence with Einstein, coined the word \emph{Verschränkung} (``entanglement'') for such correlated states, and in ``Die gegenwärtige Situation in der Quantenmechanik'' (\emph{Naturwiss.}\ 23, 807, 1935) introduced the cat, at once alive and dead in a sealed chamber, to show the absurdity of extending the superposition of states to macroscopic objects. In 1935 also the philosopher Grete Hermann, a student of Emmy Noether and of the neo-Kantian Leonard Nelson, published \emph{Die naturphilosophischen Grundlagen der Quantenmechanik}, pointing out a circularity in von Neumann's 1932 proof that no theory of ``hidden variables'' could reproduce quantum mechanics, and offering a careful analysis of the sense in which causality survives in the theory. Her critique was little noticed for decades. David Bohm's deterministic hidden-variable theory (\emph{Phys.\ Rev.}\ 85, 166, 1952) later demonstrated by example that such theories are possible, at the price of explicit non-locality.
+
+\section{The Copenhagen Interpretation: A Summary}
+The name ``Copenhagen interpretation'' was not used by its founders in the 1920s and 1930s; it became current only in the mid-1950s, chiefly through Heisenberg. The views it designates were never codified, and Bohr, Heisenberg, Born and Pauli differed in emphasis. The following theses are common to them in the period of this history:
+
+\begin{enumerate}[label=\Rx{\Roman*.}]
+\item \textsc{Completeness.} The wave function (state vector) provides the most complete description of an individual system that is possible in principle. There are no further ``hidden'' variables to be found.
+\item \textsc{Born's rule.} The state yields only the probabilities of the possible outcomes of measurements. These probabilities are irreducible; the outcome of an individual measurement is not determined by any prior cause.
+\item \textsc{Indeterminacy.} Conjugate quantities (position and momentum, energy and time, components of spin) cannot simultaneously possess sharp values; this is a property of nature, not a defect of instruments.
+\item \textsc{Complementarity.} The wave and particle aspects, and the space-time and causal descriptions, are mutually exclusive yet jointly necessary; which appears is determined by the experimental arrangement.
+\item \textsc{Classical apparatus.} Measuring instruments and the record of results must be described in classical terms. The division between quantum system and classical apparatus is required, but its location is to some extent arbitrary (Heisenberg's \emph{Schnitt}).
+\item \textsc{Reduction.} Upon measurement the state changes discontinuously to correspond to the result (Heisenberg 1927; von Neumann's projection postulate, 1932). Bohr himself avoided speaking of the ``collapse'' of a physical wave; Heisenberg spoke of a change in our knowledge.
+\item \textsc{Correspondence.} Quantum mechanics passes over into classical mechanics in the limit of large quantum numbers, or formally as $\hbar \to 0$.
+\end{enumerate}
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[scale=0.95,box/.style={draw=rubric,thick,fill=white!40!parchment,align=center,font=\scriptsize,minimum height=1.2cm,text width=2.3cm}]
+ \node[box] (s) at (0,0) {\fellsc quantum system\\\tiny described by $\psi$;\\linear, deterministic};
+ \node[box] (a) at (3.4,0) {\fellsc apparatus\\\tiny described classically;\\pointer reading};
+ \node[box] (o) at (6.8,0) {\fellsc observer\\\tiny records, knows,\\communicates};
+ \draw[arr,thick] (s) -- (a); \draw[arr,thick] (a) -- (o);
+ \draw[ink,very thick,dashed] (1.7,-1.2) -- (1.7,1.3); \node[font=\tiny,rubric,align=center] at (1.7,1.6) {Heisenberg's \emph{Schnitt}\\(may be shifted)};
+ \draw[ink!50,thick,dotted] (5.1,-1.2) -- (5.1,1.3); \node[font=\tiny,faded,align=center] at (5.1,1.6) {von Neumann:\\or here};
+ \node[font=\tiny,align=center] at (0,-1.1) {superposition of\\possible outcomes};
+ \node[font=\tiny,align=center] at (3.4,-1.1) {one definite\\outcome};
+\end{tikzpicture}
+\caption{The ``cut'' (\emph{Schnitt}) between the system described quantum-mechanically and the apparatus described in classical terms, as discussed by Heisenberg (Chicago lectures, 1930) and von Neumann (1932, ch.~VI). Von Neumann showed that the predictions are the same wherever the cut is placed between the object and the observer's consciousness; the theory requires that it be placed somewhere. Where and why the superposition of possibilities gives way to a single actual outcome is the ``measurement problem'' left open by the Copenhagen account.}
+\label{fig:schnitt}
+\end{figure}
+
+\begin{notanda}
+For a philosophical reconciliation the decisive questions raised in this chapter are four. (1) \emph{Causality}: does the indeterminacy of individual outcomes deny that events have causes, or only that their causes are physical, measurable, or sufficient? Born distinguished causal propagation of probability from indeterminism of events; Hermann distinguished predictability from causation. (2) \emph{Realism}: Bohr's denial that an independent reality ``in the ordinary physical sense'' can be ascribed to atomic phenomena may be read as epistemological (we cannot \emph{describe} it without reference to the apparatus) or ontological (it is not \emph{there} to be described); his writings support both readings. (3) \emph{Potency and act}: the superposition of possibilities, actualized in measurement, invites comparison with the Aristotelian and Scholastic distinction of \emph{potentia} and \emph{actus}, a comparison drawn by more than one physicist. (4) \emph{Locality}: EPR's assumption that what happens here cannot instantaneously affect what is real there is a principle drawn from relativity; the conflict between that principle and quantum correlation is the point at which the two revolutions traced in this book, having advanced together for forty years, came finally into tension.
+\end{notanda}
+
+\divider

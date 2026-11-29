@@ -1,0 +1,1167 @@
+{
+ "source": "Tempus et Relativitas artifact, version 1794513144-faf9 (2026-11-13)",
+ "book_qa": {
+  "INTRO": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 50,
+   "date": "2026-11-06",
+   "note": "EN verified items 0-49; note markers 10,11 added to item 17; unicode sups normalized"
+  },
+  "C1P": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 13,
+   "date": "2026-11-03",
+   "note": "collated with the scan; English re-translated"
+  },
+  "C1A1": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 7,
+   "date": "2026-11-03",
+   "note": "collated with the scan; English re-translated"
+  },
+  "C1A2": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 31,
+   "date": "2026-11-03",
+   "note": "collated with the scan; English re-translated"
+  },
+  "C1A3": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 91,
+   "date": "2026-11-03",
+   "note": "collated with the scan; English re-translated"
+  },
+  "C1A4": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 102,
+   "date": "2026-11-03",
+   "note": "collated with the scan; English re-translated"
+  },
+  "C1A5": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 26,
+   "date": "2026-11-03",
+   "note": "collated with the scan; English re-translated"
+  },
+  "C1A6": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 32,
+   "date": "2026-11-03",
+   "note": "collated with the scan; English re-translated"
+  },
+  "C2P": {
+   "status": "verified",
+   "en_checked_upto": 2,
+   "date": "2026-11-10",
+   "note": "Items [0-1] EN verified; [2] ES is junk \"55\" (page number artifact), EN has full paragraph but no Spanish source to verify against; needs ES recovery from scan or original"
+  },
+  "C2A1": {
+   "status": "verified",
+   "en_checked_upto": 7,
+   "date": "2026-11-10",
+   "note": "Items [0-3] EN faithful; [4] retranslated (EN had fabricated material + omitted 2nd half); [5-6] restored Latin verbatim (was translated to English); 9 items remain unchecked"
+  },
+  "C2A2": {
+   "status": "verified",
+   "structured": false,
+   "en_checked_upto": 0,
+   "date": "2026-11-10",
+   "note": "Lane V: verified (qa.py clean)."
+  },
+  "C2A3": {
+   "status": "verified",
+   "structured": false,
+   "en_checked_upto": 0,
+   "date": "2026-11-10",
+   "note": "Lane V: verified (qa.py clean)."
+  },
+  "C2A4": {
+   "status": "verified",
+   "structured": false,
+   "en_checked_upto": 104,
+   "date": "2026-11-10",
+   "note": "Lane V: fully verified (104 items). Items 0-99 verified; 4 retranslated total"
+  },
+  "C2A5": {
+   "status": "verified",
+   "en_checked_upto": 10,
+   "date": "2026-11-10",
+   "note": "Lane V: verified (qa.py clean). EN faithful; structural: ORPHAN/LOWERSTART at [0-2],[5-7] from cross-page splits; SUBHEAD? at [3],[5] (Conclusiones de Einstein / tomistas could be sh); FALSECOG actual at [6-7] OK (Thomistic in-act sense)"
+  },
+  "C2A6": {
+   "status": "verified",
+   "en_checked_upto": 27,
+   "date": "2026-11-10",
+   "note": "EN faithful; fixed [11] SUPERL conocidísimas, [20] E.L. initials; structural: ORPHAN/LOWERSTART from splits; NUM flags are inline fn refs (normal); FALSECOG sensible/actual OK (philosophical usage)"
+  },
+  "C3P": {
+   "status": "verified",
+   "structured": false,
+   "en_checked_upto": 0,
+   "date": "2026-11-10",
+   "note": "Lane V: verified (qa.py clean)."
+  },
+  "C3A1": {
+   "status": "verified",
+   "structured": false,
+   "en_checked_upto": 75,
+   "date": "2026-11-10",
+   "note": "Lane V: verified (qa.py clean). Lane T: 11 fn items translated; existing EN checked to item 74"
+  },
+  "C3A2": {
+   "status": "verified",
+   "structured": false,
+   "en_checked_upto": 53,
+   "date": "2026-11-10",
+   "note": "Lane V: verified (qa.py clean). Lane T: 23 remaining items translated; all items now have EN"
+  },
+  "C3A3": {
+   "status": "verified",
+   "structured": false,
+   "en_checked_upto": 21,
+   "date": "2026-11-10",
+   "note": "Lane V: verified (qa.py clean). Lane T: all 21 items translated"
+  },
+  "C3A4": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 114,
+   "date": "2026-11-12",
+   "note": "Fully verified (114 items). Items 0-99 verified previously; items 100-113 verified this run. 1 retranslated: [112] removed bracket insertion [line from]."
+  },
+  "C3A5": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 47,
+   "date": "2026-11-12",
+   "items_total": 47,
+   "items_translated": 47,
+   "items_remaining": 0,
+   "note": "Verified all 47 items. Fixes: [46] restored Greek quotation text; [37-41,44,45] restored «» around Latin quotations; [44] fixed hyphenation split in ES."
+  },
+  "C3A5b": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 16,
+   "date": "2026-11-12",
+   "items_total": 16,
+   "items_translated": 16,
+   "items_remaining": 0,
+   "note": "Verified all 16 items. Fix: [2] superlative llenísimas restored (brimming→most full). All superlatives preserved, no content drops."
+  },
+  "C3A6": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 64,
+   "date": "2026-11-12",
+   "note": "Full restructure: 64 items (19p, 38fn, 6sh, 1h). All footnotes transcribed from scan pp.208-218. Missing body paragraphs recovered (p.216). Sup markers added. EN verified."
+  },
+  "APENDICE": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 4,
+   "date": "2026-11-10",
+   "note": "Lane V: verified (qa.py clean). Lane T run"
+  },
+  "AP1": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 5,
+   "date": "2026-11-10",
+   "note": "Lane V: verified (qa.py clean). Lane T run"
+  },
+  "AP2": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 9,
+   "date": "2026-11-10",
+   "note": "Lane V: verified (qa.py clean). Lane T run"
+  },
+  "AP3": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 7,
+   "date": "2026-11-10",
+   "note": "Lane V: verified (qa.py clean). Lane T run"
+  },
+  "AP4": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 10,
+   "date": "2026-11-10",
+   "note": "Lane V: verified (qa.py clean). Lane T run"
+  },
+  "AP5": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 6,
+   "date": "2026-11-10",
+   "note": "Lane V: verified (qa.py clean). Lane T run"
+  },
+  "AP6": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 6,
+   "date": "2026-11-10",
+   "note": "Lane V: verified (qa.py clean). Lane T run"
+  },
+  "AP7": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 6,
+   "date": "2026-11-10",
+   "note": "Lane V: verified (qa.py clean). Lane T: items 3-5 translated; item 1 sh EN fixed to Title Case"
+  },
+  "AP8": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 37,
+   "date": "2026-11-10",
+   "note": "Lane V: verified (qa.py clean). Lane T: all 37 items translated; Latin Thomistic texts with citation frames"
+  },
+  "AP9": {
+   "status": "verified",
+   "structured": true,
+   "en_checked_upto": 5,
+   "date": "2026-11-10",
+   "note": "Lane V: verified (qa.py clean). Lane T: all 5 items translated"
+  }
+ },
+ "glossary": {
+  "INTRO": [
+   {
+    "la": "relativitas",
+    "es": "relatividad",
+    "en": "relativity",
+    "plain": "The physical theory studying how measurements differ between observers in relative motion.",
+    "thom": "A relation of dependence between measurable accidents, not a denial of absolute being; the theory studies the invariant content beneath varying measurements."
+   },
+   {
+    "la": "spatium",
+    "es": "espacio",
+    "en": "space",
+    "plain": "The three-dimensional extension in which bodies are located and move.",
+    "thom": "Not a substance but the order and disposition of bodies (ordo partium); it has no independent existence apart from extended things."
+   },
+   {
+    "la": "tempus",
+    "es": "tiempo",
+    "en": "time",
+    "plain": "The measure of change and succession in natural processes.",
+    "thom": "Numerus motus secundum prius et posterius — the number of motion according to before and after (Phys. IV, lect. 17)."
+   },
+   {
+    "la": "simultaneitas",
+    "es": "simultaneidad",
+    "en": "simultaneity",
+    "plain": "The condition of two events occurring at the same time.",
+    "thom": "A relation dependent on the mode of measuring temporal succession; its relativity to the observer does not destroy the objective order of causation."
+   },
+   {
+    "la": "hypothesis",
+    "es": "hipótesis",
+    "en": "hypothesis",
+    "plain": "A tentative explanation that accounts for observed phenomena.",
+    "thom": "A suppositio that saves the appearances (salvare apparentia) without necessarily being the unique true explanation of phenomena."
+   },
+   {
+    "la": "scientia",
+    "es": "ciencia",
+    "en": "science",
+    "plain": "Systematic knowledge obtained through observation, experiment, and reasoning.",
+    "thom": "Certain knowledge through causes (cognitio certa per causas); demonstrative knowledge proceeding from self-evident principles."
+   },
+   {
+    "la": "philosophia naturalis",
+    "es": "filosofía natural",
+    "en": "natural philosophy",
+    "plain": "The branch of philosophy studying nature and physical reality.",
+    "thom": "The science of mobile being (ens mobile) that investigates the principles, causes, and properties of natural things."
+   },
+   {
+    "la": "Thomismus",
+    "es": "tomismo",
+    "en": "Thomism",
+    "plain": "The philosophical and theological system of St. Thomas Aquinas.",
+    "thom": "The perennial philosophy grounded in Aristotelian-Thomistic principles, harmonizing faith and reason, nature and grace."
+   }
+  ],
+  "C1P": [
+   {
+    "la": "spatium",
+    "es": "espacio",
+    "en": "space",
+    "plain": "The framework within which objects are located.",
+    "thom": "Not a separate substance but the relational order among extended bodies; understood through the category of quantity (quantitas)."
+   },
+   {
+    "la": "concordantia",
+    "es": "concordancia",
+    "en": "concordance",
+    "plain": "Agreement or harmony between two doctrines or systems.",
+    "thom": "The convergence of truths from distinct orders of knowledge — faith and reason, physics and metaphysics — which cannot ultimately contradict."
+   }
+  ],
+  "C1A1": [
+   {
+    "la": "extensio",
+    "es": "extensión",
+    "en": "extension",
+    "plain": "The property of occupying space; spatial magnitude.",
+    "thom": "The quantitative accident by which a substance has parts outside parts (partes extra partes)."
+   },
+   {
+    "la": "continuum",
+    "es": "continuo",
+    "en": "continuum",
+    "plain": "That which is divisible without limit into parts that share boundaries.",
+    "thom": "That whose parts are united at a common boundary (cuius partes copulantur ad unum communem terminum); distinct from contiguous, whose parts merely touch."
+   },
+   {
+    "la": "vacuum",
+    "es": "vacío",
+    "en": "vacuum",
+    "plain": "Space devoid of matter.",
+    "thom": "The place (locus) not filled by body; Aristotle denies the physical vacuum, and Thomistic philosophy holds that space without any body is a mere abstraction."
+   },
+   {
+    "la": "immensitas Dei",
+    "es": "inmensidad de Dios",
+    "en": "immensity of God",
+    "plain": "God's presence in all things without spatial limitation.",
+    "thom": "Not a spatial attribute but the divine perfection whereby God is intimately present to all creatures by essence, presence, and power (per essentiam, praesentiam et potentiam)."
+   }
+  ],
+  "C1A2": [
+   {
+    "la": "geometria Euclidea",
+    "es": "geometría euclidiana",
+    "en": "Euclidean geometry",
+    "plain": "Classical geometry based on Euclid's axioms, including the parallel postulate.",
+    "thom": "The mathematical science of continuous quantity in three dimensions, proceeding from self-evident axioms; its application to physical space is a hypothesis, not a necessary truth."
+   },
+   {
+    "la": "idealismus",
+    "es": "idealismo",
+    "en": "idealism",
+    "plain": "The philosophical position that reality is fundamentally mental or dependent on the mind.",
+    "thom": "A philosophical error that confuses the order of knowing (ordo cognoscendi) with the order of being (ordo essendi); the mind knows reality but does not constitute it."
+   },
+   {
+    "la": "positivismus",
+    "es": "positivismo",
+    "en": "positivism",
+    "plain": "The view that knowledge is limited to observable facts and their relations.",
+    "thom": "An incomplete philosophy that acknowledges only the material cause and denies access to formal, efficient, and final causes."
+   },
+   {
+    "la": "massa",
+    "es": "masa",
+    "en": "mass",
+    "plain": "A measure of the amount of matter in a body; in relativity, also a measure of energy.",
+    "thom": "Related to the quantitas materiae; its equivalence with energy (E=mc²) concerns the accidents of bodies, not their substantial form."
+   }
+  ],
+  "C1A3": [
+   {
+    "la": "trajectoria",
+    "es": "trayectoria",
+    "en": "trajectory",
+    "plain": "The path traced by a body moving through space.",
+    "thom": "The successive positions of a mobile being (ens mobile); the trajectory is a mathematical representation of local motion (motus localis)."
+   },
+   {
+    "la": "transformationes Lorentz",
+    "es": "transformaciones de Lorentz",
+    "en": "Lorentz transformations",
+    "plain": "Mathematical formulae relating the space-time coordinates of two observers in uniform relative motion.",
+    "thom": "The mathematical expression of how the accidents of quantity (length, duration) relate between differently moved observers; they do not alter the substance of the measured thing."
+   },
+   {
+    "la": "continuum quadridimensionale",
+    "es": "continuo cuadridimensional",
+    "en": "four-dimensional continuum",
+    "plain": "The unified space-time of Minkowski, where events are specified by three spatial and one temporal coordinate.",
+    "thom": "A mathematical representation uniting spatial and temporal extension; does not imply that time is a fourth spatial dimension in the ontological sense."
+   },
+   {
+    "la": "curvatura",
+    "es": "curvatura",
+    "en": "curvature",
+    "plain": "The degree to which space-time deviates from flat Euclidean geometry.",
+    "thom": "A mathematical property of the metric; its physical significance is that the order of bodies (ordo partium) is influenced by the presence of matter and energy."
+   },
+   {
+    "la": "principium aequivalentiae",
+    "es": "principio de equivalencia",
+    "en": "principle of equivalence",
+    "plain": "The principle that gravitational and inertial effects are locally indistinguishable.",
+    "thom": "The identity of gravitational and inertial mass reflects the unity of the substantial form governing the body's natural motion and its response to impressed forces."
+   },
+   {
+    "la": "universum finitum",
+    "es": "universo finito",
+    "en": "finite universe",
+    "plain": "Einstein's model of a spatially closed cosmos, finite in volume but without boundary.",
+    "thom": "Consonant with the Thomistic rejection of actual infinity in created things; the finite yet unbounded cosmos reflects the contingency of creation and the sufficiency of the Creator."
+   },
+   {
+    "la": "plenum",
+    "es": "pleno",
+    "en": "plenum",
+    "plain": "Space entirely filled with matter or energy, with no absolute void.",
+    "thom": "Confirms the Aristotelian-Thomistic denial of the physical vacuum; every place is the boundary of a containing body."
+   }
+  ],
+  "C1A4": [
+   {
+    "la": "relativitas generalisata",
+    "es": "relatividad generalizada",
+    "en": "generalized relativity",
+    "plain": "Extension of the principle of relativity to all reference systems regardless of their state of motion.",
+    "thom": "Not a Thomistic term; the metaphysical analogue is the universality of natural law across all frames of observation."
+   },
+   {
+    "la": "invariantia",
+    "es": "invariancia",
+    "en": "invariance",
+    "plain": "The property of physical laws remaining unchanged under coordinate transformations.",
+    "thom": "Analogous to the immutability of metaphysical principles across different conditions of observation."
+   },
+   {
+    "la": "transformatio Lorentziana",
+    "es": "transformación de Lorentz",
+    "en": "Lorentz transformation",
+    "plain": "Mathematical formulae relating space and time coordinates between two systems in uniform relative motion.",
+    "thom": "No direct Thomistic parallel; relates to the relational character of place (locus) as dependent on the reference body."
+   },
+   {
+    "la": "vacuum",
+    "es": "vacío",
+    "en": "vacuum/void",
+    "plain": "A space devoid of all matter.",
+    "thom": "St. Thomas denies the existence of the void; for him, place requires a containing body (corpus continens)."
+   }
+  ],
+  "C1A5": [
+   {
+    "la": "locus",
+    "es": "lugar",
+    "en": "place",
+    "plain": "The ultimate immobile surface of the containing body.",
+    "thom": "Defined by St. Thomas as superficies corporis continentis, the boundary of the containing body in contact with the contained."
+   },
+   {
+    "la": "quantitas",
+    "es": "cantidad",
+    "en": "quantity",
+    "plain": "The first accident of substance; the extension a body possesses.",
+    "thom": "For St. Thomas, quantity (quantitas dimensiva) is really distinct from substance and is the foundation of all other corporeal accidents."
+   },
+   {
+    "la": "abstractio",
+    "es": "abstracción",
+    "en": "abstraction",
+    "plain": "The intellectual operation of separating universal features from particular matter.",
+    "thom": "St. Thomas distinguishes three degrees: physical (abstracting from individual matter), mathematical (from sensible matter), metaphysical (from all matter)."
+   },
+   {
+    "la": "dilatatio",
+    "es": "dilatación",
+    "en": "dilatation",
+    "plain": "Increase of volume in a body without change of substance.",
+    "thom": "For St. Thomas, dilatation involves only local transmutation of parts, not intrinsic or substantial mutation."
+   }
+  ],
+  "C1A6": [
+   {
+    "la": "universum finitum",
+    "es": "universo finito",
+    "en": "finite universe",
+    "plain": "The doctrine that the material universe has a determinate, bounded quantity.",
+    "thom": "St. Thomas holds the universe is finite in magnitude, limited by itself and not by anything external, containing all bodies within the celestial sphere."
+   },
+   {
+    "la": "gravitas",
+    "es": "gravedad",
+    "en": "gravity",
+    "plain": "The natural tendency of bodies toward the center of the world.",
+    "thom": "For St. Thomas, gravity is an intrinsic principle of motion in heavy bodies, directed toward the natural center; Einstein reinterprets it as curvature of space-time."
+   }
+  ],
+  "C1A7": [
+   {
+    "la": "immensitas Dei",
+    "es": "inmensidad de Dios",
+    "en": "immensity of God",
+    "plain": "The divine attribute of being present everywhere without being contained by space.",
+    "thom": "For St. Thomas, God is in all things by essence, presence, and power, but is not in a place as bodies are."
+   },
+   {
+    "la": "idealismus",
+    "es": "idealismo",
+    "en": "idealism",
+    "plain": "The philosophical position that reality is fundamentally mental or constructed by the mind.",
+    "thom": "St. Thomas rejects idealism; his moderate realism holds that things exist independently of the mind, though known through intellectual abstraction."
+   }
+  ],
+  "C2A2": [
+   {
+    "la": "tempus absolutum",
+    "es": "tiempo absoluto",
+    "en": "absolute time",
+    "plain": "Newton's concept of a time that flows uniformly, independently of all external things.",
+    "thom": "St. Thomas does not posit an absolute time independent of motion; for him, time is the measure of motion (numerus motus)."
+   },
+   {
+    "la": "aequatio astronomica",
+    "es": "ecuación astronómica",
+    "en": "astronomical equation",
+    "plain": "The correction applied to observed time to derive a uniform, equal time.",
+    "thom": "Relates to the Thomistic distinction between time as measured by sensible motions and the underlying duration of things."
+   }
+  ],
+  "C2A3": [
+   {
+    "la": "simultaneitas",
+    "es": "simultaneidad",
+    "en": "simultaneity",
+    "plain": "The condition of two events occurring at the same time.",
+    "thom": "For St. Thomas, simultaneity presupposes the concept of time (the nunc); Einstein questions its absolute character for distant events."
+   },
+   {
+    "la": "paralogismus",
+    "es": "paralogismo",
+    "en": "paralogism",
+    "plain": "A fallacious syllogism; an argument that appears valid but contains a logical error.",
+    "thom": "A term used in scholastic logic for reasoning that violates the rules of the syllogism."
+   }
+  ],
+  "C2A4": [
+   {
+    "la": "tempus proprium",
+    "es": "tiempo propio",
+    "en": "proper time",
+    "plain": "The time measured by a clock at rest in the system where the phenomenon occurs.",
+    "thom": "Analogous to the Thomistic notion that the measure of a motion is intrinsic to the mobile being."
+   },
+   {
+    "la": "dilatatio temporis",
+    "es": "dilatación del tiempo",
+    "en": "time dilation",
+    "plain": "The relativistic effect whereby a moving clock runs slower than one at rest.",
+    "thom": "No direct Thomistic parallel, but consistent with the principle that time measures motion, and different motions yield different measures."
+   },
+   {
+    "la": "paradoxon horologiorum",
+    "es": "paradoja de los relojes",
+    "en": "paradox of the clocks",
+    "plain": "The apparent contradiction that each of two observers in relative motion sees the other's clock running slow.",
+    "thom": "Resolved by distinguishing proper time from coordinate time; relates to the Thomistic principle that measure is relative to the measurer."
+   }
+  ],
+  "C2A5": [
+   {
+    "la": "nunc",
+    "es": "ahora/instante",
+    "en": "now/instant",
+    "plain": "The indivisible present moment that bounds past and future.",
+    "thom": "For St. Thomas, the nunc is to time what the point is to the line: it is the boundary and continuity of temporal succession."
+   }
+  ],
+  "C3A2": [
+   {
+    "la": "vis inertiae",
+    "es": "fuerza de inercia",
+    "en": "force of inertia",
+    "plain": "Newton's term for a body's innate resistance to any change in its motion.",
+    "thom": "The passive potency (potentia passiva) of corporeal matter by which it resists extrinsic movers, rooted in the quantitative disposition of prime matter (materia prima)."
+   },
+   {
+    "la": "vis centripeta",
+    "es": "fuerza centrípeta",
+    "en": "centripetal force",
+    "plain": "A force directed toward a fixed centre that causes a body to move in a curved path.",
+    "thom": "An extrinsic motive cause (causa efficiens extrinseca) that draws a mobile body toward a centre, reducing its potency for rectilinear motion to the act of circular motion."
+   },
+   {
+    "la": "motus absolutus",
+    "es": "movimiento absoluto",
+    "en": "absolute motion",
+    "plain": "Motion referred to an immovable frame, as Newton conceived absolute space.",
+    "thom": "Local motion (motus localis) measured against an absolutely fixed place or term, whose existence Aquinas grounds in the immobility of the first unmoved mover."
+   },
+   {
+    "la": "motus relativus",
+    "es": "movimiento relativo",
+    "en": "relative motion",
+    "plain": "Motion described with respect to other bodies rather than to a fixed frame.",
+    "thom": "Local motion considered under the relation (relatio) of one mobile to another; always a secundum quid determination, since motion simpliciter requires reference to a per se immobile term."
+   },
+   {
+    "la": "lex motus",
+    "es": "ley del movimiento",
+    "en": "law of motion",
+    "plain": "One of Newton's three fundamental axioms governing the behaviour of bodies under forces.",
+    "thom": "A principle of natural philosophy (principium philosophiae naturalis) expressing the ordained regularity that the First Cause impresses upon secondary causes in the genus of local motion."
+   },
+   {
+    "la": "attractio",
+    "es": "atracción",
+    "en": "attraction",
+    "plain": "The force by which bodies are drawn toward one another, especially gravitational attraction.",
+    "thom": "An action at a distance (actio in distans) debated among Thomists; some reduce it to impulse through a medium, others admit a real relation of agent to patient without local contact, grounded in the universal causality of the first mover."
+   }
+  ],
+  "C3A1": [
+   {
+    "la": "massa",
+    "es": "masa",
+    "en": "mass",
+    "plain": "The quantity of matter in a body, measured by its resistance to acceleration.",
+    "thom": "A disposition of matter (materia) proportional to the substantial form it receives, determining its resistance to change of place."
+   },
+   {
+    "la": "energia",
+    "es": "energía",
+    "en": "energy",
+    "plain": "The capacity to do work; in relativity, equivalent to mass times the speed of light squared.",
+    "thom": "The actuality (actus) by which a substance exercises its operative potencies; in the order of efficient causality, the proximate principle of physical work."
+   },
+   {
+    "la": "inertia",
+    "es": "inercia",
+    "en": "inertia",
+    "plain": "The tendency of a body to resist changes in its state of motion.",
+    "thom": "A property flowing from the quantified matter (materia quantitate signata) of a body, by which it persists in its present state of rest or uniform motion unless acted upon by an extrinsic agent."
+   },
+   {
+    "la": "gravitatio",
+    "es": "gravitación",
+    "en": "gravitation",
+    "plain": "The mutual attraction between bodies possessing mass.",
+    "thom": "A natural inclination (inclinatio naturalis) of heavy bodies toward their natural place, attributed by the Thomistic tradition to the substantial form communicating a tendency toward the centre."
+   },
+   {
+    "la": "aequivalentia",
+    "es": "equivalencia",
+    "en": "equivalence",
+    "plain": "The principle that mass and energy are interconvertible, expressed as E=mc².",
+    "thom": "A relation of proportionality between two formally distinct perfections (mass and energy) shown by modern physics to be convertible one into the other, analogous to the convertibility of potency and act in substantial change."
+   },
+   {
+    "la": "sol",
+    "es": "sol",
+    "en": "sun",
+    "plain": "The star at the centre of our solar system, which radiates energy by converting mass.",
+    "thom": "The principal celestial body in its sphere, whose continuous radiation exemplifies the passage from potency to act in the physical order."
+   },
+   {
+    "la": "massa longitudinalis",
+    "es": "masa longitudinal",
+    "en": "longitudinal mass",
+    "plain": "In early relativity, the component of relativistic mass governing acceleration parallel to the direction of motion.",
+    "thom": "An accidental modification of quantity (quantitas) arising from the body's velocity relative to the observer, affecting resistance to change along the line of motion."
+   },
+   {
+    "la": "massa transversalis",
+    "es": "masa transversal",
+    "en": "transverse mass",
+    "plain": "In early relativity, the component of relativistic mass governing acceleration perpendicular to the direction of motion.",
+    "thom": "A second accidental modification of quantity arising from velocity, affecting resistance to change perpendicular to the line of motion; distinguished from longitudinal mass by the Lorentz factor."
+   },
+   {
+    "la": "inertia energiae",
+    "es": "inercia de la energía",
+    "en": "inertia of energy",
+    "plain": "The principle that all forms of energy possess inertia proportional to their magnitude, a consequence of mass-energy equivalence.",
+    "thom": "The doctrine that every actuality (energeia) in the physical order carries with it a proportionate resistance to change of place, uniting the Aristotelian notions of act and inertia under one principle."
+   },
+   {
+    "la": "transformatio Lorentziana",
+    "es": "transformación de Lorentz",
+    "en": "Lorentz transformation",
+    "plain": "The set of equations relating space and time coordinates between two inertial frames in special relativity.",
+    "thom": "A mathematical expression of the relation between measurements made in distinct systems of reference, showing that spatial and temporal quantity (quantitas) are not absolute but depend on the observer's state of motion."
+   }
+  ],
+  "AP7": [
+   {
+    "la": "nunc",
+    "es": "ahora",
+    "en": "now",
+    "plain": "The indivisible instant that divides and joins past and future in time.",
+    "thom": "In Phys. IV, lect. XVII-XXII"
+   },
+   {
+    "la": "prius et posterius",
+    "es": "antes y después",
+    "en": "before and after",
+    "plain": "The ordering of moments in time determined by distance from the now.",
+    "thom": "In Phys. IV, lect. XXII, n. 5"
+   },
+   {
+    "la": "tempus",
+    "es": "tiempo",
+    "en": "time",
+    "plain": "The number of motion according to before and after.",
+    "thom": "In Phys. IV, lect. XVII, n. 9"
+   }
+  ],
+  "AP8": [
+   {
+    "la": "divisio temporis",
+    "es": "división del tiempo",
+    "en": "division of time",
+    "plain": "The now considered as potentially dividing time into two parts.",
+    "thom": "In Phys. IV, lect. XXI, n. 2"
+   },
+   {
+    "la": "terminus communis",
+    "es": "término común",
+    "en": "common terminus",
+    "plain": "The now as shared boundary uniting past and future.",
+    "thom": "In Phys. IV, lect. XXI, n. 2"
+   },
+   {
+    "la": "mensura",
+    "es": "medida",
+    "en": "measure",
+    "plain": "A quantity by which something of the same genus is known; time measures motion.",
+    "thom": "In Phys. IV; X Metaphys."
+   },
+   {
+    "la": "magnitudo",
+    "es": "magnitud",
+    "en": "magnitude",
+    "plain": "Spatial extension from which before and after in motion are derived.",
+    "thom": "In Phys. IV, lect. XXI, n. 3"
+   },
+   {
+    "la": "mutatio",
+    "es": "mutación",
+    "en": "mutation/change",
+    "plain": "Change in general; time is principally the number of the first present change.",
+    "thom": "In Phys. IV, lect. XIX, n. 4"
+   },
+   {
+    "la": "generatio",
+    "es": "generación",
+    "en": "generation",
+    "plain": "The transition from non-being to being, occupying an interval of time.",
+    "thom": "In Phys. VI, lect. V, n. 7"
+   }
+  ],
+  "AP9": [
+   {
+    "la": "diversitas duorum nunc",
+    "es": "diversidad de los dos ahoras",
+    "en": "diversity of the two nows",
+    "plain": "The distinguishing of two instants, necessary for perceiving intervening time.",
+    "thom": "In Phys. IV, lect. XVI, n. 6"
+   },
+   {
+    "la": "fidelitas",
+    "es": "fidelidad",
+    "en": "fidelity",
+    "plain": "Faithfulness to the doctrine; Urbano's central claim in the Reply.",
+    "thom": ""
+   },
+   {
+    "la": "dormientes",
+    "es": "durmientes",
+    "en": "sleepers",
+    "plain": "Aristotle's example of those who, asleep, join two nows as one and perceive no intervening time.",
+    "thom": "In Phys. IV, lect. XVI, n. 6"
+   }
+  ],
+  "C3A4": [
+   {
+    "es": "acto imperfecto",
+    "en": "imperfect act",
+    "note": "Movement as actus imperfectus, midway between potency and act"
+   },
+   {
+    "es": "mutación",
+    "en": "mutation",
+    "note": "Broader than motus; change from something to something, including generation/corruption"
+   },
+   {
+    "es": "predicamento",
+    "en": "category (predicament)",
+    "note": "Aristotelian categories as termini of movement: quantity, quality, ubi"
+   },
+   {
+    "es": "ubi",
+    "en": "ubi (where)",
+    "note": "The category of place; the predicament to which local movement is referred"
+   },
+   {
+    "es": "lugar dinámico",
+    "en": "dynamic place",
+    "note": "Place as exercising real influence (potency/virtue) on bodies, not inert receptacle"
+   },
+   {
+    "es": "foco dinámico",
+    "en": "dynamic focus",
+    "note": "Centre of attraction toward which bodies tend by nature; analogous to gravitational focus"
+   },
+   {
+    "es": "atracción",
+    "en": "attraction",
+    "note": "Thomistic: not alteration of being but final-causal drawing; parallel to Newtonian gravitation"
+   },
+   {
+    "es": "movimiento local",
+    "en": "local movement",
+    "note": "Change of place in time; the first and most common of movements (latio)"
+   },
+   {
+    "la": "motus compositus",
+    "es": "movimiento compuesto",
+    "en": "composed movement",
+    "plain": "A movement resulting from the combination of two or more simple movements",
+    "thom": "Com. De Coelo, lib. I"
+   },
+   {
+    "la": "helix",
+    "es": "espiral",
+    "en": "spiral/helix",
+    "plain": "A curve generated by the composition of circular and rectilinear movement",
+    "thom": "Com. De Coelo, lib. I, lect. III, n. 6"
+   },
+   {
+    "la": "velocitas",
+    "es": "velocidad",
+    "en": "velocity",
+    "plain": "Rate of movement; velocities of different species cannot be compared",
+    "thom": "Com. in Phys., lib. VII"
+   },
+   {
+    "la": "lex parallelogrammi",
+    "es": "ley del paralelogramo",
+    "en": "law of the parallelogram",
+    "plain": "The composition of two movements gives a resultant along the diagonal",
+    "thom": "Com. in Meteorol., lib. I"
+   }
+  ],
+  "C3A5": [
+   {
+    "la": "motus",
+    "es": "movimiento",
+    "en": "motion",
+    "plain": "Movement or change; the passage from potency to act.",
+    "thom": "S.Th. I-II, q. 9, a. 1"
+   },
+   {
+    "la": "motor immobilis",
+    "es": "motor inmóvil",
+    "en": "unmoved mover",
+    "plain": "That which moves all things without itself being moved; the First Cause.",
+    "thom": "S.Th. I, q. 2, a. 3"
+   },
+   {
+    "la": "potentia et actus",
+    "es": "potencia y acto",
+    "en": "potency and act",
+    "plain": "The two fundamental principles of being: capacity to receive perfection (potency) and the perfection itself (act).",
+    "thom": "S.Th. I, q. 77, a. 1"
+   },
+   {
+    "la": "corpus grave",
+    "es": "cuerpo grave",
+    "en": "heavy body",
+    "plain": "A body whose natural motion is downward toward its natural place.",
+    "thom": "In De Coelo, I, lect. 15"
+   },
+   {
+    "la": "substantia sempiterna",
+    "es": "sustancia sempiterna",
+    "en": "everlasting substance",
+    "plain": "A substance that exists for all time, free of potency and therefore immaterial.",
+    "thom": "In Metaph., XII, lect. 5"
+   },
+   {
+    "la": "desiderabile et intelligibile",
+    "es": "deseable e inteligible",
+    "en": "desirable and intelligible",
+    "plain": "The mode by which the First Mover moves: as a final cause that is desired and known.",
+    "thom": "In Metaph., XII, lect. 7"
+   }
+  ],
+  "C3A5b": [
+   {
+    "es": "masa longitudinal",
+    "en": "longitudinal mass"
+   },
+   {
+    "es": "masa transversal",
+    "en": "transversal mass"
+   },
+   {
+    "es": "tensor de energía y de impulsión",
+    "en": "energy-momentum tensor"
+   },
+   {
+    "es": "fuerza centrípeta",
+    "en": "centripetal force"
+   },
+   {
+    "es": "movimiento local",
+    "en": "local motion"
+   },
+   {
+    "es": "Primer Motor Inmóvil",
+    "en": "First Unmoved Mover"
+   },
+   {
+    "es": "acto puro",
+    "en": "pure act"
+   },
+   {
+    "es": "potencia y acto",
+    "en": "potency and act"
+   },
+   {
+    "es": "lugares naturales",
+    "en": "natural places"
+   },
+   {
+    "es": "movimiento natural / violento",
+    "en": "natural / violent motion"
+   }
+  ],
+  "C3A6": [
+   {
+    "la": "ubi",
+    "es": "ubi",
+    "en": "ubi (where)",
+    "plain": "The categorical determination of a body's position or \"whereness.\"",
+    "thom": "One of the nine categories of accident; the ubi is the body's intrinsic relation to the extrinsic place (locus) that contains it. Distinct from locus itself."
+   },
+   {
+    "la": "invariantia",
+    "es": "invariancia",
+    "en": "invariance",
+    "plain": "The property of physical laws remaining unchanged under coordinate transformations.",
+    "thom": "Urbano sees invariance as vindicating the Thomistic realist position: the equations strip away the observer's subjective coefficient and reach the objective content — the universal form behind particular appearances."
+   },
+   {
+    "la": "aether",
+    "es": "éter",
+    "en": "ether",
+    "plain": "The hypothetical medium once thought to fill all space and carry electromagnetic waves.",
+    "thom": "Urbano argues Einstein did not abolish the ether but replaced its static-mechanical conception with a dynamic field concept, reconciling the new physics with the Scholastic rejection of actio in distans."
+   },
+   {
+    "la": "gravitatio",
+    "es": "gravitación",
+    "en": "gravitation",
+    "plain": "The mutual attraction between masses.",
+    "thom": "A natural inclination of heavy bodies toward their natural place; Urbano insists gravitation and inertia, though coexisting in every mass, are not identical — they are distinct accidents of the one composite substance, just as digestion and thought are distinct operations of the one soul-body composite."
+   },
+   {
+    "la": "inertia",
+    "es": "inercia",
+    "en": "inertia",
+    "plain": "The tendency of a body to maintain its state of rest or uniform motion.",
+    "thom": "Newton's Corpus omne perseverare in statu suo quiescendi read as a property of matter equally general as gravitation. Urbano denies the objector's claim that inertia is \"more general\" than gravitation."
+   },
+   {
+    "la": "trajectoria",
+    "es": "trayectoria",
+    "en": "trajectory",
+    "plain": "The path traced by a moving point through space.",
+    "thom": "For Urbano, the trajectory reveals the specific nature of the motion: distinct trajectories yield specifically different motions (circular vs. rectilinear), an anticipation of the algebraic and geometric classification of curves."
+   }
+  ]
+ },
+ "syllogisms": {
+  "INTRO": [
+   {
+    "who": "Urbano",
+    "t": "Physical theories that save phenomena need not be uniquely true.",
+    "form": "Major: A hypothesis that saves the appearances is satisfactory but not necessarily the only true explanation.\nMinor: The astronomical hypotheses of the ancients saved the appearances.\nConclusion: Therefore those hypotheses were satisfactory but not necessarily true, and other explanations may exist (St. Thomas, Com. De Coelo, II, lect. 17)."
+   },
+   {
+    "who": "Urbano",
+    "t": "Thomistic philosophy does not oppose scientific progress.",
+    "form": "Major: A philosophy that encourages the investigation of nature through the senses promotes scientific progress.\nMinor: Thomistic philosophy teaches that human understanding rises from sensible things to the knowledge of immaterial realities (Aeterni Patris).\nConclusion: Therefore Thomistic philosophy promotes scientific progress."
+   }
+  ],
+  "C1A3": [
+   {
+    "who": "Einstein",
+    "t": "Gravitational and inertial mass are identical.",
+    "form": "Major: If all bodies fall with the same acceleration in a gravitational field, then the ratio of gravitational mass to inertial mass is a universal constant.\nMinor: Experiment shows all bodies fall with the same acceleration (Galileo, Eötvös).\nConclusion: Therefore gravitational mass and inertial mass are proportional by a universal constant (principle of equivalence)."
+   },
+   {
+    "who": "Einstein",
+    "t": "The universe is finite yet unbounded.",
+    "form": "Major: If the metric of space is determined by the distribution of matter and the field equations yield a closed solution, then the universe is spatially finite without boundary.\nMinor: Einstein's field equations, applied to a homogeneous distribution of matter, yield such a closed solution.\nConclusion: Therefore the universe is finite yet unbounded."
+   },
+   {
+    "who": "Urbano",
+    "t": "The Einsteinian plenum confirms the Thomistic denial of absolute vacuum.",
+    "form": "Major: If every point of space contains matter-energy, then the absolute vacuum does not exist physically.\nMinor: In relativistic physics, every point of space possesses energy (matter-energy equivalence and the field).\nConclusion: Therefore the absolute vacuum does not exist, confirming the Aristotelian-Thomistic doctrine."
+   }
+  ],
+  "C1A5": [
+   {
+    "who": "Aristotle/St. Thomas",
+    "t": "Place is the surface of the containing body, not the space occupied.",
+    "form": "Major: Place must be immobile and extrinsic to the located body. Minor: The space occupied by a body is not immobile (it changes with the body) and is not extrinsic. Conclusion: Therefore place is not the space occupied, but the surface of the container."
+   },
+   {
+    "who": "Aristotle/St. Thomas",
+    "t": "The universe is finite in magnitude.",
+    "form": "Major: An infinite body cannot move circularly (infinitum nequit pertransiri). Minor: The heavens move circularly. Conclusion: Therefore the heavens, and thus the universe, are not infinite."
+   },
+   {
+    "who": "Aristotle/St. Thomas",
+    "t": "The void does not exist.",
+    "form": "Major: In a void, there is no reason for a body to move in one direction rather than another. Minor: Bodies do move in determinate directions. Conclusion: Therefore a void does not exist as a condition of the natural world."
+   }
+  ],
+  "C1A4": [
+   {
+    "who": "Einstein",
+    "t": "Geometry alone says nothing about reality; only geometry plus physics is subject to experimental test.",
+    "form": "Major: The properties of real objects are known through measurement, not pure mathematics. Minor: Measurement involves both geometric description (G) and physical laws (P). Conclusion: Therefore only the sum (G) + (P) is subject to experimental verification."
+   }
+  ],
+  "C2A2": [
+   {
+    "who": "Newton (as cited by Urbano)",
+    "t": "Absolute time flows equably and is distinct from its sensible measures.",
+    "form": "Major: All motions can be accelerated or retarded. Minor: The flow of absolute time cannot be changed. Conclusion: Therefore absolute time is fundamentally distinguished from its sensible measures (clocks, astronomical observations)."
+   }
+  ],
+  "C2A4": [
+   {
+    "who": "Einstein/Lorentz",
+    "t": "A clock in motion marks time more slowly than one at rest.",
+    "form": "Major: The Lorentz transformation relates the time coordinates of systems in relative motion. Minor: Applied to a clock at rest in K' but moving with respect to K, the transformation yields a longer time interval in K. Conclusion: Therefore the moving clock runs slower (time dilation)."
+   }
+  ],
+  "C3A2": [
+   {
+    "who": "Newton (First Law)",
+    "t": "Every body perseveres in its state of rest or uniform rectilinear motion unless compelled to change that state by impressed forces; a body on which no force is impressed is such a body; therefore it perseveres in its state of rest or uniform rectilinear motion.",
+    "form": "Barbara (AAA-1)"
+   },
+   {
+    "who": "Newton (Second Law)",
+    "t": "The change of motion is proportional to the impressed motive force and is made in the direction of the right line in which that force is impressed; every accelerated body has a motive force impressed on it; therefore every accelerated body changes its motion proportionally to and in the direction of that force.",
+    "form": "Barbara (AAA-1)"
+   },
+   {
+    "who": "Urbano (on absolute motion)",
+    "t": "If absolute space exists, then absolute motion is conceivable; but Newton posits absolute space; therefore Newton conceives absolute motion as possible.",
+    "form": "Modus ponens (hypothetical syllogism)"
+   }
+  ],
+  "C3A1": [
+   {
+    "who": "Urbano (after Einstein)",
+    "t": "If mass and energy are equivalent (E=mc²), then gravitational mass and inertial mass are identical; but mass and energy are equivalent; therefore gravitational and inertial mass are identical.",
+    "form": "Modus ponens (hypothetical syllogism)"
+   },
+   {
+    "who": "Urbano (synthesis)",
+    "t": "Whatever radiates energy loses mass proportionally; the Sun radiates energy continuously; therefore the Sun loses mass continuously.",
+    "form": "Barbara (AAA-1)"
+   }
+  ],
+  "AP9": [
+   {
+    "who": "Urbano (from Aristotle and St. Thomas)",
+    "t": "The perception of time requires the distinction of two nows",
+    "form": {
+     "Major": "If there were not one now and another now, but the same and one, there would be no intervening time (In Phys. IV, lect. XVI, n. 6).",
+     "Minor": "But Fr. Vial denies the separation of before and after by the now.",
+     "Conclusion": "Therefore Fr. Vial's position is like that of Aristotle's sleepers, who join two instants as one and perceive no time."
+    }
+   }
+  ],
+  "C3A4": [
+   {
+    "label": "Movement as imperfect act",
+    "form": "Whatever is between potency and complete act is imperfect act; movement is between potency and complete act; therefore movement is imperfect act.",
+    "src": "C3A4 items 0-3, ST Com. in Phys. III"
+   },
+   {
+    "label": "Gravity toward centre of earth",
+    "form": "Heavy bodies fall along perpendiculars to the earth's surface; perpendiculars to a sphere pass through its centre (Euclid III); therefore heavy bodies move toward the centre of the earth.",
+    "src": "C3A4 item 43, ST Com. De Coelo II lect. XXVI"
+   },
+   {
+    "label": "Equal velocity in vacuum",
+    "form": "All resistance to natural fall comes from the medium alone; if the medium is entirely removed, no resistance remains; therefore in a vacuum all bodies fall with equal velocity (or instantaneously).",
+    "src": "C3A4 items 46-49, ST Com. In IV d.44"
+   },
+   {
+    "who": "St. Thomas (via Urbano)",
+    "t": "Incomparability of movements of different species",
+    "form": {
+     "Major": "Movements that are not of the same species are not comparable in velocity",
+     "Minor": "Alteration and local movement are not of the same species",
+     "Conclusion": "The velocities of alteration and of local movement are not comparable"
+    }
+   },
+   {
+    "who": "St. Thomas (via Urbano)",
+    "t": "Composition of the helix from simple movements",
+    "form": {
+     "Major": "A curve generated by two simultaneous regular movements is a mixed (not simple) curve",
+     "Minor": "The helix is generated by a circular movement around a column and a rectilinear movement along it",
+     "Conclusion": "The helix is not a simple line but mixed of straight and circular"
+    }
+   }
+  ],
+  "C3A5": [
+   {
+    "who": "St. Thomas (via Urbano)",
+    "t": "Argument from motion to the First Mover",
+    "form": "Major: Everything that is moved is moved by another. / Minor: But one cannot proceed to infinity in movers and things moved. / Conclusion: Therefore there exists a first mover that is itself unmoved."
+   },
+   {
+    "who": "St. Thomas (via Urbano)",
+    "t": "From the eternity of substance to its immateriality",
+    "form": "Major: If the world is not eternal, it must have been produced by something pre-existing, and that by something else; but this cannot proceed to infinity. / Minor: Therefore some everlasting substance must be posited. / Conclusion: In its substance there is no potency, and consequently it is immaterial."
+   }
+  ],
+  "C3A5b": [
+   {
+    "label": "First Unmoved Mover (Thirteenth Angelic Thesis)",
+    "source": "C3A5b[15]",
+    "form": "The laws governing motions of bodies demand a First Unmoved Mover, who moves all others not by physical contact but as the good moves the appetite, by the supreme attraction of His own perfection, being pure act and the final cause of all cosmic order."
+   }
+  ],
+  "C3A6": [
+   {
+    "who": "Urbano",
+    "t": "Local motion cannot be absolute in Thomistic terms.",
+    "form": "Major: In Thomistic metaphysics, local motion is a change of ubi, which is a relation to an extrinsic place (the containing body).\nMinor: A relation requires at least two terms.\nConclusion: Therefore local motion is essentially relative to a reference body and cannot be \"absolute\" in the sense of requiring no reference (contra Gredt and Rodríguez)."
+   },
+   {
+    "who": "Urbano",
+    "t": "Gravitation and inertia are not identical despite coexisting in every mass.",
+    "form": "Major: From the coexistence of two operations in one substance one may not infer identity of their principles, unless the operations be specifically identical (as digestion and thought in man are specifically diverse yet from one substantial form).\nMinor: Gravitation (force of attraction toward a material center) and inertia (perseverance in the state of rest or uniform motion) are specifically diverse operations.\nConclusion: Therefore gravitation and inertia are not \"one and the same thing\" (contra de Medio)."
+   },
+   {
+    "who": "Urbano",
+    "t": "Circular and rectilinear motion are specifically different.",
+    "form": "Major: Motions whose trajectories differ are specifically different (St. Thomas: even two mobiles departing from the same point and arriving at the same terminus differ specifically if one walks and another flies).\nMinor: Circular motion (second-degree equation, conic section) and rectilinear motion (first-degree equation, straight line) have specifically different trajectories.\nConclusion: Therefore circular and rectilinear motion are specifically different, and Einstein's physics does not obliterate this distinction."
+   }
+  ]
+ }
+}

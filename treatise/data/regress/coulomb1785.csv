@@ -1,0 +1,6 @@
+# source: Coulomb, Premier mémoire sur l'électricité et le magnétisme (Mém. Acad. Roy. Sci. 1785, publ. 1788): separations 36, 18, 8.5 degrees; total torsions 36, 144 (126 + 18), 575.5 (567 + 8.5) degrees
+# status: verified
+sep,tors
+36,36
+18,144
+8.5,575.5

@@ -1,0 +1,781 @@
+% ================= APPENDIX: VECTOR FIELDS PRIMER =================
+\caput{Vectors, Fields and Eigenvalues}{A Primer on Vectors, Fields and Eigenvalues for the Reader of the Calculus}
+{Qui fecit caelos in intellectu.}
+{Who made the heavens in understanding.}
+{Ps.\ cxxxv.\ 5}
+\label{app:primer}
+
+\initium{T}{his appendix} is written for a reader who knows the calculus of several variables (partial derivatives, multiple integrals, line and surface integrals) and ordinary differential equations through the second order, including exact equations, but who has not met vector analysis as physicists use it. It explains, in order, the vocabulary on which the body of the treatise depends: the resolution of vectors in three dimensions; scalar and vector fields; field strength and potential; the gradient, divergence and curl and what each measures; and eigenvalues and eigenvectors, which appear wherever the treatise speaks of quantization, stationary states or the measurement of observables. Each idea is first defined, then pictured, then tried on an example. Readers who already know the material may pass directly to Appendix~\ref{app:math}, where the theorems themselves are proved.
+
+% ------------------------------------------------------------------
+\section{Vectors and Their Resolution in Three Dimensions}\label{app:resolution}
+
+\subsection{Components and unit vectors}
+A \emph{vector} is a quantity with magnitude and direction: a displacement, a velocity, a force. In a right-handed Cartesian system with unit vectors $\hat{\vect x}$, $\hat{\vect y}$, $\hat{\vect z}$ (often written $\vect i$, $\vect j$, $\vect k$) along three mutually perpendicular axes, every vector can be written uniquely as
+\begin{equation}
+\vect A = A_x\,\hat{\vect x} + A_y\,\hat{\vect y} + A_z\,\hat{\vect z},\qquad |\vect A| = \sqrt{A_x^2 + A_y^2 + A_z^2}.\label{eq:components}
+\end{equation}
+To \emph{resolve} a vector is to find these three numbers. Geometrically, $A_x$ is the length of the shadow that $\vect A$ casts on the $x$-axis when light falls perpendicular to that axis (Figura~\ref{fig:resolution}a).
+
+\subsection{The dot product and projection}
+The scalar (dot) product of two vectors is
+\[
+\vect A\cdot\vect B = A_xB_x + A_yB_y + A_zB_z = |\vect A|\,|\vect B|\cos\theta,
+\]
+where $\theta$ is the angle between them. It is largest when the vectors are parallel, zero when they are perpendicular. Its chief use is to extract the component of a vector along any direction: the component of $\vect A$ along a unit vector $\hat{\vect n}$ is $\vect A\cdot\hat{\vect n}$. In particular $A_x = \vect A\cdot\hat{\vect x}$, and the angles $\alpha, \beta, \gamma$ that $\vect A$ makes with the three axes satisfy
+\begin{equation}
+\cos\alpha = \frac{A_x}{|\vect A|},\quad \cos\beta = \frac{A_y}{|\vect A|},\quad \cos\gamma = \frac{A_z}{|\vect A|},\qquad \cos^2\alpha + \cos^2\beta + \cos^2\gamma = 1.\label{eq:dircos}
+\end{equation}
+These are the \emph{direction cosines} of $\vect A$.
+
+\begin{aeq}{Resolution of a Vector Along and Across a Direction}{Gibbs, 1881; Heaviside, 1885}\label{box:resolution-of-a-vector-along-and-across-a-direction}
+\begin{equation}
+\vect A = \underbrace{(\vect A\cdot\hat{\vect n})\,\hat{\vect n}}_{\vect A_\parallel} + \underbrace{\vect A - (\vect A\cdot\hat{\vect n})\,\hat{\vect n}}_{\vect A_\perp},\qquad \vect A_\perp = \hat{\vect n}\times(\vect A\times\hat{\vect n}).\label{eq:resolve}
+\end{equation}
+\fs{\cite{gibbs1901}, ch.~I; \cite{heaviside1893}, vol.~1, ch.~III. The method of resolving forces along chosen directions goes back to Stevin (1586) and the parallelogram of forces in \cite{newton1687}, Book~I, Corollary~I to the Laws.}
+{Any vector $\vect A$ can be split into a part $\vect A_\parallel$ lying along a chosen direction $\hat{\vect n}$ and a part $\vect A_\perp$ lying in the plane perpendicular to it; the two parts are perpendicular and add back to $\vect A$. The parallel part has length $\vect A\cdot\hat{\vect n}$. This is how a force on an inclined plane is split into the part along the slope and the part pressing into it; how the Lorentz contraction (I, Chapter~\ref{ch:lorentz}) is applied only to the component of length along the motion; and how the velocity of a moving charge is split in Figura~\ref{fig:heaviside}.}
+\end{aeq}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.0]
+ \begin{scope}[x={(-0.55cm,-0.42cm)},y={(1cm,0cm)},z={(0cm,1cm)}]
+  \draw[arr,ink] (0,0,0) -- (3.1,0,0) node[below left,font=\scriptsize] {$x$};
+  \draw[arr,ink] (0,0,0) -- (0,3.3,0) node[right,font=\scriptsize] {$y$};
+  \draw[arr,ink] (0,0,0) -- (0,0,2.9) node[above,font=\scriptsize] {$z$};
+  \coordinate (P) at (2,2.5,2);
+  \draw[faded,dashed] (2,0,0) -- (2,2.5,0) -- (0,2.5,0);
+  \draw[faded,dashed] (2,2.5,0) -- (P);
+  \draw[faded,dashed] (0,0,2) -- (2,0,2) -- (P); \draw[faded,dashed] (0,0,2) -- (0,2.5,2) -- (P);
+  \draw[faded,dashed] (2,0,0) -- (2,0,2); \draw[faded,dashed] (0,2.5,0) -- (0,2.5,2);
+  \draw[rubric,very thick,arr] (0,0,0) -- (P) node[above right,font=\scriptsize,rubric] {$\vect A$};
+  \draw[gilt!80!black,very thick,arr] (0,0,0) -- (2,0,0) node[midway,anchor=east,font=\tiny,fill=parchment,inner sep=0.5pt,xshift=-2pt] {$A_x\hat{\vect x}$};
+  \draw[gilt!80!black,very thick,arr] (0,0,0) -- (0,2.5,0) node[midway,below,font=\tiny,fill=parchment,inner sep=0.5pt] {$A_y\hat{\vect y}$};
+  \draw[gilt!80!black,very thick,arr] (0,0,0) -- (0,0,2) node[midway,left,font=\tiny,fill=parchment,inner sep=0.5pt] {$A_z\hat{\vect z}$};
+  \draw[faded] (0,0,0.75) arc[start angle=90,end angle=55,radius=0.75];
+  \node[font=\tiny] at (0.15,0.25,0.95) {$\gamma$};
+ \end{scope}
+ \node[font=\scriptsize,align=center] at (0.6,-2.1) {(a) components along the axes};
+ \begin{scope}[xshift=6.3cm,yshift=-0.6cm]
+  \draw[ink,thick,arr] (-0.4,0) -- (4.0,0) node[right,font=\scriptsize] {$\hat{\vect n}$};
+  \draw[rubric,very thick,arr] (0,0) -- (2.6,2.0) node[above,font=\scriptsize,rubric] {$\vect A$};
+  \draw[gilt!80!black,very thick,arr] (0,0) -- (2.6,0) node[below,font=\scriptsize] {$\vect A_\parallel = (\vect A\cdot\hat{\vect n})\hat{\vect n}$};
+  \draw[gilt!80!black,very thick,arr] (2.6,0) -- (2.6,2.0) node[midway,right,font=\scriptsize] {$\vect A_\perp$};
+  \draw[faded] (2.4,0) -- (2.4,0.2) -- (2.6,0.2);
+  \draw[faded] (0.7,0) arc[start angle=0,end angle=37.6,radius=0.7]; \node[font=\scriptsize] at (0.95,0.3) {$\theta$};
+  \node[font=\scriptsize,align=center] at (1.6,-1.5) {(b) along and across a chosen direction};
+ \end{scope}
+\end{tikzpicture}
+\caption{Resolution of a vector. (a) $\vect A$ is the diagonal of a rectangular box whose edges are its components $A_x$, $A_y$, $A_z$; the angle $\gamma$ to the $z$-axis has $\cos\gamma = A_z/|\vect A|$. (b) Resolution relative to any direction $\hat{\vect n}$: the parallel part has length $|\vect A|\cos\theta = \vect A\cdot\hat{\vect n}$; the perpendicular part is what remains.}
+\label{fig:resolution}
+\end{figure}
+
+\subsection{The cross product}
+The vector (cross) product
+\begin{equation}
+\vect A\times\vect B = \begin{vmatrix}\hat{\vect x} & \hat{\vect y} & \hat{\vect z}\\ A_x & A_y & A_z\\ B_x & B_y & B_z\end{vmatrix} = (A_yB_z - A_zB_y)\,\hat{\vect x} + (A_zB_x - A_xB_z)\,\hat{\vect y} + (A_xB_y - A_yB_x)\,\hat{\vect z}\label{eq:cross}
+\end{equation}
+is perpendicular to both $\vect A$ and $\vect B$, with magnitude $|\vect A|\,|\vect B|\sin\theta$---the area of the parallelogram they span---and direction given by the right-hand rule. It appears wherever something turns: torque $\vect r\times\vect F$, angular momentum $\vect r\times\vect p$, the magnetic force $q\vect u\times\vect B$ \eqref{eq:lorentzforce}, and, as we shall see, the curl.
+
+\subsection{Resolution in curvilinear coordinates}
+For spherical problems---a point charge, the hydrogen atom, the Schwarzschild field---it is natural to resolve vectors along the directions in which the spherical coordinates $(r, \theta, \phi)$ increase. The unit vectors $\hat{\vect r}$, $\hat{\vect\theta}$, $\hat{\vect\phi}$ are still mutually perpendicular, but now change direction from point to point:
+\begin{align*}
+\hat{\vect r} &= \sin\theta\cos\phi\,\hat{\vect x} + \sin\theta\sin\phi\,\hat{\vect y} + \cos\theta\,\hat{\vect z},\\
+\hat{\vect\theta} &= \cos\theta\cos\phi\,\hat{\vect x} + \cos\theta\sin\phi\,\hat{\vect y} - \sin\theta\,\hat{\vect z},\\
+\hat{\vect\phi} &= -\sin\phi\,\hat{\vect x} + \cos\phi\,\hat{\vect y}.
+\end{align*}
+That the basis vectors vary from place to place is the reason derivatives of vectors in curvilinear coordinates acquire extra terms. In general relativity the same fact, in curved space, gives rise to the Christoffel symbols and the covariant derivative \eqref{eq:covderiv}.
+
+\begin{exemplum}{resolving the Earth's velocity in the Michelson--Morley experiment}
+Let the Earth move through the supposed æther at $\vect v = 30$\,km/s in a horizontal direction, and let one arm of the interferometer point along the unit vector $\hat{\vect n} = (\cos 30^\circ, \sin 30^\circ, 0)$, at $30^\circ$ to the motion. Then $\vect v_\parallel = (\vect v\cdot\hat{\vect n})\hat{\vect n}$ has magnitude $30\cos30^\circ = 26.0$\,km/s along the arm, and $|\vect v_\perp| = 30\sin30^\circ = 15.0$\,km/s across it. On the æther theory, the round-trip delay along the arm depends on both: it is $(2L/c)\,(1 - v_\perp^2/c^2)^{1/2}/(1 - v^2/c^2)$, reducing to the two cases of I, Chapter~\ref{ch:maxwell} when the arm is parallel ($v_\perp = 0$) or perpendicular ($v_\perp = v$). Rotating the apparatus changes the resolution, and hence the expected fringe shift.
+\end{exemplum}
+
+% ------------------------------------------------------------------
+
+\begin{thomistica}{quantity, position, and the choice of axes}
+A vector belongs, in the Aristotelian categories, to \emph{quantity} joined to \emph{position} (\emph{situs}): it is a magnitude with an orientation. Two points of St.~Thomas's doctrine of quantity bear on its resolution. First, the parts of a continuous quantity are present in it \emph{in potency}, not in act: a line is not composed of the segments into which it may be divided, but may be divided into them (\emph{In III Physicorum}, lect.~7--13; \emph{S.~Th.}\ I, q.~7, a.~3) \cite{aquinasphys,aquinasst}. In the same way the components $A_x$, $A_y$, $A_z$ are not three things of which $\vect A$ is made; they are one way of dividing it, among infinitely many. Second, the axes themselves are chosen by the mind. Their relation to the vector is a \emph{relation of reason} with a foundation in the thing (\emph{relatio rationis cum fundamento in re}; \emph{S.~Th.}\ I, q.~13, a.~7; q.~28, a.~1). What does not depend on the choice---the magnitude $|\vect A|$, the angle between two vectors, the dot product---is what the Thomist would identify as belonging to the thing itself; what changes with the axes belongs to our mode of knowing it. This distinction between the \emph{res} and its \emph{modus significandi} recurs, in more powerful form, in the tensor calculus of relativity (\S\ref{app:tensor}).
+\end{thomistica}
+
+\section{Fields}\label{app:fields}
+
+\subsection{Scalar and vector fields}
+A \emph{field} is a quantity defined at every point of a region of space (and possibly of time). A \emph{scalar field} assigns a number to each point: the temperature $T(x,y,z)$ in a room, the density of the air, the gravitational potential $\Phi$. A \emph{vector field} assigns a vector to each point: the velocity $\vect v(x,y,z)$ of a flowing river, the gravitational force per unit mass $\vect g$, the electric field $\vect E$ and the magnetic field $\vect B$.
+
+A scalar field is pictured by its \emph{level surfaces} (in two dimensions, level curves or contours), on which it takes a constant value---the isobars of a weather map. A vector field is pictured by \emph{field lines}, curves everywhere tangent to the field, drawn more densely where the field is stronger (Faraday's ``lines of force'', 1831--52). A field line is found by solving the ordinary differential equations
+\begin{equation}
+\frac{\dd x}{F_x} = \frac{\dd y}{F_y} = \frac{\dd z}{F_z},\label{eq:fieldlines}
+\end{equation}
+which state that the tangent to the curve is parallel to $\vect F$.
+
+\subsection{Field strength}
+In physics the word \emph{field} has a further meaning: a condition of space produced by some source, which exerts a force on anything placed in it. The \emph{field strength} (or intensity) is the force per unit of the quantity on which it acts:
+\begin{equation}
+\vect g = \frac{\vect F_{\text{grav}}}{m},\qquad \vect E = \frac{\vect F_{\text{el}}}{q}.\label{eq:fieldstrength}
+\end{equation}
+For a point mass $M$ or a point charge $Q$ at the origin,
+\[
+\vect g = -\frac{GM}{r^2}\,\hat{\vect r},\qquad \vect E = \frac{Q}{4\pi\varepsilon_0r^2}\,\hat{\vect r}.
+\]
+Both fall off as the inverse square of distance, and both point along the radius---inward for gravity, which attracts, outward for a positive charge. The question that dominates I, Chapter~\ref{ch:maxwell} is whether the field is merely a convenient way of describing forces between bodies at a distance (as Weber thought) or a physical reality in its own right, carrying energy and momentum through empty space (as Faraday and Maxwell thought). The finite speed of electromagnetic waves (\S\ref{sec:cmeasure}) decided in favour of the field.
+
+\subsection{Potential}
+Lifting a mass in a gravitational field requires work, which is stored and may be recovered. If the work done against the field in moving a unit mass (or unit charge) from a reference point to $P$ is the same \emph{whatever path is taken}, it defines a function of position alone, the \emph{potential} $\phi(P)$. The field is then recovered from the potential by differentiation.
+
+\begin{aeq}{Gradient, Field Strength and Potential}{Lagrange, 1773; Laplace, 1782; Green, 1828}\label{box:gradient-field-strength-and-potential}
+\begin{equation}
+\nabla\phi = \pd{\phi}{x}\hat{\vect x} + \pd{\phi}{y}\hat{\vect y} + \pd{\phi}{z}\hat{\vect z},\qquad \vect E = -\nabla\phi,\qquad \phi(P) - \phi(O) = -\int_O^P\vect E\cdot\dd\vect l.\label{eq:gradient}
+\end{equation}
+\fs{The potential of gravitation: J.-L.~Lagrange (1773) and P.-S.~Laplace (1782); the name and the general theory: G.~Green, \emph{An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism} (Nottingham, 1828) \cite{green1828}. Vector notation: \cite{gibbs1901}, ch.~III.}
+{The \emph{gradient} $\nabla\phi$ of a scalar field is the vector that points in the direction in which $\phi$ increases most rapidly, with magnitude equal to that greatest rate of increase. It is everywhere perpendicular to the level surfaces of $\phi$, and the rate of change of $\phi$ in any direction $\hat{\vect n}$ is its component $\nabla\phi\cdot\hat{\vect n}$ (the directional derivative of Calculus~III). The field strength is minus the gradient of the potential: a test charge is pushed ``downhill'' from high potential to low, perpendicular to the equipotential surfaces. For a point charge $\phi = Q/(4\pi\varepsilon_0r)$; for a point mass $\Phi = -GM/r$.}
+\end{aeq}
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.82]
+ \begin{scope}
+ \clip (-2.9,-2.6) rectangle (2.9,2.6);
+ \fill[white!40!parchment] (-2.9,-2.6) rectangle (2.9,2.6);
+\draw[gilt!80!black,thin] plot[smooth] coordinates {(-0.250,0.000) (-0.250,0.024) (-0.251,0.048) (-0.252,0.072) (-0.254,0.096) (-0.256,0.120) (-0.258,0.144) (-0.261,0.168) (-0.264,0.191) (-0.268,0.215) (-0.272,0.239) (-0.277,0.262) (-0.282,0.286) (-0.288,0.309) (-0.294,0.332) (-0.301,0.355) (-0.308,0.378) (-0.315,0.401) (-0.323,0.423) (-0.332,0.446) (-0.341,0.468) (-0.351,0.490) (-0.361,0.512) (-0.371,0.533) (-0.382,0.555) (-0.394,0.576) (-0.406,0.596) (-0.419,0.617) (-0.432,0.637) (-0.445,0.657) (-0.459,0.676) (-0.474,0.695) (-0.489,0.714) (-0.505,0.732) (-0.520,0.750) (-0.537,0.768) (-0.554,0.785) (-0.571,0.801) (-0.589,0.817) (-0.607,0.833) (-0.626,0.848) (-0.645,0.863) (-0.664,0.877) (-0.684,0.891) (-0.704,0.904) (-0.725,0.916) (-0.745,0.928) (-0.767,0.939) (-0.788,0.950) (-0.810,0.960) (-0.832,0.970) (-0.854,0.979) (-0.876,0.987) (-0.899,0.995) (-0.922,1.002) (-0.945,1.009) (-0.968,1.015) (-0.992,1.020) (-1.015,1.025) (-1.039,1.029) (-1.063,1.032) (-1.087,1.035) (-1.110,1.037) (-1.134,1.039) (-1.158,1.040) (-1.182,1.040) (-1.206,1.040) (-1.230,1.039) (-1.254,1.037) (-1.278,1.035) (-1.302,1.032) (-1.326,1.029) (-1.349,1.025) (-1.373,1.020) (-1.396,1.015) (-1.420,1.009) (-1.443,1.003) (-1.466,0.996) (-1.489,0.989) (-1.511,0.981) (-1.534,0.972) (-1.556,0.963) (-1.578,0.953) (-1.600,0.943) (-1.621,0.932) (-1.642,0.921) (-1.663,0.909) (-1.684,0.897) (-1.704,0.884) (-1.724,0.871) (-1.744,0.857) (-1.763,0.843) (-1.782,0.828) (-1.801,0.813) (-1.819,0.798) (-1.837,0.782) (-1.855,0.765) (-1.872,0.749) (-1.889,0.731) (-1.905,0.714) (-1.921,0.696) (-1.936,0.678) (-1.951,0.659) (-1.966,0.640) (-1.980,0.621) (-1.994,0.601) (-2.008,0.581) (-2.020,0.561) (-2.033,0.540) (-2.045,0.519) (-2.056,0.498) (-2.067,0.477) (-2.078,0.455) (-2.088,0.434) (-2.097,0.412) (-2.106,0.389) (-2.115,0.367) (-2.123,0.344) (-2.130,0.321) (-2.137,0.298) (-2.143,0.275) (-2.149,0.252) (-2.155,0.229) (-2.160,0.205) (-2.164,0.182) (-2.168,0.158) (-2.171,0.134) (-2.174,0.110) (-2.176,0.086) (-2.178,0.062) (-2.179,0.038) (-2.179,0.014) (-2.179,-0.010) (-2.179,-0.034) (-2.178,-0.057) (-2.176,-0.081) (-2.174,-0.105) (-2.172,-0.129) (-2.168,-0.153) (-2.165,-0.177) (-2.161,-0.200) (-2.156,-0.224) (-2.151,-0.247) (-2.145,-0.271) (-2.138,-0.294) (-2.132,-0.317) (-2.124,-0.340) (-2.116,-0.362) (-2.108,-0.385) (-2.099,-0.407) (-2.090,-0.429) (-2.080,-0.451) (-2.069,-0.473) (-2.058,-0.494) (-2.047,-0.515) (-2.035,-0.536) (-2.023,-0.557) (-2.010,-0.577) (-1.997,-0.597) (-1.983,-0.617) (-1.969,-0.636) (-1.955,-0.655) (-1.940,-0.674) (-1.924,-0.692) (-1.908,-0.710) (-1.892,-0.728) (-1.875,-0.745) (-1.858,-0.762) (-1.841,-0.778) (-1.823,-0.794) (-1.805,-0.810) (-1.786,-0.825) (-1.767,-0.840) (-1.748,-0.854) (-1.728,-0.868) (-1.708,-0.881) (-1.688,-0.894) (-1.667,-0.907) (-1.647,-0.918) (-1.625,-0.930) (-1.604,-0.941) (-1.582,-0.951) (-1.560,-0.961) (-1.538,-0.970) (-1.516,-0.979) (-1.493,-0.987) (-1.471,-0.995) (-1.448,-1.002) (-1.425,-1.008) (-1.401,-1.014) (-1.378,-1.019) (-1.354,-1.024) (-1.331,-1.028) (-1.307,-1.032) (-1.283,-1.035) (-1.259,-1.037) (-1.235,-1.039) (-1.211,-1.040) (-1.187,-1.040) (-1.163,-1.040) (-1.139,-1.039) (-1.115,-1.038) (-1.092,-1.036) (-1.068,-1.033) (-1.044,-1.030) (-1.020,-1.026) (-0.997,-1.021) (-0.973,-1.016) (-0.950,-1.010) (-0.927,-1.004) (-0.904,-0.997) (-0.881,-0.989) (-0.859,-0.981) (-0.836,-0.972) (-0.814,-0.962) (-0.792,-0.952) (-0.771,-0.942) (-0.750,-0.930) (-0.729,-0.919) (-0.708,-0.906) (-0.688,-0.893) (-0.668,-0.880) (-0.649,-0.866) (-0.630,-0.851) (-0.611,-0.836) (-0.593,-0.821) (-0.575,-0.805) (-0.557,-0.788) (-0.540,-0.771) (-0.524,-0.754) (-0.508,-0.736) (-0.492,-0.718) (-0.477,-0.699) (-0.462,-0.680) (-0.448,-0.661) (-0.435,-0.641) (-0.421,-0.621) (-0.409,-0.601) (-0.396,-0.580) (-0.385,-0.559) (-0.374,-0.538) (-0.363,-0.516) (-0.353,-0.495) (-0.343,-0.473) (-0.334,-0.450) (-0.325,-0.428) (-0.317,-0.406) (-0.309,-0.383) (-0.302,-0.360) (-0.295,-0.337) (-0.289,-0.314) (-0.283,-0.290) (-0.278,-0.267) (-0.273,-0.243) (-0.269,-0.220) (-0.265,-0.196) (-0.262,-0.172) (-0.259,-0.149) (-0.256,-0.125) (-0.254,-0.101) (-0.252,-0.077) (-0.251,-0.053) (-0.250,-0.029) (-0.250,-0.005) (-0.250,0.000)};
+\draw[gilt!80!black,thin] plot[smooth] coordinates {(-0.500,0.000) (-0.500,0.024) (-0.502,0.048) (-0.504,0.072) (-0.508,0.096) (-0.512,0.119) (-0.518,0.142) (-0.524,0.166) (-0.532,0.188) (-0.540,0.211) (-0.549,0.233) (-0.560,0.255) (-0.571,0.276) (-0.583,0.297) (-0.596,0.317) (-0.610,0.336) (-0.625,0.355) (-0.640,0.374) (-0.657,0.391) (-0.674,0.408) (-0.691,0.424) (-0.710,0.439) (-0.729,0.454) (-0.749,0.467) (-0.770,0.480) (-0.790,0.491) (-0.812,0.502) (-0.834,0.512) (-0.856,0.520) (-0.879,0.528) (-0.902,0.535) (-0.925,0.540) (-0.949,0.545) (-0.973,0.548) (-0.997,0.551) (-1.021,0.552) (-1.045,0.552) (-1.069,0.551) (-1.092,0.549) (-1.116,0.546) (-1.140,0.542) (-1.163,0.537) (-1.187,0.531) (-1.209,0.523) (-1.232,0.515) (-1.254,0.506) (-1.276,0.496) (-1.297,0.485) (-1.318,0.473) (-1.338,0.460) (-1.358,0.446) (-1.377,0.431) (-1.395,0.415) (-1.412,0.399) (-1.429,0.382) (-1.445,0.364) (-1.461,0.346) (-1.475,0.327) (-1.489,0.307) (-1.502,0.287) (-1.514,0.266) (-1.525,0.245) (-1.535,0.223) (-1.544,0.201) (-1.552,0.178) (-1.559,0.155) (-1.565,0.132) (-1.570,0.108) (-1.575,0.085) (-1.578,0.061) (-1.580,0.037) (-1.581,0.013) (-1.581,-0.011) (-1.580,-0.035) (-1.578,-0.059) (-1.575,-0.083) (-1.571,-0.106) (-1.566,-0.130) (-1.560,-0.153) (-1.553,-0.176) (-1.545,-0.198) (-1.536,-0.221) (-1.526,-0.242) (-1.515,-0.264) (-1.503,-0.285) (-1.490,-0.305) (-1.477,-0.325) (-1.462,-0.344) (-1.447,-0.363) (-1.431,-0.380) (-1.414,-0.398) (-1.397,-0.414) (-1.378,-0.429) (-1.359,-0.444) (-1.340,-0.458) (-1.320,-0.471) (-1.299,-0.483) (-1.278,-0.495) (-1.256,-0.505) (-1.234,-0.514) (-1.212,-0.523) (-1.189,-0.530) (-1.166,-0.536) (-1.142,-0.542) (-1.119,-0.546) (-1.095,-0.549) (-1.071,-0.551) (-1.047,-0.552) (-1.023,-0.552) (-0.999,-0.551) (-0.975,-0.549) (-0.951,-0.545) (-0.928,-0.541) (-0.904,-0.535) (-0.881,-0.529) (-0.858,-0.521) (-0.836,-0.513) (-0.814,-0.503) (-0.793,-0.492) (-0.772,-0.481) (-0.751,-0.468) (-0.731,-0.455) (-0.712,-0.441) (-0.693,-0.426) (-0.675,-0.410) (-0.658,-0.393) (-0.642,-0.375) (-0.626,-0.357) (-0.611,-0.338) (-0.597,-0.319) (-0.584,-0.299) (-0.572,-0.278) (-0.561,-0.257) (-0.550,-0.235) (-0.541,-0.213) (-0.533,-0.191) (-0.525,-0.168) (-0.518,-0.145) (-0.513,-0.121) (-0.508,-0.098) (-0.505,-0.074) (-0.502,-0.050) (-0.501,-0.026) (-0.500,-0.002) (-0.500,0.000)};
+\draw[gilt!80!black,thin] plot[smooth] coordinates {(-0.750,0.000) (-0.751,0.024) (-0.754,0.048) (-0.760,0.071) (-0.768,0.094) (-0.778,0.116) (-0.789,0.136) (-0.803,0.156) (-0.819,0.174) (-0.836,0.191) (-0.855,0.206) (-0.875,0.219) (-0.896,0.231) (-0.918,0.240) (-0.941,0.247) (-0.964,0.252) (-0.988,0.254) (-1.012,0.255) (-1.036,0.253) (-1.060,0.249) (-1.083,0.242) (-1.105,0.234) (-1.127,0.223) (-1.147,0.211) (-1.166,0.196) (-1.184,0.180) (-1.200,0.162) (-1.215,0.143) (-1.227,0.122) (-1.238,0.101) (-1.246,0.078) (-1.252,0.055) (-1.256,0.032) (-1.258,0.008) (-1.258,-0.016) (-1.255,-0.040) (-1.250,-0.064) (-1.243,-0.086) (-1.234,-0.109) (-1.223,-0.130) (-1.210,-0.150) (-1.195,-0.169) (-1.178,-0.186) (-1.160,-0.201) (-1.140,-0.215) (-1.119,-0.227) (-1.098,-0.237) (-1.075,-0.245) (-1.052,-0.250) (-1.028,-0.254) (-1.004,-0.255) (-0.980,-0.254) (-0.956,-0.250) (-0.933,-0.245) (-0.910,-0.237) (-0.888,-0.227) (-0.867,-0.215) (-0.848,-0.201) (-0.830,-0.185) (-0.813,-0.168) (-0.798,-0.149) (-0.785,-0.129) (-0.774,-0.108) (-0.765,-0.086) (-0.758,-0.063) (-0.753,-0.039) (-0.750,-0.016) (-0.750,0.000)};
+\draw[gilt!80!black,thin] plot[smooth] coordinates {(0.250,0.000) (0.250,0.024) (0.251,0.048) (0.252,0.072) (0.254,0.096) (0.256,0.120) (0.258,0.144) (0.261,0.168) (0.264,0.191) (0.268,0.215) (0.272,0.239) (0.277,0.262) (0.282,0.286) (0.288,0.309) (0.294,0.332) (0.301,0.355) (0.308,0.378) (0.315,0.401) (0.323,0.423) (0.332,0.446) (0.341,0.468) (0.351,0.490) (0.361,0.512) (0.371,0.533) (0.382,0.555) (0.394,0.576) (0.406,0.596) (0.419,0.617) (0.432,0.637) (0.445,0.657) (0.459,0.676) (0.474,0.695) (0.489,0.714) (0.505,0.732) (0.520,0.750) (0.537,0.768) (0.554,0.785) (0.571,0.801) (0.589,0.817) (0.607,0.833) (0.626,0.848) (0.645,0.863) (0.664,0.877) (0.684,0.891) (0.704,0.904) (0.725,0.916) (0.745,0.928) (0.767,0.939) (0.788,0.950) (0.810,0.960) (0.832,0.970) (0.854,0.979) (0.876,0.987) (0.899,0.995) (0.922,1.002) (0.945,1.009) (0.968,1.015) (0.992,1.020) (1.015,1.025) (1.039,1.029) (1.063,1.032) (1.087,1.035) (1.110,1.037) (1.134,1.039) (1.158,1.040) (1.182,1.040) (1.206,1.040) (1.230,1.039) (1.254,1.037) (1.278,1.035) (1.302,1.032) (1.326,1.029) (1.349,1.025) (1.373,1.020) (1.396,1.015) (1.420,1.009) (1.443,1.003) (1.466,0.996) (1.489,0.989) (1.511,0.981) (1.534,0.972) (1.556,0.963) (1.578,0.953) (1.600,0.943) (1.621,0.932) (1.642,0.921) (1.663,0.909) (1.684,0.897) (1.704,0.884) (1.724,0.871) (1.744,0.857) (1.763,0.843) (1.782,0.828) (1.801,0.813) (1.819,0.798) (1.837,0.782) (1.855,0.765) (1.872,0.749) (1.889,0.731) (1.905,0.714) (1.921,0.696) (1.936,0.678) (1.951,0.659) (1.966,0.640) (1.980,0.621) (1.994,0.601) (2.008,0.581) (2.020,0.561) (2.033,0.540) (2.045,0.519) (2.056,0.498) (2.067,0.477) (2.078,0.455) (2.088,0.434) (2.097,0.412) (2.106,0.389) (2.115,0.367) (2.123,0.344) (2.130,0.321) (2.137,0.298) (2.143,0.275) (2.149,0.252) (2.155,0.229) (2.160,0.205) (2.164,0.182) (2.168,0.158) (2.171,0.134) (2.174,0.110) (2.176,0.086) (2.178,0.062) (2.179,0.038) (2.179,0.014) (2.179,-0.010) (2.179,-0.034) (2.178,-0.057) (2.176,-0.081) (2.174,-0.105) (2.172,-0.129) (2.168,-0.153) (2.165,-0.177) (2.161,-0.200) (2.156,-0.224) (2.151,-0.247) (2.145,-0.271) (2.138,-0.294) (2.132,-0.317) (2.124,-0.340) (2.116,-0.362) (2.108,-0.385) (2.099,-0.407) (2.090,-0.429) (2.080,-0.451) (2.069,-0.473) (2.058,-0.494) (2.047,-0.515) (2.035,-0.536) (2.023,-0.557) (2.010,-0.577) (1.997,-0.597) (1.983,-0.617) (1.969,-0.636) (1.955,-0.655) (1.940,-0.674) (1.924,-0.692) (1.908,-0.710) (1.892,-0.728) (1.875,-0.745) (1.858,-0.762) (1.841,-0.778) (1.823,-0.794) (1.805,-0.810) (1.786,-0.825) (1.767,-0.840) (1.748,-0.854) (1.728,-0.868) (1.708,-0.881) (1.688,-0.894) (1.667,-0.907) (1.647,-0.918) (1.625,-0.930) (1.604,-0.941) (1.582,-0.951) (1.560,-0.961) (1.538,-0.970) (1.516,-0.979) (1.493,-0.987) (1.471,-0.995) (1.448,-1.002) (1.425,-1.008) (1.401,-1.014) (1.378,-1.019) (1.354,-1.024) (1.331,-1.028) (1.307,-1.032) (1.283,-1.035) (1.259,-1.037) (1.235,-1.039) (1.211,-1.040) (1.187,-1.040) (1.163,-1.040) (1.139,-1.039) (1.115,-1.038) (1.092,-1.036) (1.068,-1.033) (1.044,-1.030) (1.020,-1.026) (0.997,-1.021) (0.973,-1.016) (0.950,-1.010) (0.927,-1.004) (0.904,-0.997) (0.881,-0.989) (0.859,-0.981) (0.836,-0.972) (0.814,-0.962) (0.792,-0.952) (0.771,-0.942) (0.750,-0.930) (0.729,-0.919) (0.708,-0.906) (0.688,-0.893) (0.668,-0.880) (0.649,-0.866) (0.630,-0.851) (0.611,-0.836) (0.593,-0.821) (0.575,-0.805) (0.557,-0.788) (0.540,-0.771) (0.524,-0.754) (0.508,-0.736) (0.492,-0.718) (0.477,-0.699) (0.462,-0.680) (0.448,-0.661) (0.435,-0.641) (0.421,-0.621) (0.409,-0.601) (0.396,-0.580) (0.385,-0.559) (0.374,-0.538) (0.363,-0.516) (0.353,-0.495) (0.343,-0.473) (0.334,-0.450) (0.325,-0.428) (0.317,-0.406) (0.309,-0.383) (0.302,-0.360) (0.295,-0.337) (0.289,-0.314) (0.283,-0.290) (0.278,-0.267) (0.273,-0.243) (0.269,-0.220) (0.265,-0.196) (0.262,-0.172) (0.259,-0.149) (0.256,-0.125) (0.254,-0.101) (0.252,-0.077) (0.251,-0.053) (0.250,-0.029) (0.250,-0.005) (0.250,0.000)};
+\draw[gilt!80!black,thin] plot[smooth] coordinates {(0.500,0.000) (0.500,0.024) (0.502,0.048) (0.504,0.072) (0.508,0.096) (0.512,0.119) (0.518,0.142) (0.524,0.166) (0.532,0.188) (0.540,0.211) (0.549,0.233) (0.560,0.255) (0.571,0.276) (0.583,0.297) (0.596,0.317) (0.610,0.336) (0.625,0.355) (0.640,0.374) (0.657,0.391) (0.674,0.408) (0.691,0.424) (0.710,0.439) (0.729,0.454) (0.749,0.467) (0.770,0.480) (0.790,0.491) (0.812,0.502) (0.834,0.512) (0.856,0.520) (0.879,0.528) (0.902,0.535) (0.925,0.540) (0.949,0.545) (0.973,0.548) (0.997,0.551) (1.021,0.552) (1.045,0.552) (1.069,0.551) (1.092,0.549) (1.116,0.546) (1.140,0.542) (1.163,0.537) (1.187,0.531) (1.209,0.523) (1.232,0.515) (1.254,0.506) (1.276,0.496) (1.297,0.485) (1.318,0.473) (1.338,0.460) (1.358,0.446) (1.377,0.431) (1.395,0.415) (1.412,0.399) (1.429,0.382) (1.445,0.364) (1.461,0.346) (1.475,0.327) (1.489,0.307) (1.502,0.287) (1.514,0.266) (1.525,0.245) (1.535,0.223) (1.544,0.201) (1.552,0.178) (1.559,0.155) (1.565,0.132) (1.570,0.108) (1.575,0.085) (1.578,0.061) (1.580,0.037) (1.581,0.013) (1.581,-0.011) (1.580,-0.035) (1.578,-0.059) (1.575,-0.083) (1.571,-0.106) (1.566,-0.130) (1.560,-0.153) (1.553,-0.176) (1.545,-0.198) (1.536,-0.221) (1.526,-0.242) (1.515,-0.264) (1.503,-0.285) (1.490,-0.305) (1.477,-0.325) (1.462,-0.344) (1.447,-0.363) (1.431,-0.380) (1.414,-0.398) (1.397,-0.414) (1.378,-0.429) (1.359,-0.444) (1.340,-0.458) (1.320,-0.471) (1.299,-0.483) (1.278,-0.495) (1.256,-0.505) (1.234,-0.514) (1.212,-0.523) (1.189,-0.530) (1.166,-0.536) (1.142,-0.542) (1.119,-0.546) (1.095,-0.549) (1.071,-0.551) (1.047,-0.552) (1.023,-0.552) (0.999,-0.551) (0.975,-0.549) (0.951,-0.545) (0.928,-0.541) (0.904,-0.535) (0.881,-0.529) (0.858,-0.521) (0.836,-0.513) (0.814,-0.503) (0.793,-0.492) (0.772,-0.481) (0.751,-0.468) (0.731,-0.455) (0.712,-0.441) (0.693,-0.426) (0.675,-0.410) (0.658,-0.393) (0.642,-0.375) (0.626,-0.357) (0.611,-0.338) (0.597,-0.319) (0.584,-0.299) (0.572,-0.278) (0.561,-0.257) (0.550,-0.235) (0.541,-0.213) (0.533,-0.191) (0.525,-0.168) (0.518,-0.145) (0.513,-0.121) (0.508,-0.098) (0.505,-0.074) (0.502,-0.050) (0.501,-0.026) (0.500,-0.002) (0.500,0.000)};
+\draw[gilt!80!black,thin] plot[smooth] coordinates {(0.750,0.000) (0.751,0.024) (0.754,0.048) (0.760,0.071) (0.768,0.094) (0.778,0.116) (0.789,0.136) (0.803,0.156) (0.819,0.174) (0.836,0.191) (0.855,0.206) (0.875,0.219) (0.896,0.231) (0.918,0.240) (0.941,0.247) (0.964,0.252) (0.988,0.254) (1.012,0.255) (1.036,0.253) (1.060,0.249) (1.083,0.242) (1.105,0.234) (1.127,0.223) (1.147,0.211) (1.166,0.196) (1.184,0.180) (1.200,0.162) (1.215,0.143) (1.227,0.122) (1.238,0.101) (1.246,0.078) (1.252,0.055) (1.256,0.032) (1.258,0.008) (1.258,-0.016) (1.255,-0.040) (1.250,-0.064) (1.243,-0.086) (1.234,-0.109) (1.223,-0.130) (1.210,-0.150) (1.195,-0.169) (1.178,-0.186) (1.160,-0.201) (1.140,-0.215) (1.119,-0.227) (1.098,-0.237) (1.075,-0.245) (1.052,-0.250) (1.028,-0.254) (1.004,-0.255) (0.980,-0.254) (0.956,-0.250) (0.933,-0.245) (0.910,-0.237) (0.888,-0.227) (0.867,-0.215) (0.848,-0.201) (0.830,-0.185) (0.813,-0.168) (0.798,-0.149) (0.785,-0.129) (0.774,-0.108) (0.765,-0.086) (0.758,-0.063) (0.753,-0.039) (0.750,-0.016) (0.750,0.000)};
+\draw[gilt!80!black,thin] (0,-2.9) -- (0,2.9);
+\draw[rubric,thin] plot[smooth] coordinates {(-0.922,0.016) (-0.892,0.021) (-0.863,0.027) (-0.833,0.033) (-0.804,0.039) (-0.774,0.045) (-0.745,0.050) (-0.715,0.056) (-0.686,0.061) (-0.656,0.067) (-0.627,0.072) (-0.597,0.078) (-0.568,0.083) (-0.538,0.088) (-0.509,0.093) (-0.479,0.098) (-0.449,0.102) (-0.420,0.107) (-0.390,0.111) (-0.360,0.115) (-0.331,0.119) (-0.301,0.123) (-0.271,0.126) (-0.241,0.129) (-0.211,0.132) (-0.181,0.134) (-0.151,0.136) (-0.122,0.138) (-0.092,0.139) (-0.062,0.140) (-0.032,0.141) (-0.002,0.141) (0.028,0.141) (0.058,0.140) (0.088,0.140) (0.118,0.138) (0.148,0.137) (0.178,0.135) (0.208,0.133) (0.238,0.130) (0.268,0.127) (0.298,0.124) (0.328,0.121) (0.357,0.117) (0.387,0.113) (0.417,0.109) (0.446,0.104) (0.476,0.100) (0.506,0.095) (0.535,0.090) (0.565,0.085) (0.594,0.079) (0.624,0.074) (0.653,0.069) (0.683,0.063) (0.712,0.057) (0.742,0.052) (0.771,0.046) (0.801,0.040) (0.830,0.034) (0.860,0.028) (0.889,0.022) (0.918,0.017) (0.928,0.015)};
+\draw[rubric,-{Stealth[length=1.6mm]}] (0.028,0.141) -- (0.058,0.140);
+\draw[rubric,thin] plot[smooth] coordinates {(-0.933,0.044) (-0.909,0.061) (-0.884,0.078) (-0.858,0.094) (-0.833,0.111) (-0.808,0.127) (-0.783,0.143) (-0.758,0.160) (-0.733,0.176) (-0.707,0.192) (-0.681,0.207) (-0.656,0.223) (-0.630,0.238) (-0.604,0.253) (-0.578,0.268) (-0.552,0.282) (-0.525,0.296) (-0.498,0.310) (-0.471,0.323) (-0.444,0.336) (-0.417,0.348) (-0.389,0.360) (-0.361,0.371) (-0.333,0.381) (-0.305,0.391) (-0.276,0.400) (-0.247,0.408) (-0.218,0.416) (-0.189,0.422) (-0.160,0.428) (-0.130,0.433) (-0.100,0.437) (-0.070,0.440) (-0.041,0.442) (-0.011,0.443) (0.019,0.443) (0.049,0.442) (0.079,0.440) (0.109,0.437) (0.139,0.433) (0.169,0.428) (0.198,0.423) (0.227,0.416) (0.256,0.408) (0.285,0.400) (0.314,0.391) (0.342,0.381) (0.370,0.371) (0.398,0.360) (0.426,0.348) (0.453,0.335) (0.480,0.323) (0.507,0.309) (0.534,0.296) (0.560,0.281) (0.586,0.267) (0.612,0.252) (0.638,0.237) (0.664,0.221) (0.690,0.206) (0.715,0.190) (0.740,0.174) (0.766,0.158) (0.791,0.141) (0.816,0.125) (0.841,0.108) (0.866,0.091) (0.891,0.075) (0.915,0.058) (0.940,0.041) (0.940,0.041)};
+\draw[rubric,-{Stealth[length=1.6mm]}] (0.019,0.443) -- (0.049,0.442);
+\draw[rubric,thin] plot[smooth] coordinates {(-0.956,0.067) (-0.939,0.091) (-0.922,0.116) (-0.905,0.141) (-0.888,0.166) (-0.871,0.191) (-0.854,0.215) (-0.837,0.240) (-0.819,0.264) (-0.802,0.288) (-0.784,0.312) (-0.766,0.336) (-0.747,0.360) (-0.729,0.384) (-0.710,0.407) (-0.690,0.430) (-0.671,0.453) (-0.651,0.475) (-0.631,0.497) (-0.610,0.519) (-0.589,0.540) (-0.567,0.561) (-0.545,0.581) (-0.522,0.601) (-0.499,0.620) (-0.476,0.639) (-0.452,0.657) (-0.427,0.674) (-0.402,0.690) (-0.377,0.706) (-0.351,0.721) (-0.324,0.735) (-0.297,0.748) (-0.270,0.760) (-0.242,0.771) (-0.213,0.781) (-0.185,0.790) (-0.156,0.797) (-0.126,0.803) (-0.097,0.809) (-0.067,0.812) (-0.037,0.815) (-0.007,0.816) (0.023,0.816) (0.053,0.815) (0.083,0.812) (0.112,0.808) (0.142,0.802) (0.171,0.796) (0.200,0.788) (0.229,0.779) (0.257,0.769) (0.285,0.758) (0.312,0.745) (0.339,0.732) (0.366,0.718) (0.391,0.703) (0.417,0.687) (0.442,0.670) (0.466,0.653) (0.490,0.634) (0.513,0.616) (0.536,0.596) (0.559,0.576) (0.580,0.556) (0.602,0.535) (0.623,0.513) (0.643,0.491) (0.663,0.469) (0.683,0.446) (0.703,0.423) (0.722,0.400) (0.740,0.377) (0.759,0.353) (0.777,0.329) (0.794,0.305) (0.812,0.281) (0.829,0.256) (0.847,0.232) (0.864,0.207) (0.880,0.182) (0.897,0.157) (0.914,0.132) (0.930,0.107) (0.947,0.082) (0.958,0.065)};
+\draw[rubric,-{Stealth[length=1.6mm]}] (0.023,0.816) -- (0.053,0.815);
+\draw[rubric,thin] plot[smooth] coordinates {(-0.984,0.078) (-0.978,0.108) (-0.972,0.137) (-0.966,0.167) (-0.960,0.196) (-0.954,0.225) (-0.947,0.255) (-0.941,0.284) (-0.934,0.313) (-0.927,0.342) (-0.920,0.371) (-0.912,0.400) (-0.904,0.429) (-0.896,0.458) (-0.888,0.487) (-0.879,0.516) (-0.870,0.544) (-0.860,0.573) (-0.851,0.601) (-0.840,0.629) (-0.830,0.657) (-0.818,0.685) (-0.807,0.713) (-0.795,0.740) (-0.782,0.767) (-0.769,0.794) (-0.755,0.821) (-0.741,0.848) (-0.726,0.874) (-0.711,0.899) (-0.695,0.925) (-0.679,0.950) (-0.661,0.975) (-0.644,0.999) (-0.625,1.023) (-0.606,1.046) (-0.587,1.068) (-0.566,1.091) (-0.546,1.112) (-0.524,1.133) (-0.502,1.153) (-0.479,1.173) (-0.456,1.191) (-0.431,1.209) (-0.407,1.226) (-0.382,1.242) (-0.356,1.258) (-0.329,1.272) (-0.302,1.285) (-0.275,1.297) (-0.247,1.309) (-0.219,1.319) (-0.190,1.327) (-0.161,1.335) (-0.132,1.342) (-0.102,1.347) (-0.073,1.351) (-0.043,1.353) (-0.013,1.355) (0.017,1.355) (0.047,1.354) (0.077,1.351) (0.107,1.348) (0.136,1.343) (0.166,1.336) (0.195,1.329) (0.224,1.320) (0.252,1.310) (0.280,1.300) (0.307,1.287) (0.334,1.274) (0.361,1.260) (0.387,1.245) (0.412,1.229) (0.437,1.212) (0.461,1.194) (0.484,1.176) (0.507,1.156) (0.530,1.136) (0.551,1.116) (0.572,1.094) (0.593,1.072) (0.612,1.049) (0.631,1.026) (0.650,1.002) (0.667,0.978) (0.685,0.954) (0.701,0.929) (0.717,0.903) (0.732,0.877) (0.747,0.851) (0.761,0.825) (0.775,0.798) (0.788,0.771) (0.800,0.744) (0.812,0.716) (0.824,0.689) (0.835,0.661) (0.846,0.633) (0.856,0.604) (0.866,0.576) (0.875,0.548) (0.884,0.519) (0.892,0.490) (0.901,0.461) (0.909,0.432) (0.916,0.403) (0.923,0.374) (0.931,0.345) (0.937,0.316) (0.944,0.287) (0.950,0.257) (0.956,0.228) (0.962,0.199) (0.968,0.169) (0.974,0.140) (0.980,0.110) (0.985,0.081) (0.987,0.071)};
+\draw[rubric,-{Stealth[length=1.6mm]}] (0.017,1.355) -- (0.047,1.354);
+\draw[rubric,thin] plot[smooth] coordinates {(-1.016,0.078) (-1.021,0.108) (-1.027,0.137) (-1.033,0.167) (-1.038,0.196) (-1.044,0.226) (-1.049,0.255) (-1.054,0.285) (-1.059,0.314) (-1.064,0.344) (-1.069,0.374) (-1.073,0.403) (-1.077,0.433) (-1.081,0.463) (-1.085,0.493) (-1.089,0.522) (-1.092,0.552) (-1.095,0.582) (-1.098,0.612) (-1.100,0.642) (-1.102,0.672) (-1.104,0.702) (-1.105,0.732) (-1.106,0.762) (-1.107,0.792) (-1.107,0.822) (-1.107,0.852) (-1.107,0.882) (-1.106,0.912) (-1.105,0.942) (-1.104,0.972) (-1.102,1.001) (-1.099,1.031) (-1.097,1.061) (-1.093,1.091) (-1.090,1.121) (-1.086,1.151) (-1.081,1.180) (-1.076,1.210) (-1.071,1.239) (-1.065,1.269) (-1.058,1.298) (-1.051,1.327) (-1.044,1.356) (-1.036,1.385) (-1.027,1.414) (-1.018,1.443) (-1.009,1.471) (-0.999,1.499) (-0.988,1.527) (-0.977,1.555) (-0.966,1.583) (-0.954,1.610) (-0.941,1.638) (-0.928,1.664) (-0.914,1.691) (-0.899,1.717) (-0.884,1.743) (-0.869,1.769) (-0.853,1.794) (-0.836,1.819) (-0.819,1.844) (-0.801,1.868) (-0.783,1.892) (-0.764,1.915) (-0.744,1.938) (-0.724,1.960) (-0.704,1.982) (-0.682,2.003) (-0.661,2.024) (-0.639,2.044) (-0.616,2.064) (-0.592,2.083) (-0.569,2.101) (-0.544,2.118) (-0.520,2.135) (-0.494,2.151) (-0.469,2.167) (-0.442,2.181) (-0.416,2.195) (-0.389,2.208) (-0.361,2.221) (-0.334,2.232) (-0.305,2.242) (-0.277,2.252) (-0.248,2.261) (-0.219,2.269) (-0.190,2.275) (-0.161,2.281) (-0.131,2.286) (-0.101,2.290) (-0.072,2.293) (-0.042,2.295) (-0.012,2.296) (0.018,2.296) (0.048,2.296) (0.078,2.294) (0.108,2.291) (0.138,2.287) (0.167,2.282) (0.197,2.276) (0.226,2.269) (0.255,2.262) (0.284,2.253) (0.312,2.244) (0.340,2.233) (0.368,2.222) (0.396,2.210) (0.423,2.197) (0.449,2.183) (0.476,2.168) (0.501,2.153) (0.527,2.137) (0.551,2.120) (0.576,2.103) (0.600,2.084) (0.623,2.066) (0.646,2.046) (0.668,2.026) (0.690,2.005) (0.711,1.984) (0.732,1.962) (0.752,1.940) (0.771,1.917) (0.790,1.894) (0.809,1.870) (0.826,1.846) (0.844,1.822) (0.860,1.797) (0.876,1.771) (0.892,1.746) (0.907,1.720) (0.921,1.693) (0.935,1.667) (0.948,1.640) (0.961,1.613) (0.973,1.585) (0.985,1.558) (0.996,1.530) (1.007,1.502) (1.017,1.473) (1.026,1.445) (1.035,1.416) (1.043,1.387) (1.051,1.359) (1.059,1.329) (1.066,1.300) (1.072,1.271) (1.078,1.242) (1.083,1.212) (1.088,1.182) (1.093,1.153) (1.097,1.123) (1.101,1.093) (1.104,1.063) (1.106,1.034) (1.109,1.004) (1.111,0.974) (1.112,0.944) (1.113,0.914) (1.114,0.884) (1.114,0.854) (1.114,0.824) (1.113,0.794) (1.112,0.764) (1.111,0.734) (1.110,0.704) (1.108,0.674) (1.106,0.644) (1.103,0.614) (1.100,0.584) (1.097,0.554) (1.094,0.525) (1.090,0.495) (1.086,0.465) (1.082,0.435) (1.078,0.406) (1.073,0.376) (1.068,0.346) (1.063,0.317) (1.058,0.287) (1.052,0.258) (1.047,0.228) (1.041,0.199) (1.035,0.170) (1.029,0.140) (1.023,0.111) (1.017,0.081) (1.015,0.072)};
+\draw[rubric,-{Stealth[length=1.6mm]}] (0.018,2.296) -- (0.048,2.296);
+\draw[rubric,thin] plot[smooth] coordinates {(-1.044,0.067) (-1.061,0.091) (-1.078,0.116) (-1.094,0.142) (-1.111,0.167) (-1.127,0.192) (-1.143,0.217) (-1.160,0.242) (-1.176,0.267) (-1.192,0.293) (-1.208,0.318) (-1.223,0.344) (-1.239,0.369) (-1.255,0.395) (-1.270,0.421) (-1.285,0.447) (-1.300,0.472) (-1.315,0.498) (-1.330,0.525) (-1.345,0.551) (-1.359,0.577) (-1.374,0.603) (-1.388,0.630) (-1.402,0.656) (-1.415,0.683) (-1.429,0.710) (-1.442,0.737) (-1.456,0.764) (-1.468,0.791) (-1.481,0.818) (-1.494,0.845) (-1.506,0.872) (-1.518,0.900) (-1.530,0.927) (-1.542,0.955) (-1.554,0.983) (-1.565,1.010) (-1.576,1.038) (-1.587,1.066) (-1.598,1.094) (-1.608,1.122) (-1.618,1.151) (-1.628,1.179) (-1.638,1.207) (-1.647,1.236) (-1.656,1.264) (-1.665,1.293) (-1.674,1.322) (-1.683,1.350) (-1.691,1.379) (-1.699,1.408) (-1.707,1.437) (-1.714,1.466) (-1.721,1.495) (-1.728,1.525) (-1.735,1.554) (-1.741,1.583) (-1.747,1.613) (-1.753,1.642) (-1.759,1.671) (-1.764,1.701) (-1.769,1.731) (-1.774,1.760) (-1.779,1.790) (-1.783,1.820) (-1.787,1.849) (-1.790,1.879) (-1.794,1.909) (-1.797,1.939) (-1.800,1.969) (-1.802,1.998) (-1.804,2.028) (-1.806,2.058) (-1.808,2.088) (-1.809,2.118) (-1.810,2.148) (-1.811,2.178) (-1.811,2.208) (-1.811,2.238) (-1.811,2.268) (-1.810,2.298) (-1.810,2.328) (-1.808,2.358) (-1.807,2.388) (-1.805,2.418) (-1.803,2.448) (-1.801,2.478) (-1.798,2.508) (-1.795,2.538) (-1.791,2.567) (-1.788,2.597) (-1.784,2.627) (-1.779,2.657) (-1.775,2.686) (-1.770,2.716) (-1.764,2.745) (-1.758,2.775) (-1.752,2.804) (-1.746,2.833) (-1.739,2.863) (-1.732,2.892) (-1.730,2.902)};
+\draw[rubric,-{Stealth[length=1.6mm]}] (-1.707,1.437) -- (-1.714,1.466);
+\draw[rubric,thin] plot[smooth] coordinates {(-1.067,0.044) (-1.091,0.061) (-1.116,0.078) (-1.141,0.095) (-1.166,0.111) (-1.191,0.128) (-1.216,0.145) (-1.240,0.162) (-1.265,0.179) (-1.290,0.196) (-1.315,0.213) (-1.339,0.230) (-1.364,0.248) (-1.388,0.265) (-1.413,0.282) (-1.437,0.300) (-1.461,0.317) (-1.486,0.335) (-1.510,0.353) (-1.534,0.371) (-1.558,0.388) (-1.582,0.406) (-1.606,0.424) (-1.630,0.443) (-1.654,0.461) (-1.678,0.479) (-1.701,0.497) (-1.725,0.516) (-1.748,0.534) (-1.772,0.553) (-1.795,0.572) (-1.819,0.591) (-1.842,0.610) (-1.865,0.629) (-1.888,0.648) (-1.911,0.667) (-1.934,0.686) (-1.957,0.706) (-1.980,0.725) (-2.003,0.745) (-2.026,0.764) (-2.048,0.784) (-2.071,0.804) (-2.093,0.824) (-2.116,0.844) (-2.138,0.864) (-2.160,0.884) (-2.182,0.904) (-2.204,0.925) (-2.226,0.945) (-2.248,0.966) (-2.270,0.986) (-2.291,1.007) (-2.313,1.028) (-2.335,1.049) (-2.356,1.069) (-2.377,1.091) (-2.399,1.112) (-2.420,1.133) (-2.441,1.154) (-2.462,1.176) (-2.483,1.197) (-2.504,1.219) (-2.525,1.240) (-2.545,1.262) (-2.566,1.284) (-2.587,1.306) (-2.607,1.328) (-2.627,1.350) (-2.648,1.372) (-2.668,1.394) (-2.688,1.416) (-2.708,1.439) (-2.728,1.461) (-2.747,1.484) (-2.767,1.506) (-2.787,1.529) (-2.806,1.552) (-2.826,1.575) (-2.845,1.598) (-2.864,1.621) (-2.883,1.644) (-2.903,1.667) (-2.903,1.667)};
+\draw[rubric,-{Stealth[length=1.6mm]}] (-2.071,0.804) -- (-2.093,0.824);
+\draw[rubric,thin] plot[smooth] coordinates {(-1.078,0.016) (-1.108,0.021) (-1.137,0.027) (-1.167,0.033) (-1.196,0.039) (-1.226,0.045) (-1.255,0.051) (-1.284,0.057) (-1.314,0.063) (-1.343,0.069) (-1.373,0.075) (-1.402,0.081) (-1.431,0.087) (-1.461,0.093) (-1.490,0.099) (-1.519,0.106) (-1.549,0.112) (-1.578,0.118) (-1.607,0.124) (-1.637,0.131) (-1.666,0.137) (-1.695,0.143) (-1.725,0.150) (-1.754,0.156) (-1.783,0.162) (-1.813,0.169) (-1.842,0.175) (-1.871,0.182) (-1.900,0.189) (-1.930,0.195) (-1.959,0.202) (-1.988,0.209) (-2.017,0.215) (-2.047,0.222) (-2.076,0.229) (-2.105,0.236) (-2.134,0.243) (-2.163,0.249) (-2.193,0.256) (-2.222,0.263) (-2.251,0.270) (-2.280,0.277) (-2.309,0.284) (-2.338,0.292) (-2.368,0.299) (-2.397,0.306) (-2.426,0.313) (-2.455,0.320) (-2.484,0.328) (-2.513,0.335) (-2.542,0.342) (-2.571,0.350) (-2.600,0.357) (-2.629,0.364) (-2.659,0.372) (-2.688,0.379) (-2.717,0.387) (-2.746,0.395) (-2.775,0.402) (-2.804,0.410) (-2.833,0.418) (-2.862,0.425) (-2.891,0.433) (-2.900,0.436)};
+\draw[rubric,-{Stealth[length=1.6mm]}] (-2.017,0.215) -- (-2.047,0.222);
+\draw[rubric,thin] plot[smooth] coordinates {(-1.078,-0.016) (-1.108,-0.021) (-1.137,-0.027) (-1.167,-0.033) (-1.196,-0.039) (-1.226,-0.045) (-1.255,-0.051) (-1.284,-0.057) (-1.314,-0.063) (-1.343,-0.069) (-1.373,-0.075) (-1.402,-0.081) (-1.431,-0.087) (-1.461,-0.093) (-1.490,-0.099) (-1.519,-0.106) (-1.549,-0.112) (-1.578,-0.118) (-1.607,-0.124) (-1.637,-0.131) (-1.666,-0.137) (-1.695,-0.143) (-1.725,-0.150) (-1.754,-0.156) (-1.783,-0.162) (-1.813,-0.169) (-1.842,-0.175) (-1.871,-0.182) (-1.900,-0.189) (-1.930,-0.195) (-1.959,-0.202) (-1.988,-0.209) (-2.017,-0.215) (-2.047,-0.222) (-2.076,-0.229) (-2.105,-0.236) (-2.134,-0.243) (-2.163,-0.249) (-2.193,-0.256) (-2.222,-0.263) (-2.251,-0.270) (-2.280,-0.277) (-2.309,-0.284) (-2.338,-0.292) (-2.368,-0.299) (-2.397,-0.306) (-2.426,-0.313) (-2.455,-0.320) (-2.484,-0.328) (-2.513,-0.335) (-2.542,-0.342) (-2.571,-0.350) (-2.600,-0.357) (-2.629,-0.364) (-2.659,-0.372) (-2.688,-0.379) (-2.717,-0.387) (-2.746,-0.395) (-2.775,-0.402) (-2.804,-0.410) (-2.833,-0.418) (-2.862,-0.425) (-2.891,-0.433) (-2.900,-0.436)};
+\draw[rubric,-{Stealth[length=1.6mm]}] (-2.017,-0.215) -- (-2.047,-0.222);
+\draw[rubric,thin] plot[smooth] coordinates {(-1.067,-0.044) (-1.091,-0.061) (-1.116,-0.078) (-1.141,-0.095) (-1.166,-0.111) (-1.191,-0.128) (-1.216,-0.145) (-1.240,-0.162) (-1.265,-0.179) (-1.290,-0.196) (-1.315,-0.213) (-1.339,-0.230) (-1.364,-0.248) (-1.388,-0.265) (-1.413,-0.282) (-1.437,-0.300) (-1.461,-0.317) (-1.486,-0.335) (-1.510,-0.353) (-1.534,-0.371) (-1.558,-0.388) (-1.582,-0.406) (-1.606,-0.424) (-1.630,-0.443) (-1.654,-0.461) (-1.678,-0.479) (-1.701,-0.497) (-1.725,-0.516) (-1.748,-0.534) (-1.772,-0.553) (-1.795,-0.572) (-1.819,-0.591) (-1.842,-0.610) (-1.865,-0.629) (-1.888,-0.648) (-1.911,-0.667) (-1.934,-0.686) (-1.957,-0.706) (-1.980,-0.725) (-2.003,-0.745) (-2.026,-0.764) (-2.048,-0.784) (-2.071,-0.804) (-2.093,-0.824) (-2.116,-0.844) (-2.138,-0.864) (-2.160,-0.884) (-2.182,-0.904) (-2.204,-0.925) (-2.226,-0.945) (-2.248,-0.966) (-2.270,-0.986) (-2.291,-1.007) (-2.313,-1.028) (-2.335,-1.049) (-2.356,-1.069) (-2.377,-1.091) (-2.399,-1.112) (-2.420,-1.133) (-2.441,-1.154) (-2.462,-1.176) (-2.483,-1.197) (-2.504,-1.219) (-2.525,-1.240) (-2.545,-1.262) (-2.566,-1.284) (-2.587,-1.306) (-2.607,-1.328) (-2.627,-1.350) (-2.648,-1.372) (-2.668,-1.394) (-2.688,-1.416) (-2.708,-1.439) (-2.728,-1.461) (-2.747,-1.484) (-2.767,-1.506) (-2.787,-1.529) (-2.806,-1.552) (-2.826,-1.575) (-2.845,-1.598) (-2.864,-1.621) (-2.883,-1.644) (-2.903,-1.667) (-2.903,-1.667)};
+\draw[rubric,-{Stealth[length=1.6mm]}] (-2.071,-0.804) -- (-2.093,-0.824);
+\draw[rubric,thin] plot[smooth] coordinates {(-1.044,-0.067) (-1.061,-0.091) (-1.078,-0.116) (-1.094,-0.142) (-1.111,-0.167) (-1.127,-0.192) (-1.143,-0.217) (-1.160,-0.242) (-1.176,-0.267) (-1.192,-0.293) (-1.208,-0.318) (-1.223,-0.344) (-1.239,-0.369) (-1.255,-0.395) (-1.270,-0.421) (-1.285,-0.447) (-1.300,-0.472) (-1.315,-0.498) (-1.330,-0.525) (-1.345,-0.551) (-1.359,-0.577) (-1.374,-0.603) (-1.388,-0.630) (-1.402,-0.656) (-1.415,-0.683) (-1.429,-0.710) (-1.442,-0.737) (-1.456,-0.764) (-1.468,-0.791) (-1.481,-0.818) (-1.494,-0.845) (-1.506,-0.872) (-1.518,-0.900) (-1.530,-0.927) (-1.542,-0.955) (-1.554,-0.983) (-1.565,-1.010) (-1.576,-1.038) (-1.587,-1.066) (-1.598,-1.094) (-1.608,-1.122) (-1.618,-1.151) (-1.628,-1.179) (-1.638,-1.207) (-1.647,-1.236) (-1.656,-1.264) (-1.665,-1.293) (-1.674,-1.322) (-1.683,-1.350) (-1.691,-1.379) (-1.699,-1.408) (-1.707,-1.437) (-1.714,-1.466) (-1.721,-1.495) (-1.728,-1.525) (-1.735,-1.554) (-1.741,-1.583) (-1.747,-1.613) (-1.753,-1.642) (-1.759,-1.671) (-1.764,-1.701) (-1.769,-1.731) (-1.774,-1.760) (-1.779,-1.790) (-1.783,-1.820) (-1.787,-1.849) (-1.790,-1.879) (-1.794,-1.909) (-1.797,-1.939) (-1.800,-1.969) (-1.802,-1.998) (-1.804,-2.028) (-1.806,-2.058) (-1.808,-2.088) (-1.809,-2.118) (-1.810,-2.148) (-1.811,-2.178) (-1.811,-2.208) (-1.811,-2.238) (-1.811,-2.268) (-1.810,-2.298) (-1.810,-2.328) (-1.808,-2.358) (-1.807,-2.388) (-1.805,-2.418) (-1.803,-2.448) (-1.801,-2.478) (-1.798,-2.508) (-1.795,-2.538) (-1.791,-2.567) (-1.788,-2.597) (-1.784,-2.627) (-1.779,-2.657) (-1.775,-2.686) (-1.770,-2.716) (-1.764,-2.745) (-1.758,-2.775) (-1.752,-2.804) (-1.746,-2.833) (-1.739,-2.863) (-1.732,-2.892) (-1.730,-2.902)};
+\draw[rubric,-{Stealth[length=1.6mm]}] (-1.707,-1.437) -- (-1.714,-1.466);
+\draw[rubric,thin] plot[smooth] coordinates {(-1.016,-0.078) (-1.021,-0.108) (-1.027,-0.137) (-1.033,-0.167) (-1.038,-0.196) (-1.044,-0.226) (-1.049,-0.255) (-1.054,-0.285) (-1.059,-0.314) (-1.064,-0.344) (-1.069,-0.374) (-1.073,-0.403) (-1.077,-0.433) (-1.081,-0.463) (-1.085,-0.493) (-1.089,-0.522) (-1.092,-0.552) (-1.095,-0.582) (-1.098,-0.612) (-1.100,-0.642) (-1.102,-0.672) (-1.104,-0.702) (-1.105,-0.732) (-1.106,-0.762) (-1.107,-0.792) (-1.107,-0.822) (-1.107,-0.852) (-1.107,-0.882) (-1.106,-0.912) (-1.105,-0.942) (-1.104,-0.972) (-1.102,-1.001) (-1.099,-1.031) (-1.097,-1.061) (-1.093,-1.091) (-1.090,-1.121) (-1.086,-1.151) (-1.081,-1.180) (-1.076,-1.210) (-1.071,-1.239) (-1.065,-1.269) (-1.058,-1.298) (-1.051,-1.327) (-1.044,-1.356) (-1.036,-1.385) (-1.027,-1.414) (-1.018,-1.443) (-1.009,-1.471) (-0.999,-1.499) (-0.988,-1.527) (-0.977,-1.555) (-0.966,-1.583) (-0.954,-1.610) (-0.941,-1.638) (-0.928,-1.664) (-0.914,-1.691) (-0.899,-1.717) (-0.884,-1.743) (-0.869,-1.769) (-0.853,-1.794) (-0.836,-1.819) (-0.819,-1.844) (-0.801,-1.868) (-0.783,-1.892) (-0.764,-1.915) (-0.744,-1.938) (-0.724,-1.960) (-0.704,-1.982) (-0.682,-2.003) (-0.661,-2.024) (-0.639,-2.044) (-0.616,-2.064) (-0.592,-2.083) (-0.569,-2.101) (-0.544,-2.118) (-0.520,-2.135) (-0.494,-2.151) (-0.469,-2.167) (-0.442,-2.181) (-0.416,-2.195) (-0.389,-2.208) (-0.361,-2.221) (-0.334,-2.232) (-0.305,-2.242) (-0.277,-2.252) (-0.248,-2.261) (-0.219,-2.269) (-0.190,-2.275) (-0.161,-2.281) (-0.131,-2.286) (-0.101,-2.290) (-0.072,-2.293) (-0.042,-2.295) (-0.012,-2.296) (0.018,-2.296) (0.048,-2.296) (0.078,-2.294) (0.108,-2.291) (0.138,-2.287) (0.167,-2.282) (0.197,-2.276) (0.226,-2.269) (0.255,-2.262) (0.284,-2.253) (0.312,-2.244) (0.340,-2.233) (0.368,-2.222) (0.396,-2.210) (0.423,-2.197) (0.449,-2.183) (0.476,-2.168) (0.501,-2.153) (0.527,-2.137) (0.551,-2.120) (0.576,-2.103) (0.600,-2.084) (0.623,-2.066) (0.646,-2.046) (0.668,-2.026) (0.690,-2.005) (0.711,-1.984) (0.732,-1.962) (0.752,-1.940) (0.771,-1.917) (0.790,-1.894) (0.809,-1.870) (0.826,-1.846) (0.844,-1.822) (0.860,-1.797) (0.876,-1.771) (0.892,-1.746) (0.907,-1.720) (0.921,-1.693) (0.935,-1.667) (0.948,-1.640) (0.961,-1.613) (0.973,-1.585) (0.985,-1.558) (0.996,-1.530) (1.007,-1.502) (1.017,-1.473) (1.026,-1.445) (1.035,-1.416) (1.043,-1.387) (1.051,-1.359) (1.059,-1.329) (1.066,-1.300) (1.072,-1.271) (1.078,-1.242) (1.083,-1.212) (1.088,-1.182) (1.093,-1.153) (1.097,-1.123) (1.101,-1.093) (1.104,-1.063) (1.106,-1.034) (1.109,-1.004) (1.111,-0.974) (1.112,-0.944) (1.113,-0.914) (1.114,-0.884) (1.114,-0.854) (1.114,-0.824) (1.113,-0.794) (1.112,-0.764) (1.111,-0.734) (1.110,-0.704) (1.108,-0.674) (1.106,-0.644) (1.103,-0.614) (1.100,-0.584) (1.097,-0.554) (1.094,-0.525) (1.090,-0.495) (1.086,-0.465) (1.082,-0.435) (1.078,-0.406) (1.073,-0.376) (1.068,-0.346) (1.063,-0.317) (1.058,-0.287) (1.052,-0.258) (1.047,-0.228) (1.041,-0.199) (1.035,-0.170) (1.029,-0.140) (1.023,-0.111) (1.017,-0.081) (1.015,-0.072)};
+\draw[rubric,-{Stealth[length=1.6mm]}] (0.018,-2.296) -- (0.048,-2.296);
+\draw[rubric,thin] plot[smooth] coordinates {(-0.984,-0.078) (-0.978,-0.108) (-0.972,-0.137) (-0.966,-0.167) (-0.960,-0.196) (-0.954,-0.225) (-0.947,-0.255) (-0.941,-0.284) (-0.934,-0.313) (-0.927,-0.342) (-0.920,-0.371) (-0.912,-0.400) (-0.904,-0.429) (-0.896,-0.458) (-0.888,-0.487) (-0.879,-0.516) (-0.870,-0.544) (-0.860,-0.573) (-0.851,-0.601) (-0.840,-0.629) (-0.830,-0.657) (-0.818,-0.685) (-0.807,-0.713) (-0.795,-0.740) (-0.782,-0.767) (-0.769,-0.794) (-0.755,-0.821) (-0.741,-0.848) (-0.726,-0.874) (-0.711,-0.899) (-0.695,-0.925) (-0.679,-0.950) (-0.661,-0.975) (-0.644,-0.999) (-0.625,-1.023) (-0.606,-1.046) (-0.587,-1.068) (-0.566,-1.091) (-0.546,-1.112) (-0.524,-1.133) (-0.502,-1.153) (-0.479,-1.173) (-0.456,-1.191) (-0.431,-1.209) (-0.407,-1.226) (-0.382,-1.242) (-0.356,-1.258) (-0.329,-1.272) (-0.302,-1.285) (-0.275,-1.297) (-0.247,-1.309) (-0.219,-1.319) (-0.190,-1.327) (-0.161,-1.335) (-0.132,-1.342) (-0.102,-1.347) (-0.073,-1.351) (-0.043,-1.353) (-0.013,-1.355) (0.017,-1.355) (0.047,-1.354) (0.077,-1.351) (0.107,-1.348) (0.136,-1.343) (0.166,-1.336) (0.195,-1.329) (0.224,-1.320) (0.252,-1.310) (0.280,-1.300) (0.307,-1.287) (0.334,-1.274) (0.361,-1.260) (0.387,-1.245) (0.412,-1.229) (0.437,-1.212) (0.461,-1.194) (0.484,-1.176) (0.507,-1.156) (0.530,-1.136) (0.551,-1.116) (0.572,-1.094) (0.593,-1.072) (0.612,-1.049) (0.631,-1.026) (0.650,-1.002) (0.667,-0.978) (0.685,-0.954) (0.701,-0.929) (0.717,-0.903) (0.732,-0.877) (0.747,-0.851) (0.761,-0.825) (0.775,-0.798) (0.788,-0.771) (0.800,-0.744) (0.812,-0.716) (0.824,-0.689) (0.835,-0.661) (0.846,-0.633) (0.856,-0.604) (0.866,-0.576) (0.875,-0.548) (0.884,-0.519) (0.892,-0.490) (0.901,-0.461) (0.909,-0.432) (0.916,-0.403) (0.923,-0.374) (0.931,-0.345) (0.937,-0.316) (0.944,-0.287) (0.950,-0.257) (0.956,-0.228) (0.962,-0.199) (0.968,-0.169) (0.974,-0.140) (0.980,-0.110) (0.985,-0.081) (0.987,-0.071)};
+\draw[rubric,-{Stealth[length=1.6mm]}] (0.017,-1.355) -- (0.047,-1.354);
+\draw[rubric,thin] plot[smooth] coordinates {(-0.956,-0.067) (-0.939,-0.091) (-0.922,-0.116) (-0.905,-0.141) (-0.888,-0.166) (-0.871,-0.191) (-0.854,-0.215) (-0.837,-0.240) (-0.819,-0.264) (-0.802,-0.288) (-0.784,-0.312) (-0.766,-0.336) (-0.747,-0.360) (-0.729,-0.384) (-0.710,-0.407) (-0.690,-0.430) (-0.671,-0.453) (-0.651,-0.475) (-0.631,-0.497) (-0.610,-0.519) (-0.589,-0.540) (-0.567,-0.561) (-0.545,-0.581) (-0.522,-0.601) (-0.499,-0.620) (-0.476,-0.639) (-0.452,-0.657) (-0.427,-0.674) (-0.402,-0.690) (-0.377,-0.706) (-0.351,-0.721) (-0.324,-0.735) (-0.297,-0.748) (-0.270,-0.760) (-0.242,-0.771) (-0.213,-0.781) (-0.185,-0.790) (-0.156,-0.797) (-0.126,-0.803) (-0.097,-0.809) (-0.067,-0.812) (-0.037,-0.815) (-0.007,-0.816) (0.023,-0.816) (0.053,-0.815) (0.083,-0.812) (0.112,-0.808) (0.142,-0.802) (0.171,-0.796) (0.200,-0.788) (0.229,-0.779) (0.257,-0.769) (0.285,-0.758) (0.312,-0.745) (0.339,-0.732) (0.366,-0.718) (0.391,-0.703) (0.417,-0.687) (0.442,-0.670) (0.466,-0.653) (0.490,-0.634) (0.513,-0.616) (0.536,-0.596) (0.559,-0.576) (0.580,-0.556) (0.602,-0.535) (0.623,-0.513) (0.643,-0.491) (0.663,-0.469) (0.683,-0.446) (0.703,-0.423) (0.722,-0.400) (0.740,-0.377) (0.759,-0.353) (0.777,-0.329) (0.794,-0.305) (0.812,-0.281) (0.829,-0.256) (0.847,-0.232) (0.864,-0.207) (0.880,-0.182) (0.897,-0.157) (0.914,-0.132) (0.930,-0.107) (0.947,-0.082) (0.958,-0.065)};
+\draw[rubric,-{Stealth[length=1.6mm]}] (0.023,-0.816) -- (0.053,-0.815);
+\draw[rubric,thin] plot[smooth] coordinates {(-0.933,-0.044) (-0.909,-0.061) (-0.884,-0.078) (-0.858,-0.094) (-0.833,-0.111) (-0.808,-0.127) (-0.783,-0.143) (-0.758,-0.160) (-0.733,-0.176) (-0.707,-0.192) (-0.681,-0.207) (-0.656,-0.223) (-0.630,-0.238) (-0.604,-0.253) (-0.578,-0.268) (-0.552,-0.282) (-0.525,-0.296) (-0.498,-0.310) (-0.471,-0.323) (-0.444,-0.336) (-0.417,-0.348) (-0.389,-0.360) (-0.361,-0.371) (-0.333,-0.381) (-0.305,-0.391) (-0.276,-0.400) (-0.247,-0.408) (-0.218,-0.416) (-0.189,-0.422) (-0.160,-0.428) (-0.130,-0.433) (-0.100,-0.437) (-0.070,-0.440) (-0.041,-0.442) (-0.011,-0.443) (0.019,-0.443) (0.049,-0.442) (0.079,-0.440) (0.109,-0.437) (0.139,-0.433) (0.169,-0.428) (0.198,-0.423) (0.227,-0.416) (0.256,-0.408) (0.285,-0.400) (0.314,-0.391) (0.342,-0.381) (0.370,-0.371) (0.398,-0.360) (0.426,-0.348) (0.453,-0.335) (0.480,-0.323) (0.507,-0.309) (0.534,-0.296) (0.560,-0.281) (0.586,-0.267) (0.612,-0.252) (0.638,-0.237) (0.664,-0.221) (0.690,-0.206) (0.715,-0.190) (0.740,-0.174) (0.766,-0.158) (0.791,-0.141) (0.816,-0.125) (0.841,-0.108) (0.866,-0.091) (0.891,-0.075) (0.915,-0.058) (0.940,-0.041) (0.940,-0.041)};
+\draw[rubric,-{Stealth[length=1.6mm]}] (0.019,-0.443) -- (0.049,-0.442);
+\draw[rubric,thin] plot[smooth] coordinates {(-0.922,-0.016) (-0.892,-0.021) (-0.863,-0.027) (-0.833,-0.033) (-0.804,-0.039) (-0.774,-0.045) (-0.745,-0.050) (-0.715,-0.056) (-0.686,-0.061) (-0.656,-0.067) (-0.627,-0.072) (-0.597,-0.078) (-0.568,-0.083) (-0.538,-0.088) (-0.509,-0.093) (-0.479,-0.098) (-0.449,-0.102) (-0.420,-0.107) (-0.390,-0.111) (-0.360,-0.115) (-0.331,-0.119) (-0.301,-0.123) (-0.271,-0.126) (-0.241,-0.129) (-0.211,-0.132) (-0.181,-0.134) (-0.151,-0.136) (-0.122,-0.138) (-0.092,-0.139) (-0.062,-0.140) (-0.032,-0.141) (-0.002,-0.141) (0.028,-0.141) (0.058,-0.140) (0.088,-0.140) (0.118,-0.138) (0.148,-0.137) (0.178,-0.135) (0.208,-0.133) (0.238,-0.130) (0.268,-0.127) (0.298,-0.124) (0.328,-0.121) (0.357,-0.117) (0.387,-0.113) (0.417,-0.109) (0.446,-0.104) (0.476,-0.100) (0.506,-0.095) (0.535,-0.090) (0.565,-0.085) (0.594,-0.079) (0.624,-0.074) (0.653,-0.069) (0.683,-0.063) (0.712,-0.057) (0.742,-0.052) (0.771,-0.046) (0.801,-0.040) (0.830,-0.034) (0.860,-0.028) (0.889,-0.022) (0.918,-0.017) (0.928,-0.015)};
+\draw[rubric,-{Stealth[length=1.6mm]}] (0.028,-0.141) -- (0.058,-0.140);
+ \end{scope}
+ \draw[faded,thin] (-2.9,-2.6) rectangle (2.9,2.6);
+ \fill[rubric] (-1,0) circle (0.11); \node[white,font=\tiny] at (-1,0) {$+$};
+ \fill[ink] (1,0) circle (0.11); \node[white,font=\tiny] at (1,0) {$-$};
+ \node[font=\scriptsize,anchor=west,align=left] at (3.1,1.2) {\textcolor{rubric}{field lines}: direction\\of $\vect E = -\nabla\phi$};
+ \node[font=\scriptsize,anchor=west,align=left] at (3.1,-0.2) {\textcolor{gilt!70!black}{equipotentials}:\\$\phi = $ constant};
+ \node[font=\scriptsize,anchor=west,align=left] at (3.1,-1.6) {the two families\\cross at right angles};
+\end{tikzpicture}
+\caption{The field of an electric dipole---equal and opposite charges---computed from Coulomb's law. Field lines (red) leave the positive charge and end on the negative; their direction at each point is that of $\vect E$, and their crowding shows its strength. The equipotential curves (gold) are level curves of the potential $\phi$; the field lines cross them everywhere at right angles, because $\vect E = -\nabla\phi$ is perpendicular to the level curves of $\phi$. The vertical line midway is the equipotential $\phi = 0$.}
+\label{fig:dipole}
+\end{figure}
+
+\subsection{When does a potential exist? Conservative fields and exact equations}
+Not every vector field is the gradient of a potential. The reader who has solved \emph{exact} differential equations already knows the test. The equation $M(x,y)\,\dd x + N(x,y)\,\dd y = 0$ is exact when there is a function $\psi(x,y)$ with $\partial\psi/\partial x = M$ and $\partial\psi/\partial y = N$; its solutions are then the level curves $\psi = C$; and the test for exactness is $\partial M/\partial y = \partial N/\partial x$, which follows from the equality of mixed partial derivatives. The same mathematics, in physical dress, decides whether a force field has a potential.
+
+\begin{aeq}{Conservative Fields and Exact Differentials}{Clairaut, 1739; Euler, 1734; Green, 1828}\label{box:conservative-fields-and-exact-differentials}
+\begin{equation}
+\begin{gathered}\vect F = -\nabla\phi\quad\Longleftrightarrow\quad \oint_C\vect F\cdot\dd\vect l = 0\ \text{for every closed path } C\quad\Longleftrightarrow\quad \nabla\times\vect F = \vect 0,\\ \text{in two dimensions:}\quad F_x\,\dd x + F_y\,\dd y\ \text{exact}\quad\Longleftrightarrow\quad \pd{F_x}{y} = \pd{F_y}{x}.\end{gathered}\label{eq:conservative}
+\end{equation}
+\fs{Equality of mixed partials and the test for an exact differential: A.-C.~Clairaut, \emph{Mém.\ Acad.\ Sci.\ Paris} (1739--40), and L.~Euler (1734); physical potential theory: \cite{green1828}; in vector form: \cite{gibbs1901}, ch.~III; \cite{maxwell1873}, vol.~1, Preliminary, \S\S16--24.}
+{A field is \emph{conservative} if the work it does on a particle carried around any closed path is zero; equivalently, if the work between two points does not depend on the path; equivalently, if it is the gradient of a potential. In two dimensions the condition $\nabla\times\vect F = 0$ reduces to $\partial F_y/\partial x = \partial F_x/\partial y$---exactly the exactness test for $F_x\,\dd x + F_y\,\dd y$. Finding the potential is the same operation as solving an exact equation: integrate $F_x$ with respect to $x$, then fix the arbitrary function of $y$ from $F_y$. Gravitational and electrostatic fields are conservative; the electric field induced by a changing magnetic field (Faraday's law) is not.}
+\end{aeq}
+
+\begin{exemplum}{an exact equation and a potential, side by side}
+Consider the field $\vect F = (2xy,\ x^2)$ in the plane. Since $\partial F_x/\partial y = 2x = \partial F_y/\partial x$, it is conservative. Integrating $F_x$ in $x$ gives $x^2y + g(y)$; differentiating in $y$ and comparing with $F_y = x^2$ gives $g'(y) = 0$. Hence $\vect F = \nabla(x^2y)$, with potential $-x^2y$ in the physicist's sign convention. Read as a differential equation, $2xy\,\dd x + x^2\,\dd y = 0$ is exact, with solution $x^2y = C$: \emph{the solution curves of the exact equation are the equipotentials of the field}, and the field lines are their orthogonal trajectories. By contrast, $\vect G = (-y, x)$ has $\partial G_x/\partial y = -1 \neq 1 = \partial G_y/\partial x$; the work done around the unit circle is $\oint\vect G\cdot\dd\vect l = 2\pi$, and no potential exists. The equation $-y\,\dd x + x\,\dd y = 0$ is not exact---though it becomes so on multiplying by the integrating factor $1/x^2$, which is why it nevertheless has the solutions $y = Cx$.
+\end{exemplum}
+
+\paragraph{The vector potential.} When a field has no potential in this sense, as the magnetic field $\vect B$ does not, another device is available. Because $\nabla\cdot\vect B = 0$ (\S\ref{app:div}), $\vect B$ can always be written as the curl of a \emph{vector potential}, $\vect B = \nabla\times\vect A$. Faraday's law then gives $\nabla\times(\vect E + \partial\vect A/\partial t) = 0$, so that $\vect E + \partial\vect A/\partial t$ \emph{is} the gradient of a scalar: $\vect E = -\nabla\phi - \partial\vect A/\partial t$. The pair $(\phi/c, \vect A)$ forms a four-vector in relativity, and it is through $\vect A$ and $\phi$, not $\vect E$ and $\vect B$, that the electromagnetic field enters Schrödinger's and Dirac's equations.
+
+% ------------------------------------------------------------------
+
+\begin{thomistica}{power acting through a medium, and the termini of motion}
+The physical field answers a question the Scholastics asked of every agent: how does it act where it is not? St.~Thomas holds that an agent must be present to what it acts upon, either by itself or by its power (\emph{virtus}) transmitted through an intermediary (\emph{S.~Th.}\ I, q.~8, a.~1; \emph{Physics} VII.2) \cite{aquinasst,aristotle}. The field strength $\vect E$, defined at every point as force per unit charge, may be read as the measure of such a power present throughout the medium, though whether the field is a substance, an accident of space, or a mathematical summary of forces between bodies is a further question that physics does not settle.
+
+The word \emph{potential} must be handled with care in translation. The physical potential $\phi$ is not Aristotle's \emph{potentia} (\textgreek{δύναμις}), the capacity of a thing to become what it is not; it is a scalar quantity whose differences measure the work the field can do. Only those differences are physical: $\phi$ is fixed only up to an added constant, a mark of a quantity whose zero is set by convention. The theorem of conservative fields has, however, a genuinely Aristotelian shape. Aristotle and St.~Thomas specify a motion by its \emph{terminus a quo} and its \emph{terminus ad quem} (\emph{Physics} V.1; \emph{In V Physicorum}, lect.~2) \cite{aquinasphys}. A conservative field is precisely one in which the work done depends \emph{only} on the two termini and not on the path between them---so that the potential is, in this sense, a function of the termini of motion alone.
+\end{thomistica}
+
+\section{Divergence: The Outflow from a Point}\label{app:div}
+
+Imagine a vector field as the velocity of a fluid. Around a point, draw a tiny box. If more fluid flows out of the box than in, there is a \emph{source} at that point; if more flows in than out, a \emph{sink}. The divergence measures the net outflow per unit volume.
+
+\begin{aeq}{Divergence of a Vector Field}{Lagrange, 1760; Gauss, 1813; Maxwell, 1873}\label{box:divergence-of-a-vector-field}
+\begin{equation}
+\nabla\cdot\vect F = \pd{F_x}{x} + \pd{F_y}{y} + \pd{F_z}{z} = \lim_{V\to0}\frac{1}{V}\oint_{\partial V}\vect F\cdot\dd\vect S.\label{eq:divergence}
+\end{equation}
+\fs{The integral form: \cite{gauss1813} (the theorem of \S\ref{app:gauss}); Maxwell named the negative of it the ``convergence'', \cite{maxwell1873}, vol.~1, Preliminary, \S25; the name ``divergence'' and the notation $\nabla\cdot$: W.~K.~Clifford (1878) and \cite{gibbs1901}, ch.~III.}
+{The divergence is a scalar field: at each point, the net flux of $\vect F$ out of a small closed surface around the point, divided by the enclosed volume. Positive divergence marks a source (lines of $\vect F$ begin there), negative a sink (lines end there), and zero divergence a field whose lines neither begin nor end at that point. In Maxwell's equations, $\nabla\cdot\vect E = \rho/\varepsilon_0$ says that electric field lines begin and end on charges; $\nabla\cdot\vect B = 0$ says that magnetic field lines never begin or end.}
+\end{aeq}
+\begin{proof}[Derivatio]
+Take a small box with corner at $(x,y,z)$ and edges $\Delta x$, $\Delta y$, $\Delta z$. Through the face at $x + \Delta x$ the outward flux is approximately $F_x(x + \Delta x, y, z)\,\Delta y\,\Delta z$; through the opposite face at $x$, whose outward normal points in $-\hat{\vect x}$, it is $-F_x(x,y,z)\,\Delta y\,\Delta z$. Their sum is
+\[
+\big[F_x(x + \Delta x) - F_x(x)\big]\,\Delta y\,\Delta z \approx \pd{F_x}{x}\,\Delta x\,\Delta y\,\Delta z.
+\]
+Adding the similar contributions of the other two pairs of faces and dividing by the volume $\Delta x\,\Delta y\,\Delta z$ gives $\partial F_x/\partial x + \partial F_y/\partial y + \partial F_z/\partial z$ in the limit. Summing over many small boxes gives Gauss's theorem \eqref{eq:gaussstokes}.
+\end{proof}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.92]
+\begin{scope}[xshift=0.00cm]
+\fill[white!40!parchment] (-1.75,-1.75) rectangle (1.75,1.75); \draw[faded,thin] (-1.75,-1.75) rectangle (1.75,1.75);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.352,-1.352) -- (-1.648,-1.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.352,-0.901) -- (-1.648,-1.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.352,-0.451) -- (-1.648,-0.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.352,0.000) -- (-1.648,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.352,0.451) -- (-1.648,0.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.352,0.901) -- (-1.648,1.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.352,1.352) -- (-1.648,1.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.901,-1.352) -- (-1.099,-1.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.901,-0.901) -- (-1.099,-1.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.901,-0.451) -- (-1.099,-0.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.901,0.000) -- (-1.099,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.901,0.451) -- (-1.099,0.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.901,0.901) -- (-1.099,1.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.901,1.352) -- (-1.099,1.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.451,-1.352) -- (-0.549,-1.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.451,-0.901) -- (-0.549,-1.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.451,-0.451) -- (-0.549,-0.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.451,0.000) -- (-0.549,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.451,0.451) -- (-0.549,0.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.451,0.901) -- (-0.549,1.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.451,1.352) -- (-0.549,1.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.000,-1.352) -- (0.000,-1.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.000,-0.901) -- (0.000,-1.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.000,-0.451) -- (0.000,-0.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.000,0.451) -- (0.000,0.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.000,0.901) -- (0.000,1.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.000,1.352) -- (0.000,1.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.451,-1.352) -- (0.549,-1.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.451,-0.901) -- (0.549,-1.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.451,-0.451) -- (0.549,-0.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.451,0.000) -- (0.549,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.451,0.451) -- (0.549,0.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.451,0.901) -- (0.549,1.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.451,1.352) -- (0.549,1.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.901,-1.352) -- (1.099,-1.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.901,-0.901) -- (1.099,-1.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.901,-0.451) -- (1.099,-0.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.901,0.000) -- (1.099,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.901,0.451) -- (1.099,0.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.901,0.901) -- (1.099,1.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.901,1.352) -- (1.099,1.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.352,-1.352) -- (1.648,-1.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.352,-0.901) -- (1.648,-1.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.352,-0.451) -- (1.648,-0.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.352,0.000) -- (1.648,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.352,0.451) -- (1.648,0.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.352,0.901) -- (1.648,1.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.352,1.352) -- (1.648,1.648);
+\draw[gilt!80!black,thick,dashed] (0,0) circle (0.8);
+\node[font=\scriptsize\fellsc,align=center] at (0,2.1) {source};
+\node[font=\scriptsize,align=center] at (0,-2.25) {$\vect F = (x, y)$\\$\nabla\cdot\vect F = 2 > 0$};
+\end{scope}
+\begin{scope}[xshift=4.10cm]
+\fill[white!40!parchment] (-1.75,-1.75) rectangle (1.75,1.75); \draw[faded,thin] (-1.75,-1.75) rectangle (1.75,1.75);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.648,-1.648) -- (-1.352,-1.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.648,-1.099) -- (-1.352,-0.901);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.648,-0.549) -- (-1.352,-0.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.648,0.000) -- (-1.352,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.648,0.549) -- (-1.352,0.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.648,1.099) -- (-1.352,0.901);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.648,1.648) -- (-1.352,1.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.099,-1.648) -- (-0.901,-1.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.099,-1.099) -- (-0.901,-0.901);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.099,-0.549) -- (-0.901,-0.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.099,0.000) -- (-0.901,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.099,0.549) -- (-0.901,0.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.099,1.099) -- (-0.901,0.901);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.099,1.648) -- (-0.901,1.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.549,-1.648) -- (-0.451,-1.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.549,-1.099) -- (-0.451,-0.901);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.549,-0.549) -- (-0.451,-0.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.549,0.000) -- (-0.451,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.549,0.549) -- (-0.451,0.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.549,1.099) -- (-0.451,0.901);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.549,1.648) -- (-0.451,1.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.000,-1.648) -- (0.000,-1.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.000,-1.099) -- (0.000,-0.901);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.000,-0.549) -- (0.000,-0.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.000,0.549) -- (0.000,0.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.000,1.099) -- (0.000,0.901);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.000,1.648) -- (0.000,1.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.549,-1.648) -- (0.451,-1.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.549,-1.099) -- (0.451,-0.901);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.549,-0.549) -- (0.451,-0.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.549,0.000) -- (0.451,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.549,0.549) -- (0.451,0.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.549,1.099) -- (0.451,0.901);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.549,1.648) -- (0.451,1.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.099,-1.648) -- (0.901,-1.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.099,-1.099) -- (0.901,-0.901);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.099,-0.549) -- (0.901,-0.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.099,0.000) -- (0.901,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.099,0.549) -- (0.901,0.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.099,1.099) -- (0.901,0.901);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.099,1.648) -- (0.901,1.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.648,-1.648) -- (1.352,-1.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.648,-1.099) -- (1.352,-0.901);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.648,-0.549) -- (1.352,-0.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.648,0.000) -- (1.352,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.648,0.549) -- (1.352,0.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.648,1.099) -- (1.352,0.901);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.648,1.648) -- (1.352,1.352);
+\draw[gilt!80!black,thick,dashed] (0,0) circle (0.8);
+\node[font=\scriptsize\fellsc,align=center] at (0,2.1) {sink};
+\node[font=\scriptsize,align=center] at (0,-2.25) {$\vect F = (-x, -y)$\\$\nabla\cdot\vect F = -2 < 0$};
+\end{scope}
+\begin{scope}[xshift=8.20cm]
+\fill[white!40!parchment] (-1.75,-1.75) rectangle (1.75,1.75); \draw[faded,thin] (-1.75,-1.75) rectangle (1.75,1.75);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.710,-1.500) -- (-1.290,-1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.710,-1.000) -- (-1.290,-1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.710,-0.500) -- (-1.290,-0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.710,0.000) -- (-1.290,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.710,0.500) -- (-1.290,0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.710,1.000) -- (-1.290,1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.710,1.500) -- (-1.290,1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.210,-1.500) -- (-0.790,-1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.210,-1.000) -- (-0.790,-1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.210,-0.500) -- (-0.790,-0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.210,0.000) -- (-0.790,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.210,0.500) -- (-0.790,0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.210,1.000) -- (-0.790,1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.210,1.500) -- (-0.790,1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.710,-1.500) -- (-0.290,-1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.710,-1.000) -- (-0.290,-1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.710,-0.500) -- (-0.290,-0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.710,0.000) -- (-0.290,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.710,0.500) -- (-0.290,0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.710,1.000) -- (-0.290,1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.710,1.500) -- (-0.290,1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.210,-1.500) -- (0.210,-1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.210,-1.000) -- (0.210,-1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.210,-0.500) -- (0.210,-0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.210,0.000) -- (0.210,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.210,0.500) -- (0.210,0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.210,1.000) -- (0.210,1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.210,1.500) -- (0.210,1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.290,-1.500) -- (0.710,-1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.290,-1.000) -- (0.710,-1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.290,-0.500) -- (0.710,-0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.290,0.000) -- (0.710,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.290,0.500) -- (0.710,0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.290,1.000) -- (0.710,1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.290,1.500) -- (0.710,1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.790,-1.500) -- (1.210,-1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.790,-1.000) -- (1.210,-1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.790,-0.500) -- (1.210,-0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.790,0.000) -- (1.210,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.790,0.500) -- (1.210,0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.790,1.000) -- (1.210,1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.790,1.500) -- (1.210,1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.290,-1.500) -- (1.710,-1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.290,-1.000) -- (1.710,-1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.290,-0.500) -- (1.710,-0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.290,0.000) -- (1.710,0.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.290,0.500) -- (1.710,0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.290,1.000) -- (1.710,1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.290,1.500) -- (1.710,1.500);
+\draw[gilt!80!black,thick,dashed] (0,0) circle (0.8);
+\node[font=\scriptsize\fellsc,align=center] at (0,2.1) {uniform};
+\node[font=\scriptsize,align=center] at (0,-2.25) {$\vect F = (1, 0)$\\$\nabla\cdot\vect F = 0$};
+\end{scope}
+\end{tikzpicture}
+\caption{Divergence pictured. In each panel, consider the net flow of the arrows through the dashed circle. For the source, every arrow points outward and the outflow is positive; for the sink, inward; for the uniform field, as much flows in on the left as out on the right, and the divergence is zero everywhere.}
+\label{fig:divergence}
+\end{figure}
+
+\begin{exemplum}{the field of a point charge has zero divergence---except at the charge}
+For $\vect E = k\,\vect r/r^3 = k\,(x,y,z)/r^3$ with $r = \sqrt{x^2 + y^2 + z^2}$: since $\partial r/\partial x = x/r$,
+\[
+\pd{}{x}\Big(\frac{x}{r^3}\Big) = \frac{1}{r^3} - \frac{3x^2}{r^5},\qquad\text{so}\qquad \nabla\cdot\vect E = k\Big(\frac{3}{r^3} - \frac{3(x^2 + y^2 + z^2)}{r^5}\Big) = 0\quad (r \ne 0).
+\]
+Yet the flux through any sphere around the origin is $\oint\vect E\cdot\dd\vect S = (k/R^2)(4\pi R^2) = 4\pi k$, not zero. All the divergence is concentrated at the single point where the charge sits: field lines leave the charge and thereafter neither begin nor end. With $k = Q/(4\pi\varepsilon_0)$ the flux is $Q/\varepsilon_0$---Gauss's law. By contrast, the field $\vect F = (x, y, z)$ has divergence $3$ everywhere, like a uniformly distributed source.
+\end{exemplum}
+
+% ------------------------------------------------------------------
+
+\begin{thomistica}{source, principle, and the limit}
+Divergence measures how much of a field \emph{originates} at a point. In Thomist vocabulary a \emph{principium} is ``that from which something proceeds in any way'' (\emph{S.~Th.}\ I, q.~33, a.~1) \cite{aquinasst}, a notion wider than cause; Gauss's law states that electric field lines have their principles only in charges, and the vanishing of $\nabla\cdot\vect B$ that magnetic lines have none---they proceed from nothing and end in nothing, being closed. This is a statement of the order within the field, and the Thomist would note that it is an order discovered, not imposed.
+
+The definition of divergence as a \emph{limit} of flux per unit volume as the volume shrinks to zero also has a Thomist reading. The continuum is not composed of points, and a point has no volume. The divergence ``at a point'' is therefore not a property of an indivisible part, but the term toward which a series of ever-smaller wholes tends: an infinite in potency, never completed in act (\emph{S.~Th.}\ I, q.~7, a.~4; \emph{In III Physicorum}, lect.~7--13) \cite{aquinasphys}. The calculus, on this reading, does not contradict the Aristotelian doctrine of the continuum but presupposes it.
+\end{thomistica}
+
+\section{Curl: The Circulation about a Point}\label{app:curl}
+
+Place a tiny paddle wheel in the flowing fluid. If the flow is faster on one side of it than on the other, it turns. The curl measures the tendency to rotate: its direction is the axis about which the paddle wheel turns fastest (by the right-hand rule), and its magnitude is twice the angular velocity of that rotation.
+
+\begin{aeq}{Curl of a Vector Field}{Cauchy, 1841; Stokes, 1849; Maxwell, 1870}\label{box:curl-of-a-vector-field}
+\begin{equation}
+\nabla\times\vect F = \begin{vmatrix}\hat{\vect x} & \hat{\vect y} & \hat{\vect z}\\ \partial_x & \partial_y & \partial_z\\ F_x & F_y & F_z\end{vmatrix},\qquad \hat{\vect n}\cdot(\nabla\times\vect F) = \lim_{S\to0}\frac{1}{S}\oint_{\partial S}\vect F\cdot\dd\vect l.\label{eq:curl}
+\end{equation}
+\fs{The circulation integral and Stokes's theorem: \cite{gauss1813} (Kelvin and Stokes, 1850--54); the name ``curl'': J.~C.~Maxwell, ``On the mathematical classification of physical quantities,'' \emph{Proc.\ London Math.\ Soc.}\ 3, 224 (1871), and \cite{maxwell1873}, vol.~1, \S25; notation $\nabla\times$: \cite{gibbs1901}.}
+{The curl is a vector field. Its component along any direction $\hat{\vect n}$ is the circulation of $\vect F$---the line integral around a small loop perpendicular to $\hat{\vect n}$---divided by the area of the loop. A field with zero curl everywhere is \emph{irrotational}, and (in a simply connected region) is the gradient of a potential, \eqref{eq:conservative}. In Maxwell's equations, $\nabla\times\vect E = -\partial\vect B/\partial t$ says that a changing magnetic field produces a circulating electric field (the principle of the transformer and the dynamo); $\nabla\times\vect B = \mu_0\vect J + \mu_0\varepsilon_0\,\partial\vect E/\partial t$ says that currents and changing electric fields produce a circulating magnetic field.}
+\end{aeq}
+\begin{proof}[Derivatio]
+Take a small rectangle in the $xy$-plane with corner $(x,y)$ and sides $\Delta x$, $\Delta y$, traversed counter-clockwise. Along the bottom edge the contribution to $\oint\vect F\cdot\dd\vect l$ is $F_x(x,y)\,\Delta x$; along the top edge, traversed backward, $-F_x(x, y + \Delta y)\,\Delta x$; together, $-(\partial F_x/\partial y)\,\Delta x\,\Delta y$. The right and left edges give $+(\partial F_y/\partial x)\,\Delta x\,\Delta y$. Dividing by the area,
+\[
+\frac{1}{\Delta x\,\Delta y}\oint\vect F\cdot\dd\vect l \to \pd{F_y}{x} - \pd{F_x}{y} = (\nabla\times\vect F)_z.
+\]
+The other two components follow by cyclic permutation of $x$, $y$, $z$. Summing over many small loops gives Stokes's theorem \eqref{eq:gaussstokes}; in the plane it is Green's theorem of Calculus~III.
+\end{proof}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.92]
+\begin{scope}[xshift=0.00cm]
+\fill[white!40!parchment] (-1.75,-1.75) rectangle (1.75,1.75); \draw[faded,thin] (-1.75,-1.75) rectangle (1.75,1.75);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.648,-1.352) -- (-1.352,-1.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.599,-0.852) -- (-1.401,-1.148);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.549,-0.352) -- (-1.451,-0.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.500,0.148) -- (-1.500,-0.148);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.451,0.648) -- (-1.549,0.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.401,1.148) -- (-1.599,0.852);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.352,1.648) -- (-1.648,1.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.148,-1.401) -- (-0.852,-1.599);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.099,-0.901) -- (-0.901,-1.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.049,-0.401) -- (-0.951,-0.599);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.000,0.099) -- (-1.000,-0.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.951,0.599) -- (-1.049,0.401);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.901,1.099) -- (-1.099,0.901);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.852,1.599) -- (-1.148,1.401);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.648,-1.451) -- (-0.352,-1.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.599,-0.951) -- (-0.401,-1.049);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.549,-0.451) -- (-0.451,-0.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.500,0.049) -- (-0.500,-0.049);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.451,0.549) -- (-0.549,0.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.401,1.049) -- (-0.599,0.951);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.352,1.549) -- (-0.648,1.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.148,-1.500) -- (0.148,-1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.099,-1.000) -- (0.099,-1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.049,-0.500) -- (0.049,-0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.049,0.500) -- (-0.049,0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.099,1.000) -- (-0.099,1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.148,1.500) -- (-0.148,1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.352,-1.549) -- (0.648,-1.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.401,-1.049) -- (0.599,-0.951);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.451,-0.549) -- (0.549,-0.451);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.500,-0.049) -- (0.500,0.049);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.549,0.451) -- (0.451,0.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.599,0.951) -- (0.401,1.049);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.648,1.451) -- (0.352,1.549);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.852,-1.599) -- (1.148,-1.401);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.901,-1.099) -- (1.099,-0.901);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.951,-0.599) -- (1.049,-0.401);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.000,-0.099) -- (1.000,0.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.049,0.401) -- (0.951,0.599);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.099,0.901) -- (0.901,1.099);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.148,1.401) -- (0.852,1.599);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.352,-1.648) -- (1.648,-1.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.401,-1.148) -- (1.599,-0.852);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.451,-0.648) -- (1.549,-0.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.500,-0.148) -- (1.500,0.148);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.549,0.352) -- (1.451,0.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.599,0.852) -- (1.401,1.148);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.648,1.352) -- (1.352,1.648);
+\draw[gilt!80!black,thick] (0.75,0.75) circle (0.22); \foreach \a in {0,90,180,270}{\draw[gilt!80!black,thick] (0.75,0.75) -- ++(\a:0.22);} \draw[gilt!70!black,-{Stealth[length=1.4mm]}] (1.05,0.75) arc (0:120:0.3);
+\node[font=\scriptsize\fellsc,align=center] at (0,2.1) {rotation};
+\node[font=\scriptsize,align=center] at (0,-2.25) {$\vect F = (-y, x)$\\$(\nabla\times\vect F)_z = 2$};
+\end{scope}
+\begin{scope}[xshift=4.10cm]
+\fill[white!40!parchment] (-1.75,-1.75) rectangle (1.75,1.75); \draw[faded,thin] (-1.75,-1.75) rectangle (1.75,1.75);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.290,-1.500) -- (-1.710,-1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.360,-1.000) -- (-1.640,-1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.430,-0.500) -- (-1.570,-0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.570,0.500) -- (-1.430,0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.640,1.000) -- (-1.360,1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.710,1.500) -- (-1.290,1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.790,-1.500) -- (-1.210,-1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.860,-1.000) -- (-1.140,-1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.930,-0.500) -- (-1.070,-0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.070,0.500) -- (-0.930,0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.140,1.000) -- (-0.860,1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.210,1.500) -- (-0.790,1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.290,-1.500) -- (-0.710,-1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.360,-1.000) -- (-0.640,-1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.430,-0.500) -- (-0.570,-0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.570,0.500) -- (-0.430,0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.640,1.000) -- (-0.360,1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.710,1.500) -- (-0.290,1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.210,-1.500) -- (-0.210,-1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.140,-1.000) -- (-0.140,-1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.070,-0.500) -- (-0.070,-0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.070,0.500) -- (0.070,0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.140,1.000) -- (0.140,1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.210,1.500) -- (0.210,1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.710,-1.500) -- (0.290,-1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.640,-1.000) -- (0.360,-1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.570,-0.500) -- (0.430,-0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.430,0.500) -- (0.570,0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.360,1.000) -- (0.640,1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.290,1.500) -- (0.710,1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.210,-1.500) -- (0.790,-1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.140,-1.000) -- (0.860,-1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.070,-0.500) -- (0.930,-0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.930,0.500) -- (1.070,0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.860,1.000) -- (1.140,1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.790,1.500) -- (1.210,1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.710,-1.500) -- (1.290,-1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.640,-1.000) -- (1.360,-1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.570,-0.500) -- (1.430,-0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.430,0.500) -- (1.570,0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.360,1.000) -- (1.640,1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.290,1.500) -- (1.710,1.500);
+\draw[gilt!80!black,thick] (0,0.2) circle (0.22); \foreach \a in {0,90,180,270}{\draw[gilt!80!black,thick] (0,0.2) -- ++(\a:0.22);} \draw[gilt!70!black,-{Stealth[length=1.4mm]}] (0.3,0.2) arc (0:-120:0.3);
+\node[font=\scriptsize\fellsc,align=center] at (0,2.1) {shear};
+\node[font=\scriptsize,align=center] at (0,-2.25) {$\vect F = (y, 0)$\\$(\nabla\times\vect F)_z = -1$};
+\end{scope}
+\begin{scope}[xshift=8.20cm]
+\fill[white!40!parchment] (-1.75,-1.75) rectangle (1.75,1.75); \draw[faded,thin] (-1.75,-1.75) rectangle (1.75,1.75);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.550,-1.450) -- (-1.450,-1.550);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.546,-0.931) -- (-1.454,-1.069);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.530,-0.410) -- (-1.470,-0.590);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.500,0.100) -- (-1.500,-0.100);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.470,0.590) -- (-1.530,0.410);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.454,1.069) -- (-1.546,0.931);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.450,1.550) -- (-1.550,1.450);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.069,-1.454) -- (-0.931,-1.546);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.075,-0.925) -- (-0.925,-1.075);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.060,-0.380) -- (-0.940,-0.620);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-1.000,0.150) -- (-1.000,-0.150);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.940,0.620) -- (-1.060,0.380);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.925,1.075) -- (-1.075,0.925);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.931,1.546) -- (-1.069,1.454);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.590,-1.470) -- (-0.410,-1.530);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.620,-0.940) -- (-0.380,-1.060);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.648,-0.352) -- (-0.352,-0.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.500,0.210) -- (-0.500,-0.210);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.352,0.648) -- (-0.648,0.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.380,1.060) -- (-0.620,0.940);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.410,1.530) -- (-0.590,1.470);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.100,-1.500) -- (0.100,-1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.150,-1.000) -- (0.150,-1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (-0.210,-0.500) -- (0.210,-0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.210,0.500) -- (-0.210,0.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.150,1.000) -- (-0.150,1.000);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.100,1.500) -- (-0.100,1.500);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.410,-1.530) -- (0.590,-1.470);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.380,-1.060) -- (0.620,-0.940);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.352,-0.648) -- (0.648,-0.352);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.500,-0.210) -- (0.500,0.210);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.648,0.352) -- (0.352,0.648);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.620,0.940) -- (0.380,1.060);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.590,1.470) -- (0.410,1.530);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.931,-1.546) -- (1.069,-1.454);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.925,-1.075) -- (1.075,-0.925);
+\draw[rubric,-{Stealth[length=1.2mm]}] (0.940,-0.620) -- (1.060,-0.380);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.000,-0.150) -- (1.000,0.150);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.060,0.380) -- (0.940,0.620);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.075,0.925) -- (0.925,1.075);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.069,1.454) -- (0.931,1.546);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.450,-1.550) -- (1.550,-1.450);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.454,-1.069) -- (1.546,-0.931);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.470,-0.590) -- (1.530,-0.410);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.500,-0.100) -- (1.500,0.100);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.530,0.410) -- (1.470,0.590);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.546,0.931) -- (1.454,1.069);
+\draw[rubric,-{Stealth[length=1.2mm]}] (1.550,1.450) -- (1.450,1.550);
+\draw[gilt!80!black,thick] (0.95,0.95) circle (0.2); \foreach \a in {45,135,225,315}{\draw[gilt!80!black,thick] (0.95,0.95) -- ++(\a:0.2);} \fill[ink] (0,0) circle (1.5pt);
+\node[font=\scriptsize\fellsc,align=center] at (0,2.1) {line vortex};
+\node[font=\scriptsize,align=center] at (0,-2.25) {$\vect F = (-y, x)/(x^2{+}y^2)$\\$(\nabla\times\vect F)_z = 0$ for $r \ne 0$};
+\end{scope}
+\end{tikzpicture}
+\caption{Curl pictured with small paddle wheels (gold). In the rigid rotation, every wheel turns counter-clockwise: positive curl. In the shear flow the field lines are straight, yet a wheel turns, because the flow is faster above it than below: curl does not require curved lines. In the line vortex the lines are circles, yet a wheel placed anywhere off the axis does \emph{not} turn, because the faster flow on its inner side is exactly balanced by the longer outer side: the curl vanishes everywhere except on the axis itself, where all the circulation is concentrated. This is the magnetic field of a straight current.}
+\label{fig:curl}
+\end{figure}
+
+\begin{exemplum}{the magnetic field of a straight wire}
+A long straight wire along the $z$-axis carries current $I$. Its field is $\vect B = (\mu_0I/2\pi)\,(-y, x, 0)/(x^2 + y^2)$, the line vortex of Figura~\ref{fig:curl}. Computing $(\nabla\times\vect B)_z = \partial B_y/\partial x - \partial B_x/\partial y$, with $\partial/\partial x\,[x/(x^2 + y^2)] = (y^2 - x^2)/(x^2 + y^2)^2$ and $\partial/\partial y\,[-y/(x^2 + y^2)] = -(x^2 - y^2)/(x^2 + y^2)^2$, gives zero outside the wire. But the circulation around any circle about the wire is $\oint\vect B\cdot\dd\vect l = (\mu_0I/2\pi r)(2\pi r) = \mu_0I$: the curl is concentrated where the current flows, and inside a wire of uniform current density $J$ it equals $\mu_0J$. This is Ampère's law. Numerically, $10$\,A at $1$\,cm gives $B = 2\times10^{-4}$\,T.
+\end{exemplum}
+
+% ------------------------------------------------------------------
+
+\begin{thomistica}{circular motion and the measure of rotation}
+For Aristotle circular motion was the first and most perfect of local motions, the only one that can be continuous and eternal, because it returns upon itself without reversal (\emph{Physics} VIII.8--9; \emph{De Caelo} I.2) \cite{aristotle}; St.~Thomas follows him (\emph{In VIII Physicorum}) \cite{aquinasphys}. The curl gives this ancient preference a precise and local sense: it measures, at each point, the rotation that a field would impart to a small body placed there. The line vortex of Figura~\ref{fig:curl} is instructive for a Thomist reading of physical description. Its lines are perfect circles, yet its curl is zero everywhere off the axis; while the shear flow, whose lines are straight, has curl everywhere. What \emph{appears} as circular and what \emph{is} rotational at a point are therefore distinct, and the mathematics distinguishes them where the eye does not. The Thomist principle that sense knows accidents and intellect penetrates to what lies beneath them (\emph{S.~Th.}\ I, q.~84, a.~6; II--II, q.~8, a.~1, where \emph{intellegere} is derived from \emph{intus legere}, ``to read within'') \cite{aquinasst} finds here a modest, purely mathematical illustration.
+\end{thomistica}
+
+\section{The Laplacian, and the Identities that Join Them}\label{app:identities}
+
+Applying $\nabla$ twice produces the most important second-order operator of mathematical physics, and two identities that every reader of Maxwell should know.
+
+\begin{aeq}{Vector Identities and the Laplacian}{Laplace, 1782; Maxwell, 1873}\label{box:vector-identities-and-the-laplacian}
+\begin{equation}
+\begin{gathered}\nabla\times(\nabla\phi) = \vect 0,\qquad \nabla\cdot(\nabla\times\vect A) = 0,\\ \nabla^2\phi = \nabla\cdot\nabla\phi = \pd{^2\phi}{x^2} + \pd{^2\phi}{y^2} + \pd{^2\phi}{z^2},\\ \nabla\times(\nabla\times\vect F) = \nabla(\nabla\cdot\vect F) - \nabla^2\vect F.\end{gathered}\label{eq:identities}
+\end{equation}
+\fs{Laplace's operator: P.-S.~Laplace, \emph{Mém.\ Acad.\ Sci.\ Paris} (1782, publ.\ 1785); Poisson's equation: S.-D.~Poisson, \emph{Bull.\ Soc.\ Philomath.}\ 3, 388 (1813). The identities: \cite{maxwell1873}, vol.~1, \S\S25--26; \cite{gibbs1901}, ch.~III.}
+{The curl of a gradient is always zero: gradient fields never circulate. The divergence of a curl is always zero: curl fields have no sources. Both follow from the equality of mixed partial derivatives. The Laplacian $\nabla^2\phi$ compares the value of $\phi$ at a point with its average over a small surrounding sphere; it is zero when the point is exactly average (Laplace's equation, satisfied by the potential in empty space), and $\nabla^2\phi = -\rho/\varepsilon_0$ in the presence of charge (Poisson's equation). The last identity is the one used to derive the electromagnetic wave equation \eqref{eq:wave} from Maxwell's equations.}
+\end{aeq}
+\begin{exemplum}{checking that the curl of a gradient vanishes}
+Let $\phi = x^2y + yz^3$. Then $\nabla\phi = (2xy,\ x^2 + z^3,\ 3yz^2)$, and
+\begin{align*}
+(\nabla\times\nabla\phi)_x &= \pd{(3yz^2)}{y} - \pd{(x^2 + z^3)}{z} = 3z^2 - 3z^2 = 0,\\
+(\nabla\times\nabla\phi)_y &= \pd{(2xy)}{z} - \pd{(3yz^2)}{x} = 0 - 0 = 0,\\
+(\nabla\times\nabla\phi)_z &= \pd{(x^2 + z^3)}{x} - \pd{(2xy)}{y} = 2x - 2x = 0.
+\end{align*}
+Each component is a difference of mixed partials taken in opposite orders---the same cancellation that makes the exactness test of a differential equation work. The Laplacian is $\nabla^2\phi = 2y + 0 + 6yz$.
+\end{exemplum}
+
+\begin{center}\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}p{0.15\textwidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\fellsc Maxwell's equation & \fellsc operator & \fellsc what it says\\
+\midrule
+$\nabla\cdot\vect E = \rho/\varepsilon_0$ & divergence & electric field lines begin on positive and end on negative charges\\
+$\nabla\cdot\vect B = 0$ & divergence & magnetic field lines have no ends: there are no magnetic charges\\
+$\nabla\times\vect E = -\partial_t\vect B$ & curl & a changing magnetic field makes the electric field circulate\\
+$\nabla\times\vect B = \mu_0\vect J + \mu_0\varepsilon_0\partial_t\vect E$ & curl & currents and changing electric fields make the magnetic field circulate\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Maxwell's equations \eqref{eq:max1}--\eqref{eq:max2} read with the vocabulary of this appendix.}
+\label{tab:maxwellread}
+\end{center}
+
+% ------------------------------------------------------------------
+
+\begin{thomistica}{necessity in mathematical truths}
+The identities $\nabla\times\nabla\phi = 0$ and $\nabla\cdot(\nabla\times\vect A) = 0$ hold for every field whatever, by necessity, because they follow from the definitions of the operators and the equality of mixed partial derivatives. St.~Thomas distinguishes propositions whose necessity follows from the essence of their terms from those that are true only contingently (\emph{S.~Th.}\ I, q.~2, a.~1; \emph{In I Posteriorum Analyticorum}, lect.~10) \cite{aquinasst}. Mathematical identities are of the first kind. For this reason they bind the physics: Maxwell's equations \emph{must} be consistent with them, and it was precisely such consistency---the divergence of a curl vanishing identically---that forced Maxwell to add the displacement current (I, Chapter~\ref{ch:maxwell}). A truth of mathematics thus became the reason for a discovery in physics, as the Thomist account of the \emph{scientiae mediae}, in which mathematical principles are applied to natural matter, would lead one to expect (\emph{In Boethium de Trinitate}, q.~5, a.~3, ad~6) \cite{aquinasboeth}.
+\end{thomistica}
+
+\section{The Derivative of a Field, and Where Eigenvalues Enter}\label{app:jacobian}
+
+Near any point $\vect r_0$, a smooth vector field is approximately linear: $\vect F(\vect r_0 + \vect h) \approx \vect F(\vect r_0) + J\vect h$, where $J$ is the $3\times3$ matrix of partial derivatives $J_{ij} = \partial F_i/\partial x_j$ (the Jacobian matrix of Calculus~III). Every square matrix is the sum of a symmetric and an antisymmetric part, and here the split has a striking meaning: the antisymmetric part is the curl, the trace of the symmetric part is the divergence, and the eigenvalues of the symmetric part are the rates of pure stretching along three perpendicular directions.
+
+\begin{aeq}{Decomposition of the Derivative Matrix of a Field}{Cauchy, 1827; Helmholtz, 1858; Stokes, 1845}\label{box:decomposition-of-the-derivative-matrix-of-a-field}
+\begin{equation}
+\begin{gathered}J_{ij} = \pd{F_i}{x_j},\qquad J = S + \Omega,\qquad S = \tfrac12(J + J^{\mathsf T}),\qquad \operatorname{tr}J = \operatorname{tr}S = \nabla\cdot\vect F,\\ \Omega = \tfrac12(J - J^{\mathsf T}) = \frac12\begin{pmatrix}0 & -\omega_z & \omega_y\\ \omega_z & 0 & -\omega_x\\ -\omega_y & \omega_x & 0\end{pmatrix},\qquad \vect\omega = \nabla\times\vect F.\end{gathered}\label{eq:jacobian}
+\end{equation}
+\fs{A.-L.~Cauchy, ``Sur la condensation et la dilatation des corps solides,'' \emph{Exercices de mathématiques} 2 (1827) (strain and its principal axes); H.~von Helmholtz, ``Über Integrale der hydrodynamischen Gleichungen, welche den Wirbelbewegungen entsprechen,'' \emph{J.\ reine angew.\ Math.}\ 55, 25 (1858) (rotation $=$ half the curl); G.~G.~Stokes, \emph{Trans.\ Camb.\ Phil.\ Soc.}\ 8, 287 (1845).}
+{Locally, every vector field does three things to a small neighbourhood: it carries it along ($\vect F(\vect r_0)$), rotates it rigidly (the antisymmetric part $\Omega$, whose three independent entries are half the components of the curl), and stretches or squeezes it (the symmetric part $S$). Because $S$ is symmetric, it has three real eigenvalues and three mutually perpendicular eigenvectors: the \emph{principal axes}, along which the field stretches without turning. The sum of the eigenvalues is the trace of $S$, which equals the divergence---the rate of growth of volume. Divergence and curl are thus two pieces of a single matrix.}
+\end{aeq}
+\begin{exemplum}{the shear flow of Figura \ref{fig:curl}}
+For $\vect F = (y, 0, 0)$, the only non-zero derivative is $\partial F_x/\partial y = 1$, so in the $xy$-plane
+\[
+J = \begin{pmatrix}0 & 1\\ 0 & 0\end{pmatrix} = \underbrace{\begin{pmatrix}0 & \tfrac12\\ \tfrac12 & 0\end{pmatrix}}_{S} + \underbrace{\begin{pmatrix}0 & \tfrac12\\ -\tfrac12 & 0\end{pmatrix}}_{\Omega}.
+\]
+The trace is $0$, so the divergence is zero: areas are preserved. $\Omega$ corresponds to $\omega_z = -1$, a clockwise rotation, which is what the paddle wheel showed. The eigenvalues of $S$ are $\pm\tfrac12$, with eigenvectors $(1,1)/\sqrt2$ and $(1,-1)/\sqrt2$: a shear is a rotation combined with a stretch along one diagonal and an equal squeeze along the other.
+\end{exemplum}
+
+% ------------------------------------------------------------------
+
+\begin{thomistica}{one act, distinguished by reason into aspects}
+The decomposition $J = S + \Omega$ separates what a field does to a small neighbourhood into translation, rotation and pure stretching. In the thing these are not three motions occurring together but one change, distinguished by the mind into aspects. St.~Thomas distinguishes a \emph{real distinction}, between things that are distinct apart from our thinking, from a \emph{distinction of reason}, made by the intellect among aspects of one thing, and among distinctions of reason those that have a foundation in the thing (\emph{In I Sententiarum}, d.~2, q.~1, a.~3) \cite{aquinassent}. The split of $J$ into symmetric and antisymmetric parts is a distinction of reason with a foundation in the thing: it is unique, and does not depend on the choice of axes, which is why the curl and the divergence are physically meaningful. The eigen-directions of $S$, the principal axes, are likewise fixed by the field itself and not by the observer.
+\end{thomistica}
+
+\section{Eigenvalues and Eigenvectors}\label{app:eigen}
+
+The word comes from Hilbert's German \emph{Eigenwert}, ``proper value'' (1904). A square matrix $A$ acts on vectors by turning and stretching them. Most vectors are turned. But for most matrices there are special directions that are \emph{not} turned---only stretched, shrunk or reversed. These are the eigenvectors, and the stretching factors are the eigenvalues (Figura~\ref{fig:eigen}).
+
+\begin{aeq}{Eigenvalue Equation}{Cauchy, 1829; Hilbert, 1904}\label{box:eigenvalue-equation}
+\begin{equation}
+A\vect v = \lambda\vect v\quad(\vect v \neq \vect 0),\qquad \det(A - \lambda I) = 0,\qquad \sum_i\lambda_i = \operatorname{tr}A,\qquad \prod_i\lambda_i = \det A.\label{eq:eigen}
+\end{equation}
+\fs{The characteristic equation: A.-L.~Cauchy, ``Sur l'équation à l'aide de laquelle on détermine les inégalités séculaires des mouvements des planètes,'' \emph{Exercices de mathématiques} 4, 140 (1829), proving the eigenvalues of a symmetric matrix real; the term \emph{Eigenwert}: D.~Hilbert, \emph{Göttinger Nachr.}\ (1904), 49; see \cite{vonneumann1932}, and \S\ref{app:spectral}.}
+{An eigenvector of a matrix is a non-zero vector whose direction the matrix leaves unchanged; the eigenvalue $\lambda$ is the factor by which it is stretched ($|\lambda| > 1$), shrunk ($|\lambda| < 1$) or reversed ($\lambda < 0$). The eigenvalues are the roots of the \emph{characteristic polynomial} $\det(A - \lambda I)$, of degree $n$ for an $n\times n$ matrix. Their sum is the trace and their product the determinant. A real symmetric (or complex Hermitian) matrix always has real eigenvalues and a full set of perpendicular eigenvectors; a rotation matrix has no real eigenvector in the plane of rotation, since it turns every vector there.}
+\end{aeq}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.62]
+ \draw[faded,arr] (-4,0) -- (4.4,0) node[right,font=\scriptsize] {$x$};
+ \draw[faded,arr] (0,-3.4) -- (0,3.6) node[above,font=\scriptsize] {$y$};
+ \draw[ink,thin,dashed] plot[smooth] coordinates {(1.000,0.000) (0.999,0.052) (0.995,0.105) (0.988,0.156) (0.978,0.208) (0.966,0.259) (0.951,0.309) (0.934,0.358) (0.914,0.407) (0.891,0.454) (0.866,0.500) (0.839,0.545) (0.809,0.588) (0.777,0.629) (0.743,0.669) (0.707,0.707) (0.669,0.743) (0.629,0.777) (0.588,0.809) (0.545,0.839) (0.500,0.866) (0.454,0.891) (0.407,0.914) (0.358,0.934) (0.309,0.951) (0.259,0.966) (0.208,0.978) (0.156,0.988) (0.105,0.995) (0.052,0.999) (0.000,1.000) (-0.052,0.999) (-0.105,0.995) (-0.156,0.988) (-0.208,0.978) (-0.259,0.966) (-0.309,0.951) (-0.358,0.934) (-0.407,0.914) (-0.454,0.891) (-0.500,0.866) (-0.545,0.839) (-0.588,0.809) (-0.629,0.777) (-0.669,0.743) (-0.707,0.707) (-0.743,0.669) (-0.777,0.629) (-0.809,0.588) (-0.839,0.545) (-0.866,0.500) (-0.891,0.454) (-0.914,0.407) (-0.934,0.358) (-0.951,0.309) (-0.966,0.259) (-0.978,0.208) (-0.988,0.156) (-0.995,0.105) (-0.999,0.052) (-1.000,0.000) (-0.999,-0.052) (-0.995,-0.105) (-0.988,-0.156) (-0.978,-0.208) (-0.966,-0.259) (-0.951,-0.309) (-0.934,-0.358) (-0.914,-0.407) (-0.891,-0.454) (-0.866,-0.500) (-0.839,-0.545) (-0.809,-0.588) (-0.777,-0.629) (-0.743,-0.669) (-0.707,-0.707) (-0.669,-0.743) (-0.629,-0.777) (-0.588,-0.809) (-0.545,-0.839) (-0.500,-0.866) (-0.454,-0.891) (-0.407,-0.914) (-0.358,-0.934) (-0.309,-0.951) (-0.259,-0.966) (-0.208,-0.978) (-0.156,-0.988) (-0.105,-0.995) (-0.052,-0.999) (-0.000,-1.000) (0.052,-0.999) (0.105,-0.995) (0.156,-0.988) (0.208,-0.978) (0.259,-0.966) (0.309,-0.951) (0.358,-0.934) (0.407,-0.914) (0.454,-0.891) (0.500,-0.866) (0.545,-0.839) (0.588,-0.809) (0.629,-0.777) (0.669,-0.743) (0.707,-0.707) (0.743,-0.669) (0.777,-0.629) (0.809,-0.588) (0.839,-0.545) (0.866,-0.500) (0.891,-0.454) (0.914,-0.407) (0.934,-0.358) (0.951,-0.309) (0.966,-0.259) (0.978,-0.208) (0.988,-0.156) (0.995,-0.105) (0.999,-0.052) (1.000,-0.000)};
+ \draw[rubric,thick] plot[smooth] coordinates {(3.000,1.000) (3.048,1.103) (3.088,1.204) (3.119,1.301) (3.142,1.394) (3.157,1.484) (3.162,1.569) (3.159,1.650) (3.147,1.727) (3.127,1.799) (3.098,1.866) (3.061,1.928) (3.015,1.985) (2.961,2.036) (2.899,2.081) (2.828,2.121) (2.751,2.155) (2.665,2.184) (2.572,2.206) (2.473,2.222) (2.366,2.232) (2.253,2.236) (2.134,2.234) (2.009,2.226) (1.878,2.211) (1.742,2.191) (1.602,2.164) (1.457,2.132) (1.308,2.094) (1.156,2.050) (1.000,2.000) (0.842,1.945) (0.681,1.885) (0.518,1.819) (0.354,1.748) (0.189,1.673) (0.024,1.593) (-0.142,1.509) (-0.307,1.420) (-0.471,1.328) (-0.634,1.232) (-0.795,1.133) (-0.954,1.030) (-1.111,0.925) (-1.264,0.817) (-1.414,0.707) (-1.560,0.595) (-1.702,0.481) (-1.839,0.367) (-1.971,0.251) (-2.098,0.134) (-2.219,0.017) (-2.334,-0.100) (-2.442,-0.217) (-2.544,-0.333) (-2.639,-0.448) (-2.727,-0.562) (-2.807,-0.675) (-2.879,-0.785) (-2.944,-0.894) (-3.000,-1.000) (-3.048,-1.103) (-3.088,-1.204) (-3.119,-1.301) (-3.142,-1.394) (-3.157,-1.484) (-3.162,-1.569) (-3.159,-1.650) (-3.147,-1.727) (-3.127,-1.799) (-3.098,-1.866) (-3.061,-1.928) (-3.015,-1.985) (-2.961,-2.036) (-2.899,-2.081) (-2.828,-2.121) (-2.751,-2.155) (-2.665,-2.184) (-2.572,-2.206) (-2.473,-2.222) (-2.366,-2.232) (-2.253,-2.236) (-2.134,-2.234) (-2.009,-2.226) (-1.878,-2.211) (-1.742,-2.191) (-1.602,-2.164) (-1.457,-2.132) (-1.308,-2.094) (-1.156,-2.050) (-1.000,-2.000) (-0.842,-1.945) (-0.681,-1.885) (-0.518,-1.819) (-0.354,-1.748) (-0.189,-1.673) (-0.024,-1.593) (0.142,-1.509) (0.307,-1.420) (0.471,-1.328) (0.634,-1.232) (0.795,-1.133) (0.954,-1.030) (1.111,-0.925) (1.264,-0.817) (1.414,-0.707) (1.560,-0.595) (1.702,-0.481) (1.839,-0.367) (1.971,-0.251) (2.098,-0.134) (2.219,-0.017) (2.334,0.100) (2.442,0.217) (2.544,0.333) (2.639,0.448) (2.727,0.562) (2.807,0.675) (2.879,0.785) (2.944,0.894) (3.000,1.000)};
+ \draw[gilt!80!black,very thick,arr] (0,0) -- (3.078,1.902) node[anchor=south west,font=\scriptsize] {$\lambda_1\vect v_1$};
+ \draw[ink,very thick,arr] (0,0) -- (0.851,0.526) node[anchor=north west,font=\scriptsize] {$\vect v_1$};
+ \draw[gilt!80!black,very thick,arr] (0,0) -- (-0.727,1.176) node[anchor=south east,font=\scriptsize] {$\lambda_2\vect v_2$};
+ \draw[ink,very thick,arr] (0,0) -- (-0.526,0.851) node[anchor=north east,font=\scriptsize] {$\vect v_2$};
+ \draw[ink,arr] (0,0) -- (1,0) ; \draw[rubric,arr,thin] (0,0) -- (3,1);
+ \node[font=\tiny,anchor=north] at (1.0,-0.05) {$\hat{\vect x}$}; \node[font=\tiny,rubric,anchor=west] at (3.0,1.0) {$A\hat{\vect x}$};
+ \node[font=\scriptsize,align=left,anchor=west] at (4.7,2.4) {$A = \begin{pmatrix}3&1\\1&2\end{pmatrix}$};
+ \node[font=\scriptsize,align=left,anchor=west] at (4.7,0.9) {dashed: unit circle\\red: its image under $A$};
+ \node[font=\scriptsize,align=left,anchor=west] at (4.7,-0.9) {$\lambda_{1,2} = \tfrac{5\pm\sqrt5}{2} = 3.62,\ 1.38$};
+ \node[font=\scriptsize,align=left,anchor=west] at (4.7,-2.2) {eigenvectors: not turned,\\only stretched};
+\end{tikzpicture}
+\caption{What a matrix does to the plane. The unit circle (dashed) is carried by the symmetric matrix $A$ into an ellipse (red). A typical vector, such as $\hat{\vect x}$, is both stretched and turned: $A\hat{\vect x} = (3,1)$. The two eigenvectors $\vect v_1$, $\vect v_2$ are perpendicular and are \emph{not} turned; they are stretched by $\lambda_1 = 3.62$ and $\lambda_2 = 1.38$ and become the axes of the ellipse.}
+\label{fig:eigen}
+\end{figure}
+
+\paragraph{How to compute them.} For $A = \begin{pmatrix}3 & 1\\ 1 & 2\end{pmatrix}$, the characteristic equation is
+\[
+\det\begin{pmatrix}3 - \lambda & 1\\ 1 & 2 - \lambda\end{pmatrix} = (3 - \lambda)(2 - \lambda) - 1 = \lambda^2 - 5\lambda + 5 = 0,\qquad \lambda = \frac{5 \pm \sqrt5}{2}.
+\]
+For each root, solve $(A - \lambda I)\vect v = \vect 0$: the first row gives $(3 - \lambda)v_1 + v_2 = 0$, so $\vect v = (1,\ \lambda - 3)$, which is $(1,\ 0.618)$ for $\lambda_1 = 3.618$ and $(1,\ -1.618)$ for $\lambda_2 = 1.382$. Their dot product is zero, as it must be for a symmetric matrix. Check: $\lambda_1 + \lambda_2 = 5 = \operatorname{tr}A$ and $\lambda_1\lambda_2 = 5 = \det A$.
+
+\begin{exemplum}{three matrices from the body of the treatise}
+(i) The Pauli matrix $\sigma_x = \begin{pmatrix}0&1\\1&0\end{pmatrix}$ \eqref{eq:sigma}: $\det(\sigma_x - \lambda I) = \lambda^2 - 1 = 0$, so $\lambda = \pm1$, with eigenvectors $(1,1)/\sqrt2$ and $(1,-1)/\sqrt2$. These are the only possible results of measuring an electron's spin along $x$ (in units of $\hbar/2$), and the eigenvectors are the states that give them with certainty. (ii) The rotation by angle $\theta$, $R = \begin{pmatrix}\cos\theta & -\sin\theta\\ \sin\theta & \cos\theta\end{pmatrix}$: $\lambda^2 - 2\lambda\cos\theta + 1 = 0$ gives $\lambda = \ee^{\pm\ii\theta}$, complex unless $\theta = 0$ or $\pi$---no direction in the plane is left unturned. (iii) A Lorentz boost in the $(ct, x)$ plane, $\begin{pmatrix}\gamma & -\gamma\beta\\ -\gamma\beta & \gamma\end{pmatrix}$: $\lambda = \gamma(1 \mp \beta) = \sqrt{(1 \mp \beta)/(1 \pm \beta)}$, with eigenvectors $(1, \pm1)$---the two light-rays $x = \pm ct$. The light-lines of Figura~\ref{fig:minkowski} are the directions a boost does not turn, only stretch; the stretching factors are the relativistic Doppler factors \eqref{eq:doppler}.
+\end{exemplum}
+
+% ------------------------------------------------------------------
+
+\begin{thomistica}{the proper value and the proprium}
+The German \emph{Eigenwert} and the French \emph{valeur propre} both mean ``proper value,'' and the analogy with the Scholastic \emph{proprium} is worth stating with precision. In Porphyry's \emph{Isagoge} and in St.~Thomas, a \emph{proprium} is an accident that flows necessarily from the essence of a thing and belongs to it alone, as the capacity to laugh belongs to man (\emph{S.~Th.}\ I, q.~77, aa.~1, 6) \cite{aquinasst}. The eigenvalues of a matrix are, in a strictly mathematical sense, its \emph{propria}: they are fixed by the matrix itself, unchanged when it is written in another basis (since $\det(A - \lambda I)$ is invariant under change of basis), and they characterize it. The trace and determinant, which are their sum and product, are likewise invariant. In quantum mechanics the eigenvalues of an observable are the values that a measurement can yield, and in an eigenstate the quantity possesses its value \emph{in act}; in other states it has only a distribution of possible values. Heisenberg himself later compared this to Aristotle's \emph{potentia}. The comparison is suggestive; the translator should note that it is an analogy drawn by the physicists, not a thesis of Thomism.
+\end{thomistica}
+
+\section{Eigenvalues and Differential Equations of the Second Order}\label{app:eigenode}
+
+The reader who has solved $ay'' + by' + cy = 0$ by the substitution $y = \ee^{rt}$ has already computed eigenvalues without the name. Writing $y_1 = y$, $y_2 = y'$, the equation becomes the first-order system
+\[
+\frac{\dd}{\dd t}\begin{pmatrix}y_1\\ y_2\end{pmatrix} = \begin{pmatrix}0 & 1\\ -c/a & -b/a\end{pmatrix}\begin{pmatrix}y_1\\ y_2\end{pmatrix},
+\]
+whose matrix has characteristic equation $\lambda^2 + (b/a)\lambda + c/a = 0$---the familiar characteristic equation $ar^2 + br + c = 0$. Its roots are the eigenvalues, and the general solution is a combination of $\vect v_i\,\ee^{\lambda_it}$. Real negative roots mean decay, complex roots $\alpha \pm \ii\omega$ mean oscillation at frequency $\omega$.
+
+A second and still more important kind of eigenvalue problem arises when a second-order equation must satisfy conditions at \emph{two} ends of an interval. Then solutions exist only for special values of a parameter.
+
+\begin{aeq}{Sturm--Liouville Eigenvalue Problem}{Sturm \& Liouville, 1836--1837}\label{box:sturm-liouville-eigenvalue-problem}
+\begin{equation}
+\begin{gathered}y'' + \lambda y = 0,\qquad y(0) = y(L) = 0\\ \Longrightarrow\quad \lambda_n = \Big(\frac{n\pi}{L}\Big)^2,\qquad y_n(x) = \sin\frac{n\pi x}{L},\qquad n = 1, 2, 3, \ldots\end{gathered}\label{eq:sturm}
+\end{equation}
+\fs{\cite{sturm1836}; the vibrating string as the first example: J.~d'Alembert (1747), D.~Bernoulli (1753), and \cite{fourier1822}. Quantization as an eigenvalue problem: \cite{schrodinger1926}, whose title is \emph{Quantisierung als Eigenwertproblem}.}
+{The general solution of $y'' + \lambda y = 0$ for $\lambda > 0$ is $A\sin\sqrt\lambda\,x + B\cos\sqrt\lambda\,x$. The condition $y(0) = 0$ forces $B = 0$; the condition $y(L) = 0$ then requires $\sin\sqrt\lambda\,L = 0$, which holds only if $\sqrt\lambda\,L$ is a multiple of $\pi$. For any other $\lambda$ there is no non-zero solution. The admissible values $\lambda_n$ are the \emph{eigenvalues} of the operator $-\dd^2/\dd x^2$ with these boundary conditions, and $\sin(n\pi x/L)$ are its \emph{eigenfunctions}: they are the standing waves of a string fixed at both ends, and, with $\lambda = 2mE/\hbar^2$, the stationary states of a particle in a box. The integers of quantum theory arise exactly as the integers here do.}
+\end{aeq}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.95]
+\draw[rubric,thick] plot[smooth] coordinates {(0.000,0.000) (0.050,0.022) (0.100,0.043) (0.150,0.065) (0.200,0.086) (0.250,0.107) (0.300,0.128) (0.350,0.149) (0.400,0.170) (0.450,0.190) (0.500,0.210) (0.550,0.230) (0.600,0.250) (0.650,0.269) (0.700,0.287) (0.750,0.306) (0.800,0.323) (0.850,0.341) (0.900,0.357) (0.950,0.373) (1.000,0.389) (1.050,0.404) (1.100,0.418) (1.150,0.432) (1.200,0.445) (1.250,0.457) (1.300,0.469) (1.350,0.480) (1.400,0.490) (1.450,0.499) (1.500,0.508) (1.550,0.516) (1.600,0.523) (1.650,0.529) (1.700,0.535) (1.750,0.539) (1.800,0.543) (1.850,0.546) (1.900,0.548) (1.950,0.550) (2.000,0.550) (2.050,0.550) (2.100,0.548) (2.150,0.546) (2.200,0.543) (2.250,0.539) (2.300,0.535) (2.350,0.529) (2.400,0.523) (2.450,0.516) (2.500,0.508) (2.550,0.499) (2.600,0.490) (2.650,0.480) (2.700,0.469) (2.750,0.457) (2.800,0.445) (2.850,0.432) (2.900,0.418) (2.950,0.404) (3.000,0.389) (3.050,0.373) (3.100,0.357) (3.150,0.341) (3.200,0.323) (3.250,0.306) (3.300,0.287) (3.350,0.269) (3.400,0.250) (3.450,0.230) (3.500,0.210) (3.550,0.190) (3.600,0.170) (3.650,0.149) (3.700,0.128) (3.750,0.107) (3.800,0.086) (3.850,0.065) (3.900,0.043) (3.950,0.022) (4.000,0.000)};
+\draw[faded,thin] (0,-0.00) -- (4,-0.00); \fill[ink] (0,-0.00) circle (1.4pt); \fill[ink] (4,-0.00) circle (1.4pt);
+\node[font=\scriptsize,anchor=west] at (4.3,-0.00) {$n = 1$:\quad $\lambda_1 = (\pi/L)^2$};
+\draw[ink,thick] plot[smooth] coordinates {(0.000,-1.400) (0.050,-1.357) (0.100,-1.314) (0.150,-1.272) (0.200,-1.230) (0.250,-1.190) (0.300,-1.150) (0.350,-1.113) (0.400,-1.077) (0.450,-1.043) (0.500,-1.011) (0.550,-0.982) (0.600,-0.955) (0.650,-0.931) (0.700,-0.910) (0.750,-0.892) (0.800,-0.877) (0.850,-0.865) (0.900,-0.857) (0.950,-0.852) (1.000,-0.850) (1.050,-0.852) (1.100,-0.857) (1.150,-0.865) (1.200,-0.877) (1.250,-0.892) (1.300,-0.910) (1.350,-0.931) (1.400,-0.955) (1.450,-0.982) (1.500,-1.011) (1.550,-1.043) (1.600,-1.077) (1.650,-1.113) (1.700,-1.150) (1.750,-1.190) (1.800,-1.230) (1.850,-1.272) (1.900,-1.314) (1.950,-1.357) (2.000,-1.400) (2.050,-1.443) (2.100,-1.486) (2.150,-1.528) (2.200,-1.570) (2.250,-1.610) (2.300,-1.650) (2.350,-1.687) (2.400,-1.723) (2.450,-1.757) (2.500,-1.789) (2.550,-1.818) (2.600,-1.845) (2.650,-1.869) (2.700,-1.890) (2.750,-1.908) (2.800,-1.923) (2.850,-1.935) (2.900,-1.943) (2.950,-1.948) (3.000,-1.950) (3.050,-1.948) (3.100,-1.943) (3.150,-1.935) (3.200,-1.923) (3.250,-1.908) (3.300,-1.890) (3.350,-1.869) (3.400,-1.845) (3.450,-1.818) (3.500,-1.789) (3.550,-1.757) (3.600,-1.723) (3.650,-1.687) (3.700,-1.650) (3.750,-1.610) (3.800,-1.570) (3.850,-1.528) (3.900,-1.486) (3.950,-1.443) (4.000,-1.400)};
+\draw[faded,thin] (0,-1.40) -- (4,-1.40); \fill[ink] (0,-1.40) circle (1.4pt); \fill[ink] (4,-1.40) circle (1.4pt);
+\node[font=\scriptsize,anchor=west] at (4.3,-1.40) {$n = 2$:\quad $\lambda_2 = (2\pi/L)^2$};
+\draw[gilt!80!black,thick] plot[smooth] coordinates {(0.000,-2.800) (0.050,-2.735) (0.100,-2.672) (0.150,-2.610) (0.200,-2.550) (0.250,-2.494) (0.300,-2.443) (0.350,-2.396) (0.400,-2.355) (0.450,-2.320) (0.500,-2.292) (0.550,-2.271) (0.600,-2.257) (0.650,-2.250) (0.700,-2.252) (0.750,-2.261) (0.800,-2.277) (0.850,-2.301) (0.900,-2.331) (0.950,-2.368) (1.000,-2.411) (1.050,-2.459) (1.100,-2.513) (1.150,-2.570) (1.200,-2.630) (1.250,-2.693) (1.300,-2.757) (1.350,-2.822) (1.400,-2.886) (1.450,-2.949) (1.500,-3.010) (1.550,-3.069) (1.600,-3.123) (1.650,-3.173) (1.700,-3.218) (1.750,-3.257) (1.800,-3.290) (1.850,-3.316) (1.900,-3.335) (1.950,-3.346) (2.000,-3.350) (2.050,-3.346) (2.100,-3.335) (2.150,-3.316) (2.200,-3.290) (2.250,-3.257) (2.300,-3.218) (2.350,-3.173) (2.400,-3.123) (2.450,-3.069) (2.500,-3.010) (2.550,-2.949) (2.600,-2.886) (2.650,-2.822) (2.700,-2.757) (2.750,-2.693) (2.800,-2.630) (2.850,-2.570) (2.900,-2.513) (2.950,-2.459) (3.000,-2.411) (3.050,-2.368) (3.100,-2.331) (3.150,-2.301) (3.200,-2.277) (3.250,-2.261) (3.300,-2.252) (3.350,-2.250) (3.400,-2.257) (3.450,-2.271) (3.500,-2.292) (3.550,-2.320) (3.600,-2.355) (3.650,-2.396) (3.700,-2.443) (3.750,-2.494) (3.800,-2.550) (3.850,-2.610) (3.900,-2.672) (3.950,-2.735) (4.000,-2.800)};
+\draw[faded,thin] (0,-2.80) -- (4,-2.80); \fill[ink] (0,-2.80) circle (1.4pt); \fill[ink] (4,-2.80) circle (1.4pt);
+\node[font=\scriptsize,anchor=west] at (4.3,-2.80) {$n = 3$:\quad $\lambda_3 = (3\pi/L)^2$};
+\node[font=\tiny,anchor=north] at (0,-3.0) {$x = 0$}; \node[font=\tiny,anchor=north] at (4,-3.0) {$x = L$};
+\end{tikzpicture}
+\caption{The first three eigenfunctions of $y'' + \lambda y = 0$ with $y(0) = y(L) = 0$. Each fits a whole number of half-waves between the fixed ends; no other shapes are possible. For a violin string they are the fundamental and its overtones; for an electron confined to a box, they are its stationary states (I, Chapter~\ref{ch:wave}), with energies $E_n = \hbar^2\lambda_n/(2m)$.}
+\label{fig:string}
+\end{figure}
+
+\begin{exemplum}{from a violin string to an electron in a box}
+A violin A-string of length $L = 0.33$\,m on which waves travel at $v = 290$\,m/s vibrates in the modes $\sin(n\pi x/L)$ at frequencies $\nu_n = nv/(2L) = 440, 880, 1320, \ldots$\,Hz. For an electron confined to $L = 1$\,nm, the time-independent Schrödinger equation $-(\hbar^2/2m)\psi'' = E\psi$ is the same equation with $\lambda = 2mE/\hbar^2$, so the allowed energies are $E_n = \hbar^2\pi^2n^2/(2mL^2) = 0.376\,n^2$\,eV. Nothing in the equation itself is discrete; the discreteness comes from the boundary conditions, as the pitch of a string comes from its being fixed at both ends.
+\end{exemplum}
+
+\paragraph{Eigenvalues of operators.} The same language applies to operators acting on functions. The derivative operator $\dd/\dd x$ has eigenfunctions $\ee^{kx}$ with eigenvalues $k$, since $\dd(\ee^{kx})/\dd x = k\,\ee^{kx}$. The quantum-mechanical momentum operator $-\ii\hbar\,\dd/\dd x$ \eqref{eq:correspondencerule} has eigenfunctions $\ee^{\ii px/\hbar}$---de Broglie's plane waves---with eigenvalue $p$. The Hamiltonian of the hydrogen atom has eigenvalues $E_n = -13.6/n^2$\,eV \eqref{eq:hydrogen}. In each case the eigenvalues are the values a measurement can yield, and the eigenfunctions are the states in which that value is certain (Born's rule \eqref{eq:born}; the spectral theorem, \S\ref{app:spectral}). The matrices of Heisenberg (I, Chapter~\ref{ch:matrix}) and the differential operators of Schrödinger (I, Chapter~\ref{ch:wave}) are two representations of the same eigenvalue problems.
+
+\begin{notanda}
+The German \emph{eigen} means ``own'' or ``proper''; an \emph{Eigenwert} is a value \emph{proper to} the system, fixed by its own constitution and boundaries rather than imposed from outside, as the pitch of a bell is proper to the bell. Quantum mechanics teaches that an observable has a definite value only in an eigenstate, and that in other states it has only a distribution of possible values (I, Chapter~\ref{ch:copenhagen}). The translator should note that ``eigenvalue,'' ``characteristic value'' and ``proper value'' (\emph{valeur propre}) are the same concept, and that the Latin \emph{valor proprius} would render it naturally.
+\end{notanda}
+
+\begin{thomistica}{the boundary as determining form}
+That a string fixed at both ends can vibrate only in a discrete set of modes, though the equation $y'' + \lambda y = 0$ admits a continuum of solutions, illustrates a principle the Scholastics applied widely: that a thing receives its determination from its \emph{terminus}, its limit. Aristotle defines a limit (\textgreek{πέρας}) as ``the last point of each thing,'' and also as ``the form of a magnitude'' (\emph{Metaphysics} V.17, 1022a4--6) \cite{aristotle}; St.~Thomas comments that the term of a thing is, in a way, its form, because it determines and completes it (\emph{In V Metaphysicorum}, lect.~19) \cite{aquinasmeta}. The boundary conditions $y(0) = y(L) = 0$ do just this: from the indeterminate continuum of possible solutions they select a discrete order of admissible ones, each with its proper value. The same holds for the stationary states of the atom (I, Chapters~\ref{ch:bohr} and~\ref{ch:wave}): the integers of quantum theory are the integers of a bounded system, and number arises from the determination of the continuous by its limits.
+\end{thomistica}
+

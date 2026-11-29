@@ -16,7 +16,15 @@ import re
 import sys
 from pathlib import Path
 
-TERMINAL_RE = re.compile(r'[.!?»")\]:]\s*$')
+TERMINAL_RE = re.compile(r'[.!?»")\]:;”’]\s*$')
+TAG_RE = re.compile(r'<[^>]+>')
+NOTE_MARK_RE = re.compile(r'(\s*(<sup>\s*\(?\d{1,3}\)?\s*</sup>|\(?\d{1,3}\)|[⁰¹²³⁴⁵⁶⁷⁸⁹]+))+\s*$')
+
+
+def plain(text):
+    """Text as a reader sees it: markup removed, trailing note markers dropped."""
+    t = TAG_RE.sub('', text or '').strip()
+    return NOTE_MARK_RE.sub('', t).strip()
 HYPHEN_SPLIT_RE = re.compile(r'[a-záéíóúüñ]-$')
 EMBEDDED_FN_RE = re.compile(r'\s(\d{1,2})\s+([A-Z][a-záéíóúüñ]+(?:\s+[A-Z][a-záéíóúüñ]+)?)\s*:')
 SPANISH_STOPWORDS = {
@@ -48,8 +56,11 @@ def scan_article(article_id, seq):
 
     for i, item in enumerate(seq):
         k = item.get('k', '')
-        es = (item.get('es') or '').strip()
-        en = (item.get('en') or '').strip()
+        raw_es = item.get('es') or ''
+        es = plain(raw_es)
+        en = plain(item.get('en') or '')
+        if 'class="eq"' in raw_es or raw_es.lstrip().startswith('<svg'):
+            continue                                  # display formulas and figures are not prose
 
         if len(es) < 15 and k == 'p':
             flag(i, 'SHORT_JUNK', f'Very short ES paragraph ({len(es)} chars): "{es}"')
@@ -72,7 +83,7 @@ def scan_article(article_id, seq):
 
         if i + 1 < len(seq):
             nxt = seq[i + 1]
-            nxt_es = (nxt.get('es') or '').strip()
+            nxt_es = plain(nxt.get('es') or '')
             if es == nxt_es and k == nxt.get('k'):
                 flag(i, 'DUPLICATE', f'Exact duplicate of [{i + 1}]')
             if HYPHEN_SPLIT_RE.search(es) and nxt_es and nxt_es[0].islower():
@@ -109,6 +120,8 @@ def main():
     parser.add_argument('book_data', type=Path, help='Path to book_data.json')
     parser.add_argument('--article', help='Optional single article ID (e.g. INTRO, C1A2)')
     parser.add_argument('--json', action='store_true', dest='as_json', help='Emit JSON report')
+    parser.add_argument('--summary', action='store_true', help='Print only counts per article and per kind')
+    parser.add_argument('--fail-on', default='', help='Comma-separated kinds that make the exit status 1 (for CI), e.g. DUPLICATE,WORD_SPLIT')
     args = parser.parse_args()
 
     if not args.book_data.exists():
@@ -127,14 +140,24 @@ def main():
         return
 
     total_issues = 0
+    kinds = {}
     for r in reports:
         total_issues += r['issue_count']
+        for iss in r['issues']:
+            kinds[iss['kind']] = kinds.get(iss['kind'], 0) + 1
         print(f"[{r['article']}] items={r['items']} translated={r['translated']} issues={r['issue_count']}")
+        if args.summary:
+            continue
         for iss in r['issues'][:25]:
             print(f"  - [{iss['index']}] {iss['kind']}: {iss['detail']}")
         if r['issue_count'] > 25:
             print(f"  ... (+{r['issue_count'] - 25} more)")
     print(f"\nTotal articles scanned: {len(reports)} | Total issues flagged: {total_issues}")
+    print('By kind: ' + ', '.join(f'{k} {v}' for k, v in sorted(kinds.items(), key=lambda kv: -kv[1])))
+    failing = [k for k in args.fail_on.split(',') if k and kinds.get(k)]
+    if failing:
+        print('FAIL: ' + ', '.join(f'{k} {kinds[k]}' for k in failing))
+        sys.exit(1)
 
 
 if __name__ == '__main__':

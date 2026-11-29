@@ -1,0 +1,188 @@
+% ---- Phase 4: inserted after the Joule Notanda (end of §II.1) ----
+\subsection{Faraday's laws of electrolysis, 1833--1834}\label{sec:electrolysis}
+
+Davy had shown that the current of the pile tears compounds apart. Faraday, his successor, asked how much. In the Third and Seventh Series of his \emph{Experimental Researches} (1833--34) \cite{faraday1834} he passed the same current through cells of different electrolytes joined one after another, and weighed what was set free at the plates. The quantity of each substance was proportional to the quantity of electricity that had passed, and the quantities of different substances freed by the same charge were in the proportion of their chemical equivalents. ``The chemical power of a current of electricity,'' he wrote, ``is in direct proportion to the absolute quantity of electricity which passes'' (\S783). For the new science he needed new words, and with the help of William Whewell of Trinity College he coined them in the spring of 1834: \emph{electrode}, \emph{anode} and \emph{cathode} for the plates, \emph{electrolyte} for the liquid, and \emph{ion} (``that which goes'') for the travelling parts, \emph{anions} to the anode and \emph{cations} to the cathode.
+
+\begin{figure}[htbp]
+\centering
+\begin{circuitikz}[scale=0.9,transform shape]
+ \draw[ink,thick] (-1.6,0) -- (-1.6,-2.4) -- (1.6,-2.4) -- (1.6,0);
+ \fill[gilt!14] (-1.55,-0.35) rectangle (1.55,-2.35);
+ \fill[ink!55] (-1.15,0.6) rectangle (-0.95,-1.9); \fill[rubric!70] (0.95,0.6) rectangle (1.15,-1.9);
+ \node[font=\scriptsize,anchor=north] at (-1.05,-1.95) {anode};
+ \node[font=\scriptsize,anchor=north] at (1.05,-1.95) {cathode};
+ \foreach \y in {-0.8,-1.3}{\draw[ink!70,-{Stealth[length=1.3mm]}] (0.35,\y) -- (-0.35,\y); \node[font=\tiny,anchor=south] at (0,\y) {$\mathrm{SO_4^{2-}}$};}
+ \foreach \y in {-1.05,-1.55}{\draw[rubric!80,-{Stealth[length=1.3mm]}] (-0.35,\y) -- (0.35,\y);}
+ \node[font=\tiny,rubric,anchor=north] at (0,-1.6) {$\mathrm{Cu^{2+}}$};
+ \draw (-1.05,0.6) -- (-1.05,1.6) to[battery1,l=$\mathcal E$] (-0.05,1.6) to[rmeter,t=A] (1.05,1.6) -- (1.05,0.6);
+ \node[font=\scriptsize,align=left,anchor=west] at (2.0,-1.0) {copper sulphate solution:\\at the cathode $\mathrm{Cu^{2+}}+2e^-\to\mathrm{Cu}$\\at the anode $\mathrm{Cu}\to\mathrm{Cu^{2+}}+2e^-$};
+\end{circuitikz}
+\caption{A copper voltameter. A steady current, read on the ammeter, passes between copper plates in copper sulphate solution. Copper is deposited on the cathode and dissolved from the anode; the gain in mass of the cathode measures the charge that has passed.}
+\label{fig:voltameter}
+\end{figure}
+
+\begin{aeq}{Faraday's Laws of Electrolysis}{Faraday, 1833--1834}\label{box:faraday-electrolysis}
+\begin{equation}
+m = \frac{Q}{F}\,\frac{M}{z} = \frac{It}{F}\,\frac{M}{z},\qquad F = N_Ae = 96\,485\ \text{C/mol}.\label{eq:electrolysis}
+\end{equation}
+\fs{\cite{faraday1834}, Seventh Series, \S\S783--835 (definite electrolytic action; the electro-chemical equivalents), and Third Series. The name and value of $F$ are later; the relation $F = N_Ae$ was drawn by Helmholtz in his Faraday Lecture of 1881 \cite{helmholtz1881}.}
+{The mass $m$ of a substance freed at an electrode is proportional to the charge $Q = It$ that has passed (the first law) and to its chemical equivalent, the molar mass $M$ divided by the number $z$ of charges each ion carries (the second). The constant $F$, the \emph{faraday}, is the charge that frees one mole of singly charged ions. Since a mole contains Avogadro's number $N_A$ of ions, every ion carries a whole number of a single unit of charge $e$: electricity, like matter, comes in atoms.}
+\end{aeq}
+
+\begin{exemplum}{copper plating, and the charge on an ion}
+A current of $0.50$\,A flows for $30$ minutes through a copper voltameter. The charge is $Q = 0.50\times1800 = 900$\,C, and with $M = 63.55$\,g/mol and $z = 2$ the copper deposited is $m = (900/96\,485)(63.55/2) = 0.296$\,g. Conversely, if one knows that $96\,485$\,C frees one mole of silver ($z = 1$), and that a mole holds $6.022\times10^{23}$ atoms, each silver ion carries $96\,485/6.022\times10^{23} = 1.602\times10^{-19}$\,C, the charge of the electron (Chapter~\ref{ch:photo} and II, App.~\ref{app:B3}). Faraday himself drew back from this conclusion; Helmholtz drew it in 1881, and George Johnstone Stoney, who had estimated the unit from Faraday's laws in 1874, named it the \emph{electron} in 1891.
+\end{exemplum}
+
+\noindent The chemistry of the cells and of electrolysis---electrode potentials, the Daniell and Leclanché cells, the accumulator, conductance and the laws of Kohlrausch---is set out in II, App.~\ref{app:B3}. What matters here is the result that reaches forward to the whole of the book: Faraday's laws are the first evidence that charge is atomic, and the quantity $F/N_A$ is the electron's charge that Millikan measured directly in 1909--13.
+
+% =====================================================================
+\subsection{Circuits and their components, 1827--1853}\label{sec:circuits}
+
+Ohm's law gave the current in a single wire; real apparatus joins many conductors. In 1845 Gustav Kirchhoff, a student at Königsberg, stated the two rules by which any network can be solved \cite{kirchhoff1845}. The first is the conservation of charge; the second, the conservation of energy, for the potential is a single-valued function of position (\S\ref{sec:gauss}), and a charge carried once around any closed loop returns to the potential from which it started.
+
+\begin{aeq}{Kirchhoff's Laws and the Bridge}{Kirchhoff, 1845; Christie, 1833; Wheatstone, 1843}\label{box:kirchhoff}
+\begin{equation}
+\sum_{\text{junction}} I_k = 0,\qquad \sum_{\text{loop}} \mathcal E_k = \sum_{\text{loop}} I_kR_k;\qquad \text{balanced bridge: }\frac PQ = \frac RS.\label{eq:kirchhoff}
+\end{equation}
+\[
+\text{series: } R = R_1 + R_2,\qquad \text{parallel: } \frac1R = \frac1{R_1}+\frac1{R_2}.
+\]
+\fs{\cite{kirchhoff1845}; the bridge: S.~H.~Christie, \emph{Phil.\ Trans.}\ 123 (1833), and C.~Wheatstone \cite{wheatstone1843}, who credited Christie; the potentiometer: J.~C.~Poggendorff (1841).}
+{At any junction the currents flowing in equal those flowing out. Around any closed loop the electromotive forces equal the sum of the potential drops $IR$. In the bridge of four resistances $P$, $Q$, $R$, $S$ (Figura~\ref{fig:bridge}) no current flows through the galvanometer when the ratios of the two pairs are equal; the unknown is then found from the three known resistances without measuring any current. Resistances in series add; in parallel their reciprocals, the conductances, add.}
+\end{aeq}
+
+\begin{figure}[htbp]
+\centering
+\begin{circuitikz}[scale=0.82,transform shape]
+ \begin{scope}
+  \draw (0,0) to[R,l=$P$] (2,1.6) to[R,l=$Q$] (4,0);
+  \draw (0,0) to[R,l_=$R$] (2,-1.6) to[R,l_=$S$] (4,0);
+  \draw (2,1.6) to[rmeter,t=G] (2,-1.6);
+  \draw (0,0) -- (-0.8,0) -- (-0.8,-2.6) to[battery1,l_=$\mathcal E$] (4.8,-2.6) -- (4.8,0) -- (4,0);
+  \node[font=\scriptsize,align=center] at (2,-3.4) {(a) Wheatstone's bridge: balance when $P/Q = R/S$};
+ \end{scope}
+ \begin{scope}[xshift=7.2cm]
+  \draw[ink,very thick] (0,0) -- (5,0); \node[font=\tiny,anchor=north] at (0,-0.05) {0}; \node[font=\tiny,anchor=north] at (5,-0.05) {100\,cm};
+  \draw (0,0) -- (0,1.2) to[R,l=$R$ (box)] (2.2,1.2) -- (2.5,1.2) to[R,l=$X$] (5,1.2) -- (5,0);
+  \draw (2.5,1.2) to[rmeter,t=G] (2.5,0.25); \fill[rubric] (2.5,0.06) -- (2.38,0.25) -- (2.62,0.25) -- cycle;
+  \node[font=\tiny,rubric,anchor=west] at (2.62,0.38) {jockey};
+  \draw (0,0) -- (0,-1.0) to[battery1,l_=$\mathcal E$] (2.5,-1.0) to[spst,l_=K] (5,-1.0) -- (5,0);
+  \draw[ink!60,{Stealth[length=1.3mm]}-{Stealth[length=1.3mm]}] (0,-0.35) -- (2.5,-0.35) node[midway,below,font=\tiny] {$l$};
+  \node[font=\scriptsize,align=center] at (2.5,-2.0) {(b) the metre bridge: $X = R\,(100-l)/l$};
+ \end{scope}
+\end{circuitikz}
+\caption{The bridge. (a) Christie's and Wheatstone's arrangement of four resistances; when the galvanometer shows no current, the points it joins are at the same potential. (b) The laboratory metre bridge: the ratio $P/Q$ is that of the two lengths $l$ and $100-l$ of a uniform wire on either side of the sliding contact (the jockey).}
+\label{fig:bridge}
+\end{figure}
+
+\begin{experimentum}{the resistivity of constantan, and Ohm's law, with a metre bridge}[ISC 861, practical 8]\label{exp:bridge}
+\propositum To find the resistance of about $100$\,cm of constantan wire and the resistivity of the alloy; then to verify Ohm's law for $60$\,cm of the same wire. \apparatus Metre bridge, resistance box, galvanometer, jockey, a cell (a single $1.5$\,V cell or a $2$\,V accumulator), key, screw gauge; for the second part an ammeter ($0$--$0.5$\,A), voltmeter ($0$--$3$\,V) and rheostat. \modus (a) With the wire $X$ in the right gap and a known resistance $R$ in the left, find the balance point $l$ for five values of $R$. (b) Connect $60$\,cm of the wire in series with ammeter and rheostat, the voltmeter across it, and read $V$ for seven currents. \observationes
+\begin{obstab}{cccc}
+No. & $R$ ($\Omega$) & $l$ (cm) & $X = R(100-l)/l$ ($\Omega$)\\\midrule
+\input{figdata/spec_p8_bridge_rows.tex}
+\end{obstab}
+\begin{obstab}{ccc}
+No. & $I$ (A) & $V$ (V)\\\midrule
+\input{figdata/spec_p8_ohm_rows.tex}
+\end{obstab}
+\graphium
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[labgraph,width=0.6\textwidth,height=0.4\textwidth,xlabel={$I$ (A)},ylabel={$V$ (V)},xmin=0,xmax=0.45,ymin=0,ymax=1.9]
+ \addplot[labfit] table {figdata/spec_p8_ohm_fit.dat};
+ \addplot[labpoints] table {figdata/spec_p8_ohm_pts.dat};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\calculatio (a) Mean $X = 6.96\,\Omega$ for $L = 100.0$\,cm. With the diameter $0.300$\,mm from the screw gauge, $A = \pi d^2/4 = 7.07\times10^{-8}$\,m$^2$ and $\rho = XA/L = 4.92\times10^{-7}\,\Omega$\,m. (b) The points lie on a straight line through the origin, as Ohm's law requires; its slope is $R = \regval{spec_p8_ohm}{slope}\pm\regval{spec_p8_ohm}{se_slope}\,\Omega$ ($r = \regval{spec_p8_ohm}{r}$), that is, $\regval{spec_p8_ohm}{Rcm}\,\Omega$ per cm, against $0.0696\,\Omega$ per cm from part (a). \cautiones Press the jockey gently and briefly; keep the balance point near the middle of the wire; take the current only while reading, so that the wire does not warm. \connexio Part (b) repeats Ohm's discovery of 1826 with a modern ammeter in place of his torsion galvanometer; part (a) is Wheatstone's method \eqref{eq:kirchhoff}. \quaestiones Why is constantan used and not copper? Why should the balance point lie near the middle of the bridge wire?
+\end{experimentum}
+
+\begin{experimentum}{the laws of combination of resistances with a metre bridge}[ISC 861, practical 11]\label{exp:combination}
+\propositum To verify $R = R_1+R_2$ in series and $1/R = 1/R_1+1/R_2$ in parallel. \modus Measure two coils $R_1$ and $R_2$ separately in the bridge, then joined in series and in parallel (rows 1--4). \observationes
+\begin{obstab}{cccc}
+No. & $R$ ($\Omega$) & $l$ (cm) & measured value ($\Omega$)\\\midrule
+\input{figdata/spec_p11_combination_rows.tex}
+\end{obstab}
+\calculatio $R_1 = 2.94\,\Omega$, $R_2 = 4.04\,\Omega$. In series the rule predicts $6.98\,\Omega$; measured $7.02\,\Omega$. In parallel it predicts $R_1R_2/(R_1+R_2) = 1.70\,\Omega$; measured $1.71\,\Omega$. \connexio Both rules follow from Kirchhoff's laws \eqref{eq:kirchhoff}: in series the current is common and the drops add; in parallel the potential difference is common and the currents add.
+\end{experimentum}
+
+\paragraph{The potentiometer.} Poggendorff's \emph{compensation method} of 1841 measures an electromotive force without drawing current from it. A steady current from a driver cell flows along a long uniform wire, so that the potential falls uniformly along it, by $k$ volts per centimetre (the \emph{potential gradient}). A cell connected through a galvanometer to a point on the wire is balanced when the potential difference of the length $l$ equals its e.m.f.: $\mathcal E = kl$, with no current in the cell, and hence no drop across its internal resistance. It was the most accurate instrument for voltages until the electronic voltmeters of the twentieth century.
+
+\begin{experimentum}{the potential gradient of a potentiometer wire, and the resistivity of its material}[ISC 861, practical 10]\label{exp:gradient}
+\propositum To show that the fall of potential along a wire carrying a steady current is proportional to its length. \apparatus A potentiometer of four metres of constantan wire, diameter $0.50$\,mm; a $2$\,V accumulator, rheostat and ammeter set to $I = 0.300$\,A; a voltmeter. \modus Keeping the current constant, read the potential difference $V$ between the zero end and points at increasing distances $l$. \observationes
+\begin{obstab}{ccc}
+No. & $l$ (cm) & $V$ (V)\\\midrule
+\input{figdata/spec_p10_gradient_rows.tex}
+\end{obstab}
+\graphium
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[labgraph,width=0.6\textwidth,height=0.4\textwidth,xlabel={$l$ (cm)},ylabel={$V$ (V)},xmin=0,xmax=380,ymin=0,ymax=3.0]
+ \addplot[labfit] table {figdata/spec_p10_gradient_fit.dat};
+ \addplot[labpoints] table {figdata/spec_p10_gradient_pts.dat};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\calculatio The slope gives the potential gradient $k = \regval{spec_p10_gradient}{k}$\,V/m. Since $k = I\rho/A$ with $A = 1.963\times10^{-7}$\,m$^2$, the resistivity is $\rho = kA/I = \regval{spec_p10_gradient}{rho}\,\Omega$\,m. \quaestiones (i) Why must the current be kept constant? Because $k$ is proportional to it: a change during the readings would change the slope. (ii) How can the sensitivity be increased? By making $k$ smaller: a longer wire, or a smaller current. (iii) How is the e.m.f.\ of a cell then measured? Balance it on the wire and multiply the balancing length by $k$.
+\end{experimentum}
+
+\begin{experimentum}{the internal resistance of a cell with a potentiometer}[ISC 861, practical 9]\label{exp:internal}
+\propositum To find the internal resistance $r$ of a Leclanché cell. \modus Balance the cell on the potentiometer on open circuit (length $l_1$); then shunt it with a resistance $R$ from a box and find the new balance length $l_2$. Since $l_1$ measures the e.m.f.\ and $l_2$ the terminal potential difference, $r = R\,(l_1-l_2)/l_2$. Here $l_1 = 72.0$\,cm. \observationes
+\begin{obstab}{cccc}
+No. & $R$ ($\Omega$) & $l_2$ (cm) & $r = R(l_1-l_2)/l_2$ ($\Omega$)\\\midrule
+\input{figdata/spec_p9_internal_rows.tex}
+\end{obstab}
+\calculatio Mean $r = 1.50\,\Omega$. \cautiones Close the shunt key only while balancing, or the cell polarizes and its e.m.f.\ falls. \connexio The cell's internal resistance is the resistance of its electrolyte (\S\ref{sec:electrolysis}): the ions, not electrons, carry the current inside the cell.
+\end{experimentum}
+
+\paragraph{The galvanometer, the ammeter and the voltmeter.} Schweigger's ``multiplier'' of 1820, a coil of many turns round a compass needle, made Oersted's deflection (\S\ref{sec:magnetism}) into an instrument; the moving-coil galvanometer of d'Arsonval (1882), a coil turning between the poles of a permanent magnet against a fine spring, is the form still used in every needle-dial meter. A galvanometer measures small currents only. To read large currents it is shunted by a small resistance that carries most of the current; to read potential differences it is put in series with a large resistance.
+
+\begin{experimentum}{the conversion of a galvanometer into an ammeter and a voltmeter}[ISC 861, demonstration experiment 1]\label{exp:galvanometer}
+\propositum To convert a galvanometer of resistance $G$ and full-scale current $I_g$ into an ammeter reading to $2$\,A and a voltmeter reading to $4$\,V. \modus Find $G$ by the half-deflection method: here $G = 50.0\,\Omega$ and $I_g = 5.0$\,mA (full scale of thirty divisions). For the ammeter, a shunt $S$ in parallel must carry $I-I_g$ while the galvanometer carries $I_g$ at the same potential difference: $S = I_gG/(I-I_g) = (0.0050\times50.0)/1.995 = 0.125\,\Omega$, a short length of thick wire. For the voltmeter, a resistance $R$ in series must make the total $V/I_g$: $R = V/I_g - G = 4.0/0.0050 - 50 = 750\,\Omega$, from a resistance box. Check each against a standard meter. \connexio An ammeter must have a very small resistance, so as not to alter the current it measures; a voltmeter a very large one, so as to draw almost none: the same consideration that makes the potentiometer, which draws none, more exact than either.
+\end{experimentum}
+
+\paragraph{Components: resistors, capacitors and inductors.} The circuits of the laboratory and of the later chapters are built from three passive components. A \emph{resistor} turns electrical energy into heat at the rate $I^2R$ \eqref{eq:joule}; it is made of wire wound on a former, of a carbon composition, or of a film of carbon or metal, and is fixed, or variable as a rheostat or a potentiometer. A \emph{capacitor} stores energy in the electric field between two conductors, as the Leyden jar did (\S\ref{sec:electricity}); it is made with paper, mica, ceramic or plastic between its plates, or, for large values in a small volume, as an \emph{electrolytic} capacitor whose dielectric is a film of oxide formed electrochemically on aluminium, and must be connected the right way round. An \emph{inductor} stores energy in a magnetic field; it is a coil, with air, iron or ferrite in its core, and resists a change of current by Faraday's induction (\S\ref{sec:faraday}). Resistors and capacitors are marked with their values by a code of coloured bands or of numbers, set out in Experimentum~\ref{exp:colour}.
+
+\begin{aeq}{Charging and Discharging a Capacitor}{Kelvin, 1853}\label{box:rc}
+\begin{equation}
+RC\frac{\dd V}{\dd t} + V = \mathcal E\ \Longrightarrow\ V = \mathcal E\bigl(1-e^{-t/RC}\bigr);\qquad \text{discharge: } V = V_0\,e^{-t/RC},\quad \tau = RC.\label{eq:rc}
+\end{equation}
+\fs{W.~Thomson, ``On transient electric currents,'' \emph{Phil.\ Mag.}\ (4) 5 (1853) \cite{thomson1853}, where the discharge through a coil is also shown to be oscillatory when the resistance is small; the method of solution is that of Chapter~\ref{ch:newton}, \S\ref{sec:pendulum}.}
+{When a capacitor $C$ is charged from a cell of e.m.f.\ $\mathcal E$ through a resistance $R$, the current $I = C\,\dd V/\dd t$ is limited by the resistance, and Kirchhoff's loop rule gives a differential equation of the first order whose solution approaches $\mathcal E$ exponentially. On discharge, the voltage falls by the factor $e$ in each interval $\tau = RC$, the \emph{time constant}, and to half in $0.693\,\tau$. The same equation, with other names for its constants, governs the decay of radioactive nuclei and the cooling of a body.}
+\end{aeq}
+
+\begin{experimentum}{the charging and discharging of a capacitor}[ISC 861, demonstration experiment 6]\label{exp:rc}
+\propositum To show the exponential discharge of a capacitor and to find the time constant. \apparatus An electrolytic capacitor of $470\,\mu$F ($25$\,V working), a resistor of $100$\,k$\Omega$, a $9$\,V battery, a two-way switch, a digital voltmeter of high resistance and a stop-watch. \modus Charge the capacitor fully from the battery; switch it to discharge through the resistor and read the voltage every ten seconds, then every twenty. \observationes
+\begin{obstab}{cccc}
+No. & $t$ (s) & $V$ (V) & $\ln(V/\text{V})$\\\midrule
+\input{figdata/spec_pd6_discharge_rows.tex}
+\end{obstab}
+\graphium The logarithm of the voltage falls linearly with time.
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[labgraph,width=0.6\textwidth,height=0.4\textwidth,xlabel={$t$ (s)},ylabel={$\ln(V/\text{V})$},xmin=0,xmax=125,ymin=-0.8,ymax=2.4]
+ \addplot[labfit] table {figdata/spec_pd6_discharge_fit.dat};
+ \addplot[labpoints] table {figdata/spec_pd6_discharge_pts.dat};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\calculatio The slope is $\regval{spec_pd6_discharge}{slope}\pm\regval{spec_pd6_discharge}{se_slope}$\,s$^{-1}$, so $\tau = -1/\text{slope} = \regval{spec_pd6_discharge}{tau}$\,s, against $RC = 10^5\times470\times10^{-6} = 47.0$\,s; the intercept gives $V_0 = \regval{spec_pd6_discharge}{V0}$\,V. \cautiones Observe the polarity of the electrolytic capacitor; never exceed its working voltage; discharge it through the resistor, not by shorting its leads. \connexio Equation \eqref{eq:rc}: the first differential equation of the chapter solved by the calculus of Chapter~\ref{ch:newton}.
+\end{experimentum}
+
+\begin{experimentum}{the values of resistors and capacitors by their codes, and checked with a multimeter}[ISC 866, project 3]\label{exp:colour}
+\propositum To read the value of a resistor from its colour bands and of a capacitor from its printed code, and to check each with a digital multimeter. \modus The first two bands of a four-band resistor give the digits, the third the power of ten by which they are multiplied, the fourth the tolerance. A ceramic capacitor marked with three figures gives its value in picofarads: two digits and the number of noughts that follow (so $104$ is $10\times10^4$\,pF $= 0.1\,\mu$F). Measure each with the multimeter set to resistance or to capacitance, the component out of circuit.
+\begin{center}\footnotesize
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+colour & black & brown & red & orange & yellow & green & blue & violet & grey & white\\
+digit & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9\\
+\bottomrule
+\end{tabular}\\[2pt]
+{\scriptsize tolerance: gold $\pm5\%$, silver $\pm10\%$, brown $\pm1\%$, red $\pm2\%$; a gold third band multiplies by $0.1$.}
+\end{center}
+\calculatio Yellow--violet--red--gold is $47\times10^2 = 4.7$\,k$\Omega$ $\pm5\%$: the meter should read between $4.47$ and $4.94$\,k$\Omega$. Brown--black--orange is $10$\,k$\Omega$. \cautiones Never measure a resistance in a live circuit; discharge a capacitor before testing it.
+\end{experimentum}
+
+\begin{experimentum}{laboratory accessories and meters}[ISC 866, project 1]\label{exp:accessories}
+\propositum To know the tools and instruments of the electrical laboratory and the precautions for each. \modus The tools: the soldering iron and its stand, resin-cored solder, nose pliers, wire strippers, the neon line tester, tag-board, breadboard and general-purpose printed circuit board. The instruments: d.c.\ and a.c.\ milliammeters and voltmeters (the moving-coil meter of \S\ref{sec:circuits}, with a rectifier for a.c.), the digital multimeter, fixed and variable d.c.\ supplies, the audio signal generator and the cathode-ray oscilloscope (Chapter~\ref{ch:maxwell}). \cautiones Choose the highest range first and come down; connect an ammeter in series and a voltmeter in parallel, observing polarity; rest the hot iron in its stand; work at low voltage from a bench supply or battery, never from the mains.
+\end{experimentum}

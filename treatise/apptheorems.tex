@@ -1,0 +1,237 @@
+\caput{Mathematical Theorems Employed}{Mathematical Theorems Employed in the Treatise}
+{Sed omnia in mensura, et numero, et pondere disposuisti.}
+{But thou hast ordered all things in measure, and number, and weight.}
+{Sap.\ xi.\ 21}
+\label{app:math}
+
+\initium{T}{his appendix} collects, with proofs or proof-sketches, the mathematical results invoked in the body of the treatise. They are arranged in the order in which the physics first needs them.
+
+\section{The Theorems of Gauss and Stokes}\label{app:gauss}
+\begin{aeq}{Divergence Theorem and Stokes's Theorem}{Gauss, 1813; Ostrogradsky, 1826; Kelvin--Stokes, 1850}\label{box:divergence-theorem-and-stokes-s-theorem}
+\begin{equation}
+\oint_{\partial V}\vect F\cdot\dd\vect S = \int_V\nabla\cdot\vect F\,\dd V,\qquad \oint_{\partial S}\vect F\cdot\dd\vect l = \int_S(\nabla\times\vect F)\cdot\dd\vect S.\label{eq:gaussstokes}
+\end{equation}
+\fs{\cite{gauss1813}; Ostrogradsky's general statement (1828/1831); Stokes's theorem in Kelvin's letter of 1850 and Stokes's examination of 1854 \cite{gauss1813}. Modern statement for differential forms: É.~Cartan, \emph{Leçons sur les invariants intégraux} (Paris, 1922).}{The divergence theorem equates the total outward flow (flux) of a vector field through a closed surface with the sum of its sources (divergence) over the enclosed volume. Stokes's theorem equates the circulation of a field around a closed loop with the total swirl (curl) through any surface bounded by that loop. Both convert an integral over a boundary into an integral over the interior. They are the bridge between the integral form of the laws of electromagnetism---which state what can be measured with finite apparatus---and the differential form of Maxwell's equations, which state what holds at each point.}
+\end{aeq}
+\begin{proof}[Demonstratio (sketch)]
+Divide $V$ into small cubes. For a cube of sides $\dd x, \dd y, \dd z$, the net outward flux through the two faces normal to $x$ is $[F_x(x + \dd x) - F_x(x)]\,\dd y\,\dd z = (\partial_xF_x)\,\dd V$, and likewise for $y, z$; the total is $(\nabla\cdot\vect F)\,\dd V$. Summing over all cubes, fluxes through interior faces cancel in pairs, leaving the flux through the boundary. Stokes's theorem follows identically by dividing $S$ into small squares, around each of which the circulation is $(\nabla\times\vect F)\cdot\dd\vect S$.
+\end{proof}
+\emph{Application.} Coulomb's law gives a flux $Q/\varepsilon_0$ through any surface enclosing charge $Q$; by the divergence theorem, applied to an arbitrary volume, $\nabla\cdot\vect E = \rho/\varepsilon_0$. Faraday's law, $\oint\vect E\cdot\dd\vect l = -\dd\Phi_B/\dd t$, becomes $\nabla\times\vect E = -\partial_t\vect B$ by Stokes's theorem. Both theorems are special cases of the general Stokes theorem $\int_{\partial M}\omega = \int_M\dd\omega$ for differential forms (Poincaré, 1899; Cartan, 1899).
+
+
+\begin{thomistica}{the interior known through its limit}
+Aristotle and St.~Thomas teach that the surface is the \emph{terminus} of a body, the line of a surface, and the point of a line: the limits are not parts but the boundaries by which the continuous is enclosed (\emph{Metaphysics} V.17; \emph{In V Metaphysicorum}, lect.~19) \cite{aristotle,aquinasmeta}; and place is defined as the first unmoved boundary of the container (Prolegomena, Question~I). The theorems of Gauss and Stokes state that what happens throughout the interior of a region---the total of the sources within, or the total of the circulation within---is fully known from the boundary alone. The Thomist will see here a mathematical counterpart of the dignity the Aristotelian tradition gave to the limit: the boundary is not indifferent to what it bounds, but contains, in a determinate sense, its whole account.
+\end{thomistica}
+
+\section{The Calculus of Variations}\label{app:variation}
+\begin{aeq}{Euler--Lagrange Equations}{Euler, 1744; Lagrange, 1755}\label{box:euler-lagrange-equations}
+\begin{equation}
+\delta\!\int_{t_1}^{t_2}L(q,\dot q,t)\,\dd t = 0\quad\Longleftrightarrow\quad \tdiff{}{t}\pd{L}{\dot q_k} - \pd{L}{q_k} = 0.\label{eq:eulerlagrange}
+\end{equation}
+\fs{\cite{euler1744}, ch.~II (the necessary condition for an extremal); Lagrange's $\delta$-method in his letter of 1755 and \emph{Mécanique analytique} (1788), Part II, \S IV. Hamilton's principle: W.~R.~Hamilton, \emph{Phil.\ Trans.}\ 124, 247 (1834) and 125, 95 (1835).}{Among all conceivable paths $q(t)$ between two fixed end-points, the one that makes the integral of the Lagrangian $L$ stationary (usually a minimum) satisfies these differential equations. In mechanics $L$ is kinetic minus potential energy, and the equations reproduce Newton's laws; in relativity, $L$ built from the metric gives the geodesic equation; in field theory, a Lagrangian density gives Maxwell's or Einstein's equations. They express the principle of least (stationary) action, which recasts the laws of motion as a global property of the whole path rather than a local rule of push and pull.}
+\end{aeq}
+\begin{proof}
+Vary the path $q(t) \to q(t) + \epsilon\,\eta(t)$ with $\eta(t_1) = \eta(t_2) = 0$. Then
+\[
+\frac{\dd}{\dd\epsilon}\int L\,\dd t\Big|_{\epsilon=0} = \int\Big(\pd{L}{q}\eta + \pd{L}{\dot q}\dot\eta\Big)\dd t = \int\Big(\pd Lq - \tdiff{}{t}\pd{L}{\dot q}\Big)\eta\,\dd t + \Big[\pd{L}{\dot q}\eta\Big]_{t_1}^{t_2}.
+\]
+The boundary term vanishes. If the integral is to vanish for every $\eta$, the bracket must vanish identically (the ``fundamental lemma'' of the calculus of variations: a continuous function whose integral against every smooth $\eta$ of compact support is zero is itself zero).
+\end{proof}
+\begin{exemplum}{the pendulum}
+For a pendulum of length $\ell$, with angle $\theta$, $L = T - V = \tfrac12 m\ell^2\dot\theta^2 + mg\ell\cos\theta$. Then $\partial L/\partial\dot\theta = m\ell^2\dot\theta$ and $\partial L/\partial\theta = -mg\ell\sin\theta$, and the Euler--Lagrange equation gives $\ddot\theta = -(g/\ell)\sin\theta$, which for small swings is simple harmonic motion with period $2\pi\sqrt{\ell/g}$---$2.0$\,s for a ``seconds pendulum'' of $\ell = 0.99$\,m. No forces of constraint (the tension of the string) need be considered.
+\end{exemplum}
+
+Hamilton's principle (1834) states that the actual motion of a mechanical system makes the action $\int L\,\dd t$, with $L = T - V$, stationary. It underlies the geodesic equation \eqref{eq:geodesic}, Hilbert's derivation of the field equations, and---through the analogy of Hamilton between rays and particles---Schrödinger's route to wave mechanics.
+
+
+\begin{thomistica}{least action and the final cause}
+The principle of least action was understood from its first statement as a principle of finality. Maupertuis, who named it in 1744, held that ``nature, in producing its effects, always acts by the simplest means,'' and Euler wrote in the same year that since the fabric of the universe is most perfect, nothing happens in it in which some rule of maximum or minimum does not appear \cite{euler1744,maupertuis1744}. Max Planck, in 1915, judged the principle to have a ``teleological'' character \cite{planck1915}. Aristotle and St.~Thomas hold that nature acts for an end (\emph{Physics} II.8; \emph{S.~Th.}\ I--II, q.~1, a.~2; \emph{Summa contra Gentiles} III, c.~2--3) \cite{aristotle,aquinasst}. The Thomist reader will therefore find the variational form congenial. Two cautions are in order. The principle states that the action is \emph{stationary}, not always least; and it is mathematically equivalent to the Euler--Lagrange differential equations, which describe the motion step by step without reference to its end. That the same law can be written in the language of efficient causes and in the language of final causes is itself a fact of philosophical interest, but it means that the variational form alone cannot demonstrate finality in nature.
+\end{thomistica}
+
+\section{Noether's Theorem}\label{app:noether}
+Emmy Noether, invited to Göttingen by Hilbert and Klein in 1915 to help with the energy problem of general relativity, proved in 1918 (``Invariante Variationsprobleme,'' \emph{Nachr.\ Ges.\ Wiss.\ Göttingen}, 235) the connection between symmetry and conservation.
+
+\begin{aeq}{Noether's Theorem}{Noether, 1918}\label{box:noether-s-theorem}
+\begin{equation}
+\delta q_k = \epsilon K_k(q),\ \ \delta L = 0\quad\Longrightarrow\quad Q = \sum_k\pd{L}{\dot q_k}K_k\ \text{ is constant in time.}\label{eq:noether}
+\end{equation}
+\fs{\cite{noether1918}, Theorem I (and Theorem II for infinite-dimensional groups); the energy problem in general relativity that motivated it is discussed at the end of her paper and in F.~Klein, \emph{Göttinger Nachr.}\ (1918), 171.}{If the Lagrangian of a system is unchanged by a continuous transformation of its coordinates (a \emph{symmetry}), then a corresponding quantity $Q$ is conserved in time. Invariance under shifts in space gives conservation of momentum; under rotations, of angular momentum; under shifts in time, of energy. The theorem shows that the great conservation laws are not independent facts but consequences of the homogeneity and isotropy of space and time. Its second theorem explains why in general relativity, where the symmetry group is infinite, energy conservation becomes an identity of the field equations.}
+\end{aeq}
+\begin{proof}
+Under the transformation, $0 = \delta L = \sum_k\big(\pd{L}{q_k}\epsilon K_k + \pd{L}{\dot q_k}\epsilon\dot K_k\big)$. By the Euler--Lagrange equations, $\pd L{q_k} = \tdiff{}{t}\pd{L}{\dot q_k}$, so
+\[
+0 = \epsilon\sum_k\Big(\tdiff{}{t}\pd{L}{\dot q_k}\,K_k + \pd{L}{\dot q_k}\tdiff{K_k}{t}\Big) = \epsilon\,\tdiff{}{t}\sum_k\pd{L}{\dot q_k}K_k.
+\]
+\end{proof}
+\begin{exemplum}{momentum and angular momentum from symmetry}
+For two particles interacting through a potential $V(|\vect x_1 - \vect x_2|)$, $L = \tfrac12 m_1\dot{\vect x}_1^2 + \tfrac12 m_2\dot{\vect x}_2^2 - V$ is unchanged by a common shift $\vect x_i \to \vect x_i + \epsilon\hat{\vect n}$, with $K_i = \hat{\vect n}$. Noether's charge is $Q = (m_1\dot{\vect x}_1 + m_2\dot{\vect x}_2)\cdot\hat{\vect n}$: the total momentum along $\hat{\vect n}$ is conserved. Since $V$ depends only on distance, $L$ is also unchanged by rotations, giving conservation of total angular momentum---Kepler's second law, the equal-area law, follows.
+\end{exemplum}
+
+Translational symmetry ($K = 1$) gives conservation of momentum; rotational symmetry gives angular momentum; and, by a slightly extended argument for $L$ not depending explicitly on $t$, invariance under translation in time gives conservation of energy $E = \sum\dot q_k\,\partial L/\partial\dot q_k - L$. In the Schwarzschild problem (I, Chapter~\ref{ch:gr}) the independence of the metric of $t$ and $\phi$ yields the conserved $\mathcal E$ and $h$. Noether's second theorem, on infinite-dimensional symmetry groups such as general covariance, explains why energy conservation in general relativity takes the form of an identity (the Bianchi identity) rather than a separate law. In quantum mechanics the theorem becomes: an observable that commutes with the Hamiltonian is conserved \eqref{eq:heq}.
+
+
+\begin{thomistica}{what persists through change}
+Aristotle's analysis of change requires something that persists through it, the subject (\textgreek{ὑποκείμενον}) that is first under one form and then under another (\emph{Physics} I.7) \cite{aristotle}; St.~Thomas holds that in substantial change this persisting principle is prime matter, and in accidental change the substance itself (\emph{In I Physicorum}, lect.~12--13) \cite{aquinasphys}. Noether's theorem identifies, for every continuous symmetry of a physical law, a quantity that persists unchanged through every motion the law allows: momentum, angular momentum, energy. The analogy is real but limited. Energy and momentum are quantities, and in Thomist terms accidents; their conservation does not make them substances, nor the subject of change in Aristotle's sense. What Noether's theorem does show, in a manner the Thomist doctrine of order would welcome, is that conservation is not an independent brute fact but follows from the uniformity of nature in space and time---from the sameness of the law everywhere and always.
+\end{thomistica}
+
+\section{Tensor Calculus}\label{app:tensor}
+\begin{definitio}
+Under a change of coordinates $x \to x'$, a \emph{contravariant vector} transforms as $A'^\mu = \frac{\partial x'^\mu}{\partial x^\nu}A^\nu$ (like $\dd x^\mu$), a \emph{covariant vector} as $B'_\mu = \frac{\partial x^\nu}{\partial x'^\mu}B_\nu$ (like $\partial_\mu\phi$), and a tensor of higher rank as the product of such factors, one per index.
+\end{definitio}
+\begin{theorema}[Principle of covariance]
+If a tensor equation $T^{\mu\ldots}{}_{\nu\ldots} = 0$ holds in one coordinate system, it holds in all.
+\end{theorema}
+\begin{proof}
+Each component in the new system is a linear combination of components in the old, all of which vanish.
+\end{proof}
+\fonsnote{\cite{ricci1900}; \cite{einstein1916}, \S\S5--8.}{A tensor equation true in one coordinate system is true in all. Einstein made this the formal demand that the laws of nature be expressed as tensor equations, so that no system of coordinates is privileged.}
+
+This is why Einstein demanded that the laws of physics be written as tensor equations.
+
+\subsection{The covariant derivative}
+The partial derivative of a vector is not a tensor, because the transformation coefficients themselves vary from point to point. The covariant derivative
+\begin{aeq}{Covariant Derivative}{Christoffel, 1869; Ricci, 1900}\label{box:covariant-derivative}
+\begin{equation}
+\nabla_\mu A^\lambda = \partial_\mu A^\lambda + \Gamma^\lambda{}_{\mu\nu}A^\nu\label{eq:covderiv}
+\end{equation}
+\fs{\cite{christoffel1869}; \cite{ricci1900}, ch.~I; geometric meaning as parallel transport: \cite{levicivita1917}. Used in \cite{einstein1916}, \S\S10--11.}{In a curved space, or in curvilinear coordinates, the ordinary derivative of a vector field mixes the genuine change of the field with the change of the coordinate axes from point to point. The covariant derivative subtracts the latter, using the Christoffel symbols $\Gamma$, to give a derivative that is itself a tensor. It thus allows physical laws containing derivatives---such as conservation laws $\nabla_\mu T^{\mu\nu} = 0$---to be written in a form valid in every coordinate system, as general covariance requires.}
+\end{aeq}
+corrects for this. With $\Gamma$ given by \eqref{eq:geodesic} (the Levi-Civita connection) it is the unique connection that is symmetric and preserves the metric, $\nabla_\lambda g_{\mu\nu} = 0$ (Levi-Civita, 1917). \emph{Proof of uniqueness:} write $\nabla_\lambda g_{\mu\nu} = 0$ three times with cyclically permuted indices, add two and subtract the third; the symmetry of $\Gamma$ then isolates $\Gamma^\lambda{}_{\mu\nu}$ in the stated form.
+
+\subsection{Curvature and the Bianchi identity}
+For any vector, the commutator of covariant derivatives is
+\begin{equation}
+(\nabla_\mu\nabla_\nu - \nabla_\nu\nabla_\mu)A^\rho = R^\rho{}_{\sigma\mu\nu}A^\sigma,\label{eq:commcurv}
+\end{equation}
+which defines the Riemann tensor \eqref{eq:riemann}. In a locally inertial (geodesic) coordinate system at a point, where $\Gamma = 0$ but $\partial\Gamma \neq 0$, one has $R_{\rho\sigma\mu\nu} = \partial_\mu\Gamma_{\rho\nu\sigma} - \partial_\nu\Gamma_{\rho\mu\sigma}$, from which the symmetries
+\[
+R_{\rho\sigma\mu\nu} = -R_{\sigma\rho\mu\nu} = -R_{\rho\sigma\nu\mu} = R_{\mu\nu\rho\sigma},\qquad R_{\rho[\sigma\mu\nu]} = 0
+\]
+are verified directly. In four dimensions these leave $20$ independent components, of which $10$ are fixed by the Ricci tensor (and so by matter, through the field equations) and $10$ are free (the Weyl tensor, describing tidal fields and gravitational waves in vacuum).
+
+\begin{aeq}{Bianchi Identity}{Voss, 1880; Ricci; Bianchi, 1902}\label{box:bianchi-identity}
+\begin{equation}
+\nabla_\lambda R_{\rho\sigma\mu\nu} + \nabla_\mu R_{\rho\sigma\nu\lambda} + \nabla_\nu R_{\rho\sigma\lambda\mu} = 0\quad\Longrightarrow\quad \nabla^\mu G_{\mu\nu} = 0.\label{eq:bianchifull}
+\end{equation}
+\fs{\cite{bianchi1902}; anticipated by A.~Voss, \emph{Math.\ Ann.}\ 16, 129 (1880), and stated without proof by Ricci (1889); its significance for the field equations was recognized by H.~Weyl, \emph{Raum--Zeit--Materie} (Berlin, 1918), and by Hilbert \cite{hilbert1915}.}{The Riemann curvature tensor obeys this cyclic differential identity in every space whatsoever, simply by virtue of how it is constructed from the metric. Contracted, it states that the Einstein tensor $G_{\mu\nu}$ has vanishing divergence. Since the energy--momentum tensor of matter also has vanishing divergence (local conservation of energy and momentum), the identity is what makes Einstein's equations $G_{\mu\nu} \propto T_{\mu\nu}$ mathematically consistent: geometry and matter obey the same conservation law, the first identically, the second as a consequence.}
+\end{aeq}
+\begin{proof}
+At a point, in geodesic coordinates, $\nabla = \partial$ and $R_{\rho\sigma\mu\nu} = \tfrac12(\partial_\sigma\partial_\mu g_{\rho\nu} + \partial_\rho\partial_\nu g_{\sigma\mu} - \partial_\sigma\partial_\nu g_{\rho\mu} - \partial_\rho\partial_\mu g_{\sigma\nu})$. Differentiating and summing cyclically over $\lambda,\mu,\nu$, all terms cancel in pairs by the symmetry of third partial derivatives. Being a tensor equation that holds in one system, it holds in all. Contracting with $g^{\rho\mu}g^{\sigma\nu}$ twice gives $\nabla^\mu R_{\mu\nu} - \tfrac12\nabla_\nu R = 0$, i.e.\ $\nabla^\mu G_{\mu\nu} = 0$.
+\end{proof}
+
+
+\begin{thomistica}{the thing and the mode of signifying}
+The principle of covariance---that a law expressed as a tensor equation holds in every coordinate system if it holds in one---rests on the distinction between a quantity and its components. A tensor is one entity; its components are numbers that depend on the coordinates chosen. St.~Thomas distinguishes between the thing signified (\emph{res significata}) and the mode of signifying (\emph{modus significandi}) (\emph{S.~Th.}\ I, q.~13, a.~3) \cite{aquinasst}, and defines truth as the conformity of intellect and thing (\emph{adaequatio rei et intellectus}; \emph{De veritate}, q.~1, a.~1) \cite{aquinasdever}. Coordinates belong to the mode of signifying; the tensor relations belong, if the theory is true, to the thing. Einstein's demand that physical laws be generally covariant can thus be read, in Thomist terms, as a demand that physics state what belongs to the thing and not to the observer's mode of describing it. The translator should note that Einstein's own term for the theory, \emph{Relativitätstheorie}, emphasized what varies between observers, whereas the mathematics is concerned above all with what does not; Einstein is reported to have said that ``theory of invariants'' would have been the better name.
+\end{thomistica}
+
+\section{Euler's Evaluation of $\zeta(4)$}\label{app:zeta}
+\begin{aeq}{The Values of the Zeta Function}{Euler, 1735--1740}\label{box:the-values-of-the-zeta-function}
+\begin{equation}
+\zeta(2) = \sum_{n=1}^\infty\frac1{n^2} = \frac{\pi^2}{6},\qquad \zeta(4) = \sum_{n=1}^\infty\frac1{n^4} = \frac{\pi^4}{90}.\label{eq:zeta}
+\end{equation}
+\fs{\cite{euler1740} (E41); Euler's proof was by the infinite product for $\sin x$. The Fourier-series proof given here is that of 19th-century analysis; the function $\zeta(s)$ was named and studied by B.~Riemann, \emph{Monatsber.\ Berl.\ Akad.}\ (1859), 671.}{The sum of the reciprocals of the squares of all whole numbers is $\pi^2/6$; of the fourth powers, $\pi^4/90$. That $\pi$, the ratio of a circle's circumference to its diameter, should govern these arithmetical sums was one of the great surprises of 18th-century mathematics. In physics, $\zeta(4)$ appears whenever one sums over the modes of a quantized radiation field: it fixes the numerical coefficient in the Stefan--Boltzmann law, and so links the total radiation of a hot body to Planck's constant.}
+\end{aeq}
+\begin{proof}[Demonstratio (by Fourier series)]
+On $(-\pi,\pi)$ the function $f(x) = x^2$ has the Fourier series $x^2 = \frac{\pi^2}{3} + 4\sum_{n\ge1}\frac{(-1)^n}{n^2}\cos nx$. Setting $x = \pi$ gives $\pi^2 = \frac{\pi^2}{3} + 4\zeta(2)$, so $\zeta(2) = \pi^2/6$. Parseval's identity (\S\ref{app:fourier}), $\frac1\pi\int_{-\pi}^\pi f^2\,\dd x = \frac{a_0^2}{2} + \sum a_n^2$, gives
+\[
+\frac{1}{\pi}\cdot\frac{2\pi^5}{5} = \frac{2\pi^4}{9} + 16\,\zeta(4)\;\Longrightarrow\;\zeta(4) = \frac{1}{16}\Big(\frac{2\pi^4}{5} - \frac{2\pi^4}{9}\Big) = \frac{\pi^4}{90}.
+\]
+\end{proof}
+Combined with Euler's integral $\int_0^\infty x^{s-1}\ee^{-nx}\dd x = \Gamma(s)/n^s$, this gives the general formula $\int_0^\infty x^{s-1}/(\ee^x - 1)\,\dd x = \Gamma(s)\zeta(s)$ used for the Stefan--Boltzmann constant \eqref{eq:sb}.
+
+
+\begin{thomistica}{continuous and discrete quantity; the potential infinite}
+Aristotle divides quantity into two species: \emph{discrete} quantity, or number, and \emph{continuous} quantity, or magnitude (\emph{Categories} 6, 4b20; \emph{Metaphysics} V.13) \cite{aristotle}; St.~Thomas holds that number arises from the division of the continuous (\emph{S.~Th.}\ I, q.~30, a.~3; q.~50, a.~3, ad~1) \cite{aquinasst}. Euler's result joins them in an unexpected way: the sum of the reciprocal fourth powers of the integers, a fact of number, equals $\pi^4/90$, where $\pi$ is a ratio of magnitudes in the circle. The sum is an infinite series. In Thomist terms the infinite here is \emph{potential}, not actual: no completed infinite collection of terms is ever summed, but the partial sums approach $\pi^4/90$ without limit, and the sum is defined as that limit (\emph{S.~Th.}\ I, q.~7, aa.~3--4; \emph{In III Physicorum}, lect.~7--13) \cite{aquinasphys}. The Stefan--Boltzmann law, which rests on this result, thus relates the radiation of a hot body to a property of the integers through the mediation of the continuous.
+\end{thomistica}
+
+\section{The Cauchy--Schwarz Inequality}\label{app:cs}
+\begin{theorema}[Cauchy, 1821; Bunyakovsky, 1859; Schwarz, 1888]
+In any complex inner-product space, $|\braket fg|^2 \le \braket ff\braket gg$, with equality if and only if $f$ and $g$ are proportional.
+\end{theorema}
+\begin{proof}
+If $g = 0$ the result is trivial. Otherwise, for any complex $\lambda$, $0 \le \|f - \lambda g\|^2 = \braket ff - \lambda\braket fg - \bar\lambda\braket gf + |\lambda|^2\braket gg$. Choose $\lambda = \braket gf/\braket gg$. Then $0 \le \braket ff - |\braket fg|^2/\braket gg$. Equality requires $f = \lambda g$.
+\end{proof}
+\fonsnote{\cite{cauchy1821}; V.~Bunyakovsky, \emph{Mém.\ Acad.\ Sci.\ St.-Pétersbourg} (7) 1, no.~9 (1859); for Hilbert space, \cite{vonneumann1932}, ch.~II.}{The magnitude of the inner product of two vectors never exceeds the product of their lengths---the abstract form of the fact that the cosine of an angle lies between $-1$ and $1$. Applied to deviations from the mean in quantum mechanics, it yields the uncertainty relations directly.}
+
+This inequality is the whole mathematical content of Robertson's uncertainty relation \eqref{eq:robertson}.
+
+
+\begin{thomistica}{the more and the less, measured by a maximum}
+The Cauchy--Schwarz inequality states that the overlap $|\braket fg|$ of two vectors cannot exceed the product of their lengths, and attains it only when they are parallel. It thus defines a scale of more and less---the cosine of the angle between them, from zero to one---measured against a maximum that is actually attained. St.~Thomas teaches that ``the measure in each genus is what is first and simplest in it'' (\emph{In X Metaphysicorum}, lect.~2) \cite{aquinasmeta}, and that ``more and less are said of different things according as they approach in different ways to something that is the maximum'' (\emph{S.~Th.}\ I, q.~2, a.~3, the fourth way) \cite{aquinasst}. The inequality is an instance of measurement by a maximum within the genus of quantity; nothing more than this mathematical analogy is claimed. Applied in quantum mechanics (\eqref{eq:robertson}), it yields the uncertainty relations: the joint determination of two incompatible quantities is bounded, as the overlap of two vectors is bounded by their lengths.
+\end{thomistica}
+
+\section{Hermitian Operators and the Spectral Theorem}\label{app:spectral}
+\begin{definitio}
+An operator $A$ on a Hilbert space is \emph{Hermitian} (symmetric) if $\braket{f}{Ag} = \braket{Af}{g}$ for all $f, g$ in its domain; \emph{self-adjoint} if moreover its domain equals that of its adjoint.
+\end{definitio}
+\begin{theorema}
+The eigenvalues of a Hermitian operator are real, and eigenvectors belonging to distinct eigenvalues are orthogonal.
+\end{theorema}
+\begin{proof}
+If $A\psi = a\psi$, then $a\braket\psi\psi = \braket{\psi}{A\psi} = \braket{A\psi}{\psi} = \bar a\braket\psi\psi$, so $a = \bar a$. If also $A\phi = b\phi$ with $b \ne a$, then $b\braket\psi\phi = \braket{\psi}{A\phi} = \braket{A\psi}{\phi} = a\braket\psi\phi$ (using $a$ real), so $(b - a)\braket\psi\phi = 0$ and $\braket\psi\phi = 0$.
+\end{proof}
+\fonsnote{D.~Hilbert, \emph{Göttinger Nachr.}\ (1904--1910), the theory of integral equations; \cite{vonneumann1932}, ch.~II; \cite{dirac1930}, \S\S9--10.}{Because measurement results are real numbers, observables must be represented by operators whose eigenvalues are real; Hermitian operators have this property. Eigenvectors for different results are orthogonal, so states giving distinct measurement outcomes are mutually exclusive alternatives with no overlap.}
+
+\begin{theorema}[Spectral theorem; Hilbert, 1906; von Neumann, 1929]
+Every self-adjoint operator $A$ has a spectral decomposition $A = \int\lambda\,\dd E_\lambda$, where $E_\lambda$ is a family of orthogonal projections. In finite dimensions: $A = \sum_k a_k\ket{\phi_k}\bra{\phi_k}$ with $\{\phi_k\}$ an orthonormal basis.
+\end{theorema}
+\fonsnote{Hilbert 1906 and von Neumann 1929, both in \cite{vonneumann1932}; also F.~Riesz, \emph{Les systèmes d'équations linéaires à une infinité d'inconnues} (Paris, 1913).}{Every self-adjoint operator can be decomposed into its possible values, each with a projection onto the states having that value. This is the mathematical form of measurement in quantum mechanics: it lists the possible outcomes and, with Born's rule, assigns each its probability, the probabilities summing to one.}
+
+This theorem is the mathematical foundation of the measurement postulates: the possible results are the points of the spectrum, which are real; any state may be expanded as $\psi = \sum c_k\phi_k$ with $c_k = \braket{\phi_k}{\psi}$; and since $\sum|c_k|^2 = \|\psi\|^2 = 1$ (Parseval in Hilbert space), Born's probabilities sum to one. Von Neumann's extension to unbounded operators (1929) was needed because position and momentum, satisfying $[q,p] = \ii\hbar$, cannot both be bounded: taking the trace of $qp - pq$ in finite dimensions gives $0 = \ii\hbar n$, a contradiction. Heisenberg's matrices are necessarily infinite.
+
+
+\begin{thomistica}{potency, act, and measurement}
+In the spectral decomposition $A = \sum_ka_k\ket{\phi_k}\bra{\phi_k}$, a state that is not an eigenstate has no single value of the observable $A$, but a determinate distribution of possible values, each with its probability; measurement yields one of them, and after measurement the state is the corresponding eigenstate (I, Chapter~\ref{ch:wave}). Heisenberg, in his Gifford Lectures of 1955--56 (published as \emph{Physics and Philosophy}, 1958), compared the quantum state to a ``tendency'' or \emph{potentia} in Aristotle's sense \cite{heisenberg1958}. The Thomist will recognize the structure: a being in potency to several determinations, reduced to one of them in act by an agent already in act---here, the interaction with the measuring apparatus (\emph{S.~Th.}\ I, q.~2, a.~3, first way) \cite{aquinasst}. Two cautions are necessary. The comparison is Heisenberg's, made after 1955, and was not part of the Copenhagen formulation of the 1920s; and in the Thomist doctrine potency is always potency \emph{of} a subject that actually exists, a point on which interpretations of the quantum state divide.
+\end{thomistica}
+
+\section{Fourier Analysis and the Bandwidth Theorem}\label{app:fourier}
+\begin{aeq}{Fourier Transform and Parseval--Plancherel Theorem}{Fourier, 1822; Parseval, 1799; Plancherel, 1910}\label{box:fourier-transform-and-parseval-plancherel-theorem}
+\begin{equation}
+\tilde\psi(k) = \frac{1}{\sqrt{2\pi}}\int_{-\infty}^\infty\psi(x)\,\ee^{-\ii kx}\dd x,\qquad \int|\psi(x)|^2\dd x = \int|\tilde\psi(k)|^2\dd k.\label{eq:fourier}
+\end{equation}
+\fs{\cite{fourier1822}, ch.~IX; Parseval's identity for series (1799, publ.\ 1806) and Plancherel's extension to integrals (1910), both in \cite{fourier1822}. Use in wave mechanics: \cite{schrodinger1926}, II; \cite{heisenberg1927}, \S1.}{Any reasonable function $\psi(x)$ can be written as a superposition of pure waves $\ee^{\ii kx}$; the Fourier transform $\tilde\psi(k)$ gives the amplitude of each wave-number $k$. Parseval--Plancherel states that the total ``energy'' $\int|\psi|^2$ is the same whether computed in position or in wave-number. In quantum mechanics $\tilde\psi$ is the wave function in momentum ($p = \hbar k$), and the theorem guarantees that the probabilities for position and for momentum are each correctly normalized. The width of $\psi$ and the width of $\tilde\psi$ are inversely related, which is the mathematical heart of the uncertainty principle.}
+\end{aeq}
+\begin{exemplum}{a short pulse of light}
+A light pulse lasting $\Delta t = 10^{-12}$\,s (a picosecond) must contain a band of frequencies of width at least $\Delta\nu \approx 1/(4\pi\Delta t) = 8\times10^{10}$\,Hz. A spectral line of natural width $16$\,MHz, conversely, corresponds to a wave-train some $10$\,ns long, about $3$\,m. The reciprocity of duration and bandwidth is the same theorem that, with $p = \hbar k$, becomes the uncertainty relation.
+\end{exemplum}
+
+The momentum-space wave function of quantum mechanics is $\tilde\psi$ with $k = p/\hbar$; Plancherel's theorem guarantees that both are normalized together.
+
+\begin{theorema}[Bandwidth theorem]
+For any normalized $\psi$, $\sigma_x\,\sigma_k \ge \tfrac12$, with equality only for Gaussians.
+\end{theorema}
+\begin{proof}
+Without loss of generality let $\langle x\rangle = \langle k\rangle = 0$. In $x$-space, multiplication by $k$ corresponds to $-\ii\,\dd/\dd x$, so $\sigma_k^2 = \int|\psi'|^2\dd x$. Then, integrating by parts,
+\[
+\tfrac12 = \tfrac12\int|\psi|^2\dd x = -\mathrm{Re}\int x\,\bar\psi\,\psi'\,\dd x \le \Big(\int x^2|\psi|^2\Big)^{1/2}\Big(\int|\psi'|^2\Big)^{1/2} = \sigma_x\sigma_k
+\]
+by Cauchy--Schwarz. Equality requires $\psi' = -cx\psi$, whose solution is a Gaussian.
+\end{proof}
+\fonsnote{\cite{kennard1927}; H.~Weyl, \emph{Gruppentheorie und Quantenmechanik} (Leipzig, 1928), App.~1; in communication theory, D.~Gabor, \emph{J.\ IEE} 93, 429 (1946).}{A wave confined to a short region of space must be composed of a broad band of wave-numbers, and conversely; the product of the two widths is at least $\tfrac12$. It is a theorem about all waves---sound, radio, light---and becomes Heisenberg's relation for matter when $p = \hbar k$.}
+
+The result was known to the theory of signals (it limits the sharpness in time of a signal of given bandwidth); multiplying by $\hbar$ gives Kennard's \eqref{eq:uncertainty}. In this form indeterminacy is a theorem about waves, and appears in quantum mechanics because, by de Broglie, matter has waves.
+
+
+\begin{thomistica}{determination in one respect limiting determination in another}
+The bandwidth theorem states that a wave cannot be sharply confined both in position and in wave-number: the more determinate the one, the less determinate the other. This is not a limitation of instruments but a property of waves as such. The Thomist vocabulary of \emph{determination} is apt: a form determines matter in one respect and, by that very determination, excludes others (\emph{S.~Th.}\ I, q.~7, a.~1; q.~50, a.~2) \cite{aquinasst}. A wave that is sharply located has, as it were, received a determination of place which excludes a single determination of frequency. With $p = \hbar k$, this becomes the Heisenberg--Kennard relation for matter (I, Chapter~\ref{ch:copenhagen}); and Bohr's complementarity (I, Chapter~\ref{ch:copenhagen}) may be read, among other ways, as the claim that the two determinations correspond to mutually exclusive experimental arrangements. Whether the indeterminacy so described belongs to the thing or only to our knowledge of it is the question on which Thomist readings of quantum mechanics differ.
+\end{thomistica}
+
+\section{The Gaussian Integral}
+\begin{aeq}{Gaussian Integral}{de Moivre, 1733; Laplace, 1774; Gauss, 1809}\label{box:gaussian-integral}
+\begin{equation}
+\int_{-\infty}^\infty\ee^{-ax^2}\dd x = \sqrt{\frac\pi a}.\label{eq:gaussian}
+\end{equation}
+\fs{A.~de Moivre, \emph{Approximatio ad summam terminorum binomii} (1733); P.-S.~Laplace, ``Mémoire sur la probabilité des causes par les événements'' (1774); C.~F.~Gauss, \emph{Theoria motus corporum coelestium} (1809), \S177. The polar-coordinate device is attributed to Poisson.}{The area under the bell-shaped curve $\ee^{-ax^2}$ is $\sqrt{\pi/a}$. This integral normalizes the Gaussian distribution of errors and of molecular velocities (Maxwell, 1860), and in quantum mechanics it normalizes the minimum-uncertainty wave packet. Its Fourier transform is again a Gaussian, with reciprocal width, which is why a Gaussian packet exactly attains the bound $\sigma_x\sigma_p = \hbar/2$.}
+\end{aeq}
+\begin{proof}
+Let $I$ be the integral. Passing to polar coordinates (Poisson's device), \[I^2 = \iint\ee^{-a(x^2+y^2)}\dd x\,\dd y = \int_0^{2\pi}\!\!\int_0^\infty\ee^{-ar^2}r\,\dd r\,\dd\theta = 2\pi\cdot\frac{1}{2a} = \frac\pi a.\]
+\end{proof}
+The Fourier transform of a Gaussian of width $\sigma$ is a Gaussian of width $1/\sigma$, the basis of Figura~\ref{fig:packet}.
+
+% ================================================================
+
+\begin{thomistica}{one quantity known in two modes}
+Poisson's device evaluates an integral that resists direct calculation by squaring it and passing from Cartesian to polar coordinates. The quantity is the same; only the mode of knowing it changes, and in the second mode it is easy. This is a small but exact instance of a principle St.~Thomas applies throughout: that what is one in itself may be known by us under several aspects, some more accessible to us than others (\emph{quoad nos} as distinct from \emph{quoad se}; \emph{S.~Th.}\ I, q.~2, a.~1) \cite{aquinasst}. The integral also extends over an unbounded domain, yet has a finite value: the infinite in extension is again infinite only in potency, approached through finite integrals whose values converge.
+\end{thomistica}
+
+\input{theoremsX}

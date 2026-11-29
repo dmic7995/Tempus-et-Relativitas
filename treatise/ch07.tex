@@ -1,0 +1,190 @@
+\caput{Light Quanta: Einstein, Millikan, Compton}{The Light Quantum: Einstein, Millikan and Compton, 1905--1923}
+{Et lux in tenebris lucet, et tenebrae eam non comprehenderunt.}
+{And the light shineth in darkness, and the darkness did not comprehend it.}
+{Joan.\ i.\ 5}
+\label{ch:photo}
+
+\quaestio{What happens when we see things moving?}{---To see is to receive light; and light, it turns out, arrives in quanta.}
+\initium{I}{n March 1905}, three months before the paper on relativity, Einstein sent to the \emph{Annalen} the work he alone among his papers of that year called ``very revolutionary'': ``Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt'' (vol.~17, p.~132). Planck had quantized the \emph{resonators}; Einstein quantized \emph{light itself}.
+
+\section{Einstein's Argument from Entropy}
+Einstein considered radiation in the Wien regime ($h\nu \gg kT$) and computed how its entropy depends on volume. For monochromatic radiation of total energy $E$ and frequency $\nu$, from Wien's law,
+\[
+S - S_0 = \frac{E}{h\nu}\,k\log\frac{V}{V_0}.
+\]
+He compared this with the entropy of an ideal gas of $n$ independent particles, obtained from Boltzmann's principle: the probability that all $n$ particles are found by chance in the sub-volume $V$ of $V_0$ is $(V/V_0)^n$, so $S - S_0 = nk\log(V/V_0)$. The two expressions are identical in form if
+\[
+n = \frac{E}{h\nu}.
+\]
+Monochromatic radiation of low density behaves thermodynamically \emph{as if} it consisted of $n$ mutually independent energy quanta of magnitude $h\nu$ each. (Einstein wrote $R\beta\nu/N$ for $h\nu$.)
+
+\section{The Photoelectric Effect}
+Hertz had observed in 1887 that ultraviolet light facilitates sparks; Hallwachs (1888) and Philipp Lenard (1902) found that light ejects negative electricity---electrons---from metals, and Lenard found the startling fact that the \emph{energy} of the ejected electrons is independent of the intensity of the light, and increases with its frequency. Intensity determines only their number. On the wave picture this was inexplicable.
+
+\begin{aeq}{Einstein's Photoelectric Equation}{Einstein, 1905}\label{box:einstein-s-photoelectric-equation}
+\begin{equation}
+eV_{\text{stop}} = K_{\max} = h\nu - W.\label{eq:photo}
+\end{equation}
+\fs{\cite{einstein1905a}, \S8 (``On the production of cathode rays by illumination of solid bodies''), equation $\Pi e = (R/N)\beta\nu - P$ in Einstein's notation. Lenard's observations: P.~Lenard, \emph{Ann.\ Phys.}\ 8, 149 (1902). Experimental verification: \cite{millikan1916}.}{When light of frequency $\nu$ ejects electrons from a metal, the maximum kinetic energy $K_{\max}$ of the electrons equals the energy of one light quantum, $h\nu$, minus the \emph{work function} $W$, the minimum energy needed to free an electron from that metal. $V_{\text{stop}}$ is the reverse voltage that just stops the fastest electrons, so $eV_{\text{stop}} = K_{\max}$. The equation describes a one-to-one exchange: one quantum, one electron. It explains why the electron energy depends on the colour of the light and not its brightness, and why there is a threshold frequency $W/h$ below which no electrons emerge at all.}
+\end{aeq}
+\paragraph{Foundation.} Deduced from the light-quantum hypothesis together with conservation of energy: a single quantum gives its entire energy $h\nu$ to a single electron; the electron spends at least the work $W$ (characteristic of the metal) in escaping; the remainder appears as kinetic energy, which can be measured by the retarding potential $V_{\text{stop}}$ that just halts the fastest electrons. The equation predicts (i) a threshold frequency $\nu_0 = W/h$ below which no electrons are emitted, however intense the light; (ii) a strictly linear dependence of $V_{\text{stop}}$ on $\nu$; (iii) a slope $h/e$ the same for all metals, and numerically equal to Planck's constant divided by the electronic charge.
+\begin{exemplum}{violet light on sodium}
+Sodium has a work function $W \approx 2.3$\,eV. Violet light of $\lambda = 400$\,nm carries quanta of $h\nu = hc/\lambda = 1240\ \text{eV\,nm}/400\ \text{nm} = 3.10$\,eV. The fastest electrons therefore have $K_{\max} = 0.80$\,eV and are stopped by a retarding potential of $0.80$\,V. The threshold wavelength is $hc/W = 540$\,nm: green light ejects electrons from sodium, red light ($650$\,nm, $1.9$\,eV per quantum) does not, however intense.
+\end{exemplum}
+
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[scale=0.95]
+ \draw[ink,thick,fill=white!50!parchment] (0,0) ellipse (2.4 and 1.25);
+ \node[font=\tiny,faded] at (0,1.05) {evacuated glass tube};
+ \fill[ink!70] (-1.6,-0.7) rectangle (-1.35,0.7); \node[font=\tiny,anchor=north] at (-1.6,-1.3) {metal (cathode)}; \draw[faded,very thin] (-1.47,-0.7) -- (-1.6,-1.3);
+ \fill[ink!40] (1.35,-0.7) rectangle (1.6,0.7); \node[font=\tiny,anchor=north] at (1.6,-1.3) {collector}; \draw[faded,very thin] (1.47,-0.7) -- (1.6,-1.3);
+ \foreach \y in {0.5,0.1,-0.3}{\draw[rubric,decorate,decoration={snake,amplitude=1.2pt,segment length=5pt,post length=1.5mm},arr] (-3.8,{\y+0.9}) -- (-1.65,\y);}
+ \node[font=\scriptsize,rubric] at (-3.6,1.75) {light, frequency $\nu$};
+ \foreach \y in {0.45,0.0,-0.45}{\draw[ink,arr] (-1.3,\y) -- (0.9,{\y*0.6}); \fill[ink] (-1.0,{\y*0.95}) circle (1.1pt);}
+ \node[font=\tiny] at (-0.2,0.55) {$e^-$};
+ \draw[ink,thick] (-1.47,0.7) -- (-1.47,2.0) -- (-0.6,2.0); \draw[ink,thick] (1.47,0.7) -- (1.47,2.0) -- (0.6,2.0);
+ \draw[ink,thick] (-0.6,2.25) -- (-0.6,1.75); \draw[ink,thick] (-0.35,2.12) -- (-0.35,1.88); \draw[ink,thick] (-0.35,2.0) -- (0.0,2.0);
+ \node[font=\tiny,anchor=south east] at (-0.62,2.25) {retarding $V$};
+ \draw[ink,thick] (0.3,2.0) circle (0.25); \node[font=\tiny] at (0.3,2.0) {G}; \draw[ink,thick] (0.0,2.0) -- (0.05,2.0); \draw[ink,thick] (0.55,2.0) -- (0.6,2.0);
+ \node[font=\tiny,anchor=south west] at (0.5,2.2) {galvanometer};
+\end{tikzpicture}
+\caption{Schematic of a photoelectric cell as used by Lenard and Millikan. Light falls on a clean metal surface \emph{in vacuo}; ejected electrons cross to the collector and register as a current. A retarding voltage $V$ is increased until the current just ceases; then $eV_{\text{stop}}$ equals the greatest kinetic energy of the electrons, $h\nu - W$. Raising the intensity raises the current but not $V_{\text{stop}}$; raising the frequency raises $V_{\text{stop}}$.}
+\label{fig:phototube}
+\end{figure}
+
+\section{Millikan and the Elementary Charge}
+To test the third prediction one needed $e$. Robert Andrews Millikan, at the University of Chicago, measured it by balancing charged droplets of oil against gravity in an electric field (preliminary 1909--10; definitive ``On the elementary electrical charge and the Avogadro constant,'' \emph{Phys.\ Rev.}\ 2, 109, 1913).
+
+\begin{aeq}{Millikan's Oil-Drop Balance}{Millikan, 1909--1913}\label{box:millikan-s-oil-drop-balance}
+\begin{equation}
+6\pi\eta r v_{\text{f}} = mg,\qquad qE = mg + 6\pi\eta r v_{\text{r}},\qquad q = ne.\label{eq:oil}
+\end{equation}
+\fs{\cite{millikan1913}; earlier: R.~A.~Millikan, \emph{Phil.\ Mag.}\ 19, 209 (1910) and \emph{Phys.\ Rev.}\ 32, 349 (1911). Stokes's drag law: \cite{stokes1851}. Correction for small drops: E.~Cunningham, \emph{Proc.\ R.\ Soc.}\ A 83, 357 (1910).}{These three relations describe a tiny oil drop of radius $r$ and mass $m$ moving in air of viscosity $\eta$. Falling freely, it reaches a steady speed $v_f$ when gravity $mg$ is balanced by air drag $6\pi\eta rv_f$; this measures its size. In an upward electric field $E$ it rises at steady speed $v_r$ when the electric force $qE$ balances gravity plus drag; this measures its charge $q$. The third relation is the experimental result: every charge ever measured is a whole multiple $n$ of a single elementary charge $e$. Electric charge is atomic.}
+\end{aeq}
+\begin{proof}[Derivatio]
+A drop of radius $r$ and density $\rho$ falls under gravity in air of viscosity $\eta$, reaching a terminal speed $v_{\text{f}}$ when its weight (corrected for buoyancy) equals Stokes's drag (1851), $6\pi\eta rv$. Since $m = \tfrac43\pi r^3\rho$, this determines $r = \sqrt{9\eta v_{\text{f}}/2\rho g}$ and hence $m$. Switching on a vertical field $E$ drives the charged drop upward at terminal speed $v_{\text{r}}$, so that $qE = mg + 6\pi\eta rv_{\text{r}}$, whence
+\[
+q = \frac{mg}{E}\,\frac{v_{\text{f}} + v_{\text{r}}}{v_{\text{f}}}.
+\]
+As the drop captures ions from the air, $q$ changes in jumps; Millikan found all jumps, and all charges, to be integral multiples of a single quantity. A correction to Stokes's law for drops comparable in size to the mean free path of air molecules (Cunningham, 1910) was essential.
+\end{proof}
+\begin{exemplum}{a typical drop}
+Take a drop of radius $r = 1.0\,\mu$m, oil density $900$\,kg/m$^3$, in air of viscosity $\eta = 1.82\times10^{-5}$\,Pa\,s. Its mass is $\tfrac43\pi r^3\rho = 3.8\times10^{-15}$\,kg and its weight $3.7\times10^{-14}$\,N. Falling freely it reaches $v_f = mg/(6\pi\eta r) = 1.1\times10^{-4}$\,m/s, about $0.1$\,mm per second---timed easily through the telescope. To hold it stationary with a single electronic charge requires $E = mg/e = 2.3\times10^5$\,V/m, about $3.5$\,kV across plates $1.5$\,cm apart.
+\end{exemplum}
+
+Millikan's 1913 value was $e = 4.774\times10^{-10}$\,esu $= 1.592\times10^{-19}$\,C (modern $1.602\times10^{-19}$\,C; the small error arose chiefly from his value of the viscosity of air). The atomicity of electricity was established beyond reasonable doubt.
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[scale=0.95]
+ \fill[ink!55] (-2.4,1.6) rectangle (2.4,1.8); \fill[ink!55] (-2.4,-1.6) rectangle (2.4,-1.8);
+ \fill[white!40!parchment] (-0.12,1.6) rectangle (0.12,1.8);
+ \node[font=\tiny,anchor=east] at (-2.45,1.7) {$+$ plate}; \node[font=\tiny,anchor=east] at (-2.45,-1.7) {$-$ plate};
+ \draw[ink,thick] (-0.5,3.2) -- (0.5,3.2) -- (0.2,2.4) -- (-0.2,2.4) -- cycle; \node[font=\tiny,anchor=west] at (0.55,3.0) {atomizer: oil mist};
+ \draw[faded,dashed,arr] (0,2.35) -- (0,1.85);
+ \fill[rubric] (0,0.3) circle (0.11);
+ \draw[ink,arr] (0,0.18) -- (0,-0.55) node[below,font=\tiny] {$mg$};
+ \draw[rubric,arr] (0,0.42) -- (0,1.05) node[left,font=\tiny,rubric] {$qE$};
+ \draw[gilt!80!black,arr] (0.2,0.35) -- (0.2,0.85); \node[right,font=\tiny,gilt!80!black] at (0.25,0.55) {drag $6\pi\eta rv$};
+ \draw[ink,thick] (-3.6,0.15) rectangle (-2.7,0.45); \draw[ink,thick] (-2.7,0.2) -- (-2.5,0.25) -- (-2.7,0.4); \node[font=\tiny,align=center] at (-3.15,-0.15) {arc lamp};
+ \draw[gilt!70,thick] (-2.5,0.3) -- (-0.15,0.3);
+ \draw[ink,thick] (0.5,-0.25) -- (3.4,-1.0) -- (3.55,-0.55) -- (0.6,0.15) -- cycle; \node[font=\tiny,anchor=north] at (2.1,-1.05) {microscope with scale};
+ \draw[ink,thick] (2.8,1.7) -- (3.6,1.7) -- (3.6,-1.7) -- (2.8,-1.7); \draw[ink,thick] (3.45,0.12) -- (3.75,0.12); \draw[ink,thick] (3.5,-0.05) -- (3.7,-0.05);
+ \node[font=\tiny,anchor=west] at (3.8,0.05) {battery, several kV};
+\end{tikzpicture}
+\caption{Millikan's oil-drop apparatus (1909--1913), simplified. A drop of oil from the atomizer falls through a pinhole into the space between two horizontal brass plates, is illuminated from the side, and watched through a telescope against a scale. With the field off it falls at terminal speed under gravity and Stokes drag; with the field on it rises. Timing many traversals of the same drop as it picks up or loses ions gave the successive charges $q = ne$.}
+\label{fig:oildrop}
+\end{figure}
+
+\section{Millikan's Verification of Einstein's Equation}
+Millikan, who did not believe in light quanta, spent ten years testing Einstein's equation with the declared aim of refuting it. Using clean surfaces of the alkali metals cut \emph{in vacuo} by a remotely operated knife, he measured stopping potentials for the lines of the mercury arc (``A direct photoelectric determination of Planck's $h$,'' \emph{Phys.\ Rev.}\ 7, 355, 1916). He found the predicted straight line, and from its slope $h = 6.57\times10^{-27}$\,erg\,s, within half a percent of Planck's value from radiation. Even so, he wrote that the semi-corpuscular theory behind the equation seemed to him untenable.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.82\textwidth,height=5.6cm,xmin=3.5,xmax=12.5,ymin=-0.4,ymax=3.4,
+  xlabel={frequency $\nu$ ($10^{14}$\,Hz)},ylabel={$V_{\text{stop}}$ (volts)},
+  axis line style={ink},tick label style={font=\scriptsize},label style={font=\small},
+  axis background/.style={fill=white!40!parchment},axis lines=left]
+\addplot[rubric,thick,domain=4.39:12.3] {0.41357*(x-4.39)};
+\addplot[rubric,dashed,domain=3.6:4.39] {0.41357*(x-4.39)};
+\addplot[only marks,mark=*,mark size=2pt,ink] coordinates {(5.490,0.455) (6.879,1.029) (7.408,1.248) (8.213,1.581) (9.593,2.152) (11.817,3.071)};
+\draw[faded] (axis cs:3.5,0) -- (axis cs:12.5,0);
+\node[font=\scriptsize,anchor=north] at (axis cs:4.39,-0.05) {$\nu_0$};
+\node[font=\scriptsize,anchor=west,rubric] at (axis cs:8.6,1.4) {slope $= h/e$};
+\node[font=\tiny,faded,anchor=south east] at (axis cs:5.49,0.455) {5461\,Å};
+\node[font=\tiny,faded,anchor=south east] at (axis cs:6.879,1.029) {4358\,Å};
+\node[font=\tiny,faded,anchor=south east] at (axis cs:7.408,1.248) {4047\,Å};
+\node[font=\tiny,faded,anchor=south east] at (axis cs:8.213,1.581) {3650\,Å};
+\node[font=\tiny,faded,anchor=south east] at (axis cs:9.593,2.152) {3125\,Å};
+\node[font=\tiny,faded,anchor=south east] at (axis cs:11.817,3.071) {2537\,Å};
+\end{axis}
+\end{tikzpicture}
+\caption{The form of Millikan's 1916 result for sodium. The points correspond to the principal lines of the mercury arc (wavelengths in ångströms) and are computed here from Einstein's equation with a threshold near $4.39\times10^{14}$\,Hz; they illustrate the method rather than reproduce Millikan's data table. The line meets the axis at the threshold frequency $\nu_0 = W/h$ and has the universal slope $h/e$.}
+\label{fig:photo}
+\end{figure}
+
+\section{Einstein's Fluctuation Formula: the First Sign of Duality}
+In 1909 Einstein computed from Planck's law the mean square fluctuation of the energy $E$ of black-body radiation within a sub-volume $V$, in the frequency band $\dd\nu$:
+\begin{aeq}{Einstein's Fluctuation Formula}{Einstein, 1909}\label{box:einstein-s-fluctuation-formula}
+\begin{equation}
+\langle\Delta E^2\rangle = h\nu\,\langle E\rangle + \frac{c^3}{8\pi\nu^2 V\dd\nu}\,\langle E\rangle^2.\label{eq:fluct}
+\end{equation}
+\fs{\cite{einstein1909}, first paper (energy fluctuations) and the Salzburg lecture.}{$\langle\Delta E^2\rangle$ is the mean square fluctuation of the radiant energy contained in a small volume $V$ in the frequency band $\dd\nu$, in equilibrium at a given temperature. It is the sum of two terms: one proportional to $\langle E\rangle$, which is what independent particles each of energy $h\nu$ would produce (like the fluctuations in the number of molecules of a gas), and one proportional to $\langle E\rangle^2$, which is what interfering classical waves produce. Planck's law requires both. Radiation thus behaves simultaneously as particles and as waves---the first quantitative evidence of wave--particle duality.}
+\end{aeq}
+The second term is what classical wave theory gives (interference of random waves); the first is what one obtains for independent particles of energy $h\nu$. Both are present. Einstein concluded, at Salzburg in 1909, that the next phase of theoretical physics would bring a theory of light that could be interpreted as a kind of fusion of the wave and emission theories---eighteen years before Bohr's complementarity.
+
+\section{The Compton Effect}
+In 1923 Arthur Holly Compton at Washington University in St.~Louis scattered X-rays of molybdenum K$\alpha$ ($\lambda = 0.711$\,Å) from graphite, and found that the scattered rays had a longer wavelength, increasing with the scattering angle (``A quantum theory of the scattering of X-rays by light elements,'' \emph{Phys.\ Rev.}\ 21, 483). He explained it as a collision between one light quantum and one electron, using \emph{relativistic} mechanics---the first point at which the two revolutions explicitly joined.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.0]
+ \draw[rubric,thick,decorate,decoration={snake,amplitude=2pt,segment length=8pt,post length=3mm},arr] (-3.6,0) -- (-0.15,0);
+ \node[font=\scriptsize,above] at (-2.2,0.15) {$h\nu,\ \vect p = h/\lambda$};
+ \fill[ink] (0,0) circle (3pt); \node[font=\scriptsize,below] at (0,-0.15) {electron at rest};
+ \draw[rubric,thick,decorate,decoration={snake,amplitude=2pt,segment length=11pt,post length=3mm},arr] (0.1,0.08) -- (2.9,1.9);
+ \node[font=\scriptsize,above left] at (2.4,1.7) {$h\nu',\ p' = h/\lambda'$};
+ \draw[ink,thick,arr] (0.1,-0.07) -- (2.6,-1.5); \node[font=\scriptsize,right] at (2.6,-1.5) {$\vect p_e,\ E_e$};
+ \draw[faded,dashed] (0,0) -- (3.4,0);
+ \draw[faded] (1.0,0) arc (0:33:1.0); \node[font=\scriptsize] at (1.3,0.32) {$\theta$};
+ \draw[faded] (1.3,0) arc (0:-30:1.3); \node[font=\scriptsize] at (1.6,-0.38) {$\varphi$};
+\end{tikzpicture}
+\caption{Compton scattering. A light quantum of momentum $h/\lambda$ strikes a free electron at rest, recoils at angle $\theta$ with reduced momentum $h/\lambda'$, and the electron departs at angle $\varphi$ with relativistic energy $E_e = \sqrt{p_e^2c^2 + m^2c^4}$.}
+\label{fig:compton}
+\end{figure}
+
+\begin{aeq}{Compton Scattering Formula}{Compton, 1923}\label{box:compton-scattering-formula}
+\begin{equation}
+\lambda' - \lambda = \frac{h}{mc}(1 - \cos\theta),\qquad \frac{h}{mc} = 2.426\times10^{-12}\ \text{m}.\label{eq:compton}
+\end{equation}
+\fs{\cite{compton1923}; independently P.~Debye, \emph{Phys.\ Z.}\ 24, 161 (1923). Test of conservation in individual events: A.~H.~Compton and A.~W.~Simon, \emph{Phys.\ Rev.}\ 26, 289 (1925); W.~Bothe and H.~Geiger, \emph{Z.\ Phys.}\ 32, 639 (1925).}{When an X-ray quantum of wavelength $\lambda$ is scattered by a free electron through angle $\theta$, it emerges with a longer wavelength $\lambda'$. The increase depends only on the angle, ranging from zero (no deflection) to $2h/mc$ (direct back-scattering). The constant $h/mc = 2.43\times10^{-12}$\,m, the \emph{Compton wavelength} of the electron, combines Planck's constant, the electron mass and the speed of light. The formula follows from treating the quantum as a particle with energy $h\nu$ and momentum $h/\lambda$, and applying relativistic conservation of energy and momentum to a billiard-ball collision.}
+\end{aeq}
+\begin{proof}[Derivatio]
+Let $p = h/\lambda$ and $p' = h/\lambda'$ be the photon momenta; by \eqref{eq:Ep} with zero rest mass, the photon energies are $pc$ and $p'c$. Conservation of energy and of momentum give
+\[
+pc + mc^2 = p'c + E_e,\qquad \vect p = \vect p' + \vect p_e.
+\]
+From the second, $p_e^2 = p^2 + p'^2 - 2pp'\cos\theta$. From the first, $E_e = (p - p')c + mc^2$. Substituting both into $E_e^2 = p_e^2c^2 + m^2c^4$:
+\[
+(p - p')^2c^2 + 2(p - p')mc^3 + m^2c^4 = (p^2 + p'^2 - 2pp'\cos\theta)c^2 + m^2c^4.
+\]
+The $p^2$, $p'^2$ and $m^2c^4$ terms cancel, leaving $-2pp' + 2(p - p')mc = -2pp'\cos\theta$, i.e.
+\[
+mc\,(p - p') = pp'(1 - \cos\theta)\;\Longrightarrow\;\frac{1}{p'} - \frac1p = \frac{1 - \cos\theta}{mc}.
+\]
+Multiplying by $h$ gives \eqref{eq:compton}.
+\end{proof}
+\begin{exemplum}{Compton's molybdenum X-rays scattered at $90^\circ$}
+For molybdenum K$\alpha$ radiation, $\lambda = 0.0711$\,nm. At $\theta = 90^\circ$, $\Delta\lambda = h/mc = 0.00243$\,nm, so $\lambda' = 0.0735$\,nm---a shift of $3.4\%$, easily resolved by Compton's crystal spectrometer. The recoil electron carries off $hc(1/\lambda - 1/\lambda') = 1240\ \text{eV\,nm}\times(14.06 - 13.60)\ \text{nm}^{-1} \approx 580$\,eV. For visible light ($\lambda = 500$\,nm) the same shift would be one part in $200\,000$, which is why the effect was discovered with X-rays.
+\end{exemplum}
+
+The shift is independent of the incident wavelength and of the scattering material, and depends only on the angle: exactly what Compton observed. Compton and Simon (1925), using a cloud chamber, and Bothe and Geiger (1925), using coincidence counters, showed that energy and momentum are conserved in each individual event, not merely on average---refuting the proposal of Bohr, Kramers and Slater (1924) that conservation might hold only statistically. By 1925 the light quantum, christened the \emph{photon} by G.~N.~Lewis in 1926, was accepted.
+
+\begin{notanda}
+Light now exhibited two sets of properties apparently incompatible: interference and diffraction, which require extension and superposition; and localized, all-or-nothing exchanges of energy and momentum, which suggest a particle. The experimental situation determined which aspect appeared. Here lies the physical origin of Bohr's later doctrine of complementarity (Chapter~\ref{ch:copenhagen}). Note also that in Compton's derivation the relativistic energy--momentum relation \eqref{eq:Ep}, deduced for material bodies, is applied without modification to the light quantum: the two theories are already being treated as parts of one physics.
+\end{notanda}

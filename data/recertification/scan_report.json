@@ -1,0 +1,423 @@
+{
+ "generated_at": "2026-11-28",
+ "tool": "tools/scan_recertify.py (markup-aware, 2026-11-28)",
+ "data": "data/book_data.json (artifact version 1794513144-faf9)",
+ "states": {
+  "clean": "no flags",
+  "minor": "flags on at most half the items: check by hand (formula fragments and Latin block quotes are expected)",
+  "restructure": "more flags than half the items: page-chunked OCR items, split words, embedded notes or wrong page numbers; restructure from the scan (skills/search-identify-translate.md, Stage 2)"
+ },
+ "articles": [
+  {
+   "id": "INTRO",
+   "items": 60,
+   "translated": 60,
+   "flags": 6,
+   "by_kind": {
+    "TRUNCATED_OR_SPLIT_EN": 4,
+    "HIGH_WC_RATIO": 2
+   },
+   "state": "minor",
+   "flags_per_item": 0.1
+  },
+  {
+   "id": "C1P",
+   "items": 13,
+   "translated": 13,
+   "flags": 1,
+   "by_kind": {
+    "HIGH_WC_RATIO": 1
+   },
+   "state": "minor",
+   "flags_per_item": 0.08
+  },
+  {
+   "id": "C1A1",
+   "items": 7,
+   "translated": 7,
+   "flags": 0,
+   "by_kind": {},
+   "state": "clean",
+   "flags_per_item": 0.0
+  },
+  {
+   "id": "C1A2",
+   "items": 31,
+   "translated": 31,
+   "flags": 0,
+   "by_kind": {},
+   "state": "clean",
+   "flags_per_item": 0.0
+  },
+  {
+   "id": "C1A3",
+   "items": 91,
+   "translated": 91,
+   "flags": 30,
+   "by_kind": {
+    "ORPHAN_FRAGMENT": 7,
+    "ABRUPT_OPEN_ES": 8,
+    "ABRUPT_OPEN_EN": 8,
+    "HIGH_WC_RATIO": 5,
+    "TRUNCATED_OR_SPLIT_ES": 1,
+    "TRUNCATED_OR_SPLIT_EN": 1
+   },
+   "state": "minor",
+   "flags_per_item": 0.33
+  },
+  {
+   "id": "C1A4",
+   "items": 102,
+   "translated": 102,
+   "flags": 7,
+   "by_kind": {
+    "TRUNCATED_OR_SPLIT_ES": 3,
+    "TRUNCATED_OR_SPLIT_EN": 3,
+    "SHORT_JUNK": 1
+   },
+   "state": "minor",
+   "flags_per_item": 0.07
+  },
+  {
+   "id": "C1A5",
+   "items": 26,
+   "translated": 26,
+   "flags": 0,
+   "by_kind": {},
+   "state": "clean",
+   "flags_per_item": 0.0
+  },
+  {
+   "id": "C1A6",
+   "items": 32,
+   "translated": 32,
+   "flags": 2,
+   "by_kind": {
+    "HIGH_WC_RATIO": 2
+   },
+   "state": "minor",
+   "flags_per_item": 0.06
+  },
+  {
+   "id": "C2P",
+   "items": 3,
+   "translated": 3,
+   "flags": 6,
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 1,
+    "ABRUPT_OPEN_EN": 1,
+    "TRUNCATED_OR_SPLIT_ES": 2,
+    "TRUNCATED_OR_SPLIT_EN": 1,
+    "SHORT_JUNK": 1
+   },
+   "state": "restructure",
+   "flags_per_item": 2.0
+  },
+  {
+   "id": "C2A1",
+   "items": 16,
+   "translated": 16,
+   "flags": 28,
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 6,
+    "ABRUPT_OPEN_EN": 6,
+    "TRUNCATED_OR_SPLIT_ES": 5,
+    "TRUNCATED_OR_SPLIT_EN": 5,
+    "ORPHAN_FRAGMENT": 3,
+    "EMBEDDED_FN": 3
+   },
+   "state": "restructure",
+   "flags_per_item": 1.75
+  },
+  {
+   "id": "C2A2",
+   "items": 28,
+   "translated": 28,
+   "flags": 36,
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 9,
+    "ABRUPT_OPEN_EN": 9,
+    "WORD_SPLIT": 2,
+    "TRUNCATED_OR_SPLIT_ES": 7,
+    "TRUNCATED_OR_SPLIT_EN": 6,
+    "ORPHAN_FRAGMENT": 3
+   },
+   "state": "restructure",
+   "flags_per_item": 1.29
+  },
+  {
+   "id": "C2A3",
+   "items": 77,
+   "translated": 77,
+   "flags": 151,
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 26,
+    "ORPHAN_FRAGMENT": 19,
+    "TRUNCATED_OR_SPLIT_ES": 38,
+    "TRUNCATED_OR_SPLIT_EN": 21,
+    "ABRUPT_OPEN_EN": 24,
+    "HIGH_WC_RATIO": 1,
+    "EMBEDDED_FN": 14,
+    "SHORT_JUNK": 2,
+    "LOW_WC_RATIO": 4,
+    "WORD_SPLIT": 2
+   },
+   "state": "restructure",
+   "flags_per_item": 1.96
+  },
+  {
+   "id": "C2A4",
+   "items": 104,
+   "translated": 104,
+   "flags": 364,
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 74,
+    "ABRUPT_OPEN_EN": 71,
+    "TRUNCATED_OR_SPLIT_ES": 70,
+    "TRUNCATED_OR_SPLIT_EN": 55,
+    "WORD_SPLIT": 10,
+    "ORPHAN_FRAGMENT": 70,
+    "SHORT_JUNK": 3,
+    "HIGH_WC_RATIO": 11
+   },
+   "state": "restructure",
+   "flags_per_item": 3.5
+  },
+  {
+   "id": "C2A5",
+   "items": 10,
+   "translated": 10,
+   "flags": 22,
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 5,
+    "ABRUPT_OPEN_EN": 5,
+    "TRUNCATED_OR_SPLIT_ES": 5,
+    "TRUNCATED_OR_SPLIT_EN": 3,
+    "ORPHAN_FRAGMENT": 4
+   },
+   "state": "restructure",
+   "flags_per_item": 2.2
+  },
+  {
+   "id": "C2A6",
+   "items": 27,
+   "translated": 27,
+   "flags": 29,
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 7,
+    "ABRUPT_OPEN_EN": 7,
+    "TRUNCATED_OR_SPLIT_ES": 5,
+    "TRUNCATED_OR_SPLIT_EN": 7,
+    "WORD_SPLIT": 1,
+    "ORPHAN_FRAGMENT": 2
+   },
+   "state": "restructure",
+   "flags_per_item": 1.07
+  },
+  {
+   "id": "C3P",
+   "items": 7,
+   "translated": 7,
+   "flags": 10,
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 2,
+    "TRUNCATED_OR_SPLIT_ES": 3,
+    "TRUNCATED_OR_SPLIT_EN": 2,
+    "EMBEDDED_FN": 1,
+    "ORPHAN_FRAGMENT": 1,
+    "ABRUPT_OPEN_EN": 1
+   },
+   "state": "restructure",
+   "flags_per_item": 1.43
+  },
+  {
+   "id": "C3A1",
+   "items": 75,
+   "translated": 75,
+   "flags": 181,
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 34,
+    "ABRUPT_OPEN_EN": 32,
+    "ORPHAN_FRAGMENT": 25,
+    "TRUNCATED_OR_SPLIT_ES": 41,
+    "TRUNCATED_OR_SPLIT_EN": 32,
+    "LOW_WC_RATIO": 3,
+    "HIGH_WC_RATIO": 2,
+    "EMBEDDED_FN": 11,
+    "SHORT_JUNK": 1
+   },
+   "state": "restructure",
+   "flags_per_item": 2.41
+  },
+  {
+   "id": "C3A2",
+   "items": 53,
+   "translated": 53,
+   "flags": 169,
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 34,
+    "ABRUPT_OPEN_EN": 34,
+    "TRUNCATED_OR_SPLIT_ES": 33,
+    "TRUNCATED_OR_SPLIT_EN": 33,
+    "SHORT_JUNK": 1,
+    "ORPHAN_FRAGMENT": 32,
+    "WORD_SPLIT": 2
+   },
+   "state": "restructure",
+   "flags_per_item": 3.19
+  },
+  {
+   "id": "C3A3",
+   "items": 21,
+   "translated": 21,
+   "flags": 67,
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 14,
+    "ABRUPT_OPEN_EN": 14,
+    "TRUNCATED_OR_SPLIT_ES": 13,
+    "TRUNCATED_OR_SPLIT_EN": 13,
+    "ORPHAN_FRAGMENT": 12,
+    "WORD_SPLIT": 1
+   },
+   "state": "restructure",
+   "flags_per_item": 3.19
+  },
+  {
+   "id": "C3A4",
+   "items": 114,
+   "translated": 114,
+   "flags": 404,
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 82,
+    "ABRUPT_OPEN_EN": 82,
+    "TRUNCATED_OR_SPLIT_ES": 80,
+    "TRUNCATED_OR_SPLIT_EN": 77,
+    "ORPHAN_FRAGMENT": 77,
+    "WORD_SPLIT": 5,
+    "SHORT_JUNK": 1
+   },
+   "state": "restructure",
+   "flags_per_item": 3.54
+  },
+  {
+   "id": "C3A5",
+   "items": 47,
+   "translated": 47,
+   "flags": 0,
+   "by_kind": {},
+   "state": "clean",
+   "flags_per_item": 0.0
+  },
+  {
+   "id": "C3A5b",
+   "items": 16,
+   "translated": 16,
+   "flags": 3,
+   "by_kind": {
+    "ORPHAN_FRAGMENT": 1,
+    "TRUNCATED_OR_SPLIT_ES": 2
+   },
+   "state": "minor",
+   "flags_per_item": 0.19
+  },
+  {
+   "id": "C3A6",
+   "items": 64,
+   "translated": 64,
+   "flags": 0,
+   "by_kind": {},
+   "state": "clean",
+   "flags_per_item": 0.0
+  },
+  {
+   "id": "APENDICE",
+   "items": 4,
+   "translated": 4,
+   "flags": 0,
+   "by_kind": {},
+   "state": "clean",
+   "flags_per_item": 0.0
+  },
+  {
+   "id": "AP1",
+   "items": 5,
+   "translated": 5,
+   "flags": 0,
+   "by_kind": {},
+   "state": "clean",
+   "flags_per_item": 0.0
+  },
+  {
+   "id": "AP2",
+   "items": 9,
+   "translated": 9,
+   "flags": 0,
+   "by_kind": {},
+   "state": "clean",
+   "flags_per_item": 0.0
+  },
+  {
+   "id": "AP3",
+   "items": 7,
+   "translated": 7,
+   "flags": 0,
+   "by_kind": {},
+   "state": "clean",
+   "flags_per_item": 0.0
+  },
+  {
+   "id": "AP4",
+   "items": 10,
+   "translated": 10,
+   "flags": 0,
+   "by_kind": {},
+   "state": "clean",
+   "flags_per_item": 0.0
+  },
+  {
+   "id": "AP5",
+   "items": 6,
+   "translated": 6,
+   "flags": 0,
+   "by_kind": {},
+   "state": "clean",
+   "flags_per_item": 0.0
+  },
+  {
+   "id": "AP6",
+   "items": 6,
+   "translated": 6,
+   "flags": 0,
+   "by_kind": {},
+   "state": "clean",
+   "flags_per_item": 0.0
+  },
+  {
+   "id": "AP7",
+   "items": 6,
+   "translated": 6,
+   "flags": 0,
+   "by_kind": {},
+   "state": "clean",
+   "flags_per_item": 0.0
+  },
+  {
+   "id": "AP8",
+   "items": 37,
+   "translated": 37,
+   "flags": 0,
+   "by_kind": {},
+   "state": "clean",
+   "flags_per_item": 0.0
+  },
+  {
+   "id": "AP9",
+   "items": 5,
+   "translated": 5,
+   "flags": 0,
+   "by_kind": {},
+   "state": "clean",
+   "flags_per_item": 0.0
+  }
+ ]
+}

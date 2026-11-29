@@ -1,0 +1,314 @@
+\caput{The General Theory of Relativity}{Gravitation as Geometry: The General Theory, 1907--1917}
+{Caeli enarrant gloriam Dei, et opera manuum ejus annuntiat firmamentum.}
+{The heavens shew forth the glory of God, and the firmament declareth the work of his hands.}
+{Ps.\ xviii.\ 2}
+\label{ch:gr}
+
+\quaestio{Where does this end?}{---Not in an immobile heaven, but in a spacetime whose very geometry is shaped by the matter it contains.}
+\initium{S}{pecial relativity} said nothing of gravitation, and Newton's law, with its instantaneous action at a distance, could not be fitted into it. In 1907, writing a review for the \emph{Jahrbuch der Radioaktivität und Elektronik} (4, 411), Einstein had what he later called ``the happiest thought of my life'': a man falling freely from a roof does not feel his own weight.
+
+\section{The Principle of Equivalence}
+Galileo had observed, and Eötvös had confirmed to one part in $10^{8}$ (1889; with Pekár and Fekete, 1922), that all bodies fall with the same acceleration. In Newton's theory this is the coincidence that \emph{inertial} mass (the $m$ of $F = ma$) equals \emph{gravitational} mass (the $m$ of $F = GMm/r^2$). Einstein elevated it to a principle.
+
+\begin{postulatum}[Principle of Equivalence]
+A frame of reference uniformly accelerated with acceleration $g$ is physically indistinguishable, in a sufficiently small region, from a frame at rest in a uniform gravitational field of strength $g$.
+\end{postulatum}
+
+\begin{aeq}{Gravitational Red-shift}{Einstein, 1907, 1911}\label{box:gravitational-red-shift}
+\begin{equation}
+\frac{\Delta\nu}{\nu} = -\frac{g h}{c^2} \;\;\longrightarrow\;\; \frac{\nu_\infty}{\nu_r} = \sqrt{1 - \frac{2GM}{rc^2}}.\label{eq:redshift}
+\end{equation}
+\fs{\cite{einstein1907}, \S\S19--20 (clock rates in a gravitational field); \cite{einstein1911}, \S3 (red-shift of solar lines, about 2 parts in $10^6$); exact form from the Schwarzschild metric, \cite{einstein1916}, \S22. First astronomical test: W.~S.~Adams, \emph{Proc.\ Natl.\ Acad.\ Sci.}\ 11, 382 (1925), Sirius B.}{Light climbing out of a gravitational field arrives with a lower frequency $\nu$ than it had when emitted; equivalently, clocks deeper in a gravitational potential run slower than clocks higher up. In a uniform field $g$, across a height $h$, the fractional shift is $gh/c^2$; near a mass $M$ the exact factor is $\sqrt{1 - 2GM/rc^2}$. The effect follows from the equivalence principle alone, before any theory of curved space: it shows that gravitation acts on time itself. It is the ingredient Bohr later used against Einstein in the photon-box debate (\eqref{eq:photonbox}).}
+\end{aeq}
+\begin{proof}[Derivatio]
+Let a light signal be sent upward through a height $h$ in a rocket accelerating at $g$ in free space. The signal takes time $t = h/c$; meanwhile the receiver gains velocity $v = gh/c$ and is receding from where the emitter was when the light left. The first-order Doppler shift is $\Delta\nu/\nu = -v/c = -gh/c^2$. By the principle of equivalence the same shift must occur for light climbing a height $h$ against gravity. With $gh = \Delta\Phi$, the difference of Newtonian potential, clocks lower in a potential run slower by the factor $1 + \Phi/c^2$. The exact Schwarzschild form on the right follows from \eqref{eq:schwarzschild} below.
+\end{proof}
+\begin{exemplum}{the Sun, and a white dwarf}
+At the Sun's surface, $GM_\odot/(R_\odot c^2) = 1.327\times10^{20}/(6.96\times10^8\times9.0\times10^{16}) = 2.12\times10^{-6}$. Solar lines should be shifted toward the red by this fraction---for a line at $550$\,nm, by $0.0012$\,nm, equivalent to a Doppler recession of $0.64$\,km/s, hard to disentangle from motions in the solar atmosphere. For a white dwarf such as Sirius~B, with roughly the Sun's mass in a body the size of the Earth, the shift is a hundred times larger; Adams's measurement of 1925 was the first astronomical test. On the Earth, light climbing a tower of $22.5$\,m is shifted by $gh/c^2 = 2.5\times10^{-15}$.
+\end{exemplum}
+
+Adams observed the red-shift of the white dwarf Sirius~B in 1925; laboratory confirmation awaited later decades.
+
+In 1911 (``Über den Einfluß der Schwerkraft auf die Ausbreitung des Lichtes,'' \emph{Ann.\ Phys.}\ 35, 898) Einstein used the same principle to predict that starlight grazing the Sun would be deflected by about $0.83''$. This, as it turned out, was only half the true value: it captured the effect of curved \emph{time} but not of curved \emph{space}.
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[scale=0.9]
+ \begin{scope}
+  \draw[ink,thick,fill=gilt!15] (0,0) rectangle (2.4,3.0);
+  \fill[ink] (1.2,0.25) circle (0.12); \draw[ink,thick] (1.2,0.13) -- (1.2,-0.0);
+  \draw[rubric,thick,domain=0:2.4,samples=30] plot (\x,{2.3-0.18*\x*\x}) ; \draw[rubric,arr] (2.25,{2.3-0.18*2.25*2.25}) -- (2.4,{2.3-0.18*2.4*2.4});
+  \node[font=\tiny,rubric] at (0.5,2.5) {light};
+  \draw[arr,thick] (1.2,-0.3) -- (1.2,-1.0) node[below,font=\scriptsize] {$g$};
+  \fill[gilt!70!black] (-0.6,-1.15) rectangle (3.0,-1.35); \node[font=\tiny] at (2.6,-1.6) {Earth};
+  \node[font=\scriptsize,align=center] at (1.2,-2.2) {(a) at rest in a\\gravitational field};
+ \end{scope}
+ \begin{scope}[xshift=4.3cm]
+  \draw[ink,thick,fill=gilt!15] (0,0) rectangle (2.4,3.0);
+  \fill[ink] (1.2,0.25) circle (0.12); \draw[ink,thick] (1.2,0.13) -- (1.2,-0.0);
+  \draw[rubric,thick,domain=0:2.4,samples=30] plot (\x,{2.3-0.18*\x*\x}); \draw[rubric,arr] (2.25,{2.3-0.18*2.25*2.25}) -- (2.4,{2.3-0.18*2.4*2.4});
+  \draw[arr,thick] (1.2,3.2) -- (1.2,3.9) node[above,font=\scriptsize] {$a = g$};
+  \foreach \x in {0.5,1.2,1.9}{\draw[gilt!80!black,thick,decorate,decoration={snake,amplitude=1pt,segment length=4pt}] (\x,-0.05) -- (\x,-0.8);}
+  \node[font=\scriptsize,align=center] at (1.2,-2.2) {(b) accelerated in\\empty space};
+ \end{scope}
+ \begin{scope}[xshift=8.6cm]
+  \draw[ink,thick,fill=gilt!15] (0,0) rectangle (2.4,3.0);
+  \fill[ink] (1.2,1.5) circle (0.12);
+  \draw[rubric,thick,arr] (0,2.3) -- (2.4,2.3);
+  \draw[faded,dashed,arr] (1.2,-0.3) -- (1.2,-1.0); \draw[faded,dashed,arr] (2.8,1.5) -- (2.8,0.8);
+  \node[font=\scriptsize,align=center] at (1.2,-2.2) {(c) falling freely:\\no gravity felt};
+ \end{scope}
+\end{tikzpicture}
+\caption{Einstein's principle of equivalence. In (a) the box rests on the Earth; in (b) it is accelerated at $g$ by a rocket far from any mass. No experiment inside can tell them apart: in both, a released body falls to the floor, and a horizontal light ray, crossing the box in a finite time, curves downward. In (c) the box falls freely; body and light move uniformly in straight lines, as in empty space. Gravity can be transformed away locally---but only locally.}
+\label{fig:equivalence}
+\end{figure}
+
+\section{The Geometry of Riemann}
+If gravity is indistinguishable from acceleration, it can be ``transformed away'' locally but not globally: two freely falling bodies on opposite sides of the Earth accelerate toward each other. Einstein came to see, with the help of his friend the mathematician Marcel Grossmann (``Entwurf'', 1913), that this is the signature of \emph{curvature}, and that the required mathematics had been created by Gauss (1827) for surfaces, by Riemann (1854) for spaces of any dimension, and developed into the \emph{absolute differential calculus} by Christoffel (1869), Ricci-Curbastro and Levi-Civita (1900). Its essentials are proved in Appendix~\ref{app:tensor}; we state what is needed.
+
+\begin{definitio}
+A \emph{Riemannian} (strictly, pseudo-Riemannian) manifold is a space with coordinates $x^\mu$ in which the infinitesimal interval is given by a symmetric \emph{metric tensor} $g_{\mu\nu}(x)$:
+\begin{equation}
+\dd s^2 = g_{\mu\nu}(x)\,\dd x^\mu\dd x^\nu.\label{eq:metric}
+\end{equation}
+\end{definitio}
+In special relativity $g_{\mu\nu} = \eta_{\mu\nu}$ everywhere. Einstein's hypothesis: \emph{the gravitational field is the metric}. Its ten components replace Newton's single potential $\Phi$.
+
+\subsection{Geodesics}
+A freely falling body follows the straightest possible path---a \emph{geodesic}---which extremizes the proper time.
+
+\begin{aeq}{Geodesic Equation}{Christoffel, 1869; Einstein, 1913}\label{box:geodesic-equation}
+\begin{equation}
+\frac{\dd^2x^\lambda}{\dd\tau^2} + \Gamma^\lambda{}_{\mu\nu}\,\frac{\dd x^\mu}{\dd\tau}\frac{\dd x^\nu}{\dd\tau} = 0,\qquad \Gamma^\lambda{}_{\mu\nu} = \tfrac12 g^{\lambda\sigma}\big(\partial_\mu g_{\sigma\nu} + \partial_\nu g_{\sigma\mu} - \partial_\sigma g_{\mu\nu}\big).\label{eq:geodesic}
+\end{equation}
+\fs{The connection coefficients: \cite{christoffel1869}, eq.~(2); their use for parallel transport: \cite{levicivita1917}. As the law of motion under gravity: A.~Einstein and M.~Grossmann, \emph{Entwurf einer verallgemeinerten Relativitätstheorie} (Leipzig, 1913), \S2; and \cite{einstein1916}, \S13.}{$x^\lambda(\tau)$ is the world-line of a freely falling body as a function of its proper time. The first term is its four-dimensional acceleration; the second, built from the Christoffel symbols $\Gamma^\lambda{}_{\mu\nu}$ (combinations of first derivatives of the metric $g_{\mu\nu}$), represents what Newton called the gravitational force. The equation states that a body subject only to gravity follows the straightest possible path---a \emph{geodesic}---in curved spacetime, extremizing its proper time. Gravity is thereby no longer a force acting in space, but the geometry of spacetime itself determining the natural motion.}
+\end{aeq}
+\begin{proof}[Derivatio]
+Extremize $\int L\,\dd\tau$ with $L = \tfrac12 g_{\mu\nu}\dot x^\mu\dot x^\nu$, where $\dot{} = \dd/\dd\tau$ (this Lagrangian has the same extremals as the proper time itself when $\tau$ is an affine parameter). The Euler--Lagrange equations (Appendix~\ref{app:variation}) are
+\[
+\tdiff{}{\tau}\Big(\pd{L}{\dot x^\sigma}\Big) = \pd{L}{x^\sigma}:\qquad \tdiff{}{\tau}\big(g_{\sigma\nu}\dot x^\nu\big) = \tfrac12\,\partial_\sigma g_{\mu\nu}\,\dot x^\mu\dot x^\nu.
+\]
+Expanding the left, $g_{\sigma\nu}\ddot x^\nu + \partial_\mu g_{\sigma\nu}\,\dot x^\mu\dot x^\nu$. Symmetrizing the second term in $\mu,\nu$ as $\tfrac12(\partial_\mu g_{\sigma\nu} + \partial_\nu g_{\sigma\mu})\dot x^\mu\dot x^\nu$ and multiplying through by the inverse metric $g^{\lambda\sigma}$ gives \eqref{eq:geodesic}.
+\end{proof}
+\begin{exemplum}{recovering Newton's falling stone}
+For a stone released from rest near the Earth, all components of $\dd x^\mu/\dd\tau$ vanish except $\dd x^0/\dd\tau \approx c$. The geodesic equation reduces to $\ddot x^i = -\Gamma^i{}_{00}c^2$. In the weak static field $g_{00} = -(1 + 2\Phi/c^2)$, one finds $\Gamma^i{}_{00} = \partial_i\Phi/c^2$, so $\ddot{\vect x} = -\nabla\Phi$. With $\Phi = -GM/r$ this is $\ddot{\vect x} = -GM\hat{\vect r}/r^2$: the stone falls at $9.8$\,m/s$^2$ because it follows the straightest path in a spacetime whose time-component is slightly curved.
+\end{exemplum}
+
+The Christoffel symbols $\Gamma$ play the part of the gravitational \emph{force}; the metric that of the \emph{potential}. In the Newtonian limit---slow motion, weak static field, $g_{00} \approx -(1 + 2\Phi/c^2)$---the only surviving component is $\Gamma^i{}_{00} \approx \partial_i\Phi/c^2$, and \eqref{eq:geodesic} reduces to $\ddot{\vect x} = -\nabla\Phi$, Newton's law of motion under gravity.
+
+\subsection{Curvature}
+Curvature is measured by the failure of vectors to return unchanged when carried around a small closed loop. Its measure is the Riemann tensor:
+\begin{aeq}{Riemann Curvature Tensor}{Riemann, 1854; Christoffel, 1869}\label{box:riemann-curvature-tensor}
+\begin{equation}
+R^\rho{}_{\sigma\mu\nu} = \partial_\mu\Gamma^\rho{}_{\nu\sigma} - \partial_\nu\Gamma^\rho{}_{\mu\sigma} + \Gamma^\rho{}_{\mu\lambda}\Gamma^\lambda{}_{\nu\sigma} - \Gamma^\rho{}_{\nu\lambda}\Gamma^\lambda{}_{\mu\sigma}.\label{eq:riemann}
+\end{equation}
+\fs{\cite{riemann1854} (the idea of curvature of an $n$-dimensional manifold); \cite{christoffel1869} (the four-index symbols); \cite{ricci1900}; in gravitation: \cite{einstein1916}, \S12.}{$R^\rho{}_{\sigma\mu\nu}$ measures the curvature of a space at a point. Operationally, if a vector is carried parallel to itself around a small closed loop spanning the directions $\mu$ and $\nu$, it returns rotated; the Riemann tensor gives the amount of rotation per unit area. It is built from the Christoffel symbols and their derivatives, i.e.\ from first and second derivatives of the metric. It vanishes everywhere if and only if the space is flat. In general relativity it describes the tidal forces by which neighbouring free-falling bodies accelerate toward or away from one another.}
+\end{aeq}
+It vanishes identically if and only if the space is flat (Riemann, 1861). Contracting gives the Ricci tensor $R_{\mu\nu} = R^\lambda{}_{\mu\lambda\nu}$ and the scalar curvature $R = g^{\mu\nu}R_{\mu\nu}$. The \emph{contracted Bianchi identity} (Appendix~\ref{app:tensor}; Bianchi 1902, anticipated by Voss 1880) states that
+\begin{equation}
+\nabla_\mu\Big(R^{\mu\nu} - \tfrac12 g^{\mu\nu}R\Big) = 0\label{eq:bianchi}
+\end{equation}
+identically, for every metric.
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[scale=0.95]
+ \begin{scope}
+  \shade[ball color=gilt!35,opacity=0.9] (0,0) circle (1.8);
+  \draw[ink] (0,0) circle (1.8);
+  \draw[ink!60] (-1.8,0) arc (180:360:1.8 and 0.45); \draw[ink!40,dashed] (1.8,0) arc (0:180:1.8 and 0.45);
+  \draw[rubric,thick] (0,1.8) .. controls (-0.6,1.1) and (-1.2,0.3) .. (-1.25,-0.32);
+  \draw[rubric,thick] (-1.25,-0.32) arc (190:350:1.27 and 0.32);
+  \draw[rubric,thick] (1.25,-0.32) .. controls (1.2,0.3) and (0.6,1.1) .. (0,1.8);
+  \draw[ink,thick,arr] (0,1.8) -- (-0.55,1.95); \draw[ink,thick,arr] (-1.25,-0.32) -- (-1.15,-0.85);
+  \draw[ink,thick,arr] (1.25,-0.32) -- (1.85,-0.38); \draw[ink,thick,arr] (0.06,1.84) -- (0.62,1.95);
+  \node[font=\tiny] at (-0.85,2.15) {start}; \node[font=\tiny] at (0.95,2.15) {return};
+  \node[font=\scriptsize,align=center] at (0,-2.4) {(a) parallel transport round a\\geodesic triangle rotates the vector};
+ \end{scope}
+ \begin{scope}[xshift=5.6cm,yshift=0.3cm]
+  \foreach \r in {0.55,0.8,1.1,1.45,1.85,2.3}{\pgfmathsetmacro{\h}{-1.6+1.1*sqrt(\r-0.5)}
+    \draw[ink!60] (0,\h) ellipse ({\r} and {0.28*\r});}
+  \draw[rubric,thick,domain=0.5:2.3,samples=50,variable=\r] plot ({\r},{-1.6+1.1*sqrt(\r-0.5)});
+  \draw[rubric,thick,domain=0.5:2.3,samples=50,variable=\r] plot ({-\r},{-1.6+1.1*sqrt(\r-0.5)});
+  \fill[gilt!80!black] (0,-1.75) circle (0.22);
+  \node[font=\tiny,anchor=west] at (2.35,-0.15) {far away: nearly flat};
+  \node[font=\tiny,anchor=west] at (0.6,-1.75) {$r = r_s$};
+  \node[font=\scriptsize,align=center] at (0,-2.7) {(b) Flamm's paraboloid: the spatial\\geometry of the Schwarzschild field};
+ \end{scope}
+\end{tikzpicture}
+\caption{Two pictures of curvature. (a) On a sphere, a vector carried parallel to itself from the pole down a meridian, along the equator, and back up another meridian returns rotated by an angle equal to the area of the triangle divided by $R^2$. The Riemann tensor \eqref{eq:riemann} measures this rotation per unit area; it vanishes only in flat space. (b) The geometry of the plane $\theta = \pi/2$ at fixed $t$ in the Schwarzschild solution, embedded in a flat three-dimensional space (L.~Flamm, \emph{Phys.\ Z.}\ 17, 448, 1916). Radial distances near the mass are longer than in flat space; the surface flattens at large $r$. (Only the shape of space is shown; most of the gravitational effect on slow bodies comes from the curvature of time, $g_{00}$.)}
+\label{fig:curvature}
+\end{figure}
+
+\section{The Field Equations}
+Einstein sought an equation of the form \emph{(curvature) = (source)}. The source of gravitation in relativity cannot be mass alone, since mass is a form of energy and energy is the time-component of a four-vector. It must be the \emph{energy--momentum tensor} $T^{\mu\nu}$, which satisfies the local conservation law $\nabla_\mu T^{\mu\nu} = 0$. The left side must therefore be a tensor built from the metric and its first two derivatives whose divergence vanishes identically. By \eqref{eq:bianchi} the Einstein tensor $G_{\mu\nu} = R_{\mu\nu} - \tfrac12 g_{\mu\nu}R$ has precisely this property. After three years of false starts, Einstein presented the final equations to the Prussian Academy on 25 November 1915. David Hilbert submitted a variational derivation of equivalent equations five days earlier.
+
+\begin{aeq}{Einstein Field Equations}{Einstein, 25 Nov.\ 1915; Hilbert, 1915}\label{box:einstein-field-equations}
+\begin{equation}
+R_{\mu\nu} - \frac12 g_{\mu\nu}R = \frac{8\pi G}{c^4}\,T_{\mu\nu}.\label{eq:efe}
+\end{equation}
+\fs{\cite{einstein1915b} (presented 25 Nov.\ 1915), eq.~(2a) in the form $R_{\mu\nu} = -\kappa(T_{\mu\nu} - \tfrac12g_{\mu\nu}T)$; systematic presentation in \cite{einstein1916}, \S\S14--16. Variational derivation: \cite{hilbert1915} (submitted 20 Nov.\ 1915). The contracted Bianchi identity that makes them consistent: \cite{bianchi1902}.}{The left side, the \emph{Einstein tensor} $G_{\mu\nu} = R_{\mu\nu} - \tfrac12g_{\mu\nu}R$, measures the curvature of spacetime; the right side, the \emph{energy--momentum tensor} $T_{\mu\nu}$, describes the density and flow of energy and momentum of matter and radiation. The equation reads: matter tells spacetime how to curve. These are ten coupled non-linear partial differential equations for the ten components of the metric. The constant $8\pi G/c^4 \approx 2\times10^{-43}$\,s$^2$/(kg\,m) is extremely small, which is why enormous masses are needed to produce measurable curvature; in the weak-field limit the equations reduce to Newton's $\nabla^2\Phi = 4\pi G\rho$.}
+\end{aeq}
+
+\paragraph{Foundation.} The equation is not derived from any deeper physical law. It is fixed by four requirements: general covariance (it must be a tensor equation); compatibility with the conservation of energy--momentum; that it be of second differential order in $g_{\mu\nu}$, as Poisson's equation is in $\Phi$; and that it reduce to Newtonian gravitation in the weak-field limit. Hilbert obtained it from the action principle $\delta\!\int R\sqrt{-g}\,\dd^4x = 0$ (plus matter terms). The constant $8\pi G/c^4$ is then fixed by the Newtonian limit: for static dust, $T_{00} \approx \rho c^2$, and the $00$-component of \eqref{eq:efe} becomes $\nabla^2\Phi = 4\pi G\rho$, Poisson's equation.
+\begin{exemplum}{how weak the curvature of ordinary matter is}
+Inside the Earth, mean density $\rho = 5500$\,kg/m$^3$, the field equations give a curvature of order $8\pi G\rho/c^2 = 1.0\times10^{-20}$\,m$^{-2}$, corresponding to a radius of curvature of about $10^{10}$\,m---some $1500$ times the Earth's radius. Space inside the Earth is thus almost flat, which is why Euclid and Newton served so well. Curvature becomes strong only when the radius of a body approaches its Schwarzschild radius, as for the collapsed stars studied by Oppenheimer and Snyder (1939).
+\end{exemplum}
+
+
+\section{The Schwarzschild Solution and the Three Classical Tests}
+Within weeks Karl Schwarzschild, serving as an artillery officer on the Russian front, found the exact field outside a spherical mass (\emph{Sitzungsber.\ Preuss.\ Akad.}, January 1916). He died of illness in May of that year.
+
+\begin{aeq}{Schwarzschild Metric}{Schwarzschild, 1916}\label{box:schwarzschild-metric}
+\begin{equation}
+\dd s^2 = -\Big(1 - \frac{r_s}{r}\Big)c^2\dd t^2 + \Big(1 - \frac{r_s}{r}\Big)^{-1}\dd r^2 + r^2\dd\Omega^2,\quad r_s = \frac{2GM}{c^2}.\label{eq:schwarzschild}
+\end{equation}
+\fs{\cite{schwarzschild1916}, in somewhat different radial coordinates; the form given here is due to J.~Droste, \emph{Proc.\ Kon.\ Akad.\ Wetensch.\ Amsterdam} 19, 197 (1917), and H.~Weyl (1917). Birkhoff's theorem on its uniqueness: G.~D.~Birkhoff, \emph{Relativity and Modern Physics} (Cambridge, Mass., 1923).}{This is the exact geometry of empty spacetime outside a spherical, non-rotating mass $M$ such as the Sun. Its coefficients show two effects. The factor $(1 - r_s/r)$ multiplying $c^2\dd t^2$ makes clocks run slow near the mass (the red-shift); the factor $(1 - r_s/r)^{-1}$ multiplying $\dd r^2$ means that radial distances are stretched---space itself is curved. The \emph{Schwarzschild radius} $r_s = 2GM/c^2$ is about $3$\,km for the Sun, far inside its surface, so the corrections there are of order $10^{-6}$. All three classical tests of general relativity are computed from this metric.}
+\end{aeq}
+\begin{exemplum}{Schwarzschild radii, and clocks on the Sun}
+$r_s = 2GM/c^2$ is $2.95$\,km for the Sun and $8.9$\,mm for the Earth. A clock on the Sun's surface runs slow relative to a distant clock by the factor $\sqrt{1 - r_s/R_\odot} = \sqrt{1 - 4.24\times10^{-6}} = 1 - 2.12\times10^{-6}$, losing about $67$ seconds a year. A clock on the Earth's surface loses $0.7\times10^{-9}$ of its rate relative to one far away---about $22$ milliseconds a year.
+\end{exemplum}
+
+Here $\dd\Omega^2 = \dd\theta^2 + \sin^2\theta\,\dd\phi^2$ is the element of solid angle.
+
+\subsection{The perihelion of Mercury}
+Le Verrier had found in 1859 that the perihelion of Mercury advances by about $43''$ per century more than Newtonian perturbations by the other planets can account for (corrected value by Newcomb, 1882). On 18 November 1915 Einstein computed this anomaly from his theory and found exact agreement. He wrote to Ehrenfest that for some days he was beside himself with joyous excitement.
+
+\begin{aeq}{Relativistic Orbit Equation and Perihelion Advance}{Einstein, 1915}\label{box:relativistic-orbit-equation-and-perihelion-advance}
+\begin{equation}
+\frac{\dd^2u}{\dd\phi^2} + u = \frac{GM}{h^2} + \frac{3GM}{c^2}u^2,\qquad \delta\phi = \frac{6\pi GM}{c^2a(1-e^2)}\ \text{per orbit}.\label{eq:perihelion}
+\end{equation}
+\fs{\cite{einstein1915a}, eq.~(14) for the advance, $\varepsilon = 24\pi^3a^2/[T^2c^2(1-e^2)]$ (equivalent to the form given here by Kepler's third law), and $43''$ per century for Mercury. The anomaly itself: U.~J.~J.~Le Verrier, \emph{C.\ R.\ Acad.\ Sci.}\ 49, 379 (1859); S.~Newcomb, \emph{Astron.\ Papers Amer.\ Ephemeris} 1 (1882).}{$u = 1/r$ is the reciprocal distance of a planet from the Sun and $\phi$ its angular position; $h$ is its angular momentum per unit mass. Without the final term the equation is Newton's, whose solutions are closed ellipses. The extra term $3GMu^2/c^2$, arising from the curvature of space and time near the Sun, is minute but cumulative: it makes the ellipse rotate slowly in its own plane, so that the point of closest approach (the perihelion) advances by $\delta\phi$ each orbit. The effect is largest for a planet that is close to the Sun ($a$ small) and on an eccentric orbit ($e$ large)---Mercury.}
+\end{aeq}
+\begin{proof}[Derivatio]
+For motion in the plane $\theta = \pi/2$ the metric \eqref{eq:schwarzschild} is independent of $t$ and $\phi$, so by Noether's theorem (Appendix~\ref{app:noether}) there are two conserved quantities: $(1 - r_s/r)c^2\dot t = \mathcal E$ and $r^2\dot\phi = h$. The condition $g_{\mu\nu}\dot x^\mu\dot x^\nu = -c^2$ gives
+\[
+\dot r^2 + \Big(1 - \frac{r_s}{r}\Big)\Big(c^2 + \frac{h^2}{r^2}\Big) = \frac{\mathcal E^2}{c^2}.
+\]
+Put $u = 1/r$, so $\dot r = -h\,\dd u/\dd\phi$. Then
+\[
+h^2\Big(\tdiff{u}{\phi}\Big)^2 + (1 - r_su)(c^2 + h^2u^2) = \text{const}.
+\]
+Differentiating with respect to $\phi$ and dividing by $2h^2\,\dd u/\dd\phi$ yields \eqref{eq:perihelion}, with $r_s c^2/2 = GM$. Without the last term this is Newton's equation, with solution $u_0 = (GM/h^2)(1 + e\cos\phi)$, an ellipse. Treating $3GMu^2/c^2$ as a perturbation, the resonant part of the forcing gives
+\[
+u \approx \frac{GM}{h^2}\Big[1 + e\cos\big((1 - \varepsilon)\phi\big)\Big],\qquad \varepsilon = \frac{3G^2M^2}{h^2c^2}.
+\]
+Perihelion recurs when $(1 - \varepsilon)\phi = 2\pi$, i.e.\ after $\phi \approx 2\pi(1 + \varepsilon)$. The advance per orbit is $2\pi\varepsilon = 6\pi G^2M^2/(h^2c^2)$, and with $h^2 = GMa(1-e^2)$ this is the stated $\delta\phi$.
+\end{proof}
+\begin{exemplum}{Mercury, Venus and the Earth}
+With $6\pi GM_\odot/c^2 = 2.78\times10^4$\,m, the advance per orbit is $\delta\phi = 2.78\times10^4\,\text{m}/[a(1 - e^2)]$.
+\begin{center}\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+& $a$ ($10^{10}$\,m) & $e$ & orbits/century & $\delta\phi$ per orbit & per century\\
+\midrule
+Mercury & $5.79$ & $0.206$ & $415.2$ & $5.02\times10^{-7}$ & $43.0''$\\
+Venus & $10.82$ & $0.007$ & $162.6$ & $2.57\times10^{-7}$ & $8.6''$\\
+Earth & $14.96$ & $0.017$ & $100.0$ & $1.86\times10^{-7}$ & $3.8''$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Only Mercury's advance was large enough, and its eccentric orbit well enough observed, to serve as a test in 1915.
+\end{exemplum}
+
+
+For Mercury, $GM_\odot = 1.327\times10^{20}$\,m$^3$s$^{-2}$, $a = 5.79\times10^{10}$\,m, $e = 0.2056$: $\delta\phi = 5.02\times10^{-7}$\,rad per orbit. Mercury completes $415.2$ orbits per century, giving $2.08\times10^{-4}$\,rad $= 43.0''$ per century.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.0]
+\begin{scope}
+ \draw[gilt!70!black,thick,domain=0:1440,samples=400,smooth,variable=\t]
+   plot ({0.62/(1+0.5*cos(0.93*\t))*cos(\t)},{0.62/(1+0.5*cos(0.93*\t))*sin(\t)});
+ \fill[rubric] (0,0) circle (3pt);
+ \foreach \k in {0,1,2,3}{\pgfmathsetmacro{\ang}{360*\k/0.93}
+   \fill[ink] ({0.413*cos(\ang)},{0.413*sin(\ang)}) circle (1.3pt);}
+ \node[font=\scriptsize,align=center] at (-0.3,-2.0) {(a) Precessing orbit\\(advance grossly exaggerated)};
+\end{scope}
+\begin{scope}[xshift=4.6cm]
+ \fill[gilt!60] (0,0) circle (0.75); \node[font=\scriptsize] at (0,0) {Sun};
+ \draw[rubric,thick] (-2.4,1.25) .. controls (-0.6,0.86) and (0.6,0.86) .. (2.4,1.25);
+ \draw[faded,dashed] (2.4,1.25) -- (-2.4,0.42);
+ \fill[ink] (-2.55,1.29) circle (1.5pt) node[above right,font=\scriptsize] {true};
+ \fill[ink!40] (-2.55,0.40) circle (1.5pt) node[below,font=\scriptsize] {apparent};
+ \draw[ink] (2.45,1.1) rectangle (2.75,1.4); \node[font=\scriptsize,right] at (2.75,1.25) {Earth};
+ \draw[|<->|,faded] (0,0.75) -- (0,0.92); \node[font=\scriptsize,left] at (-0.05,1.15) {$b\approx R_\odot$};
+ \node[font=\scriptsize,align=center] at (0,-2.0) {(b) Deflection of starlight:\\$\alpha = 4GM/(c^2b)$};
+\end{scope}
+\end{tikzpicture}
+\caption{The first two classical tests. (a) The ellipse of a planet does not close; its perihelion (black points) advances slowly. (b) Light from a star grazing the Sun is bent toward it, so that the star appears displaced outward from the Sun's disc; the effect can be observed only during a total eclipse.}
+\label{fig:tests}
+\end{figure}
+
+\subsection{The deflection of light}
+
+\begin{aeq}{Deflection of Light by the Sun}{Einstein, 1915; Eddington et al., 1919}\label{box:deflection-of-light-by-the-sun}
+\begin{equation}
+\alpha = \frac{4GM}{c^2 b} = \frac{2r_s}{b}\;\approx\;1.75''\ \text{at the solar limb}.\label{eq:deflection}
+\end{equation}
+\fs{Half-value $0.83''$: \cite{einstein1911}, \S4. Full value $1.7''$: \cite{einstein1915a}, end of paper, and \cite{einstein1916}, \S22. Observation: \cite{dyson1920}, pp.\ 291--333.}{$\alpha$ is the angle through which a light ray is bent in passing a mass $M$ at closest distance $b$ (the impact parameter). For a ray grazing the Sun, $b$ equals the solar radius and $\alpha = 1.75$ seconds of arc---about the width of a coin seen from two kilometres. Half of the bending can be understood from the equivalence principle (light ``falls'' like any body), half from the curvature of space ($g_{rr}$). The prediction that the total is \emph{twice} the Newtonian corpuscular value distinguished Einstein's theory sharply from alternatives and made the 1919 eclipse a crucial experiment.}
+\end{aeq}
+\paragraph{Foundation.} For a light ray $\dd s^2 = 0$ and the orbit equation becomes $u'' + u = 3GMu^2/c^2$. The zeroth-order solution is the straight line $u_0 = \sin\phi/b$; substituting it into the right-hand side gives $u'' + u = (3GM/c^2b^2)\sin^2\phi = (3GM/2c^2b^2)(1 - \cos2\phi)$, whose particular solution is $(GM/c^2b^2)(1 + \cos^2\phi)$. Hence
+\[
+u = \frac{\sin\phi}{b} + \frac{GM}{c^2b^2}\big(1 + \cos^2\phi\big).
+\]
+Setting $u = 0$ at the asymptotes $\phi \approx -\delta$ and $\phi \approx \pi + \delta$ (with $\sin\phi \approx \mp\delta$, $\cos^2\phi \approx 1$) gives $\delta = 2GM/(c^2b)$ at each end, total $\alpha = 4GM/(c^2b)$. Half arises from $g_{00}$ (Einstein's 1911 result), half from the spatial curvature $g_{rr}$. With $b = R_\odot = 6.96\times10^8$\,m, $\alpha = 8.48\times10^{-6}$\,rad $= 1.75''$.
+\begin{exemplum}{the Sun and Jupiter}
+For a ray grazing the Sun, $\alpha = 4GM_\odot/(c^2R_\odot) = 4\times1.327\times10^{20}/(9.0\times10^{16}\times6.96\times10^8) = 8.48\times10^{-6}$\,rad $= 1.75''$. For a star seen at five solar radii from the Sun's centre the deflection falls as $1/b$ to $0.35''$. For Jupiter ($GM = 1.27\times10^{17}$\,m$^3$s$^{-2}$, $R = 7.15\times10^7$\,m) the grazing deflection is only $0.016''$: beyond reach of the instruments of 1919.
+\end{exemplum}
+
+
+The prediction was tested at the total eclipse of 29 May 1919 by two British expeditions organized by Frank Dyson and Arthur Eddington, to Sobral in Brazil and to the island of Príncipe off West Africa. They reported $1.98'' \pm 0.12''$ (Sobral) and $1.61'' \pm 0.30''$ (Príncipe) (\emph{Phil.\ Trans.\ R.\ Soc.}\ A 220, 291, 1920). The announcement at the joint meeting of the Royal Society and the Royal Astronomical Society on 6 November 1919 made Einstein famous overnight.
+
+\section{The Universe as a Whole}
+In 1917 (``Kosmologische Betrachtungen zur allgemeinen Relativitätstheorie'') Einstein applied his equations to the universe, assuming it static. To prevent collapse he added a term:
+\begin{aeq}{Field Equations with Cosmological Constant}{Einstein, 1917}\label{box:field-equations-with-cosmological-constant}
+\begin{equation}
+R_{\mu\nu} - \tfrac12 g_{\mu\nu}R + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu}.\label{eq:lambda}
+\end{equation}
+\fs{\cite{einstein1917}, \S4, eq.~(13a). Einstein's later rejection of the term: \emph{Sitzungsber.\ Preuss.\ Akad.}\ (1931), 235.}{Einstein's field equations with an added term $\Lambda g_{\mu\nu}$. Mathematically it is the only additional term that keeps the equations of second order and their divergence zero. Physically $\Lambda$ acts as a uniform repulsion (for $\Lambda > 0$) proportional to distance, negligible within the solar system but significant on the scale of the universe. Einstein introduced it to permit a static universe; once the expansion was established he abandoned it, though it remains a permissible constant of the theory.}
+\end{aeq}
+Alexander Friedmann (\emph{Z.\ Phys.}\ 10, 377, 1922) showed that the equations without the static assumption admit expanding and contracting solutions. Independently, in 1927, the Abbé Georges Lemaître of the Catholic University of Louvain, priest and physicist, derived the expanding solution and connected it with the recession of the spiral nebulae (\emph{Annales de la Société Scientifique de Bruxelles} 47A, 49), two years before Edwin Hubble's observational law (\emph{PNAS} 15, 168, 1929).
+
+\begin{aeq}{Friedmann--Lemaître Equation}{Friedmann, 1922; Lemaître, 1927}\label{box:friedmann-lema-tre-equation}
+\begin{equation}
+\Big(\frac{\dot a}{a}\Big)^2 = \frac{8\pi G}{3}\rho - \frac{kc^2}{a^2} + \frac{\Lambda c^2}{3},\qquad v = H_0\,d\ \ (H_0 = \dot a/a).\label{eq:friedmann}
+\end{equation}
+\fs{\cite{friedmann1922} (the case of positive curvature; negative curvature in \emph{Z.\ Phys.}\ 21, 326, 1924); \cite{lemaitre1927}, with the velocity--distance relation and a numerical value of the expansion rate; observational law: \cite{hubble1929}. The cosmological constant: \cite{einstein1917}, eq.~(13a).}{$a(t)$ is the \emph{scale factor}, the relative size of the universe at time $t$; $\dot a/a$ is its fractional rate of expansion, today's value being Hubble's constant $H_0$. The equation balances this expansion rate against three contributions: the density of matter and radiation $\rho$ (which tends to slow it), the spatial curvature $k = +1, 0, -1$ (closed, flat, or open space), and the cosmological constant $\Lambda$ (a uniform tendency to accelerate). It is the $00$-component of Einstein's field equations for a homogeneous, isotropic universe. Its consequence for nearby galaxies, $v = H_0d$, says that recession velocity is proportional to distance---the signature of uniform expansion.}
+\end{aeq}
+\paragraph{Foundation.} Deduced from \eqref{eq:lambda} by assuming the universe homogeneous and isotropic, which fixes the metric to the form $\dd s^2 = -c^2\dd t^2 + a(t)^2\,\dd\Sigma_k^2$, where $\dd\Sigma_k^2$ is a space of constant curvature $k = +1, 0, -1$. The $00$-component of the field equations then gives \eqref{eq:friedmann}. Its linear consequence for nearby galaxies is the velocity--distance law.
+\begin{exemplum}{Hubble's constant and the age of the universe}
+Hubble's value of 1929 was $H_0 \approx 500$\,km\,s$^{-1}$ per megaparsec (Lemaître's of 1927, $625$). A galaxy $2$\,Mpc away would then recede at $1000$\,km/s. The ``Hubble time'' $1/H_0 = (3.09\times10^{19}\ \text{km})/(500\ \text{km/s}) = 6.2\times10^{16}$\,s $\approx 2.0\times10^9$ years---less than the age of the Earth's oldest rocks as estimated from radioactivity, a contradiction that troubled cosmology until Baade revised the distance scale in 1952. For a flat universe of matter the age is $\tfrac23$ of $1/H_0$, making the conflict worse.
+\end{exemplum}
+
+
+In 1931 Lemaître proposed in \emph{Nature} (127, 706) that the world began from a single ``primeval atom'', a quantum of extreme density whose disintegration began space and time---the first union of cosmology with the quantum theory.
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}
+\begin{axis}[width=0.86\textwidth,height=5.4cm,xmin=0,xmax=7,ymin=0,ymax=3.2,axis lines=left,
+  xlabel={time $t$ (arbitrary units)},ylabel={scale factor $a(t)$},ticks=none,label style={font=\small},
+  axis background/.style={fill=white!40!parchment},legend style={font=\scriptsize,draw=none,fill=none,at={(0.02,0.98)},anchor=north west}]
+\addplot[ink,thick,domain=0:3.2,samples=120,variable=\e] ({0.5*(\e-sin(deg(\e)))},{0.5*(1-cos(deg(\e)))*1.0});
+\addplot[gilt!80!black,thick,domain=0:7,samples=120] {0.83*x^(2/3)};
+\addplot[rubric,thick,domain=0:2.3,samples=120,variable=\e] ({0.5*(sinh(\e)-\e)},{0.5*(cosh(\e)-1)});
+\addplot[ink,thick,domain=3.1:6.283,samples=120,variable=\e] ({0.5*(\e-sin(deg(\e)))},{0.5*(1-cos(deg(\e)))*1.0});
+\legend{closed ($k=+1$),flat ($k=0$),open ($k=-1$)}
+\node[font=\tiny,anchor=west] at (axis cs:3.2,0.15) {recollapse};
+\end{axis}
+\end{tikzpicture}
+\caption{Solutions of the Friedmann--Lemaître equation \eqref{eq:friedmann} for a universe of pressureless matter with $\Lambda = 0$. All begin from $a = 0$ a finite time ago. A closed universe ($k = +1$) expands to a maximum and recollapses along a cycloid; a flat one ($k = 0$) expands forever as $t^{2/3}$; an open one ($k = -1$) expands forever, ever more nearly at constant rate. Friedmann (1922, 1924) found all three; Lemaître (1927) connected expansion with the recession of the nebulae, and in 1931 proposed that the initial state was a single ``primeval atom''.}
+\label{fig:friedmann}
+\end{figure}
+
+\begin{scholium}[Historical]
+In his address \emph{Un'Ora} to the Pontifical Academy of Sciences (22 November 1951), Pope Pius XII discussed the expansion of the universe as bearing upon the question of a beginning of the world. Lemaître himself is reported to have urged that the physical hypothesis of a beginning be kept distinct from the theological doctrine of creation, which is not a physical event among others. The two positions are recorded here as historical facts bearing on any reconciliation, not as a judgement between them.
+\end{scholium}
+
+\begin{notanda}
+The general theory changes the status of space and time from a fixed stage to a dynamical participant: the metric both acts on matter (geodesics) and is acted upon by it (field equations). Whether spacetime thereby becomes a \emph{substance}, or remains a system of \emph{relations} among material events, is the modern form of the debate between Newton (through Clarke) and Leibniz. Einstein's own ``hole argument'' (1913--15) and its resolution by the ``point-coincidence argument'' bear directly on it. General covariance, finally, is a formal requirement on equations, not by itself a physical principle of relativity of all motion: rotation and acceleration remain locally detectable.
+\end{notanda}

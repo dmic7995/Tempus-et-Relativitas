@@ -1,0 +1,141 @@
+\caput{Minkowski: Space and Time United}{Minkowski, 1908: The Union of Space and Time}
+{Omnia tempus habent, et suis spatiis transeunt universa sub caelo.}
+{All things have their season, and in their times all things pass under heaven.}
+{Eccle.\ iii.\ 1}
+\label{ch:minkowski}
+
+\quaestio{What is space? What is time?}{---Minkowski's answer: neither by itself, but only their union, which every observer divides differently.}
+\initium{O}{n 21 September 1908}, before the Assembly of German Natural Scientists and Physicians at Cologne, Hermann Minkowski---Einstein's former teacher of mathematics at Zürich---delivered the lecture ``Raum und Zeit'' (published in \emph{Physikalische Zeitschrift} 10, 104, 1909). Its opening became famous: henceforth space by itself and time by itself are doomed to fade into mere shadows, and only a kind of union of the two will preserve an independent reality. Einstein at first regarded the reformulation as ``superfluous learnedness''; within four years he found it indispensable for gravitation.
+
+\section{The Invariant Interval}
+Poincaré's invariant \eqref{eq:quadform}, applied to the difference between two events, becomes the central object.
+
+\begin{aeq}{The Spacetime Interval}{Poincaré, 1905; Minkowski, 1908}\label{box:the-spacetime-interval}
+\begin{equation}
+\dd s^2 = -c^2\dd t^2 + \dd x^2 + \dd y^2 + \dd z^2 = \eta_{\mu\nu}\,\dd x^\mu \dd x^\nu.\label{eq:interval}
+\end{equation}
+\fs{\cite{poincare1905}, \S9 (the invariant quadratic form, with $ict$ as fourth coordinate); \cite{minkowski1909}, sections I--II, and \cite{minkowski1908}, \S2. The indexed notation $\eta_{\mu\nu}\dd x^\mu\dd x^\nu$ and the summation convention are from \cite{einstein1916}, \S5.}{$\dd s^2$ is the squared ``distance'' between two neighbouring events in spacetime: the squared spatial separation minus $c^2$ times the squared time separation. Observers in relative motion disagree about the spatial distance and about the time between two events, but they agree exactly on this combination. Its sign is physically decisive: negative (timelike) means one event can influence the other; zero (lightlike) means they lie on a single light ray; positive (spacelike) means no signal can connect them. It replaces both Newton's absolute time and Euclid's absolute distance by a single invariant of a four-dimensional geometry.}
+\end{aeq}
+\begin{exemplum}{is one event able to cause the other?}
+Two events are separated by $\Delta t = 3.0$\,s and $\Delta x = 6.0\times10^8$\,m. Then $\dd s^2 = -c^2\Delta t^2 + \Delta x^2 = -8.1\times10^{17} + 3.6\times10^{17} = -4.5\times10^{17}$\,m$^2 < 0$: timelike. A signal slower than light can connect them, and a clock travelling from one to the other at $v = \Delta x/\Delta t = 0.67c$ records the proper time $\sqrt{4.5\times10^{17}}/c = 2.24$\,s. Had $\Delta x$ been $1.2\times10^9$\,m, $\dd s^2$ would be positive: no influence could pass between them, and observers would disagree about which came first.
+\end{exemplum}
+
+
+\begin{theorema}
+$\dd s^2$ has the same value in every inertial frame.
+\end{theorema}
+\begin{proof}
+Under \eqref{eq:LT}, $c\,\dd t' = \gamma(c\,\dd t - \beta\,\dd x)$ and $\dd x' = \gamma(\dd x - \beta c\,\dd t)$. Then
+\begin{align*}
+-(c\,\dd t')^2 + (\dd x')^2 &= \gamma^2\big[-(c\,\dd t)^2 + 2\beta c\,\dd t\,\dd x - \beta^2\dd x^2\\
+&\qquad\quad + \dd x^2 - 2\beta c\,\dd t\,\dd x + \beta^2c^2\dd t^2\big]\\
+&= \gamma^2(1-\beta^2)\big[\dd x^2 - c^2\dd t^2\big],
+\end{align*}
+and $\gamma^2(1-\beta^2) = 1$; $\dd y, \dd z$ are unchanged.
+\end{proof}
+\fonsnote{\cite{poincare1905}, \S9; \cite{minkowski1909}, \S I.}{Lengths and durations are relative to the observer, but this combination of them is absolute. The theorem makes the interval the fundamental measure of four-dimensional geometry, the analogue of distance in Euclid; all invariant statements of special relativity can be built from it.}
+
+
+The interval classifies the relation of two events independently of any observer:
+\begin{itemize}
+\item $\dd s^2 < 0$: \emph{timelike}. One event can causally influence the other; there is a frame in which both occur at the same place, and $\dd\tau = \sqrt{-\dd s^2}/c$ is the \emph{proper time} between them.
+\item $\dd s^2 = 0$: \emph{lightlike} or \emph{null}. The events can be connected by a light signal.
+\item $\dd s^2 > 0$: \emph{spacelike}. No signal can connect them; their time-order depends on the frame.
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.25]
+  \fill[rubric!8] (0,0) -- (2.3,2.3) -- (-2.3,2.3) -- cycle;
+  \fill[rubric!8] (0,0) -- (2.3,-2.3) -- (-2.3,-2.3) -- cycle;
+  \draw[arr,thick] (-2.5,0) -- (2.6,0) node[right] {$x$};
+  \draw[arr,thick] (0,-2.4) -- (0,2.6) node[above] {$ct$};
+  \draw[rubric,thick] (-2.3,-2.3) -- (2.3,2.3); \draw[rubric,thick] (-2.3,2.3) -- (2.3,-2.3);
+  % boosted axes, beta = 0.45
+  \pgfmathsetmacro{\b}{0.45}
+  \draw[arr,thick,faded] (0,0) -- ({2.4*\b},2.4) node[above,font=\small] {$ct'$};
+  \draw[arr,thick,faded] (0,0) -- (2.4,{2.4*\b}) node[right,font=\small] {$x'$};
+  \draw[faded,dashed] (-2.0,{-2.0*\b}) -- (0,0); \draw[faded,dashed] ({-2.0*\b},-2.0) -- (0,0);
+  % calibration hyperbolae
+  \draw[gilt,thick,domain=-1.25:1.25,smooth,variable=\u] plot ({sinh(\u)},{cosh(\u)});
+  \draw[gilt,thick,domain=-1.0:1.0,smooth,variable=\u] plot ({cosh(\u)},{sinh(\u)});
+  % simultaneity lines
+  \fill[ink] (1.15,0.9) circle (1.4pt) node[right,font=\scriptsize] {$E$};
+  \draw[faded,densely dotted] (-0.3,{0.9-0.45*1.45}) -- (2.2,{0.9+0.45*1.05});
+  \draw[ink!50,densely dotted] (-1.8,0.9) -- (1.15,0.9);
+  \node[font=\scriptsize\itshape,align=center,fill=rubric!8,inner sep=1pt] at (-0.55,2.15) {absolute future};
+  \node[font=\scriptsize\itshape,align=center,fill=rubric!8,inner sep=1pt] at (-0.6,-1.95) {absolute past};
+  \node[font=\scriptsize\itshape] at (-1.75,0.35) {elsewhere};
+  \node[font=\scriptsize,rubric,rotate=45,fill=rubric!8,inner sep=1pt] at (2.15,2.45) {light};
+  \node[font=\scriptsize,gilt!80!black,anchor=east] at (-1.6,1.3) {$s^2=-1$};
+\end{tikzpicture}
+\caption{A Minkowski diagram. The light-cone (red) divides the events relative to the origin into absolute future, absolute past, and the ``elsewhere'' of spacelike separation. The axes of a frame moving with $\beta = 0.45$ are tilted symmetrically toward the light-line; the gilt hyperbolae $-c^2t^2 + x^2 = \pm1$ mark unit time and unit length in every frame. The event $E$ is simultaneous with a different set of events in each frame (dotted lines).}
+\label{fig:minkowski}
+\end{figure}
+
+\section{Four-Vectors and Proper Time}
+A \emph{four-vector} is a set of four quantities $A^\mu$ that transform like $\dd x^\mu$: $A'^\mu = \Lambda^\mu{}_\nu A^\nu$. Their ``length'' $\eta_{\mu\nu}A^\mu A^\nu$ is invariant. Dividing the displacement by the invariant proper time gives the four-velocity; multiplying by the rest mass gives the four-momentum:
+\begin{equation}
+U^\mu = \tdiff{x^\mu}{\tau} = \gamma\,(c,\vect u),\qquad P^\mu = mU^\mu = \Big(\frac{E}{c},\,\vect p\Big).\label{eq:fourmomentum}
+\end{equation}
+The relation \eqref{eq:Ep} is now seen to be no more than the statement that the length of $P^\mu$ is invariant: $\eta_{\mu\nu}P^\mu P^\nu = -m^2c^2$. The conservation of energy and the conservation of momentum, separate in Newton's mechanics, become the conservation of a single four-vector.
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[scale=0.85]
+ \begin{scope}
+  \fill[rubric!12] (-1.6,1.6) -- (0,0) -- (1.6,1.6) -- cycle; \fill[rubric!12] (-1.6,-1.6) -- (0,0) -- (1.6,-1.6) -- cycle;
+  \fill[rubric!22] (0,1.6) ellipse (1.6 and 0.36); \draw[rubric] (0,1.6) ellipse (1.6 and 0.36);
+  \draw[rubric,dashed] (1.6,-1.6) arc (0:180:1.6 and 0.36); \draw[rubric] (-1.6,-1.6) arc (180:360:1.6 and 0.36);
+  \draw[rubric] (-1.6,1.6) -- (1.6,-1.6); \draw[rubric] (1.6,1.6) -- (-1.6,-1.6);
+  \draw[arr,ink] (0,-2.1) -- (0,2.4) node[above,font=\scriptsize] {$ct$};
+  \draw[arr,ink] (-2.1,0) -- (2.2,0) node[right,font=\scriptsize] {$x$};
+  \draw[arr,ink] (0.9,0.55) -- (-1.0,-0.6) node[left,font=\scriptsize] {$y$};
+  \draw[ink,very thick] plot[smooth] coordinates {(0.25,-2.0) (0.05,-1.0) (0,0) (0.35,1.0) (0.45,2.1)};
+  \node[font=\tiny,anchor=west] at (0.5,2.0) {world-line};
+  \fill[ink] (0,0) circle (1.6pt); \node[font=\tiny,anchor=north west,fill=white,inner sep=0.5pt] at (0.12,-0.12) {here-now};
+  \node[font=\tiny\itshape] at (-0.6,1.05) {future}; \node[font=\tiny\itshape] at (-0.6,-1.1) {past};
+  \node[font=\tiny\itshape] at (1.75,0.35) {elsewhere};
+  \node[font=\scriptsize,align=center] at (0,-2.75) {(a) the light-cone in $2+1$ dimensions};
+ \end{scope}
+ \begin{scope}[xshift=3.6cm,yshift=-2.1cm]
+  \draw[arr,ink] (-0.3,0) -- (2.6,0) node[right,font=\scriptsize] {$x$};
+  \draw[arr,ink] (0,-0.2) -- (0,4.6) node[above,font=\scriptsize] {$ct$};
+  \draw[ink,very thick] (0,0) -- (0,4.2); \node[font=\scriptsize,rotate=90] at (-0.25,2.1) {stay-at-home: $\tau = 10$\,yr};
+  \draw[rubric,very thick] (0,0) -- (1.68,2.1) -- (0,4.2);
+  \node[font=\scriptsize,rubric,align=left,anchor=west,fill=parchment,inner sep=1pt] at (1.75,2.1) {traveller, $\beta = 0.8$:\\$\tau = 10/\gamma = 6$\,yr};
+  \foreach \t in {0.7,1.4,2.1,2.8,3.5}{\draw[gilt!80!black,thin] (0,\t) -- (2.4,\t);}
+  \node[font=\tiny,gilt!80!black,anchor=west] at (2.4,0.7) {home-clock years};
+  \fill[ink] (0,0) circle (1.6pt) node[below,font=\tiny] {depart}; \fill[ink] (0,4.2) circle (1.6pt) node[above left,font=\tiny] {reunite};
+  \node[font=\scriptsize,align=center] at (1.1,-0.75) {(b) the ``twin paradox''};
+ \end{scope}
+\end{tikzpicture}
+\caption{(a) The light-cone at an event, with one spatial dimension suppressed. Every possible world-line of a material body through ``here-now'' lies within the cone, its tangent always steeper than light. (b) Two clocks separate and reunite. The proper time $\int\dd\tau = \int\sqrt{1 - v^2/c^2}\,\dd t$ along the straight (inertial) world-line is the \emph{longest} between the two events; the bent world-line of the traveller, who must accelerate to return, accumulates less. The asymmetry is geometrical, as the triangle inequality is in Euclid---reversed, because of the minus sign in \eqref{eq:interval}. Einstein first noted the effect in \cite{einstein1905b}, \S4.}
+\label{fig:cone}
+\end{figure}
+
+\section{Electrodynamics in Four Dimensions}
+Minkowski (and independently Sommerfeld and von Laue) showed that the electric and magnetic fields are not separate entities but components of a single antisymmetric \emph{field tensor},
+\[
+F^{\mu\nu} = \begin{pmatrix} 0 & E_x/c & E_y/c & E_z/c\\ -E_x/c & 0 & B_z & -B_y\\ -E_y/c & -B_z & 0 & B_x\\ -E_z/c & B_y & -B_x & 0\end{pmatrix},
+\]
+with the four-current $J^\mu = (c\rho, \vect J)$. Maxwell's eight equations then contract into two.
+
+\begin{aeq}{Covariant Maxwell Equations}{Minkowski, 1908}\label{box:covariant-maxwell-equations}
+\begin{equation}
+\partial_\mu F^{\mu\nu} = -\mu_0 J^\nu,\qquad \partial_\lambda F_{\mu\nu} + \partial_\mu F_{\nu\lambda} + \partial_\nu F_{\lambda\mu} = 0.\label{eq:covmax}
+\end{equation}
+\fs{\cite{minkowski1908}, \S\S5--12 (where the electromagnetic field is a ``Raum-Zeit-Vektor II.~Art'', i.e.\ an antisymmetric tensor, and the field equations are written in four-dimensional form); expounded in A.~Sommerfeld, \emph{Ann.\ Phys.}\ 32, 749 and 33, 649 (1910). The transformation of the fields themselves is in \cite{einstein1905b}, \S6.}{All of Maxwell's equations are here compressed into two four-dimensional statements. $F^{\mu\nu}$ is the electromagnetic field tensor, a $4\times4$ antisymmetric array whose six independent entries are the three components of $\vect E/c$ and the three of $\vect B$; $J^\nu$ combines charge density and current into a four-vector; $\partial_\mu$ is the four-dimensional gradient. The first equation (with sources) contains Gauss's and Ampère--Maxwell's laws; the second (without sources) contains $\nabla\cdot\vect B = 0$ and Faraday's law. Because each side is a tensor, the equations are manifestly the same in every inertial frame: electric and magnetic fields are revealed as two aspects of one entity, their division depending on the observer.}
+\end{aeq}
+\begin{exemplum}{an electric field that is partly magnetic for a moving observer}
+In frame $K$ there is a pure electric field $E_y = 1.0\times10^6$\,V/m and no magnetic field. An observer moving along $x$ at $v = 0.6c$ finds, from the transformation of $F^{\mu\nu}$, $E'_y = \gamma E_y = 1.25\times10^6$\,V/m and a magnetic field $B'_z = -\gamma vE_y/c^2 = -2.5\times10^{-3}$\,T. One observer's purely electric field is, for another, an electric \emph{and} magnetic field: Einstein's asymmetric magnet and conductor are two descriptions of one tensor.
+\end{exemplum}
+
+(The sign of the first depends on the signature of $\eta$; with $\eta = \mathrm{diag}(-1,1,1,1)$ and the $F^{\mu\nu}$ above, writing $\nu = 0$ yields Gauss's law and $\nu = i$ the Ampère--Maxwell law; the cyclic identity yields $\nabla\cdot\vect B = 0$ and Faraday's law.) Since both sides are tensors, the equations hold in every inertial frame: the Lorentz invariance that Lorentz laboured to demonstrate is now manifest at a glance. What one observer calls a purely electric field another calls partly magnetic. Einstein's original asymmetry of the moving magnet and conductor dissolves.
+
+The Lorentz force \eqref{eq:lorentzforce} becomes $\dd P^\mu/\dd\tau = qF^{\mu}{}_{\nu}U^\nu$.
+
+\begin{notanda}
+Minkowski's geometry suggests, though it does not compel, the view later called the ``block universe'': that all events, past, present and future, are equally real, the passage of time being a feature of consciousness rather than of the world. The formalism itself is neutral. It contains an invariant causal order (the light-cones) and an invariant duration along each world-line (proper time), but no invariant ``now'' spread across space. A philosophy that requires a real present must either locate it on each world-line separately, or posit a preferred foliation of spacetime that physics cannot detect---in effect returning to Lorentz's position.
+\end{notanda}

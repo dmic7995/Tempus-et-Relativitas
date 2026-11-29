@@ -1,0 +1,239 @@
+\section{Two Roads to $c$: The Electrical Ratio and the Velocity of Light}\label{sec:cmeasure}
+
+\noindent{\itshape\color{faded}What happens when we see things moving?}---before anyone could ask how fast light moves \emph{relative to an observer}, it had to be shown that the speed of light and a constant of electricity are one and the same number.\par\smallskip
+
+Equation \eqref{eq:wave} makes a prediction that contains no reference to light at all. The constant $1/\sqrt{\mu_0\varepsilon_0}$ is built from two quantities measured with stationary charges, coils and currents on a laboratory bench. That it should equal the speed of light was, in 1862, a startling claim, and it rested on two entirely independent bodies of measurement made in the preceding thirteen years: one electrical, by Wilhelm Weber and Rudolf Kohlrausch at Göttingen and Marburg; one optical, by Hippolyte Fizeau and Léon Foucault in Paris. Neither pair of experimenters had Maxwell's theory in mind. This section describes what each actually did, and why their numbers became the empirical foundation of Maxwell's identification of light with electromagnetism.
+
+\subsection{The electrical road: two ways of measuring one charge}
+In the nineteenth century electrical quantities were measured in two different systems of units, each defined by a different force law.
+\begin{itemize}
+\item In the \emph{electrostatic} system, the unit of charge is fixed by Coulomb's law: two equal unit charges one centimetre apart repel with a force of one dyne. The force between charges at rest is $F = q_{\text{es}}^2/r^2$.
+\item In the \emph{electromagnetic} system, the unit of current is fixed by Ampère's law: two long parallel wires one centimetre apart, each carrying unit current, attract with a force of two dynes per centimetre of length. The unit of charge is then the charge carried by unit current in one second, $q_{\text{em}} = \int I\,\dd t$.
+\end{itemize}
+A single physical charge $Q$ therefore has two numerical measures, $Q_{\text{es}}$ and $Q_{\text{em}}$. Since the first is defined through a force between charges and the second through a force between \emph{moving} charges, their ratio has the dimensions of a \emph{velocity}. Weber, who had built the electrodynamic force law of 1846 around just such a constant, set out with Kohlrausch to measure it.
+
+\begin{aeq}{Ratio of the Electrostatic and Electromagnetic Units}{Weber \& Kohlrausch, 1856}\label{box:ratio-of-the-electrostatic-and-electromagnetic-units}
+\begin{equation}
+\frac{Q_{\text{es}}}{Q_{\text{em}}} = c = \frac{1}{\sqrt{\mu_0\varepsilon_0}},\qquad \frac{F_{\text{mag}}}{F_{\text{el}}} = \frac{v^2}{c^2}\ \ \text{for two charges moving side by side.}\label{eq:weberratio}
+\end{equation}
+\fs{\cite{kohlrausch1856}; Weber's force law, from which the constant arises: W.~Weber, \emph{Elektrodynamische Maassbestimmungen} (Leipzig, 1846). Maxwell's comparison with the velocity of light: \cite{maxwell1861}, Part~III (1862). Later and better determinations: \cite{maxwell1868}; \cite{rosa1907}.}
+{The ratio of the number of electrostatic units to the number of electromagnetic units in the same quantity of electricity is a velocity, here called $c$. Physically it measures the relative strength of the magnetic and electric forces: two equal charges moving side by side with speed $v$ attract magnetically with a force $v^2/c^2$ times their electrostatic repulsion, so that $c$ is the speed at which the two forces would balance. In the SI form of Maxwell's equations the same constant appears as $1/\sqrt{\mu_0\varepsilon_0}$: $\varepsilon_0$ belongs to Gauss's law, $\mu_0$ to the Ampère--Maxwell law. The Weber--Kohlrausch experiment therefore measured, in effect, the coefficient of the wave equation.}
+\end{aeq}
+\begin{proof}[Derivatio]
+In SI units, two point charges $q$ a distance $r$ apart repel with $F_{\text{el}} = q^2/(4\pi\varepsilon_0 r^2)$. If both move with the same velocity $v$ at right angles to the line joining them, each produces at the other a magnetic field $B = \mu_0 qv/(4\pi r^2)$ (the Biot--Savart law for a moving charge, valid for $v \ll c$), and the Lorentz force \eqref{eq:lorentzforce} gives an attraction $F_{\text{mag}} = qvB = \mu_0q^2v^2/(4\pi r^2)$. Hence
+\[
+\frac{F_{\text{mag}}}{F_{\text{el}}} = \mu_0\varepsilon_0\,v^2 = \frac{v^2}{c^2}.
+\]
+In Gaussian units, Coulomb's law has no constant and Ampère's law carries a factor $1/c^2$; a charge of $Q_{\text{em}}$ electromagnetic units, inserted into the electrostatic force law, must be multiplied by $c$ to give the same force. Thus $Q_{\text{es}} = c\,Q_{\text{em}}$, with $c$ in centimetres per second.
+\end{proof}
+
+\paragraph{The experiment.} Weber and Kohlrausch's procedure, carried out at Marburg in 1855 and published in 1856, had three steps (Figura~\ref{fig:weberkohl}).
+\begin{enumerate}[label=\Rx{\roman*.}]
+\item A large Leyden jar was charged. A small part of its charge was shared with a metal sphere of known size, and the electrostatic force exerted by that sphere was measured with a Coulomb torsion balance (a \emph{Sinuselektrometer}). From the known ratio in which the charge divided, the total charge of the jar was obtained in \emph{electrostatic} units, $Q_{\text{es}}$.
+\item The jar was then discharged through the long coil of a \emph{ballistic galvanometer}---a magnetized needle suspended in the coil, so heavy that the brief discharge was over before it began to move. The impulse given to the needle, read from the amplitude of its first swing, is proportional to $\int I\,\dd t$: the same charge, now measured in \emph{electromagnetic} units, $Q_{\text{em}}$.
+\item The losses by leakage during the transfer were measured separately and corrected for.
+\end{enumerate}
+Their result was expressed through Weber's own constant, which is $\sqrt2$ times the ratio of units: $c_W = 439\,450$\,km/s. Divided by $\sqrt2$, the ratio of units is
+\[
+c = 310\,740\ \text{km/s} = 3.107\times10^8\ \text{m/s}.
+\]
+Weber and Kohlrausch remarked that this was of the order of the speed of light, but drew no conclusion; in Weber's theory the constant was the relative velocity at which the electrodynamic force between two charges vanishes, not the speed of any wave.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.92]
+ % Leyden jar
+ \begin{scope}
+  \draw[ink,thick,fill=white!50!parchment] (-0.6,0) rectangle (0.6,1.7);
+  \fill[ink!45] (-0.6,0) rectangle (0.6,1.05); \draw[ink,thick] (-0.6,0) rectangle (0.6,1.7);
+  \draw[ink,thick] (0,1.7) -- (0,2.3); \fill[ink] (0,2.38) circle (0.09);
+  \node[font=\scriptsize,align=center] at (0,-0.45) {Leyden jar};
+ \end{scope}
+ % path to sphere + torsion balance
+ \draw[ink,dashed] (0.09,2.38) -- (2.1,2.38);
+ \shade[ball color=gilt!40] (2.4,2.38) circle (0.3);
+ \node[font=\tiny,align=center] at (2.4,1.8) {sphere of\\known size};
+ \begin{scope}[xshift=4.3cm,yshift=0.2cm]
+  \draw[ink,thick,fill=white!50!parchment] (-0.9,0) rectangle (0.9,1.6);
+  \draw[ink] (0,1.6) -- (0,2.6); \draw[ink,thick] (-0.25,2.6) -- (0.25,2.6);
+  \draw[ink,thick] (-0.6,0.85) -- (0.6,0.85); \fill[gilt!70!black] (0.6,0.85) circle (0.07); \fill[gilt!70!black] (-0.62,0.75) circle (0.07);
+  \draw[faded] (0,0.85) -- (0,1.6);
+  \node[font=\scriptsize,align=center] at (0,-0.45) {(i) torsion balance:\\$Q_{\text{es}}$ from Coulomb's law};
+ \end{scope}
+ \draw[ink,dashed] (2.7,2.38) -- (3.55,1.05);
+ % galvanometer
+ \draw[ink,thick] (0.6,0.4) -- (1.4,0.4) -- (1.4,-1.9) -- (2.6,-1.9);
+ \begin{scope}[xshift=3.6cm,yshift=-1.9cm]
+  \foreach \x in {-0.8,-0.6,...,0.8}{\draw[rubric,thick] (\x,0) ellipse (0.07 and 0.5);}
+  \draw[ink,thick,fill=ink!25] (-0.9,-0.08) -- (0.9,0) -- (-0.9,0.08) -- cycle;
+  \node[font=\tiny] at (1.15,0.0) {N};
+  \draw[ink] (0,0.08) -- (0,1.2); \draw[ink,thick] (-0.25,1.2) -- (0.25,1.2);
+  \draw[faded,arr] (1.4,-0.45) arc (-40:40:0.7);
+  \node[font=\scriptsize,align=center] at (0,-1.05) {(ii) ballistic galvanometer:\\$Q_{\text{em}} \propto$ first swing};
+ \end{scope}
+ \draw[ink,thick] (4.6,-1.9) -- (5.6,-1.9) -- (5.6,-2.6) -- (-1.1,-2.6) -- (-1.1,0.3) -- (-0.6,0.3);
+ \node[font=\scriptsize,align=left,anchor=west] at (6.2,0.6) {\fellsc result (1856):\\[2pt]$Q_{\text{es}}/Q_{\text{em}}$\\$= 3.107\times10^{10}$\,cm/s};
+\end{tikzpicture}
+\caption{The Weber--Kohlrausch determination of the ratio of units (1855--56), schematically. The charge of a Leyden jar is measured twice: (i) electrostatically, by sharing part of it with a sphere and measuring the repulsion in a torsion balance; and (ii) electromagnetically, by discharging the jar through a galvanometer coil whose suspended needle receives an impulse proportional to the total charge that passes. The ratio of the two numbers is a velocity.}
+\label{fig:weberkohl}
+\end{figure}
+
+\begin{exemplum}{one coulomb in two systems of units}
+A charge of one coulomb is $0.1$ electromagnetic unit (abcoulomb) and $2.998\times10^9$ electrostatic units (statcoulombs); the ratio is $2.998\times10^{10}$, which is $c$ in centimetres per second. For two electrons moving side by side at $30$\,km/s---the Earth's orbital speed---the magnetic attraction is $v^2/c^2 = 10^{-8}$ of the electric repulsion; for electrons in a cathode-ray beam at $0.1c$, it is $1\%$. The magnetic force between currents in wires is large only because the immense electric forces of the moving electrons are almost exactly cancelled by the fixed positive charges of the metal, leaving the magnetic part exposed.
+\end{exemplum}
+
+\subsection{The optical road (I): Fizeau's toothed wheel, 1849}
+Until 1849 the speed of light had been obtained only astronomically: by Ole Rømer (1676) from the timing of the eclipses of Jupiter's moon Io, and by Bradley (1728) from aberration (Prolegomena, \eqref{eq:aberration}). Armand Hippolyte Louis Fizeau made the first terrestrial measurement in the summer of 1849, between his father's house at Suresnes and a station on the hill of Montmartre, $8633$\,m away \cite{fizeau1849}.
+
+Light from a lamp was focused, by way of a half-silvered glass plate, on the rim of a wheel bearing $720$ teeth and an equal number of gaps. Passing through a gap, it was made parallel by a telescope, travelled to a mirror at Montmartre, and returned along the same path to the wheel (Figura~\ref{fig:fizeau}). At rest, the returning light passed through the same gap into Fizeau's eyepiece. When the wheel was spun, light passing through a gap could, on its return, find the gap replaced by the next tooth, and be eclipsed.
+
+\begin{aeq}{Fizeau's Toothed-Wheel Formula}{Fizeau, 1849}\label{box:fizeau-s-toothed-wheel-formula}
+\begin{equation}
+c = 4LN\nu_1,\label{eq:fizeau}
+\end{equation}
+\fs{\cite{fizeau1849}. Repeated with improvements by A.~Cornu, \emph{J.\ Éc.\ Polytech.}\ 27, 133 (1874), who found $300\,400$\,km/s.}
+{$L$ is the distance from the wheel to the distant mirror, $N$ the number of teeth, and $\nu_1$ the rate of rotation, in turns per second, at which the returning light is first eclipsed. At that rate the wheel turns through half a tooth-spacing, $1/(2N)$ of a revolution, in exactly the time $2L/c$ that the light takes for the round trip. The formula converts a measurement of a mechanical rotation into a measurement of the speed of light, with no astronomical assumption.}
+\end{aeq}
+\begin{proof}[Derivatio]
+The wheel has $N$ teeth and $N$ gaps, so a gap is replaced by the adjacent tooth after $1/(2N)$ of a turn, which at $\nu$ turns per second takes $1/(2N\nu)$ seconds. The light is first eclipsed when this time equals the round-trip time $2L/c$:
+\[
+\frac{2L}{c} = \frac{1}{2N\nu_1}\quad\Longrightarrow\quad c = 4LN\nu_1.
+\]
+At twice the rate the light returns through the next gap and is seen again; at three times, eclipsed again; and so on, which allowed Fizeau to check the result at several speeds.
+\end{proof}
+\begin{exemplum}{Fizeau's numbers}
+With $L = 8633$\,m, $N = 720$, and the first eclipse at $\nu_1 = 12.6$ turns per second, $c = 4\times8633\times720\times12.6 = 3.13\times10^8$\,m/s. Fizeau reported $70\,948$ leagues (of 25 to the degree) per second, about $315\,000$\,km/s. The round trip of $17.3$\,km takes only $58\,\mu$s; the wheel, turning at $12.6$ revolutions per second, moves its rim through half a tooth-spacing in that time.
+\end{exemplum}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.9]
+ % wheel, rim crossing the beam at y = 1.1
+ \begin{scope}[shift={(2.4,0.0)}]
+  \draw[ink,thick,fill=gilt!25] (0,0) circle (1.0);
+  \foreach \a in {0,15,...,345}{\fill[gilt!25,draw=ink] (\a:1.0) -- (\a+3.5:1.18) -- (\a+7.5:1.18) -- (\a+11:1.0) -- cycle;}
+  \fill[ink] (0,0) circle (0.08);
+  \draw[faded,arr] (-0.45,-1.4) arc (-110:-50:1.4); \node[font=\tiny] at (0.6,-1.6) {$\nu$};
+  \node[font=\scriptsize,align=center] at (0,-2.15) {toothed wheel, $N = 720$\\[-1pt]\tiny (Suresnes)};
+ \end{scope}
+ % lamp, plate, eye
+ \fill[gilt!80!black] (0.6,2.6) circle (0.12); \node[font=\tiny,anchor=west] at (0.75,2.6) {lamp};
+ \draw[rubric,thick,arr] (0.6,2.45) -- (0.6,1.2);
+ \draw[rubric!70,line width=2pt] (0.3,0.8) -- (0.9,1.4);
+ \node[font=\tiny,anchor=south east] at (0.2,1.5) {half-silvered plate}; \draw[faded,very thin] (0.2,1.55) -- (0.45,1.3);
+ \draw[ink,thick] (-0.75,0.85) -- (-0.75,1.35) -- (-0.4,1.1) -- cycle; \node[font=\tiny,anchor=east] at (-0.8,1.1) {eye};
+ % outgoing beam through the rim
+ \draw[rubric,thick,arr] (0.62,1.13) -- (4.15,1.13);
+ \draw[ink,thick] (4.2,0.8) rectangle (5.6,1.4); \node[font=\tiny,anchor=south] at (4.9,1.42) {telescope};
+ \draw[rubric,thick] (5.6,1.13) -- (7.4,1.13);
+ \draw[ink,densely dashed] (7.5,1.13) -- (8.2,1.13);
+ \draw[rubric,thick] (8.3,1.13) -- (9.75,1.13);
+ \draw[ink,line width=3pt] (9.8,0.6) -- (9.8,1.6); \node[font=\scriptsize,anchor=west] at (9.9,1.1) {mirror};
+ \node[font=\tiny,anchor=south] at (9.8,1.65) {(Montmartre)};
+ \draw[faded,|<->|] (5.6,0.4) -- (9.7,0.4) node[midway,below,font=\scriptsize] {$L = 8633$\,m};
+ % return beam to eye
+ \draw[rubric,thick,dashed,arr] (9.7,1.02) -- (-0.35,1.02);
+ \node[font=\tiny,rubric,anchor=north] at (7.0,0.98) {returning light};
+\end{tikzpicture}
+\caption{Fizeau's toothed-wheel experiment (1849), schematically. Light from the lamp is reflected by a half-silvered plate along the axis, passes through a gap in the rim of the toothed wheel, travels $8.6$\,km to a mirror on Montmartre, and returns along the same path through the rim and the plate to the observer's eye. The returning light is eclipsed when, during its round trip, the wheel has advanced by half a tooth-spacing, so that a tooth stands where the gap was.}
+\label{fig:fizeau}
+\end{figure}
+
+\subsection{The optical road (II): Foucault's rotating mirror, 1850 and 1862}
+Léon Foucault, following a suggestion of Arago and a device of Wheatstone, replaced the toothed wheel by a mirror rotating at high speed (Figura~\ref{fig:foucault}). Light from a slit falls on the rotating mirror $R$, is reflected to a fixed concave mirror $C$ at distance $R_0$ whose centre of curvature lies on $R$, and returns to $R$. In the interval $2R_0/c$ the rotating mirror has turned through a small angle, and the returning beam is deflected by twice that angle, so that the image of the slit is displaced by a measurable amount.
+
+\begin{aeq}{Foucault's Rotating-Mirror Formula}{Foucault, 1850, 1862}\label{box:foucault-s-rotating-mirror-formula}
+\begin{equation}
+\theta = \frac{4\omega R_0}{c},\qquad c = \frac{4\omega R_0}{\theta} = \frac{8\pi\nu_{\text{rot}}R_0D}{\delta}.\label{eq:foucault}
+\end{equation}
+\fs{\cite{foucault1850} (method, and light slower in water than in air); \cite{foucault1862} (absolute determination, $298\,000 \pm 500$\,km/s). Developed by A.~A.~Michelson, \emph{Proc.\ AAAS} 27, 71 (1878) and \emph{Astron.\ Papers Amer.\ Ephemeris} 1, 109 (1880).}
+{$\omega = 2\pi\nu_{\text{rot}}$ is the angular velocity of the rotating mirror, $R_0$ the distance to the fixed mirror, $\theta$ the angular deflection of the returned beam, and $\delta$ the displacement of the image of the slit as seen at distance $D$ from the rotating mirror. In the round-trip time $2R_0/c$ the mirror turns through $2\omega R_0/c$, and a mirror turned by an angle deflects a reflected ray by twice that angle. Because the whole path could be enclosed in a room, the method could be repeated with the path filled with water.}
+\end{aeq}
+\begin{exemplum}{Foucault in 1862}
+Foucault folded a path of about $20$\,m with several concave mirrors and spun his mirror at $400$ turns per second. Then $\theta = 4\times2\pi\times400\times20/(2.98\times10^8) = 6.7\times10^{-4}$\,rad; at about one metre from the rotating mirror this displaces the image of the slit by some $0.7$\,mm, read with a micrometer microscope. From many such measurements he obtained $298\,000$\,km/s. Because the round trip of $40$\,m takes only $0.13\,\mu$s, the method needed no great distances, and could be used with a tube of water in the path.
+\end{exemplum}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.92]
+ \draw[ink,thick] (0,-0.3) -- (0,0.3); \node[font=\tiny,anchor=east] at (-0.05,0) {slit $S$};
+ \draw[ink,thick] (1.3,-0.4) arc (200:160:1.2); \node[font=\tiny,anchor=north] at (1.25,-0.45) {lens};
+ \draw[ink!50,line width=1.6pt] (0.55,0.62) -- (0.9,0.25); \node[font=\tiny,anchor=south] at (0.6,0.7) {plate};
+ \begin{scope}[shift={(3.0,0)}]
+  \draw[ink,line width=2.5pt,rotate=22] (-0.35,0) -- (0.35,0);
+  \draw[faded,arr] (0.55,-0.25) arc (-30:60:0.6); \node[font=\tiny] at (0.85,0.5) {$\omega$};
+  \node[font=\scriptsize,anchor=north] at (0,-0.5) {rotating mirror};
+ \end{scope}
+ \draw[rubric,thick,arr] (0.05,0) -- (2.95,0);
+ \draw[rubric,thick,arr] (3.0,0) -- (8.75,1.55);
+ \draw[ink,thick] (8.9,1.0) arc (-15:15:2.2); \node[font=\scriptsize,anchor=west] at (9.1,1.6) {fixed concave};
+ \node[font=\scriptsize,anchor=west] at (9.1,1.25) {mirror $C$};
+ \draw[faded,|<->|] (3.0,-0.95) -- (8.9,-0.95) node[midway,below,font=\scriptsize] {$R_0$};
+ \draw[rubric,thick,dashed,arr] (8.75,1.55) -- (3.05,0.08);
+ \draw[rubric,thick,dashed,arr] (2.95,0.1) -- (0.85,0.55);
+ \draw[rubric,thick,arr] (0.8,0.55) -- (0.25,1.55);
+ \fill[rubric] (0.22,1.62) circle (1.6pt);
+ \draw[ink,thick] (-0.2,1.62) -- (0.65,1.62); \fill[ink] (0.0,1.62) circle (1.6pt);
+ \draw[faded,|<->|] (0.0,1.85) -- (0.22,1.85) node[midway,above,font=\scriptsize] {$\delta$};
+ \node[font=\tiny,align=left,anchor=west] at (0.75,1.72) {image of slit:\\black, mirror at rest;\\red, mirror turning};
+\end{tikzpicture}
+\caption{Foucault's rotating-mirror method (1850, 1862), simplified. Light from the slit is sent by the rotating mirror to a fixed concave mirror and returns. During the round trip the rotating mirror turns through a small angle, so the returning light is reflected back along a slightly different line and the image of the slit, viewed by way of a half-silvered plate, is displaced by $\delta$.}
+\label{fig:foucault}
+\end{figure}
+
+\subsection{Foucault's \emph{experimentum crucis}: light in water}
+Foucault's first use of the method, in April 1850 (and independently Fizeau and Breguet in the same weeks), was to compare the speed of light in air and in water. A tube of water three metres long was placed in one of two paths; the image formed through water was displaced \emph{more}, showing that light travels more slowly in water. The corpuscular theory, which explains refraction by an attraction of the denser medium, required light to go \emph{faster} in water by the factor $n$; the wave theory required it to go \emph{slower} by the same factor. The result was taken as decisive for waves.
+
+It bore directly on Maxwell's theory. If light is an electromagnetic wave, its speed in a transparent medium is fixed by that medium's electric and magnetic constants, just as its speed in vacuum is fixed by $\varepsilon_0$ and $\mu_0$.
+
+\begin{aeq}{Maxwell's Relation between Refractive Index and Dielectric Constant}{Maxwell, 1865, 1873}\label{box:maxwell-s-relation-between-refractive-index-and-dielectric-constant}
+\begin{equation}
+v = \frac{1}{\sqrt{\mu\varepsilon}} = \frac{c}{\sqrt{\mu_r\varepsilon_r}},\qquad n = \frac{c}{v} = \sqrt{\mu_r\varepsilon_r} \approx \sqrt{\varepsilon_r}.\label{eq:maxwellrel}
+\end{equation}
+\fs{\cite{maxwell1865}, Part~VI; \cite{maxwell1873}, vol.~2, ch.~XX (``Electromagnetic theory of light''), with the comparison for paraffin. Tests in gases by L.~Boltzmann, \emph{Ann.\ Phys.}\ 155, 403 (1875).}
+{In a non-conducting medium of permittivity $\varepsilon = \varepsilon_r\varepsilon_0$ and permeability $\mu = \mu_r\mu_0$, Maxwell's equations again give a wave equation, with speed $1/\sqrt{\mu\varepsilon}$. The refractive index---an optical quantity, measured with prisms---should therefore equal the square root of the dielectric constant, an electrical quantity measured with condensers. Foucault's demonstration that $v < c$ in water is the qualitative form of this relation; the quantitative test compares $n$ with $\sqrt{\varepsilon_r}$.}
+\end{aeq}
+\begin{exemplum}{paraffin, gases and water}
+For solid paraffin Maxwell found $\sqrt{\varepsilon_r} = 1.405$ against an optical index of $1.422$ (for very long waves). Boltzmann's measurements on gases agreed closely: for air, $\sqrt{\varepsilon_r} = 1.000295$ and $n = 1.000294$. For water the relation fails badly: $\sqrt{\varepsilon_r} \approx 9$, but $n = 1.33$. The reason, understood after Lorentz's electron theory (Chapter~\ref{ch:lorentz}) and Debye's work on polar molecules (1912), is that $\varepsilon_r$ is measured with slowly varying fields, in which the water molecules have time to turn, whereas light oscillates $10^{15}$ times a second, too fast for them to follow: the dielectric constant depends on frequency, and the index of refraction is its value at optical frequencies.
+\end{exemplum}
+
+\subsection{Maxwell's inference}
+In the third part of ``On physical lines of force'' (1862), Maxwell calculated from his model of the æther the velocity of transverse waves, and found it to equal the ratio of electrical units. He took Weber and Kohlrausch's value, $310\,740$\,km/s, and compared it with Fizeau's, $314\,858$\,km/s (his conversion), concluding, in italics:
+\begin{center}\begin{minipage}{0.86\textwidth}\small\itshape
+\ldots we can scarcely avoid the inference that light consists in the transverse undulations of the same medium which is the cause of electric and magnetic phenomena.
+\par\upshape\raggedleft\footnotesize\fellsc\color{rubric}Maxwell, Phil.\ Mag.\ 23 (1862), p.~22
+\end{minipage}\end{center}
+The agreement, within about $1\%$, between a number obtained from Leyden jars and galvanometers and a number obtained from a spinning wheel and a distant mirror, was the empirical foundation of the electromagnetic theory of light. Maxwell himself, with Fleeming Jenkin, made a direct electrical determination in 1868 by balancing an electrostatic attraction against an electromagnetic repulsion, obtaining $288\,000$\,km/s \cite{maxwell1868}; the discrepancy with Foucault's value was not resolved until the more precise electrical measurements of the 1880s.
+
+\begin{table}[htbp]
+\centering\small
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}l l l r@{}}
+\toprule
+\fellsc Year & \fellsc Observers & \fellsc Method & \fellsc $c$ (km/s)\\
+\midrule
+\multicolumn{4}{@{}l}{\itshape Optical (speed of light)}\\
+1676 & Rømer & eclipses of Io & $\sim 220\,000$\\
+1728 & Bradley & stellar aberration & $\sim 301\,000$\\
+1849 & Fizeau & toothed wheel, $8.6$\,km & $315\,000$\\
+1862 & Foucault & rotating mirror, $20$\,m & $298\,000$\\
+1874 & Cornu & toothed wheel, $23$\,km & $300\,400$\\
+1879 & Michelson & rotating mirror & $299\,910$\\
+1926 & Michelson & rotating mirror, $35$\,km & $299\,796$\\
+\midrule
+\multicolumn{4}{@{}l}{\itshape Electrical (ratio of units, $1/\sqrt{\mu_0\varepsilon_0}$)}\\
+1856 & Weber, Kohlrausch & charge of a Leyden jar & $310\,740$\\
+1868 & Maxwell (with Jenkin) & force balance & $288\,000$\\
+1868 & W.~Thomson, King & current balance & $282\,500$\\
+1907 & Rosa, Dorsey & capacitance standards & $299\,710$\\
+\midrule
+ & & \itshape modern defined value & $299\,792.458$\\
+\bottomrule
+\end{tabular}
+\caption{Optical and electrical determinations of $c$ before 1930. The two columns of evidence converged as their methods improved; by 1907 the electrical ratio agreed with the optical speed to about one part in four thousand. Rømer's own figure is a modern reconstruction from his timing of about $22$ minutes for light to cross the Earth's orbit; Bradley's is from his aberration constant and the then-accepted solar distance.}
+\label{tab:cvalues}
+\end{table}
+
+\begin{notanda}
+Maxwell's identification of light with electromagnetism is a model of what the Scholastics would call an argument from the \emph{convergence of independent signs}: two measurements of different things, by different men, with different instruments, yield one number, and the coincidence is taken to reveal a single underlying nature. It is not a demonstration in the strict sense; Maxwell wrote ``we can scarcely avoid the inference,'' not ``it is proved.'' The inference was confirmed by Hertz's production of electromagnetic waves in 1887--88 and by the agreement of $n$ with $\sqrt{\varepsilon_r}$ for many non-polar substances. Note also that the constant $c$ entered physics as a property of the electromagnetic \emph{field}, not of light as such; that is why, in 1905, Einstein could make it a universal constant of space and time.
+\end{notanda}
