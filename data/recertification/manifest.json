@@ -1,14 +1,39 @@
 {
   "schema_version": 1,
   "updated_at": "2026-11-28",
-  "purpose": "Tracks modular paragraph-continuity and translation recertification passes across Einstein y Santo Tomás.",
+  "purpose": "Tracks modular paragraph-continuity and translation recertification passes across Einstein y Santo Tomás and the collated relativity files.",
   "criteria": [
-    "No orphan fragments or lowercase-opening body paragraphs",
-    "No split sentences across page boundaries",
-    "Embedded footnotes extracted into k='fn' items",
-    "Truncated page-boundary lines completed from HathiTrust / Drive Urbano_seq scans",
-    "Verbatim Latin/Greek quotes preserved identically in ES and EN",
-    "Foreign titles accompanied by [English translation] brackets"
+    "Repair disjointed or abrupt paragraph openings across collated ES/EN texts and HTML/PDF exports",
+    "Merge orphan fragments and split sentences across page markers",
+    "Extract embedded footnotes into separate note items and restore missing Latin/Greek/Spanish passages",
+    "Keep verbatim Latin/Greek quotes aligned between ES and EN",
+    "Append [English translation] brackets on first occurrence of foreign-language titles in EN"
+  ],
+  "observed_continuity_examples": [
+    {
+      "source": "Relativity Text.html",
+      "location": "Documento I, Preámbulo (pp. 26–27)",
+      "issue": "Paragraph split across [Página 27] ('...porque' -> 'ofrecen a nuestra consideración...')",
+      "fix": "Rejoin split sentence cleanly across page boundary"
+    },
+    {
+      "source": "Urbano_Einstein_and_St_Thomas_EN.pdf",
+      "location": "Chapter I, Art. II ('The Opposition Begins')",
+      "issue": "Sentence opens mid-thought ('...of the new relativism (Einstein) are antiscientific...') due to omitted preceding lines",
+      "fix": "Restore full opening clause from Spanish original (Urbano_Einstein_y_Santo_Tomas_ES.pdf, p. 7)"
+    },
+    {
+      "source": "Urbano_Einstein_and_St_Thomas_EN.pdf",
+      "location": "Chapter II, Art. III ('Proper or local time')",
+      "issue": "Abrupt mid-sentence transition ('...expresses the last equation of the Galilean transformation, t = t′.')",
+      "fix": "Restore preceding context and equation block from Spanish edition"
+    },
+    {
+      "source": "Urbano_Einstein_and_St_Thomas_EN.pdf",
+      "location": "Chapter III, Art. I ('Relativist Ideas Concerning Motion')",
+      "issue": "Partial translation opening abruptly ('is founded on the principles of Galileo and Newton...')",
+      "fix": "Restore full opening sentence from Spanish edition and complete remaining Chapter III / Appendix sections"
+    }
   ],
   "completed_files": []
 }

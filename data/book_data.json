@@ -1,0 +1,104 @@
+{
+  "generated_from": [
+    "Relativity Text.html",
+    "Urbano-EinsteinSantoToms-1925.pdf",
+    "Urbano-EinsteinSantoToms-1925 (1).pdf",
+    "Urbano_Einstein_y_Santo_Tomas_ES.pdf",
+    "Urbano_Einstein_and_St_Thomas_EN.pdf",
+    "Draft Translation set.pdf",
+    "Mensura_Numerus_Pondus_Relativity_and_Quantum_Theory.pdf"
+  ],
+  "generated_at": "2026-11-28",
+  "articles": [
+    {
+      "id": "DT-1925-I",
+      "title": "Divus Thomas (1925, Vol. 28, pp. 26–64): Teorías relativistas acerca del tiempo (Parte I)",
+      "seq": [
+        {
+          "k": "h",
+          "pg": "26",
+          "es": "Einstein y Santo Tomás — Las Teorías relativistas acerca del tiempo y las doctrinas del Angélico Doctor (Parte I, 1925)",
+          "en": "Einstein and St. Thomas — Relativist Theories of Time and the Doctrines of the Angelic Doctor (Part I, 1925)"
+        },
+        {
+          "k": "p",
+          "pg": "26–27",
+          "es": "El ilustre físico alemán Weyl planteó una cuestión de hecho muy acertadamente cuando escribió: «Nosotros tenemos la costumbre de concebir el espacio y el tiempo como formas existentes en el mundo real; mientras que la materia la consideramos como la sustancia del mundo. Un trozo de materia ocupa en un instante dado, una posición limitada en el espacio: de ahí nace la noción del movimiento que une íntimamente esas tres representaciones». La ciencia del espacio y de la materia (extracto las ideas del sabio alemán) considerada por la filosofía como un conocimiento a priori absolutamente general y necesario, está ahora completamente en ruinas, merced principalmente al trabajo genial de un solo hombre: EINSTEIN. Cualquiera que sea el porvenir que se reserve a estas ideas fundamentales, y teniendo en cuenta que volver atrás es imposible, porque están excluidos para siempre los viejos esquemas esqueléticos, debemos estudiar con atención estos problemas a la luz de la filosofía, de las matemáticas y de la Física porque ofrecen a nuestra consideración esos tres aspectos cada una de las cuestiones suscitadas por las modernas teorías.",
+          "en": "The distinguished German physicist Hermann Weyl posed a question of fact most aptly when he wrote: 'We have the habit of conceiving space and time as forms existing in the real world, while we consider matter as the substance of the world. A piece of matter occupies, at a given instant, a limited position in space; hence arises the notion of motion, which intimately unites these three representations.' The science of space and matter (summarizing the German scholar's ideas), regarded by philosophy as a priori knowledge of absolute generality and necessity, now lies completely in ruins, owing chiefly to the work of genius of a single man: EINSTEIN. Whatever future may await these fundamental ideas, and bearing in mind that turning back is impossible because the old skeletal schemes are excluded forever, we must study these problems attentively in the light of philosophy, mathematics, and physics, because each of the questions raised by the modern theories presents these three aspects to our consideration."
+        },
+        {
+          "k": "p",
+          "pg": "28–31",
+          "es": "Alguien extrañará esta actitud de franca y sincera concordancia, pues no van por ahí las corrientes del pensamiento escolástico de nuestros días. Cuando las doctrinas de Galileo, Descartes y Newton invadieron el ambiente de la Escolástica, los tomistas de ayer forcejearon contra ellas; pero las teorías relativistas van contra Newton principalmente, cuyos conceptos absolutos de tiempo absoluto, matemático y duración uniforme (aequabiliter fluit) son examinados aquí frente a la ecuación astronómica del tiempo y a la crítica de Balmes.",
+          "en": "Some will find this attitude of frank and sincere concord surprising, since the currents of Scholastic thought in our day do not flow in that direction. When the doctrines of Galileo, Descartes, and Newton invaded the Scholastic environment, the Thomists of yesterday contended against them; yet the relativistic theories strike chiefly at Newton, whose concepts of absolute, mathematical time and uniform duration (aequabiliter fluit) are examined here alongside the astronomical equation of time and Balmes's critique."
+        },
+        {
+          "k": "p",
+          "pg": "31–40",
+          "es": "Recogiendo los siete motivos de oposición filosófica y científica —desde el recelo de Rossi y Maritain y las objeciones de Vial sobre la simultaneidad, hasta Mélizan sobre el tiempo científico, de Medio y Ubach sobre el tiempo local, Ibeas y Eddington sobre el intervalo tetradimensional de Minkowski, la paradoja de los relojes y la contradicción aparente de dos observadores— se prepara la exposición sistemática de la doctrina relativista.",
+          "en": "Gathering the seven grounds of philosophical and scientific opposition—from the misgivings of Rossi and Maritain and Vial's objections on simultaneity, to Mélizan on scientific time, de Medio and Ubach on local time, Ibeas and Eddington on Minkowski's four-dimensional interval, the clock paradox, and the apparent contradiction of two observers—this section prepares the systematic exposition of relativist doctrine."
+        },
+        {
+          "k": "p",
+          "pg": "41–64",
+          "es": "A partir de la sesión del 6 de abril de 1922 en la Sociedad Francesa de Filosofía (Langevin, Brunschvicg, Bergson, Einstein), se expone el tiempo propio o local, la transformación de Lorentz, el continuo de Minkowski (x² + y² + z² − c²t²), la fórmula mística, el ejemplo de Lémeray, la relatividad de la simultaneidad en el tren y en fenómenos celestes como la Nova Persei (1901, luz de 30 años desde 1871), y las regiones del pasado y futuro delimitadas por el cono luminoso.",
+          "en": "Starting from the 6 April 1922 session of the French Philosophical Society (Langevin, Brunschvicg, Bergson, Einstein), this section sets out proper or local time, the Lorentz transformation, Minkowski's continuum (x² + y² + z² − c²t²), the mystic formula, Lémeray's example, the relativity of simultaneity on the train and in celestial phenomena such as Nova Persei (1901, thirty-year light-travel time from 1871), and the regions of past and future bounded by the light-cone."
+        }
+      ]
+    },
+    {
+      "id": "DT-1925-II",
+      "title": "Divus Thomas (1925, Vol. 28, pp. 669–719): Doctrinas Tomistas, Conclusiones Harmónicas y Solución de las Objeciones",
+      "seq": [
+        {
+          "k": "h",
+          "pg": "669–719",
+          "es": "Conclusión: IV. Las Doctrinas Tomistas · V. Conclusiones Harmónicas · VI. Solución de las Objeciones",
+          "en": "Conclusion: IV. Thomist Doctrines · V. Harmonious Conclusions · VI. Solution of the Objections"
+        },
+        {
+          "k": "p",
+          "pg": "669–676",
+          "es": "Partiendo de Aristóteles y Santo Tomás (Com. in Phys., lib. III–IV), se muestra que el tiempo no es el movimiento ni se da sin movimiento, exige un principio de numeración en el alma racional (quomodo tempus se habet ad animam: «Et tempus non habet esse extra animam nisi secundum suum indivisibile»), y se apoya en el movimiento uniforme del primer móvil como medida común.",
+          "en": "Drawing on Aristotle and St. Thomas (Com. in Phys., bks. III–IV), Urbano shows that time is neither motion nor found without motion, requires a numbering act of the rational soul ('Et tempus non habet esse extra animam nisi secundum suum indivisibile'), and rests on the uniform motion of the primum mobile as common measure."
+        },
+        {
+          "k": "p",
+          "pg": "677–703",
+          "es": "Se analizan la reciprocidad cognoscitiva entre tiempo y movimiento, la medida de la duración de los seres, la distinción entre tiempo intrínseco y extrínseco, los caracteres continuos e inconmensurables de la medida temporal, el análisis del ahora (nunc) como límite móvil entre pasado y futuro, la diferencia esencial entre tiempo, evo y eternidad (tota simul), y la creación del Universo temporal por libre voluntad divina (objeto de fe, no de demostración física).",
+          "en": "Urbano examines the cognitive reciprocity of time and motion, the measurement of the duration of beings, intrinsic versus extrinsic time, the continuous and incommensurable character of temporal measure, the now (nunc) as moving boundary between past and future, the essential distinction among time, aevum, and eternity (tota simul), and the temporal beginning of the Universe by free divine will (an article of faith rather than a physical demonstration)."
+        },
+        {
+          "k": "p",
+          "pg": "704–719",
+          "es": "Se sintetizan las once conclusiones relativistas y las once conclusiones tomistas en armonía doctrinal, y se responden las objeciones (Maritain, Vial, Mélizan, de Medio, Ubach, Ibeas, Eddington y Gredt) mostrando que no hay contradicción lógica cuando se distinguen medida, sistema de referencia, y analogía de proporción.",
+          "en": "Eleven relativist and eleven Thomist conclusions are synthesized in doctrinal harmony, and the objections (Maritain, Vial, Mélizan, de Medio, Ubach, Ibeas, Eddington, and Gredt) are answered by distinguishing measurement, frame of reference, and non-contradictory proportion."
+        }
+      ]
+    },
+    {
+      "id": "MENSURA-TREATISE",
+      "title": "Mensura, Numerus, Pondus: Prolegomena & Cap. I–XIII (Relativity & Quantum Theory, 1600–1935)",
+      "seq": [
+        {
+          "k": "h",
+          "pg": "i–120",
+          "es": "Mensura, Numerus, Pondus — Tratado sobre el desarrollo de la Relatividad y la Teoría Cuántica (1600–1935) con notas filosóficas (Notanda pro Philosopho)",
+          "en": "Mensura, Numerus, Pondus — Treatise on the Development of Relativity and Quantum Theory (1600–1935) with Philosophical Notes (Notanda pro Philosopho)"
+        },
+        {
+          "k": "p",
+          "pg": "1–20",
+          "es": "Los Prolegómenos articulan las siete preguntas fundamentales (espacio, tiempo, movimiento, luz, percepción del movimiento, observador en movimiento y término del regreso) desde Aristóteles, Agustín y Santo Tomás hasta Newton, Leibniz, Kant, Mach y Einstein, junto con las tres posturas tomistas (crítica, separadora y comprometida).",
+          "en": "The Prolegomena frame the seven central questions (space, time, motion, light, perceiving motion, the moving observer, and the end of the regress) from Aristotle, Augustine, and St. Thomas through Newton, Leibniz, Kant, Mach, and Einstein, alongside the three Thomist stances (critical, separating, and engaging)."
+        },
+        {
+          "k": "p",
+          "pg": "21–120",
+          "es": "Los capítulos I a XIII recorren la electrodinámica pre-maxwelliana, las ecuaciones de Maxwell y el éter, Lorentz/FitzGerald/Poincaré, la relatividad restringida de 1905, el espacio-tiempo de Minkowski, la relatividad general (1907–1917), Planck, los cuantos de luz (Einstein, Millikan, Compton), el átomo cuántico (Rutherford, Bohr, Sommerfeld), las ondas de materia y estadística de de Broglie/Bose/Einstein, la mecánica matricial (Heisenberg, Born, Jordan, Pauli), la mecánica ondulatoria y ecuación de Dirac (Schrödinger, Born, Dirac), y la indeterminación y complementariedad (1927–1935).",
+          "en": "Chapters I–XIII trace pre-Maxwell electrodynamics, Maxwell's equations and the æther, Lorentz/FitzGerald/Poincaré, 1905 special relativity, Minkowski spacetime, general relativity (1907–1917), Planck, light quanta (Einstein, Millikan, Compton), the quantum atom (Rutherford, Bohr, Sommerfeld), de Broglie/Bose/Einstein matter waves and statistics, matrix mechanics (Heisenberg, Born, Jordan, Pauli), wave mechanics and the Dirac equation (Schrödinger, Born, Dirac), and indeterminacy and complementarity (1927–1935)."
+        }
+      ]
+    }
+  ]
+}
