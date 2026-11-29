@@ -2,14 +2,14 @@
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-  // Theme toggle (Mensura light / Nocturne candlelit dark)
+  // Theme toggle (Mensura light / Marian Blue Nocturne dark mode)
   const themeBtn = $('#theme-toggle');
   const epigraph = $('#epigraph');
   const applyTheme = (mode) => {
     document.documentElement.dataset.theme = mode;
-    themeBtn.textContent = mode === 'nocturne' ? 'Theme: Nocturne' : 'Theme: Mensura';
+    themeBtn.textContent = mode === 'nocturne' ? 'Theme: Nocturne (Marian Blue)' : 'Theme: Mensura';
     epigraph.innerHTML = mode === 'nocturne'
-      ? 'Benedicite, lux et tenebrae, Domino.<span>Dan. iii. 72</span>'
+      ? 'Signum magnum apparuit in caelo: mulier amicta sole, et luna sub pedibus eius.<span>Apoc. xii. 1</span>'
       : 'Sed omnia in mensura, et numero, et pondere disposuisti.<span>Sap. xi. 21</span>';
     try { localStorage.setItem('ter-theme', mode); } catch (_) {}
   };
@@ -100,8 +100,6 @@
     if (markDone) {
       overrides.phases[idx] = 'Done';
       delete overrides.phaseNotes[idx];
-      // If a later phase was already marked done ahead of this earlier phase,
-      // reset those later phases to Needs Verification so post-completion verification is thorough.
       if (overrides.lastCompletedPhaseIdx > idx) {
         for (let later = idx + 1; later < phasesList.length; later++) {
           if (isPhaseDone(phasesList[later], later)) {
@@ -182,7 +180,7 @@
     const doneCount = phases.filter((p, i) => isPhaseDone(p, i)).length;
     const totalWeight = phases.reduce((a, p) => a + (p.weight || 0), 0) || 1;
     const doneWeight = phases.reduce((a, p, i) => a + (isPhaseDone(p, i) ? (p.weight || 0) : 0), 0);
-    const pct = totalWeight === 247 + 8 + 8 + 30 + 26 + 34 + 26 + 6 + 10 + 5 + 10 + 12 + 26 + 26 + 9 + 10 + 19 && doneCount === mensura.completed_phases && Object.keys(overrides.phases).length === 0
+    const pct = Object.keys(overrides.phases).length === 0
       ? mensura.overall_complete_pct
       : ((doneWeight / totalWeight) * 100).toFixed(1);
 
