@@ -125,6 +125,19 @@
     <div class="fin">✠</div>
     <div class="colophon">Tempus et Relativitas · Anno Domini MMXXVI</div>
   </div>
+  <script>
+    // Ensure relative JSON fetches work from both /Tempus-et-Relativitas/docs/ and /Tempus-et-Relativitas/
+    (function () {
+      var origFetch = window.fetch.bind(window);
+      var prefix = location.pathname.indexOf('/docs/') !== -1 ? '../' : './';
+      window.fetch = function (input, init) {
+        if (typeof input === 'string' && input.indexOf('../') === 0) {
+          input = prefix + input.slice(3);
+        }
+        return origFetch(input, init);
+      };
+    })();
+  </script>
   <script src="app.js"></script>
 </body>
 </html>
