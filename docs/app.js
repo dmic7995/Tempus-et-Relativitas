@@ -66,8 +66,9 @@
     loadJson('data/thomist/mensura_thomist_notes.json')
   ]);
 
-  // Interactive status state with sequence-aware reset for skipped-ahead items
+  // Interactive status & placeholder state
   const OVERRIDE_KEY = 'ter-status-overrides-v1';
+  const PLACEHOLDER_KEY = 'ter-reader-placeholders-v1';
   const defaultOverrides = () => ({
     phases: {},
     phaseNotes: {},
@@ -84,9 +85,21 @@
       return defaultOverrides();
     }
   };
+  const loadPlaceholders = () => {
+    try {
+      const raw = JSON.parse(localStorage.getItem(PLACEHOLDER_KEY) || '[]');
+      return Array.isArray(raw) ? raw : [];
+    } catch (_) {
+      return [];
+    }
+  };
   let overrides = loadOverrides();
+  let placeholders = loadPlaceholders();
   const saveOverrides = () => {
     try { localStorage.setItem(OVERRIDE_KEY, JSON.stringify(overrides)); } catch (_) {}
+  };
+  const savePlaceholders = () => {
+    try { localStorage.setItem(PLACEHOLDER_KEY, JSON.stringify(placeholders)); } catch (_) {}
   };
 
   const isPhaseDone = (p, idx) => {
@@ -120,14 +133,81 @@
   const kpi = (label, val, sub) =>
     `<div class="kpi"><div class="kpi-label">${esc(label)}</div><div class="kpi-val">${esc(val)}</div><div class="kpi-sub">${esc(sub)}</div></div>`;
 
-  // Build ordered article list for Book/Article reader & marker controls
+  // Build ordered reader chapters/works: books/articles + inline Mensura, Numerus, Pondus e-book chapters & equations
+  const mensuraChapters = [
+    {
+      id: 'MENSURA-PROLEGOMENA',
+      group: 'Mensura, Numerus, Pondus (Treatise)',
+      title: 'Prolegomena: The Seven Questions, Thomist Stances & Two Clouds',
+      status: 'Phase 2 Complete',
+      equations: [
+        { label: '(P.1) Newton’s Laws & Gravitation', formula: '$$F = \\frac{dp}{dt} = m\\dot{x}, \\qquad F_{12} = -\\frac{Gm_1m_2}{r^2}\\hat{r}_{12}$$' },
+        { label: '(P.2) Galilean Transformation', formula: '$$t\' = t, \\quad x\' = x - vt, \\quad y\' = y, \\quad z\' = z$$' },
+        { label: '(P.3) Bradley’s Aberration Angle', formula: '$$\\tan\\alpha \\approx \\frac{v}{c} \\approx \\frac{3\\times 10^4\\text{ m/s}}{3\\times 10^8\\text{ m/s}} = 10^{-4}\\text{ rad} \\approx 20.5\'\'$$' }
+      ],
+      seq: [
+        { k: 'sh', es: 'Las siete preguntas y las tres posturas tomistas (1919–1955)', en: 'The Seven Questions and the Three Thomist Stances (1919–1955)' },
+        { k: 'p', es: 'Los Prolegómenos plantean las siete preguntas fundamentales —espacio, tiempo, movimiento, luz, percepción del movimiento, observador en movimiento y término del regreso— desde Aristóteles, Agustín y Santo Tomás hasta Newton, Leibniz, Kant, Mach y Einstein, distinguiendo las posturas tomistas crítica, separadora y comprometida.', en: 'The Prolegomena pose the seven central questions—space, time, motion, light, perceiving motion, the moving observer, and the end of the regress—from Aristotle, Augustine, and St. Thomas through Newton, Leibniz, Kant, Mach, and Einstein, distinguishing the critical, separating, and engaging Thomist stances.' },
+        { k: 'p', es: 'También examinan las hipótesis que «salvan las apariencias» (S. Th. I, q. 32, a. 1, ad 2), los tres sentidos históricos del éter y las «dos nubes» de Lord Kelvin (1900).', en: 'They also examine hypotheses that "save the appearances" (S. Th. I, q. 32, a. 1, ad 2), the three historical senses of the æther, and Lord Kelvin\'s "two clouds" (1900).' }
+      ]
+    },
+    {
+      id: 'MENSURA-CAP-I',
+      group: 'Mensura, Numerus, Pondus (Treatise)',
+      title: 'Caput I: Electricity and Magnetism before Maxwell (1600–1855)',
+      status: 'Phase 4 Complete',
+      equations: [
+        { label: '(1.2) Coulomb’s Law', formula: '$$F = \\frac{1}{4\\pi\\epsilon_0}\\frac{q_1q_2}{r^2}$$' },
+        { label: '(1.3) Gauss’s Law (Integral Form)', formula: '$$\\oint_S \\mathbf{E}\\cdot d\\mathbf{S} = \\frac{Q_{\\text{enc}}}{\\epsilon_0} \\iff \\nabla\\cdot\\mathbf{E} = \\frac{\\rho}{\\epsilon_0}$$' },
+        { label: '(1.8) Faraday’s Law of Induction', formula: '$$\\mathcal{E} = \\oint_C \\mathbf{E}\\cdot d\\mathbf{l} = -\\frac{d\\Phi_B}{dt} \\iff \\nabla\\times\\mathbf{E} = -\\frac{\\partial\\mathbf{B}}{\\partial t}$$' }
+      ],
+      seq: [
+        { k: 'sh', es: 'De Gilbert y Coulomb hasta Faraday y las cuatro leyes pre-maxwellianas', en: 'From Gilbert and Coulomb to Faraday and the Four Pre-Maxwell Laws' },
+        { k: 'p', es: 'Recorre las mediciones eléctricas y magnéticas desde Gilbert, Cavendish, Coulomb y Gauss hasta Volta, Ohm, Joule, Ørsted, Biot-Savart, Ampère y Faraday, preparando la síntesis de campo de Maxwell.', en: 'Traces electrical and magnetic measurements from Gilbert, Cavendish, Coulomb, and Gauss through Volta, Ohm, Joule, Ørsted, Biot-Savart, Ampère, and Faraday, preparing Maxwell\'s field synthesis.' }
+      ]
+    },
+    {
+      id: 'MENSURA-CAP-II-VI',
+      group: 'Mensura, Numerus, Pondus (Treatise)',
+      title: 'Caput II–VI: Maxwell, Lorentz, 1905 Special Relativity, Minkowski & General Relativity',
+      status: 'Phase 5 Next',
+      equations: [
+        { label: '(II.3) Electromagnetic Wave Equation', formula: '$$\\nabla^2\\mathbf{E} - \\frac{1}{c^2}\\frac{\\partial^2\\mathbf{E}}{\\partial t^2} = 0, \\qquad c = \\frac{1}{\\sqrt{\\mu_0\\epsilon_0}}$$' },
+        { label: '(III.3) Lorentz Transformation', formula: '$$x\' = \\gamma(x - vt), \\quad y\' = y, \\quad z\' = z, \\quad t\' = \\gamma\\left(t - \\frac{vx}{c^2}\\right)$$' },
+        { label: '(V.1) Spacetime Interval', formula: '$$ds^2 = -c^2dt^2 + dx^2 + dy^2 + dz^2 = \\eta_{\\mu\\nu}dx^\\mu dx^\\nu$$' },
+        { label: '(VI.6) Einstein Field Equations', formula: '$$R_{\\mu\\nu} - \\frac{1}{2}g_{\\mu\\nu}R = \\frac{8\\pi G}{c^4}T_{\\mu\\nu}$$' }
+      ],
+      seq: [
+        { k: 'sh', es: 'Éter luminífero, invariancia de Lorentz, intervalo de Minkowski y geometría gravitatoria', en: 'Luminiferous Æther, Lorentz Invariance, Minkowski Interval & Gravitational Geometry' },
+        { k: 'p', es: 'Reúne las ecuaciones de Maxwell, el experimento de Michelson-Morley, la relatividad restringida de 1905, el continuo tetradimensional de Minkowski y las ecuaciones de campo de la relatividad general (1907–1917) junto con sus Notanda pro Philosopho.', en: 'Brings together Maxwell\'s equations, the Michelson-Morley experiment, 1905 special relativity, Minkowski\'s four-dimensional continuum, and the field equations of general relativity (1907–1917) alongside their Notanda pro Philosopho.' }
+      ]
+    },
+    {
+      id: 'MENSURA-CAP-VII-XIII',
+      group: 'Mensura, Numerus, Pondus (Treatise)',
+      title: 'Caput VII–XIII: Planck, Light Quanta, Bohr–Sommerfeld, de Broglie, Matrix & Wave Mechanics, Copenhagen',
+      status: 'Treatise Apparatus',
+      equations: [
+        { label: '(VII.3) Planck’s Radiation Law', formula: '$$u(\\nu, T) = \\frac{8\\pi h\\nu^3}{c^3}\\frac{1}{e^{h\\nu/kT} - 1}$$' },
+        { label: '(VIII.1) Einstein’s Photoelectric Equation', formula: '$$eV_{\\text{stop}} = K_{\\max} = h\\nu - W$$' },
+        { label: '(XII.1) Schrödinger Equation', formula: '$$i\\hbar\\frac{\\partial\\psi}{\\partial t} = \\left(-\\frac{\\hbar^2}{2m}\\nabla^2 + V(\\mathbf{x})\\right)\\psi = \\hat{H}\\psi$$' },
+        { label: '(XIII.1) Heisenberg–Kennard Uncertainty Relation', formula: '$$\\sigma_x\\sigma_p \\ge \\frac{\\hbar}{2}$$' }
+      ],
+      seq: [
+        { k: 'sh', es: 'El cuanto de acción, dualidad onda-corpúsculo, mecánica cuántica y complementariedad (1900–1935)', en: 'Quantum of Action, Wave–Particle Duality, Quantum Mechanics & Complementarity (1900–1935)' },
+        { k: 'p', es: 'Cubre la radiación del cuerpo negro de Planck, el efecto fotoeléctrico y Compton, el átomo de Bohr-Sommerfeld, las ondas de materia de de Broglie y estadística de Bose-Einstein, la mecánica matricial y ondulatoria, la ecuación de Dirac y el debate Bohr-Einstein hasta 1935.', en: 'Covers Planck\'s black-body radiation, the photoelectric effect and Compton scattering, the Bohr-Sommerfeld atom, de Broglie matter waves and Bose-Einstein statistics, matrix and wave mechanics, the Dirac equation, and the Bohr-Einstein debate through 1935.' }
+      ]
+    }
+  ];
+
   const arts = [];
   if (bookData) {
-    if (bookData.intro) arts.push({ id: 'INTRO', title: 'Introducción General', seq: bookData.intro.seq || [], status: 'Verified' });
-    (bookData.caps || []).forEach((c) => (c.arts || []).forEach((a) => arts.push({ status: 'Verified', ...a })));
-    if (bookData.apendice?.arts) bookData.apendice.arts.forEach((a) => arts.push({ status: 'Verified', ...a }));
-    if (Array.isArray(bookData.articles)) bookData.articles.forEach((a) => arts.push({ status: 'Collated', ...a }));
+    if (bookData.intro) arts.push({ id: 'INTRO', group: 'Einstein y Santo Tomás (1926)', title: 'Introducción General', seq: bookData.intro.seq || [], status: 'Verified', equations: [] });
+    (bookData.caps || []).forEach((c) => (c.arts || []).forEach((a) => arts.push({ group: 'Einstein y Santo Tomás (1926)', status: 'Verified', equations: [], ...a })));
+    if (bookData.apendice?.arts) bookData.apendice.arts.forEach((a) => arts.push({ group: 'Einstein y Santo Tomás (1926) — Apéndice', status: 'Verified', equations: [], ...a }));
+    if (Array.isArray(bookData.articles)) bookData.articles.forEach((a) => arts.push({ group: 'Compiled Editions & Articles', status: 'Collated', equations: [], ...a }));
   }
+  mensuraChapters.forEach((mc) => arts.push(mc));
 
   const getArticleState = (art, idx) => {
     const saved = overrides.articles[idx];
@@ -178,17 +258,17 @@
     if (!mensura || !urbano) return;
     const phases = mensura.phases || [];
     const doneCount = phases.filter((p, i) => isPhaseDone(p, i)).length;
-    const totalWeight = phases.reduce((a, p) => a + (p.weight || 0), 0) || 1;
-    const doneWeight = phases.reduce((a, p, i) => a + (isPhaseDone(p, i) ? (p.weight || 0) : 0), 0);
+    const totalW = phases.reduce((a, p) => a + (p.weight || 0), 0) || 1;
+    const doneW = phases.reduce((a, p, i) => a + (isPhaseDone(p, i) ? (p.weight || 0) : 0), 0);
     const pct = Object.keys(overrides.phases).length === 0
       ? mensura.overall_complete_pct
-      : ((doneWeight / totalWeight) * 100).toFixed(1);
+      : ((doneW / totalW) * 100).toFixed(1);
 
     $('#overview-kpis').innerHTML = [
       kpi('Mensura Complete', `${pct}%`, `${doneCount} of ${mensura.total_phases} phases done`),
       kpi('Next Treatise Phase', 'Phase 5', 'Chapter III: The Æther and Maxwell'),
       kpi('Urbano Book Coverage', `${urbano.summary.verified_sections_in_v28_report} / ${urbano.summary.book_sections_total}`, `${urbano.summary.divus_thomas_modules} Divus Thomas modules`),
-      kpi('Recertified Ledgers', `${(recert?.completed_files || []).length}`, 'Audited across ES/EN & Divus Thomas')
+      kpi('Reader Chapters', `${arts.length}`, 'Books, Articles & Mensura Inline')
     ].join('');
   };
 
@@ -320,12 +400,39 @@
   const statusBar = $('#reader-status-bar');
   const artSel = $('#reader-article');
   const langSel = $('#reader-lang');
+  const tocBody = $('#ebook-toc-body');
+  const phListEl = $('#placeholder-list');
+
+  const renderPlaceholders = (chapterId) => {
+    const items = placeholders.filter((item) => item.chapterId === chapterId);
+    if (!items.length) {
+      phListEl.innerHTML = `<p style="font-size:0.88rem;color:var(--soft);margin:6px 0 0;">No placeholders recorded for <strong>${esc(chapterId)}</strong> yet.</p>`;
+      return;
+    }
+    phListEl.innerHTML = items.map((item) => `
+      <div class="placeholder-item">
+        <div>
+          <span class="badge b-part">${esc(item.kind)}</span>
+          <strong>${esc(item.anchor || chapterId)}</strong> — ${esc(item.note || 'Placeholder')}
+        </div>
+        <button type="button" class="theme-btn del-ph-btn" data-ph-id="${esc(item.id)}">Remove</button>
+      </div>`).join('');
+
+    [...document.querySelectorAll('.del-ph-btn')].forEach((btn) => {
+      btn.addEventListener('click', () => {
+        placeholders = placeholders.filter((x) => x.id !== btn.dataset.phId);
+        savePlaceholders();
+        renderPlaceholders(chapterId);
+      });
+    });
+  };
 
   const renderReader = () => {
-    if (!bookData || !arts.length) {
-      artSel.innerHTML = '<option value="">No book_data.json loaded yet</option>';
+    if (!arts.length) {
+      artSel.innerHTML = '<option value="">No chapters or articles available</option>';
       statusBar.innerHTML = '';
-      host.innerHTML = `<div class="box"><h3>Awaiting <code>data/book_data.json</code></h3><p>No compiled articles found.</p></div>`;
+      tocBody.innerHTML = '';
+      host.innerHTML = `<div class="box"><h3>Awaiting Reader Data</h3><p>No compiled sections found.</p></div>`;
       return;
     }
     const prevVal = artSel.value;
@@ -337,12 +444,21 @@
     const st = getArticleState(a, idx);
     const mode = langSel.value;
 
+    const prevBtn = $('#prev-chapter-btn');
+    const nextBtn = $('#next-chapter-btn');
+    if (prevBtn) prevBtn.disabled = idx <= 0;
+    if (nextBtn) nextBtn.disabled = idx >= arts.length - 1;
+
     const trCls = st.translation === 'Completed' ? 'b-done' : st.translation === 'Needs Verification' ? 'b-part' : 'b-plan';
     const rcCls = st.recertification === 'Recertified & Verified' ? 'b-done' : st.recertification === 'Needs Verification' ? 'b-part' : 'b-plan';
 
     statusBar.innerHTML = `
       <div class="reader-status-card">
         <div class="reader-status-grid">
+          <div class="marker-group">
+            <span class="marker-label">Active Chapter / Work:</span>
+            <strong>${esc(a.id)}</strong> <span>(${esc(a.group || 'Edition')})</span>
+          </div>
           <div class="marker-group">
             <span class="marker-label">Translation Marker:</span>
             <span class="badge ${trCls}">${esc(st.translation)}</span>
@@ -374,16 +490,74 @@
 
     const body = (a.seq || []).filter((x) => x.k !== 'fn');
     const fns = (a.seq || []).filter((x) => x.k === 'fn');
-    const colHtml = (lang) => body.map((x) => {
+    const eqs = Array.isArray(a.equations) ? a.equations : [];
+
+    // Populate collapsible contents sidebar with chapters, sections, and equations
+    const chapItemsHtml = arts.map((item, i) => `
+      <li>
+        <button type="button" class="toc-link ${i === idx ? 'active' : ''}" data-jump-chapter="${i}">
+          ${esc(item.id)} · ${esc(item.title || item.id)}
+        </button>
+      </li>`).join('');
+
+    const secAnchors = [];
+    body.forEach((x, sIdx) => {
+      if (x.k === 'sh') {
+        const lbl = mode === 'es' ? (x.es || x.en) : (x.en || x.es);
+        secAnchors.push(`<li><button type="button" class="toc-link" data-jump-anchor="sec-anchor-${sIdx}">§ ${esc(lbl)}</button></li>`);
+      }
+    });
+
+    const eqAnchors = eqs.map((eq, eIdx) => `
+      <li><button type="button" class="toc-link eq-link" data-jump-anchor="eq-anchor-${eIdx}">${esc(eq.label)}</button></li>
+    `).join('');
+
+    tocBody.innerHTML = `
+      <div class="toc-group-title">All Chapters &amp; Articles (${arts.length})</div>
+      <ul class="toc-list">${chapItemsHtml}</ul>
+      ${secAnchors.length ? `<div class="toc-group-title">Sections in Current Chapter</div><ul class="toc-list">${secAnchors.join('')}</ul>` : ''}
+      ${eqAnchors ? `<div class="toc-group-title">Equations in Chapter (${eqs.length})</div><ul class="toc-list">${eqAnchors}</ul>` : ''}
+    `;
+
+    [...tocBody.querySelectorAll('[data-jump-chapter]')].forEach((btn) => {
+      btn.addEventListener('click', () => {
+        artSel.value = btn.dataset.jumpChapter;
+        renderReader();
+      });
+    });
+    [...tocBody.querySelectorAll('[data-jump-anchor]')].forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = document.getElementById(btn.dataset.jumpAnchor);
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    });
+
+    const colHtml = (lang) => body.map((x, sIdx) => {
       const txt = x[lang] || (lang === 'en' ? '[Translation pending]' : '');
-      return x.k === 'sh' ? `<h4>${esc(txt)}</h4>` : `<p>${esc(txt)}</p>`;
+      const anchorAttr = x.k === 'sh' ? ` id="sec-anchor-${sIdx}"` : '';
+      return x.k === 'sh' ? `<h4${anchorAttr}>${esc(txt)}</h4>` : `<p>${esc(txt)}</p>`;
     }).join('');
+
+    const eqHtml = eqs.length
+      ? eqs.map((eq, eIdx) => `
+          <div class="eq-card" id="eq-anchor-${eIdx}">
+            <div class="eq-meta">${esc(eq.label)}</div>
+            <div>${eq.formula}</div>
+          </div>`).join('')
+      : '';
+
     host.innerHTML = mode === 'both'
-      ? `<div class="reader-grid"><div class="reader-col"><h4>Español (1926)</h4>${colHtml('es')}</div><div class="reader-col"><h4>English</h4>${colHtml('en')}</div></div>`
-      : `<div class="reader-col"><h4>${mode === 'en' ? 'English' : 'Español (1926)'}</h4>${colHtml(mode)}</div>`;
+      ? `<div class="reader-grid"><div class="reader-col"><h4>Español (1926)</h4>${colHtml('es')}</div><div class="reader-col"><h4>English</h4>${colHtml('en')}</div></div>${eqHtml}`
+      : `<div class="reader-col"><h4>${mode === 'en' ? 'English' : 'Español (1926)'}</h4>${colHtml(mode)}</div>${eqHtml}`;
+
     if (fns.length) {
       host.innerHTML += `<div class="exemplum"><strong>${mode === 'en' ? 'Notes' : 'Notas'} (${fns.length}):</strong>` +
         fns.map((f) => `<p style="font-size:0.9rem;margin:6px 0;">${esc(mode === 'en' ? (f.en || f.es) : f.es)}</p>`).join('') + '</div>';
+    }
+
+    renderPlaceholders(a.id);
+    if (window.MathJax?.typesetPromise) {
+      window.MathJax.typesetPromise([host]).catch(() => {});
     }
   };
 
@@ -439,6 +613,55 @@
   $('#urbano-search')?.addEventListener('input', renderUrbano);
   artSel?.addEventListener('change', renderReader);
   langSel?.addEventListener('change', renderReader);
+
+  $('#prev-chapter-btn')?.addEventListener('click', () => {
+    const cur = Number(artSel.value || 0);
+    if (cur > 0) {
+      artSel.value = String(cur - 1);
+      renderReader();
+    }
+  });
+  $('#next-chapter-btn')?.addEventListener('click', () => {
+    const cur = Number(artSel.value || 0);
+    if (cur < arts.length - 1) {
+      artSel.value = String(cur + 1);
+      renderReader();
+    }
+  });
+
+  const setTocCollapsed = (collapsed) => {
+    const shell = $('#ebook-shell');
+    if (!shell) return;
+    shell.classList.toggle('toc-collapsed', collapsed);
+    const togBtn = $('#toggle-toc-drawer');
+    if (togBtn) togBtn.textContent = collapsed ? 'Show Contents Drawer' : 'Contents Drawer';
+  };
+  $('#toggle-toc-drawer')?.addEventListener('click', () => {
+    const shell = $('#ebook-shell');
+    setTocCollapsed(!shell.classList.contains('toc-collapsed'));
+  });
+  $('#collapse-toc-btn')?.addEventListener('click', () => setTocCollapsed(true));
+
+  $('#add-placeholder-btn')?.addEventListener('click', () => {
+    if (!arts.length) return;
+    const idx = Number(artSel.value || 0);
+    const activeArt = arts[idx] || arts[0];
+    const kind = $('#ph-kind')?.value || 'Bookmark';
+    const anchor = ($('#ph-anchor')?.value || '').trim();
+    const note = ($('#ph-note')?.value || '').trim();
+    if (!anchor && !note) return;
+    placeholders.push({
+      id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+      chapterId: activeArt.id,
+      kind,
+      anchor,
+      note
+    });
+    savePlaceholders();
+    if ($('#ph-anchor')) $('#ph-anchor').value = '';
+    if ($('#ph-note')) $('#ph-note').value = '';
+    renderPlaceholders(activeArt.id);
+  });
 
   renderAllViews();
 })();
