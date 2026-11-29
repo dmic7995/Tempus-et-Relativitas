@@ -10,11 +10,10 @@ Modular scholarly workspace and GitHub Pages site collating:
 
 ```text
 Tempus-et-Relativitas/
-├── index.html                      # Root redirect to docs/ so GitHub Pages works at the repo root
 ├── docs/                           # GitHub Pages static site (Mensura & Nocturne themes)
-│   ├── index.html                  # Main SPA (Overview, Mensura Tracker, Urbano Reader, Recertification)
+│   ├── index.html                  # Main SPA (Domus, Tracking & Progress Analytics, Treatises/Articles/Books)
 │   ├── styles.css                  # Mensura parchment + Nocturne candlelit styles
-│   └── app.js                      # Interactive phase tracker, recertification matrix, bilingual reader
+│   └── app.js                      # Nested tabs, phase tracker, recertification matrix, bilingual reader
 ├── data/
 │   ├── mensura_phases.json         # 27-phase Mensura implementation ledger & run history
 │   ├── urbano_status.json          # 33-section book coverage & Divus Thomas module manifest
@@ -33,8 +32,8 @@ Tempus-et-Relativitas/
 
 1. Open **Settings → Pages** in `dmic7995/Tempus-et-Relativitas`.
 2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-3. Select branch **`main`** and folder **`/ (root)`** (or **`/docs`**), then click **Save**.
-4. Your site will publish at **`https://dmic7995.github.io/Tempus-et-Relativitas/`** (root `index.html` forwards seamlessly to `docs/index.html`).
+3. Select branch **`main`** and folder **`/docs`**, then click **Save**.
+4. Your site will publish at **`https://dmic7995.github.io/Tempus-et-Relativitas/`**.
 
 ## Importing `book_data.json` & Daily Recertification Files
 
