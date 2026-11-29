@@ -36,19 +36,10 @@
       </p>
     </header>
 
-<<<<<<< HEAD
-    <nav class="tabs" role="tablist" aria-label="Workspace sections">
-      <button type="button" class="tab" role="tab" data-tab="overview" aria-selected="true">Domus</button>
-      <button type="button" class="tab" role="tab" data-tab="mensura" aria-selected="false">Mensura Tracker</button>
-      <button type="button" class="tab" role="tab" data-tab="treatise" aria-selected="false">Treatise</button>
-      <button type="button" class="tab" role="tab" data-tab="urbano" aria-selected="false">Urbano &amp; Recertification</button>
-      <button type="button" class="tab" role="tab" data-tab="reader" aria-selected="false">Bilingual Reader</button>
-=======
     <nav class="tabs" role="tablist" aria-label="Primary workspace branches">
       <button type="button" class="tab" role="tab" data-tab="domus" aria-selected="true">Domus</button>
       <button type="button" class="tab" role="tab" data-tab="analytics" aria-selected="false">Tracking &amp; Progress Analytics</button>
       <button type="button" class="tab" role="tab" data-tab="texts" aria-selected="false">Treatises, Articles &amp; Books</button>
->>>>>>> main
     </nav>
 
     <!-- Primary Branch 1: Domus -->
@@ -59,25 +50,7 @@
         <p>This repository organizes your work into two distinct hierarchical branches: <strong>Tracking &amp; Progress Analytics</strong> (27-phase <em>Mensura, Numerus, Pondus</em> build ledger, session runs, 33-section <em>Einstein y Santo Tomás</em> coverage, and per-section recertification audit) and <strong>Treatises, Articles &amp; Books</strong> (compiled bilingual <em>Einstein y Santo Tomás</em> &amp; <em>Divus Thomas</em> texts, <em>Mensura</em> treatise apparatus, and Thomist source dossiers).</p>
       </div>
       <div class="exemplum">
-<<<<<<< HEAD
-        <strong>How this site updates:</strong> every push to <code>main</code> compiles the treatise in <code>treatise/</code>, scans <code>data/book_data.json</code> with <code>tools/scan_recertify.py</code>, and republishes these pages with the new PDFs and data. The sections the scan marks for restructuring are listed under <em>Urbano &amp; Recertification</em> (report: <code>data/recertification/scan_report.json</code>).
-      </div>
-    </section>
-
-    <section class="panel" id="panel-mensura" hidden>
-      <h2>I. Mensura Implementation Tracker<em>27-phase weighted build ledger (Pars Prima &amp; Pars Secunda)</em></h2>
-      <div class="kpi-grid" id="mensura-kpis"></div>
-      <div class="phase-strip" id="phase-strip" aria-label="Weighted completion by phase"></div>
-      <p style="font-size:0.9rem;color:var(--soft);margin-top:4px;" id="phase-strip-note"></p>
-
-      <h2>II. Implementation Runs<em>Working sessions and deliverables</em></h2>
-      <div class="table-wrap">
-        <table id="runs-table">
-          <thead><tr><th>Run</th><th>Date</th><th>Window (ET)</th><th>Phases</th><th>Delivered</th></tr></thead>
-          <tbody></tbody>
-        </table>
-=======
-        <strong>Branch Navigation:</strong> Select <strong>Tracking &amp; Progress Analytics</strong> or <strong>Treatises, Articles &amp; Books</strong> above to switch between sub-tabs and nested sections.
+        <strong>How this site updates:</strong> every push to <code>main</code> compiles the treatise in <code>treatise/</code>, scans <code>data/book_data.json</code> with <code>tools/scan_recertify.py</code>, and republishes these pages with the new PDFs and data. Choose <strong>Tracking &amp; Progress Analytics</strong> for the phase ledger and the recertification matrix, or <strong>Treatises, Articles &amp; Books</strong> for the PDFs, the bilingual reader and the Thomist dossiers.
       </div>
     </section>
 
@@ -86,7 +59,6 @@
       <div class="subtabs" role="tablist" aria-label="Tracking and progress analytics sub-tabs">
         <button type="button" class="subtab" role="tab" data-analytics-tab="mensura-progress" aria-selected="true">Mensura 27-Phase Progress</button>
         <button type="button" class="subtab" role="tab" data-analytics-tab="urbano-recert" aria-selected="false">Urbano Coverage &amp; Recertification</button>
->>>>>>> main
       </div>
 
       <div class="subpanel" id="subpanel-mensura-progress">
@@ -94,7 +66,7 @@
           <h2>I. Mensura Progress &amp; Weighted Ledger<em>27-phase build progress across Pars Prima &amp; Pars Secunda</em></h2>
           <div class="kpi-grid" id="mensura-kpis"></div>
           <div class="phase-strip" id="phase-strip" aria-label="Weighted completion by phase"></div>
-          <p style="font-size:0.9rem;color:var(--soft);margin-top:4px;">Crimson bars mark completed phases (Phases 0–4, 20.7% weighted). Hover any segment for details.</p>
+          <p style="font-size:0.9rem;color:var(--soft);margin-top:4px;" id="phase-strip-note"></p>
         </section>
 
         <section class="nested-section">
@@ -144,7 +116,17 @@
         </section>
 
         <section class="nested-section">
-          <h2>II. Divus Thomas Module Progress<em>Original treatises digitized alongside the 1926 edition</em></h2>
+          <h2>II. Recertification Records<em>Audits committed to data/recertification/, and what each was checked against</em></h2>
+          <div class="table-wrap">
+            <table id="recert-table">
+              <thead><tr><th>Record</th><th>Date</th><th>Source audited</th><th>Status</th><th>Checked against the repository data</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="nested-section">
+          <h2>III. Divus Thomas Module Progress<em>Original treatises digitized alongside the 1926 edition</em></h2>
           <div class="table-wrap">
             <table id="dt-table">
               <thead><tr><th>ID</th><th>Treatise</th><th>Modules</th><th>Status</th></tr></thead>
@@ -155,54 +137,25 @@
       </div>
     </section>
 
-<<<<<<< HEAD
-    <section class="panel" id="panel-treatise" hidden>
-      <h2>Mensura, Numerus, Pondus<em>The two Parts as last built from <code>treatise/</code></em></h2>
-      <div class="kpi-grid" id="treatise-kpis"></div>
-      <div id="treatise-host"></div>
-    </section>
-
-    <section class="panel" id="panel-urbano" hidden>
-      <h2>I. Einstein y Santo Tomás (1926)<em>33 book sections &amp; paragraph-continuity recertification</em></h2>
-      <div class="kpi-grid" id="urbano-kpis"></div>
-      <div class="controls">
-        <select id="urbano-group" aria-label="Filter by chapter">
-          <option value="">All chapters</option>
-        </select>
-        <input type="search" id="urbano-search" placeholder="Filter section or title..." aria-label="Filter sections">
-      </div>
-      <div class="table-wrap">
-        <table id="urbano-table">
-          <thead><tr><th>ID</th><th>Chapter / Group</th><th>Title</th><th>Pages</th><th>EN Status</th><th>Recertification</th></tr></thead>
-          <tbody></tbody>
-        </table>
-      </div>
-
-      <h2>II. Recertification Records<em>Audits committed to data/recertification/</em></h2>
-      <div class="table-wrap">
-        <table id="recert-table">
-          <thead><tr><th>Record</th><th>Date</th><th>Source audited</th><th>Status</th><th>Checked against the repository data</th></tr></thead>
-          <tbody></tbody>
-        </table>
-      </div>
-
-      <h2>III. Divus Thomas Original Treatises<em>42 modules digitized alongside the 1926 monograph</em></h2>
-      <div class="table-wrap">
-        <table id="dt-table">
-          <thead><tr><th>ID</th><th>Treatise</th><th>Modules</th><th>Status</th></tr></thead>
-          <tbody></tbody>
-        </table>
-=======
     <!-- Primary Branch 3: Treatises, Articles & Books -->
     <section class="panel" id="panel-texts" hidden>
       <div class="subtabs" role="tablist" aria-label="Treatises, articles, and books sub-tabs">
-        <button type="button" class="subtab" role="tab" data-texts-tab="bilingual-editions" aria-selected="true">Books &amp; Articles (ES / EN)</button>
+        <button type="button" class="subtab" role="tab" data-texts-tab="mensura-treatise" aria-selected="true">Mensura Treatise (PDF)</button>
+        <button type="button" class="subtab" role="tab" data-texts-tab="bilingual-editions" aria-selected="false">Books &amp; Articles (ES / EN)</button>
         <button type="button" class="subtab" role="tab" data-texts-tab="treatise-apparatus" aria-selected="false">Treatise &amp; Thomist Dossiers</button>
       </div>
 
-      <div class="subpanel" id="subpanel-bilingual-editions">
+      <div class="subpanel" id="subpanel-mensura-treatise">
         <section class="nested-section">
-          <h2>I. Compiled Books &amp; Articles Reader<em>Side-by-side Spanish–English collation from book_data.json</em></h2>
+          <h2>I. Mensura, Numerus, Pondus<em>The two Parts as last built from <code>treatise/</code></em></h2>
+          <div class="kpi-grid" id="treatise-kpis"></div>
+          <div id="treatise-host"></div>
+        </section>
+      </div>
+
+      <div class="subpanel" id="subpanel-bilingual-editions" hidden>
+        <section class="nested-section">
+          <h2>I. Books &amp; Articles Reader<em>Spanish and English side by side: the 1926 book, the Divus Thomas articles, and the collation extracts</em></h2>
           <div class="controls">
             <select id="reader-article" aria-label="Select article or treatise"></select>
             <select id="reader-lang" aria-label="Language view">
@@ -213,20 +166,8 @@
           </div>
           <div id="reader-host"></div>
         </section>
->>>>>>> main
       </div>
 
-<<<<<<< HEAD
-    <section class="panel" id="panel-reader" hidden>
-      <h2>Bilingual Reader<em>Spanish–English side by side: the 1926 book and the Divus Thomas articles</em></h2>
-      <div class="controls">
-        <select id="reader-article" aria-label="Select article"></select>
-        <select id="reader-lang" aria-label="Language view">
-          <option value="both">Spanish &amp; English</option>
-          <option value="en">English only</option>
-          <option value="es">Spanish only</option>
-        </select>
-=======
       <div class="subpanel" id="subpanel-treatise-apparatus" hidden>
         <section class="nested-section">
           <h2>I. Mensura, Numerus, Pondus — Prolegomena &amp; Thomist Stances<em>Seven questions, three Thomist stances (1919–1955), and Notanda pro Philosopho</em></h2>
@@ -237,7 +178,6 @@
           <h2>II. Divus Thomas (1925–1927) &amp; 1926 Urbano Edition Dossiers<em>Structured theological-physical indexes and source ledgers</em></h2>
           <div id="thomist-dossiers-host"></div>
         </section>
->>>>>>> main
       </div>
     </section>
 
