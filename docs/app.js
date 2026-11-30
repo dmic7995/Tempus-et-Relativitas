@@ -70,6 +70,9 @@
   const OVERRIDE_KEY = 'ter-status-overrides-v1';
   const PLACEHOLDER_KEY = 'ter-reader-placeholders-v1';
   const CLAUDE_DISPATCH_KEY = 'ter-claude-phase-dispatch-v1';
+  const CLAUDE_PROCESS_PROJECT = 'Toolkit';
+  const CLAUDE_CHAT_PROJECT = 'Relativity and Physics';
+
   const defaultOverrides = () => ({
     phases: {},
     phaseNotes: {},
@@ -125,19 +128,25 @@
     const target = phasesList[idx];
     if (!target) return;
     const isVerifyReset = actionType === 'reopen';
-    const prompt = isVerifyReset
-      ? `In dmic7995/Tempus-et-Relativitas (following CLAUDE.md and treatise/WORKLOG.md), run post-completion verification for Phase ${target.phase} (${target.work} — ${target.part}) after an earlier phase was completed, update status/notes, and push.`
-      : `In dmic7995/Tempus-et-Relativitas (following CLAUDE.md and treatise/WORKLOG.md), start and execute Phase ${target.phase}: ${target.work} (${target.part}; deliverable: ${target.deliverable}), update progress records, and push.`;
+    const prompt = [
+      `Process Project: ${CLAUDE_PROCESS_PROJECT} | Chat Project Assignment: ${CLAUDE_CHAT_PROJECT} (new chat allowed under "${CLAUDE_CHAT_PROJECT}").`,
+      `Repository: dmic7995/Tempus-et-Relativitas (follow CLAUDE.md, treatise/WORKLOG.md, and pre-1955 Catholic source rules).`,
+      isVerifyReset
+        ? `Action: Run post-completion verification for Phase ${target.phase} (${target.work} — ${target.part}) after an earlier phase was completed, update status/notes, and push.`
+        : `Action: Start and execute Phase ${target.phase}: ${target.work} (${target.part}; deliverable: ${target.deliverable}), update progress records, and push.`
+    ].join('\n');
 
     claudeDispatch = {
       phase: target.phase,
       work: target.work,
       part: target.part,
       deliverable: target.deliverable,
+      processProject: CLAUDE_PROCESS_PROJECT,
+      chatProject: CLAUDE_CHAT_PROJECT,
       actionType,
       triggeredAt: new Date().toISOString(),
       prompt,
-      issueUrl: `https://github.com/dmic7995/Tempus-et-Relativitas/issues/new?title=${encodeURIComponent(`Claude Work: Phase ${target.phase} — ${target.work}`)}&body=${encodeURIComponent(prompt)}`
+      issueUrl: `https://github.com/dmic7995/Tempus-et-Relativitas/issues/new?title=${encodeURIComponent(`[${CLAUDE_CHAT_PROJECT}] Phase ${target.phase} — ${target.work}`)}&body=${encodeURIComponent(prompt)}`
     };
     saveClaudeDispatch();
   };
@@ -490,7 +499,9 @@
           <div>
             <span class="badge b-part">${esc(modeLabel)}</span>
             <strong>Phase ${esc(claudeDispatch.phase)}: ${esc(claudeDispatch.work)}</strong>
-            <span style="font-size:0.85rem;color:var(--soft);">(${esc(claudeDispatch.triggeredAt)})</span>
+            <div style="font-size:0.86rem;color:var(--soft);margin-top:2px;">
+              Process Project: <strong>${esc(claudeDispatch.processProject || CLAUDE_PROCESS_PROJECT)}</strong> · Chat Project: <strong>${esc(claudeDispatch.chatProject || CLAUDE_CHAT_PROJECT)}</strong> (new chat OK) · <span>${esc(claudeDispatch.triggeredAt)}</span>
+            </div>
           </div>
           <div class="marker-row">
             <a class="theme-btn" href="${esc(claudeDispatch.issueUrl)}" target="_blank" rel="noopener noreferrer">Open Claude GitHub Issue</a>
