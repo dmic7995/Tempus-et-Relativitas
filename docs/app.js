@@ -70,9 +70,7 @@
   const OVERRIDE_KEY = 'ter-status-overrides-v1';
   const PLACEHOLDER_KEY = 'ter-reader-placeholders-v1';
   const CLAUDE_DISPATCH_KEY = 'ter-claude-phase-dispatch-v1';
-  const CLAUDE_PROCESS_PROJECT = 'Toolkit';
-  const CLAUDE_CHAT_PROJECT = 'Relativity and Physics';
-
+  const CLAUDE_PROJECT_NAME = 'Relativity and Physics';
   const defaultOverrides = () => ({
     phases: {},
     phaseNotes: {},
@@ -128,12 +126,15 @@
     const target = phasesList[idx];
     if (!target) return;
     const isVerifyReset = actionType === 'reopen';
+    const taskGoal = isVerifyReset
+      ? `Run post-completion verification for Phase ${target.phase} (${target.work} — ${target.part}) after an earlier phase was completed, following pre-1955 Catholic/Thomist source rules, avoiding study questions and buy/sell language, and updating status/notes.`
+      : `Start and execute Phase ${target.phase}: ${target.work} (${target.part}; deliverable: ${target.deliverable}), following pre-1955 Catholic/Thomist source rules, avoiding study questions and buy/sell language, and updating progress records.`;
+
     const prompt = [
-      `Process Project: ${CLAUDE_PROCESS_PROJECT} | Chat Project Assignment: ${CLAUDE_CHAT_PROJECT} (new chat allowed under "${CLAUDE_CHAT_PROJECT}").`,
-      `Repository: dmic7995/Tempus-et-Relativitas (follow CLAUDE.md, treatise/WORKLOG.md, and pre-1955 Catholic source rules).`,
-      isVerifyReset
-        ? `Action: Run post-completion verification for Phase ${target.phase} (${target.work} — ${target.part}) after an earlier phase was completed, update status/notes, and push.`
-        : `Action: Start and execute Phase ${target.phase}: ${target.work} (${target.part}; deliverable: ${target.deliverable}), update progress records, and push.`
+      `Claude Project: "${CLAUDE_PROJECT_NAME}" (new chat assigned to "${CLAUDE_PROJECT_NAME}" if starting a fresh thread).`,
+      `Repository: dmic7995/Tempus-et-Relativitas (follow CLAUDE.md, PARALLEL_HANDOFF.md, and treatise/WORKLOG.md; keep raw data in staging if Gemini organizes concurrently, or push cleanly with git -c push.negotiate=true push).`,
+      `Format & Constraints: Structured deliverables matching the "${CLAUDE_PROJECT_NAME}" project conventions; strictly pre-1955 Catholic/Scholastic sources when referencing theology/philosophy; no study questions; no buy/sell language; end with a concise summary of what was done and what failed.`,
+      `Task: ${taskGoal}`
     ].join('\n');
 
     claudeDispatch = {
@@ -141,12 +142,11 @@
       work: target.work,
       part: target.part,
       deliverable: target.deliverable,
-      processProject: CLAUDE_PROCESS_PROJECT,
-      chatProject: CLAUDE_CHAT_PROJECT,
+      project: CLAUDE_PROJECT_NAME,
       actionType,
       triggeredAt: new Date().toISOString(),
       prompt,
-      issueUrl: `https://github.com/dmic7995/Tempus-et-Relativitas/issues/new?title=${encodeURIComponent(`[${CLAUDE_CHAT_PROJECT}] Phase ${target.phase} — ${target.work}`)}&body=${encodeURIComponent(prompt)}`
+      issueUrl: `https://github.com/dmic7995/Tempus-et-Relativitas/issues/new?title=${encodeURIComponent(`[${CLAUDE_PROJECT_NAME}] Phase ${target.phase} — ${target.work}`)}&body=${encodeURIComponent(prompt)}`
     };
     saveClaudeDispatch();
   };
@@ -492,16 +492,16 @@
       bannerEl.innerHTML = '';
       return;
     }
-    const modeLabel = claudeDispatch.actionType === 'reopen' ? 'Claude Verification Reset Triggered' : 'Claude Phase Work Triggered';
+    const modeLabel = claudeDispatch.actionType === 'reopen'
+      ? `Claude Verification Reset · ${claudeDispatch.project || CLAUDE_PROJECT_NAME}`
+      : `Claude Work Handoff · ${claudeDispatch.project || CLAUDE_PROJECT_NAME}`;
     bannerEl.innerHTML = `
       <div class="claude-dispatch-card">
         <div class="claude-dispatch-head">
           <div>
             <span class="badge b-part">${esc(modeLabel)}</span>
             <strong>Phase ${esc(claudeDispatch.phase)}: ${esc(claudeDispatch.work)}</strong>
-            <div style="font-size:0.86rem;color:var(--soft);margin-top:2px;">
-              Process Project: <strong>${esc(claudeDispatch.processProject || CLAUDE_PROCESS_PROJECT)}</strong> · Chat Project: <strong>${esc(claudeDispatch.chatProject || CLAUDE_CHAT_PROJECT)}</strong> (new chat OK) · <span>${esc(claudeDispatch.triggeredAt)}</span>
-            </div>
+            <span style="font-size:0.85rem;color:var(--soft);">(${esc(claudeDispatch.triggeredAt)})</span>
           </div>
           <div class="marker-row">
             <a class="theme-btn" href="${esc(claudeDispatch.issueUrl)}" target="_blank" rel="noopener noreferrer">Open Claude GitHub Issue</a>
@@ -581,9 +581,9 @@
                 <span class="badge ${badgeCls}">${esc(currentStatus)}</span>
                 <select class="marker-select phase-action-select" data-phase-idx="${idx}" aria-label="Status action for Phase ${esc(p.phase)}">
                   <option value="">Select action under marker...</option>
-                  <option value="complete">Activate Phase Completion &amp; Trigger Claude</option>
-                  <option value="reopen">Mark Planned / Trigger Claude Verification</option>
-                  <option value="claude-start">Trigger Claude Work Only</option>
+                  <option value="complete">Activate Phase Completion &amp; Prep "${esc(CLAUDE_PROJECT_NAME)}" Prompt</option>
+                  <option value="reopen">Mark Planned / Prep "${esc(CLAUDE_PROJECT_NAME)}" Verification Prompt</option>
+                  <option value="claude-start">Prep "${esc(CLAUDE_PROJECT_NAME)}" Prompt Only</option>
                 </select>
               </div>
               ${note ? `<div class="marker-note">${esc(note)}</div>` : ''}
