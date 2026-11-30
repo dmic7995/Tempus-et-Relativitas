@@ -115,6 +115,30 @@
     try { localStorage.setItem(CLAUDE_DISPATCH_KEY, JSON.stringify(claudeDispatch)); } catch (_) {}
   };
 
+  const copyPromptText = async (text) => {
+    if (!text) return false;
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch (_) {}
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (_) {
+      return false;
+    }
+  };
+
   const isPhaseDone = (p, idx) => {
     if (overrides.phases[idx]) return overrides.phases[idx] === 'Done';
     return p.status === 'Done';
@@ -504,6 +528,7 @@
             <span style="font-size:0.85rem;color:var(--soft);">(${esc(claudeDispatch.triggeredAt)})</span>
           </div>
           <div class="marker-row">
+            <button type="button" class="theme-btn" id="copy-claude-prompt-btn">Copy Prompt</button>
             <a class="theme-btn" href="${esc(claudeDispatch.issueUrl)}" target="_blank" rel="noopener noreferrer">Open Claude GitHub Issue</a>
             <button type="button" class="theme-btn" id="dismiss-claude-dispatch">Dismiss</button>
           </div>
@@ -902,9 +927,19 @@
     if (togBtn) togBtn.textContent = collapsed ? 'Show Contents Drawer' : 'Contents Drawer';
   };
 
-  document.addEventListener('click', (e) => {
+  document.addEventListener('click', async (e) => {
     const target = e.target;
     if (!target) return;
+
+    if (target.id === 'copy-claude-prompt-btn') {
+      const ok = await copyPromptText(claudeDispatch?.prompt || '');
+      target.textContent = ok ? 'Copied!' : 'Copy Failed';
+      setTimeout(() => {
+        const btn = $('#copy-claude-prompt-btn');
+        if (btn) btn.textContent = 'Copy Prompt';
+      }, 1800);
+      return;
+    }
 
     if (target.id === 'dismiss-claude-dispatch') {
       claudeDispatch = null;
