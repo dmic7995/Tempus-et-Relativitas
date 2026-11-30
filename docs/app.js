@@ -56,15 +56,14 @@
     return null;
   };
 
-  const [mensura, urbano, recert, bookData, dtData, urbanoLedger, mensuraNotes, uplan] = await Promise.all([
+  const [mensura, urbano, recert, bookData, dtData, urbanoLedger, mensuraNotes] = await Promise.all([
     loadJson('data/mensura_phases.json'),
     loadJson('data/urbano_status.json'),
     loadJson('data/recertification/manifest.json'),
     loadJson('data/book_data.json'),
     loadJson('data/thomist/divus_thomas_1925_1927.json'),
     loadJson('data/thomist/urbano_1926_edition_ledger.json'),
-    loadJson('data/thomist/mensura_thomist_notes.json'),
-    loadJson('data/urbano_phases.json')
+    loadJson('data/thomist/mensura_thomist_notes.json')
   ]);
 
   // Interactive status & placeholder state
@@ -345,58 +344,78 @@
     }
   ];
 
-  const arts = [];
+  // Partition items into:
+  // 1. Mensura division (mensuraChapters)
+  // 2. "Everything else" division -> split into Book (1926 Einstein y Santo Tomás) and Articles (Divus Thomas & compiled articles)
+  const bookItems = [];
+  const articleItems = [];
   if (bookData) {
-    if (bookData.intro) arts.push({ id: 'INTRO', group: 'Einstein y Santo Tomás (1926)', title: 'Introducción General', seq: bookData.intro.seq || [], status: 'Verified', equations: [] });
-    (bookData.caps || []).forEach((c) => (c.arts || []).forEach((a) => arts.push({ group: 'Einstein y Santo Tomás (1926)', status: 'Verified', equations: [], ...a })));
-    if (bookData.apendice?.arts) bookData.apendice.arts.forEach((a) => arts.push({ group: 'Einstein y Santo Tomás (1926) — Apéndice', status: 'Verified', equations: [], ...a }));
-    if (Array.isArray(bookData.articles)) bookData.articles.forEach((a) => arts.push({ group: 'Compiled Editions & Articles', status: 'Collated', equations: [], ...a }));
+    if (bookData.intro) bookItems.push({ id: 'INTRO', group: 'Einstein y Santo Tomás (1926)', title: 'Introducción General', seq: bookData.intro.seq || [], status: 'Verified', equations: [] });
+    (bookData.caps || []).forEach((c) => (c.arts || []).forEach((a) => bookItems.push({ group: 'Einstein y Santo Tomás (1926)', status: 'Verified', equations: [], ...a })));
+    if (bookData.apendice?.arts) bookData.apendice.arts.forEach((a) => bookItems.push({ group: 'Einstein y Santo Tomás (1926) — Apéndice', status: 'Verified', equations: [], ...a }));
+    if (Array.isArray(bookData.articles)) {
+      bookData.articles.forEach((a) => {
+        if (/^URBANO-1926/i.test(a.id || '')) {
+          bookItems.push({ group: 'Einstein y Santo Tomás (1926)', status: 'Collated', equations: [], ...a });
+        } else {
+          articleItems.push({ group: 'Divus Thomas & Articles', status: 'Collated', equations: [], ...a });
+        }
+      });
+    }
   }
-  mensuraChapters.forEach((mc) => arts.push(mc));
 
-  let activeArticleIdx = 0;
+  const allReaderEntries = [...mensuraChapters, ...bookItems, ...articleItems];
+  const globalIndexOf = (item) => allReaderEntries.indexOf(item);
 
-  const getArticleState = (art, idx) => {
-    const saved = overrides.articles[idx];
+  const getDocumentChapters = (division, otherSection) => {
+    if (division === 'mensura') return mensuraChapters;
+    return otherSection === 'book' ? bookItems : articleItems;
+  };
+
+  let activeDivision = 'mensura';
+  let activeOtherSection = 'book';
+  let activeDocChapterIdx = 0;
+
+  const getArticleState = (art, gIdx) => {
+    const saved = overrides.articles[gIdx];
     if (saved) {
       return {
         translation: saved.translation || 'Translated',
         recertification: saved.recertification || 'Verified',
-        note: overrides.articleNotes[idx] || ''
+        note: overrides.articleNotes[gIdx] || ''
       };
     }
     return {
       translation: 'Translated',
       recertification: art.status || 'Collated',
-      note: overrides.articleNotes[idx] || ''
+      note: overrides.articleNotes[gIdx] || ''
     };
   };
 
-  const setArticleStatus = (idx, field, value) => {
-    activeArticleIdx = idx;
-    const cur = getArticleState(arts[idx], idx);
+  const setArticleStatus = (gIdx, field, value) => {
+    const cur = getArticleState(allReaderEntries[gIdx], gIdx);
     const next = { translation: cur.translation, recertification: cur.recertification, ...cur };
     next[field] = value;
-    overrides.articles[idx] = { translation: next.translation, recertification: next.recertification };
+    overrides.articles[gIdx] = { translation: next.translation, recertification: next.recertification };
 
     const isCompletedAction = value === 'Completed' || value === 'Recertified & Verified';
     if (isCompletedAction) {
-      delete overrides.articleNotes[idx];
-      if (overrides.lastCompletedArticleIdx > idx) {
-        for (let later = idx + 1; later < arts.length; later++) {
-          const laterSt = getArticleState(arts[later], later);
+      delete overrides.articleNotes[gIdx];
+      if (overrides.lastCompletedArticleIdx > gIdx) {
+        for (let later = gIdx + 1; later < allReaderEntries.length; later++) {
+          const laterSt = getArticleState(allReaderEntries[later], later);
           if (laterSt.translation === 'Completed' || laterSt.recertification === 'Recertified & Verified') {
             overrides.articles[later] = {
               translation: laterSt.translation === 'Completed' ? 'Needs Verification' : laterSt.translation,
               recertification: laterSt.recertification === 'Recertified & Verified' ? 'Needs Verification' : laterSt.recertification
             };
-            overrides.articleNotes[later] = `Reset for post-completion verification after ${arts[idx].id} was completed.`;
+            overrides.articleNotes[later] = `Reset for post-completion verification after ${allReaderEntries[gIdx].id} was completed.`;
           }
         }
       }
-      overrides.lastCompletedArticleIdx = Math.max(overrides.lastCompletedArticleIdx, idx);
+      overrides.lastCompletedArticleIdx = Math.max(overrides.lastCompletedArticleIdx, gIdx);
     } else {
-      overrides.articleNotes[idx] = `Status set to ${value}.`;
+      overrides.articleNotes[gIdx] = `Status set to ${value}.`;
     }
     saveOverrides();
     renderAllViews();
@@ -421,11 +440,8 @@
     $('#overview-kpis').innerHTML = [
       kpi('Mensura Complete', `${pctNum}%`, `${doneCount} of ${mensura.total_phases} phases done`),
       kpi('Next Treatise Phase', 'Phase 5', 'Chapter III: The Æther and Maxwell'),
-      uplan
-        ? kpi('Urbano Edition', `${uplan.overall_complete_pct}%`, `${uplan.completed_phases} of ${uplan.total_phases} phases done · ${Number(uplan.open_items_total).toLocaleString()} open items`)
-        : kpi('Urbano Book Coverage', `${urbano.summary.verified_sections_in_v28_report} / ${urbano.summary.book_sections_total}`, `${urbano.summary.divus_thomas_modules} Divus Thomas modules`),
-      ...(uplan ? [kpi('Next Urbano Phase', uplan.next_phase.split(':')[0], uplan.next_phase.split(': ').slice(1).join(': '))] : []),
-      kpi('Reader Chapters', `${arts.length}`, 'Books, Articles & Mensura Inline')
+      kpi('Urbano Book Coverage', `${urbano.summary.verified_sections_in_v28_report} / ${urbano.summary.book_sections_total}`, `${urbano.summary.divus_thomas_modules} Divus Thomas modules`),
+      kpi('Reader Chapters', `${allReaderEntries.length}`, `${mensuraChapters.length} Mensura · ${bookItems.length} Book · ${articleItems.length} Articles`)
     ].join('');
   };
 
@@ -509,69 +525,6 @@
     }).join('');
   };
 
-  // Urbano Phase Ledger (data/urbano_phases.json)
-  let renderULedgerTable = () => {};
-  const renderUrbanoLedger = () => {
-    if (uplan && $('#uledger-kpis')) {
-      const ph = uplan.phases || [];
-      const pending = ph.filter((p) => p.status !== 'Done');
-      const claimed = ph.filter((p) => p.claimed_by);
-      $('#uledger-kpis').innerHTML = [
-        kpi('Overall Complete', `${uplan.overall_complete_pct}%`, 'Weighted by Spanish words handled'),
-        kpi('Phases Complete', `${uplan.completed_phases} / ${uplan.total_phases}`, `${ph.filter((p) => p.status === 'Blocked').length} blocked on source pages`),
-        kpi('Open Items', Number(uplan.open_items_total).toLocaleString(), `Across ${pending.filter((p) => p.open).length} phases`),
-        kpi('Next Up', uplan.next_phase.split(':')[0], claimed.length ? `In hand: ${claimed.map((p) => `${p.phase} (${p.claimed_by})`).join(', ')}` : uplan.next_phase.split(': ').slice(1).join(': '))
-      ].join('');
-      const totalW = ph.reduce((a, p) => a + (p.weight || 0), 0) || 1;
-      $('#uledger-strip').innerHTML = ph.map((p) => {
-        const cls = p.status === 'Done' ? 'done' : p.status === 'Blocked' ? 'blocked' : p.complete > 0 ? 'partial' : 'planned';
-        return `<div class="phase-seg ${cls}" style="width:${((p.weight / totalW) * 100).toFixed(2)}%;--pct:${p.complete}%" title="${esc(p.phase)}: ${esc(p.work)} (${p.complete}%, ${p.status})"></div>`;
-      }).join('');
-      $('#uledger-note').textContent = `Crimson marks completed work (${uplan.overall_complete_pct}% weighted, as of ${uplan.as_of}); hatched phases wait for journal scans. ${uplan.weighting || ''}`;
-      const stCls = (s) => s === 'Done' ? 'b-done' : s === 'In progress' ? 'b-part' : 'b-plan';
-      renderULedgerTable = () => {
-        const f = $('#uledger-filter').value;
-        const rows = ph.filter((p) => f === 'all' || (f === 'open' ? p.status !== 'Done' : p.status === f));
-        $('#uledger-table tbody').innerHTML = rows.map((p) => `
-          <tr>
-            <td>${esc(p.phase)}</td>
-            <td>${esc(p.work)}${p.reference ? `<div style="font-size:0.85rem;color:var(--soft)">${esc(p.reference)}</div>` : ''}</td>
-            <td>${esc(p.part)}</td>
-            <td>${esc(p.weight)}</td>
-            <td><span class="badge ${stCls(p.status)}">${esc(p.status)}</span></td>
-            <td>${esc(p.complete)}%</td>
-            <td>${p.open == null ? '—' : esc(p.open)}</td>
-            <td>${esc(p.claimed_by || '—')}${p.branch ? `<div style="font-size:0.85rem;color:var(--soft)">${esc(p.branch)}</div>` : ''}</td>
-            <td>${esc(p.deliverable)}${p.notes ? `<div style="font-size:0.85rem;color:var(--soft)">${esc(p.notes)}</div>` : ''}</td>
-          </tr>`).join('');
-      };
-      renderULedgerTable();
-      const MEANING = {
-        ABRUPT_OPEN_ES: 'Spanish paragraph begins mid-sentence (page-break split)',
-        ABRUPT_OPEN_EN: 'English paragraph begins mid-sentence',
-        TRUNCATED_OR_SPLIT_ES: 'Spanish paragraph breaks off without ending',
-        TRUNCATED_OR_SPLIT_EN: 'English paragraph breaks off without ending',
-        ORPHAN_FRAGMENT: 'Fragment to merge with the next item',
-        WORD_SPLIT: 'Word split by a hyphen across items',
-        EMBEDDED_FN: 'Footnote embedded in body text',
-        SHORT_JUNK: 'Page number or running head left in the text',
-        HIGH_WC_RATIO: 'English much longer than the Spanish',
-        LOW_WC_RATIO: 'English much shorter than the Spanish',
-        MISALIGNED_EN: 'English renders a different passage; translate again',
-        CITE_ARTIFACT: 'Stray “[cite: N]” tag',
-        UNTRANSLATED: 'No English yet',
-        INDEX_EN_MISSING: 'Analytical index entry without English',
-        TITLE_NO_BRACKET: 'Foreign title without [English translation]',
-        UNTRANSLATED_ES: 'Spanish words left in the English',
-        DUPLICATE: 'Item repeated'
-      };
-      $('#uledger-kinds tbody').innerHTML = Object.entries(uplan.open_by_kind || {}).map(([k, n]) =>
-        `<tr><td>${esc(k)}</td><td>${esc(n)}</td><td>${esc(MEANING[k] || '')}</td></tr>`).join('');
-      $('#uledger-runs tbody').innerHTML = (uplan.runs || []).map((r) => `
-        <tr><td>Run ${esc(r.run)}</td><td>${esc(r.date)}</td><td>${esc(r.by)}</td><td>${esc(r.phases)}</td><td>${esc(r.delivered)}</td></tr>`).join('');
-    }
-  };
-
   const renderUrbano = () => {
     if (!urbano) return;
     const recertMap = new Map((recert?.completed_files || []).map((x) => [x.id, x]));
@@ -620,6 +573,8 @@
 
   const host = $('#reader-host');
   const statusBar = $('#reader-status-bar');
+  const divSel = $('#reader-division');
+  const otherSecSel = $('#reader-other-section');
   const artSel = $('#reader-article');
   const langSel = $('#reader-lang');
   const tocBody = $('#ebook-toc-body');
@@ -653,38 +608,50 @@
   };
 
   const renderReader = () => {
-    if (!arts.length) {
-      artSel.innerHTML = '<option value="">No chapters or articles available</option>';
+    if (divSel) divSel.value = activeDivision;
+    if (otherSecSel) {
+      otherSecSel.hidden = activeDivision !== 'other';
+      otherSecSel.value = activeOtherSection;
+    }
+
+    const docChapters = getDocumentChapters(activeDivision, activeOtherSection);
+    if (!docChapters.length) {
+      artSel.innerHTML = '<option value="">No chapters in selected document</option>';
       statusBar.innerHTML = '';
       tocBody.innerHTML = '';
-      host.innerHTML = `<div class="box"><h3>Awaiting Reader Data</h3><p>No compiled sections found.</p></div>`;
+      host.innerHTML = `<div class="box"><h3>No Entries in This Document Section</h3><p>Switch division or document section above.</p></div>`;
       return;
     }
 
-    if (activeArticleIdx < 0) activeArticleIdx = 0;
-    if (activeArticleIdx >= arts.length) activeArticleIdx = arts.length - 1;
+    if (activeDocChapterIdx < 0) activeDocChapterIdx = 0;
+    if (activeDocChapterIdx >= docChapters.length) activeDocChapterIdx = docChapters.length - 1;
 
-    artSel.innerHTML = arts.map((a, i) => `<option value="${i}">${esc(a.id)} — ${esc(a.title || a.id)}</option>`).join('');
-    artSel.value = String(activeArticleIdx);
+    artSel.innerHTML = docChapters.map((a, i) => `<option value="${i}">${esc(a.id)} — ${esc(a.title || a.id)}</option>`).join('');
+    artSel.value = String(activeDocChapterIdx);
 
-    const a = arts[activeArticleIdx] || arts[0];
-    const st = getArticleState(a, activeArticleIdx);
+    const a = docChapters[activeDocChapterIdx] || docChapters[0];
+    const gIdx = globalIndexOf(a);
+    const st = getArticleState(a, gIdx);
     const mode = langSel.value;
 
     const prevBtn = $('#prev-chapter-btn');
     const nextBtn = $('#next-chapter-btn');
-    if (prevBtn) prevBtn.disabled = activeArticleIdx <= 0;
-    if (nextBtn) nextBtn.disabled = activeArticleIdx >= arts.length - 1;
+    if (prevBtn) prevBtn.disabled = activeDocChapterIdx <= 0;
+    if (nextBtn) nextBtn.disabled = activeDocChapterIdx >= docChapters.length - 1;
 
     const trCls = st.translation === 'Completed' ? 'b-done' : st.translation === 'Needs Verification' ? 'b-part' : 'b-plan';
     const rcCls = st.recertification === 'Recertified & Verified' ? 'b-done' : st.recertification === 'Needs Verification' ? 'b-part' : 'b-plan';
+
+    const docLabel = activeDivision === 'mensura'
+      ? 'Mensura, Numerus, Pondus'
+      : (activeOtherSection === 'book' ? 'Book · Einstein y Santo Tomás (1926)' : 'Articles · Divus Thomas & Editions');
 
     statusBar.innerHTML = `
       <div class="reader-status-card">
         <div class="reader-status-grid">
           <div class="marker-group">
-            <span class="marker-label">Active Chapter / Work:</span>
-            <strong>${esc(a.id)}</strong> <span>(${esc(a.group || 'Edition')})</span>
+            <span class="marker-label">Document &amp; Chapter:</span>
+            <strong>${esc(docLabel)}</strong> <span>· <strong>${esc(a.id)}</strong></span>
           </div>
           <div class="marker-group">
             <span class="marker-label">Translation Marker:</span>
@@ -714,9 +681,10 @@
     const fns = (a.seq || []).filter((x) => x.k === 'fn');
     const eqs = Array.isArray(a.equations) ? a.equations : [];
 
-    const chapItemsHtml = arts.map((item, i) => `
+    // Contents relegated strictly to the selected document's chapters, current chapter's sections, and current chapter's equations
+    const chapItemsHtml = docChapters.map((item, i) => `
       <li>
-        <button type="button" class="toc-link ${i === activeArticleIdx ? 'active' : ''}" data-jump-chapter="${i}">
+        <button type="button" class="toc-link ${i === activeDocChapterIdx ? 'active' : ''}" data-jump-doc-chapter="${i}">
           ${esc(item.id)} · ${esc(item.title || item.id)}
         </button>
       </li>`).join('');
@@ -734,7 +702,7 @@
     `).join('');
 
     tocBody.innerHTML = `
-      <div class="toc-group-title">All Chapters &amp; Articles (${arts.length})</div>
+      <div class="toc-group-title">${esc(docLabel)} (${docChapters.length})</div>
       <ul class="toc-list">${chapItemsHtml}</ul>
       ${secAnchors.length ? `<div class="toc-group-title">Sections in Current Chapter</div><ul class="toc-list">${secAnchors.join('')}</ul>` : ''}
       ${eqAnchors ? `<div class="toc-group-title">Equations in Chapter (${eqs.length})</div><ul class="toc-list">${eqAnchors}</ul>` : ''}
@@ -804,7 +772,6 @@
   const renderAllViews = () => {
     renderOverview();
     renderMensura();
-    renderUrbanoLedger();
     renderUrbano();
     renderReader();
     renderDossiers();
@@ -820,19 +787,31 @@
       const idx = Number(target.dataset.phaseIdx);
       if (target.value === 'complete') setPhaseCompletion(mensura?.phases || [], idx, true);
       else if (target.value === 'reopen') setPhaseCompletion(mensura?.phases || [], idx, false);
-    } else if (target.id === 'uledger-filter') {
-      renderULedgerTable();
     } else if (target.id === 'urbano-group') {
       renderUrbano();
+    } else if (target.id === 'reader-division') {
+      activeDivision = target.value === 'other' ? 'other' : 'mensura';
+      activeDocChapterIdx = 0;
+      renderReader();
+    } else if (target.id === 'reader-other-section') {
+      activeOtherSection = target.value === 'articles' ? 'articles' : 'book';
+      activeDocChapterIdx = 0;
+      renderReader();
     } else if (target.id === 'reader-article') {
-      activeArticleIdx = Number(target.value || 0);
+      activeDocChapterIdx = Number(target.value || 0);
       renderReader();
     } else if (target.id === 'reader-lang') {
       renderReader();
     } else if (target.id === 'art-translation-select') {
-      if (target.value) setArticleStatus(activeArticleIdx, 'translation', target.value);
+      const docChapters = getDocumentChapters(activeDivision, activeOtherSection);
+      const activeItem = docChapters[activeDocChapterIdx];
+      const gIdx = activeItem ? globalIndexOf(activeItem) : 0;
+      if (target.value && gIdx >= 0) setArticleStatus(gIdx, 'translation', target.value);
     } else if (target.id === 'art-recert-select') {
-      if (target.value) setArticleStatus(activeArticleIdx, 'recertification', target.value);
+      const docChapters = getDocumentChapters(activeDivision, activeOtherSection);
+      const activeItem = docChapters[activeDocChapterIdx];
+      const gIdx = activeItem ? globalIndexOf(activeItem) : 0;
+      if (target.value && gIdx >= 0) setArticleStatus(gIdx, 'recertification', target.value);
     }
   });
 
@@ -862,16 +841,17 @@
     }
 
     if (target.id === 'prev-chapter-btn') {
-      if (activeArticleIdx > 0) {
-        activeArticleIdx -= 1;
+      if (activeDocChapterIdx > 0) {
+        activeDocChapterIdx -= 1;
         renderReader();
       }
       return;
     }
 
     if (target.id === 'next-chapter-btn') {
-      if (activeArticleIdx < arts.length - 1) {
-        activeArticleIdx += 1;
+      const docChapters = getDocumentChapters(activeDivision, activeOtherSection);
+      if (activeDocChapterIdx < docChapters.length - 1) {
+        activeDocChapterIdx += 1;
         renderReader();
       }
       return;
@@ -888,9 +868,9 @@
       return;
     }
 
-    const jumpChapBtn = target.closest?.('[data-jump-chapter]');
-    if (jumpChapBtn) {
-      activeArticleIdx = Number(jumpChapBtn.dataset.jumpChapter || 0);
+    const jumpDocChapBtn = target.closest?.('[data-jump-doc-chapter]');
+    if (jumpDocChapBtn) {
+      activeDocChapterIdx = Number(jumpDocChapBtn.dataset.jumpDocChapter || 0);
       renderReader();
       return;
     }
@@ -903,8 +883,9 @@
     }
 
     if (target.id === 'add-placeholder-btn') {
-      if (!arts.length) return;
-      const activeArt = arts[activeArticleIdx] || arts[0];
+      const docChapters = getDocumentChapters(activeDivision, activeOtherSection);
+      if (!docChapters.length) return;
+      const activeArt = docChapters[activeDocChapterIdx] || docChapters[0];
       const kind = $('#ph-kind')?.value || 'Bookmark';
       const anchor = ($('#ph-anchor')?.value || '').trim();
       const note = ($('#ph-note')?.value || '').trim();
@@ -925,7 +906,8 @@
 
     const delBtn = target.closest?.('.del-ph-btn');
     if (delBtn) {
-      const activeArt = arts[activeArticleIdx] || arts[0];
+      const docChapters = getDocumentChapters(activeDivision, activeOtherSection);
+      const activeArt = docChapters[activeDocChapterIdx] || docChapters[0];
       placeholders = placeholders.filter((x) => x.id !== delBtn.dataset.phId);
       savePlaceholders();
       if (activeArt) renderPlaceholders(activeArt.id);

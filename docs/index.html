@@ -65,7 +65,6 @@
     <section class="panel" id="panel-analytics" hidden>
       <div class="subtabs" role="tablist" aria-label="Tracking and progress analytics sub-tabs">
         <button type="button" class="subtab" role="tab" data-analytics-tab="mensura-progress" aria-selected="true">Mensura 27-Phase Progress</button>
-        <button type="button" class="subtab" role="tab" data-analytics-tab="urbano-ledger" aria-selected="false">Urbano Phase Ledger</button>
         <button type="button" class="subtab" role="tab" data-analytics-tab="urbano-recert" aria-selected="false">Urbano Coverage &amp; Recertification</button>
       </div>
 
@@ -116,53 +115,6 @@
         </section>
       </div>
 
-      <div class="subpanel" id="subpanel-urbano-ledger" hidden>
-        <section class="nested-section">
-          <h2>I. Urbano Edition Ledger<em>Transcription, translation and recertification, weighted by Spanish words handled</em></h2>
-          <div class="kpi-grid" id="uledger-kpis"></div>
-          <div class="phase-strip" id="uledger-strip" aria-label="Weighted completion by phase"></div>
-          <p style="font-size:0.9rem;color:var(--soft);margin-top:4px;" id="uledger-note"></p>
-        </section>
-
-        <section class="nested-section">
-          <h2>II. All Phases<em>Open items are measured from the data by <code>tools/urbano_ledger.py</code>; the item list is <code>data/recertification/worklist.json</code></em></h2>
-          <div class="controls">
-            <select id="uledger-filter" aria-label="Filter phases">
-              <option value="all">All phases</option>
-              <option value="open">Not done</option>
-              <option value="Done">Completed only</option>
-              <option value="Blocked">Blocked</option>
-            </select>
-          </div>
-          <div class="table-wrap">
-            <table id="uledger-table">
-              <thead><tr><th>Phase</th><th>Work</th><th>Part</th><th>Weight</th><th>Status</th><th>Complete</th><th>Open items</th><th>Claimed by</th><th>Deliverable</th></tr></thead>
-              <tbody></tbody>
-            </table>
-          </div>
-        </section>
-
-        <section class="nested-section">
-          <h2>III. Open Items by Kind<em>What the remaining work consists of</em></h2>
-          <div class="table-wrap">
-            <table id="uledger-kinds">
-              <thead><tr><th>Kind</th><th>Open items</th><th>Meaning</th></tr></thead>
-              <tbody></tbody>
-            </table>
-          </div>
-        </section>
-
-        <section class="nested-section">
-          <h2>IV. Runs<em>Working sessions on the edition, by Claude and Gemini</em></h2>
-          <div class="table-wrap">
-            <table id="uledger-runs">
-              <thead><tr><th>Run</th><th>Date</th><th>By</th><th>Phases</th><th>Delivered</th></tr></thead>
-              <tbody></tbody>
-            </table>
-          </div>
-        </section>
-      </div>
-
       <div class="subpanel" id="subpanel-urbano-recert" hidden>
         <section class="nested-section">
           <h2>I. Urbano Translation &amp; Recertification Matrix<em>33 book sections, 42 Divus Thomas modules, and paragraph-continuity audit</em></h2>
@@ -202,9 +154,17 @@
 
       <div class="subpanel" id="subpanel-bilingual-editions">
         <section class="nested-section">
-          <h2>I. Inline E-Book Reader<em>Switch chapters/works, step through chapters, jump via collapsible contents sidebar, and attach reading/editorial placeholders</em></h2>
+          <h2>I. Inline E-Book Reader<em>Select division &amp; document, switch chapters within that document, jump via collapsible contents sidebar, and attach placeholders</em></h2>
           <div class="controls">
-            <select id="reader-article" aria-label="Select work, book section, or treatise"></select>
+            <select id="reader-division" aria-label="Select primary reader division">
+              <option value="mensura">Mensura, Numerus, Pondus</option>
+              <option value="other">Book &amp; Articles (Urbano &amp; Divus Thomas)</option>
+            </select>
+            <select id="reader-other-section" aria-label="Select book or articles section" hidden>
+              <option value="book">Book (Einstein y Santo Tomás, 1926)</option>
+              <option value="articles">Articles &amp; Treatises (Divus Thomas)</option>
+            </select>
+            <select id="reader-article" aria-label="Select chapter or work within chosen document"></select>
             <select id="reader-lang" aria-label="Language view">
               <option value="both">Spanish &amp; English</option>
               <option value="en">English only</option>
