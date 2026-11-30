@@ -150,9 +150,10 @@
     const target = phasesList[idx];
     if (!target) return;
     const isVerifyReset = actionType === 'reopen';
+    const cursusBridge = 'Also cross-reference Cursus Biologia et Psychologia (Tract. II Q. II–III on matter/form/composite & Tract. III Q. I De potentiis) and Natural Philosophy (pre-1955 Catholic/Scholastic sources only; no study questions; no buy/sell language).';
     const taskGoal = isVerifyReset
-      ? `Run post-completion verification for Phase ${target.phase} (${target.work} — ${target.part}) after an earlier phase was completed, following pre-1955 Catholic/Thomist source rules, avoiding study questions and buy/sell language, and updating status/notes.`
-      : `Start and execute Phase ${target.phase}: ${target.work} (${target.part}; deliverable: ${target.deliverable}), following pre-1955 Catholic/Thomist source rules, avoiding study questions and buy/sell language, and updating progress records.`;
+      ? `Run post-completion verification for Phase ${target.phase} (${target.work} — ${target.part}) after an earlier phase was completed, following pre-1955 Catholic/Thomist source rules, avoiding study questions and buy/sell language, and updating status/notes. ${cursusBridge}`
+      : `Start and execute Phase ${target.phase}: ${target.work} (${target.part}; deliverable: ${target.deliverable}), following pre-1955 Catholic/Thomist source rules, avoiding study questions and buy/sell language, and updating progress records. ${cursusBridge}`;
 
     const prompt = [
       `Claude Project: "${CLAUDE_PROJECT_NAME}" (new chat assigned to "${CLAUDE_PROJECT_NAME}" if starting a fresh thread).`,
@@ -378,7 +379,8 @@
       ],
       seq: [
         { k: 'sh', es: 'Observables no conmutativos, espín, exclusión de Pauli y la hipótesis del neutrino (1930)', en: 'Non-Commuting Observables, Spin, Pauli Exclusion & the Neutrino Hypothesis (1930)' },
-        { k: 'p', es: 'Presenta el tránsito de Heisenberg hacia las cantidades observables, la mecánica matricial de Born y Jordan, el espín electrónico, el principio de exclusión de Pauli y su propuesta de 1930 del neutrino para conservar energía, impulso y espín en la desintegración beta.', en: 'Presents Heisenberg\'s shift to observable quantities, Born and Jordan\'s matrix mechanics, electron spin, Pauli\'s exclusion principle, and his 1930 neutrino proposal to conserve energy, momentum, and spin in beta decay.' }
+        { k: 'p', es: 'Presenta el tránsito de Heisenberg hacia las cantidades observables, la mecánica matricial de Born y Jordan, el espín electrónico, el principio de exclusión de Pauli y su propuesta de 1930 del neutrino para conservar energía, impulso y espín en la desintegración beta.', en: 'Presents Heisenberg\'s shift to observable quantities, Born and Jordan\'s matrix mechanics, electron spin, Pauli\'s exclusion principle, and his 1930 neutrino proposal to conserve energy, momentum, and spin in beta decay.' },
+        { k: 'p', es: 'Puente del Cursus (Biologia et Psychologia · Tract. II Q. II–III y Tract. III Q. I De potentiis; Filosofía Natural): cómo los principios compositivos (materia y forma) y las potencias especificadas por sus actos ordenan la lectura física de entidades débilmente acopladas.', en: 'Cursus Bridge (Biologia et Psychologia · Tract. II Q. II–III & Tract. III Q. I De potentiis; Natural Philosophy): how compositive principles (matter and form) and powers specified by their acts inform the philosophical reading of weakly coupled physical entities.' }
       ]
     },
     {
@@ -394,7 +396,8 @@
       ],
       seq: [
         { k: 'sh', es: 'Ecuación de Schrödinger, regla de Born, ecuación de Dirac y teoría del decaimiento beta', en: 'Schrödinger Equation, Born Rule, Dirac Equation & Beta-Decay Theory' },
-        { k: 'p', es: 'Examina la mecánica ondulatoria de Schrödinger, la regla probabilística de Born, la ecuación relativista de Dirac y el marco de desintegración beta asociado al neutrino.', en: 'Examines Schrödinger\'s wave mechanics, Born\'s probability rule, Dirac\'s relativistic wave equation, and the beta-decay framework associated with the neutrino.' }
+        { k: 'p', es: 'Examina la mecánica ondulatoria de Schrödinger, la regla probabilística de Born, la ecuación relativista de Dirac y el marco de desintegración beta asociado al neutrino.', en: 'Examines Schrödinger\'s wave mechanics, Born\'s probability rule, Dirac\'s relativistic wave equation, and the beta-decay framework associated with the neutrino.' },
+        { k: 'p', es: 'Puente del Cursus (Biologia et Psychologia · De unione formae/materiae y De potentiis; Filosofía Natural): relación entre unidad compositiva, potencias operativas y signos experimentales en la filosofía de la naturaleza.', en: 'Cursus Bridge (Biologia et Psychologia · De unione formae/materiae & De potentiis; Natural Philosophy): relation between compositive unity, operative powers, and experimental signs in natural philosophy.' }
       ]
     },
     {
