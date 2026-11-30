@@ -66,9 +66,10 @@
     loadJson('data/thomist/mensura_thomist_notes.json')
   ]);
 
-  // Interactive status & placeholder state
+  // Interactive status, Claude work dispatch & placeholder state
   const OVERRIDE_KEY = 'ter-status-overrides-v1';
   const PLACEHOLDER_KEY = 'ter-reader-placeholders-v1';
+  const CLAUDE_DISPATCH_KEY = 'ter-claude-phase-dispatch-v1';
   const defaultOverrides = () => ({
     phases: {},
     phaseNotes: {},
@@ -93,13 +94,24 @@
       return [];
     }
   };
+  const loadClaudeDispatch = () => {
+    try {
+      return JSON.parse(localStorage.getItem(CLAUDE_DISPATCH_KEY) || 'null');
+    } catch (_) {
+      return null;
+    }
+  };
   let overrides = loadOverrides();
   let placeholders = loadPlaceholders();
+  let claudeDispatch = loadClaudeDispatch();
   const saveOverrides = () => {
     try { localStorage.setItem(OVERRIDE_KEY, JSON.stringify(overrides)); } catch (_) {}
   };
   const savePlaceholders = () => {
     try { localStorage.setItem(PLACEHOLDER_KEY, JSON.stringify(placeholders)); } catch (_) {}
+  };
+  const saveClaudeDispatch = () => {
+    try { localStorage.setItem(CLAUDE_DISPATCH_KEY, JSON.stringify(claudeDispatch)); } catch (_) {}
   };
 
   const isPhaseDone = (p, idx) => {
@@ -108,6 +120,27 @@
   };
 
   const getPhaseStatus = (p, idx) => overrides.phases[idx] || p.status;
+
+  const triggerClaudePhaseWork = (phasesList, idx, actionType) => {
+    const target = phasesList[idx];
+    if (!target) return;
+    const isVerifyReset = actionType === 'reopen';
+    const prompt = isVerifyReset
+      ? `In dmic7995/Tempus-et-Relativitas (following CLAUDE.md and treatise/WORKLOG.md), run post-completion verification for Phase ${target.phase} (${target.work} — ${target.part}) after an earlier phase was completed, update status/notes, and push.`
+      : `In dmic7995/Tempus-et-Relativitas (following CLAUDE.md and treatise/WORKLOG.md), start and execute Phase ${target.phase}: ${target.work} (${target.part}; deliverable: ${target.deliverable}), update progress records, and push.`;
+
+    claudeDispatch = {
+      phase: target.phase,
+      work: target.work,
+      part: target.part,
+      deliverable: target.deliverable,
+      actionType,
+      triggeredAt: new Date().toISOString(),
+      prompt,
+      issueUrl: `https://github.com/dmic7995/Tempus-et-Relativitas/issues/new?title=${encodeURIComponent(`Claude Work: Phase ${target.phase} — ${target.work}`)}&body=${encodeURIComponent(prompt)}`
+    };
+    saveClaudeDispatch();
+  };
 
   const setPhaseCompletion = (phasesList, idx, markDone) => {
     const target = phasesList[idx];
@@ -128,6 +161,7 @@
       overrides.phases[idx] = 'Planned';
       overrides.phaseNotes[idx] = 'Marked incomplete / pending verification.';
     }
+    triggerClaudePhaseWork(phasesList, idx, markDone ? 'complete' : 'reopen');
     saveOverrides();
     renderAllViews();
   };
@@ -344,9 +378,6 @@
     }
   ];
 
-  // Partition items into:
-  // 1. Mensura division (mensuraChapters)
-  // 2. "Everything else" division -> split into Book (1926 Einstein y Santo Tomás) and Articles (Divus Thomas & compiled articles)
   const bookItems = [];
   const articleItems = [];
   if (bookData) {
@@ -445,6 +476,31 @@
     ].join('');
   };
 
+  const renderClaudeDispatchBanner = () => {
+    const bannerEl = $('#claude-dispatch-banner');
+    if (!bannerEl) return;
+    if (!claudeDispatch) {
+      bannerEl.innerHTML = '';
+      return;
+    }
+    const modeLabel = claudeDispatch.actionType === 'reopen' ? 'Claude Verification Reset Triggered' : 'Claude Phase Work Triggered';
+    bannerEl.innerHTML = `
+      <div class="claude-dispatch-card">
+        <div class="claude-dispatch-head">
+          <div>
+            <span class="badge b-part">${esc(modeLabel)}</span>
+            <strong>Phase ${esc(claudeDispatch.phase)}: ${esc(claudeDispatch.work)}</strong>
+            <span style="font-size:0.85rem;color:var(--soft);">(${esc(claudeDispatch.triggeredAt)})</span>
+          </div>
+          <div class="marker-row">
+            <a class="theme-btn" href="${esc(claudeDispatch.issueUrl)}" target="_blank" rel="noopener noreferrer">Open Claude GitHub Issue</a>
+            <button type="button" class="theme-btn" id="dismiss-claude-dispatch">Dismiss</button>
+          </div>
+        </div>
+        <div class="claude-prompt-box">${esc(claudeDispatch.prompt)}</div>
+      </div>`;
+  };
+
   const renderMensura = () => {
     if (!mensura) return;
     const { phases, doneCount, verifyCount, totalW, pctNum } = computeMensuraStats();
@@ -487,6 +543,8 @@
         <td>${esc(r.delivered)}</td>
       </tr>`).join('');
 
+    renderClaudeDispatchBanner();
+
     const f = $('#phase-filter').value;
     const rows = phases.map((p, idx) => ({ p, idx })).filter(({ p, idx }) => {
       const done = isPhaseDone(p, idx);
@@ -512,8 +570,9 @@
                 <span class="badge ${badgeCls}">${esc(currentStatus)}</span>
                 <select class="marker-select phase-action-select" data-phase-idx="${idx}" aria-label="Status action for Phase ${esc(p.phase)}">
                   <option value="">Select action under marker...</option>
-                  <option value="complete">Activate Phase Completion</option>
-                  <option value="reopen">Mark Planned / Pending Verification</option>
+                  <option value="complete">Activate Phase Completion &amp; Trigger Claude</option>
+                  <option value="reopen">Mark Planned / Trigger Claude Verification</option>
+                  <option value="claude-start">Trigger Claude Work Only</option>
                 </select>
               </div>
               ${note ? `<div class="marker-note">${esc(note)}</div>` : ''}
@@ -681,7 +740,6 @@
     const fns = (a.seq || []).filter((x) => x.k === 'fn');
     const eqs = Array.isArray(a.equations) ? a.equations : [];
 
-    // Contents relegated strictly to the selected document's chapters, current chapter's sections, and current chapter's equations
     const chapItemsHtml = docChapters.map((item, i) => `
       <li>
         <button type="button" class="toc-link ${i === activeDocChapterIdx ? 'active' : ''}" data-jump-doc-chapter="${i}">
@@ -787,6 +845,10 @@
       const idx = Number(target.dataset.phaseIdx);
       if (target.value === 'complete') setPhaseCompletion(mensura?.phases || [], idx, true);
       else if (target.value === 'reopen') setPhaseCompletion(mensura?.phases || [], idx, false);
+      else if (target.value === 'claude-start') {
+        triggerClaudePhaseWork(mensura?.phases || [], idx, 'start');
+        renderMensura();
+      }
     } else if (target.id === 'urbano-group') {
       renderUrbano();
     } else if (target.id === 'reader-division') {
@@ -833,9 +895,18 @@
     const target = e.target;
     if (!target) return;
 
+    if (target.id === 'dismiss-claude-dispatch') {
+      claudeDispatch = null;
+      saveClaudeDispatch();
+      renderClaudeDispatchBanner();
+      return;
+    }
+
     if (target.id === 'reset-local-overrides') {
       overrides = defaultOverrides();
+      claudeDispatch = null;
       saveOverrides();
+      saveClaudeDispatch();
       renderAllViews();
       return;
     }

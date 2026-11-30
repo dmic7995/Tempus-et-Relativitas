@@ -97,7 +97,7 @@
         </section>
 
         <section class="nested-section">
-          <h2>III. All Phases &amp; Deliverables<em>Filter by status or select an action under a phase marker to activate completion or post-completion verification reset</em></h2>
+          <h2>III. All Phases &amp; Deliverables<em>Filter by status or select an action under a phase marker to activate completion, trigger Claude execution, or reset skipped-ahead items for verification</em></h2>
           <div class="controls">
             <select id="phase-filter" aria-label="Filter phases">
               <option value="all">All phases</option>
@@ -106,6 +106,7 @@
             </select>
             <button type="button" class="theme-btn" id="reset-local-overrides">Reset Local Status Overrides</button>
           </div>
+          <div id="claude-dispatch-banner"></div>
           <div class="table-wrap">
             <table id="phases-table">
               <thead><tr><th>Phase</th><th>Work</th><th>Part</th><th>Weight</th><th>Status &amp; Marker Controls</th><th>Run</th><th>Deliverable</th></tr></thead>
