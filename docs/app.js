@@ -369,30 +369,32 @@
     {
       id: 'MENSURA-CAP-XI',
       group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Caput XI: Matrix Mechanics & Exclusion — Heisenberg, Born, Jordan & Pauli',
+      title: 'Caput XI: Matrix Mechanics, Pauli Exclusion & Neutrino Hypothesis (1930)',
       status: 'Treatise Chapter',
       equations: [
         { label: '(11.1) Canonical Commutation Relation', formula: '$$[\\hat{x}, \\hat{p}_x] = \\hat{x}\\hat{p}_x - \\hat{p}_x\\hat{x} = i\\hbar$$' },
-        { label: '(11.3) Pauli Spin Matrices', formula: '$$\\sigma_x = \\begin{pmatrix}0 & 1\\\\ 1 & 0\\end{pmatrix}, \\quad \\sigma_y = \\begin{pmatrix}0 & -i\\\\ i & 0\\end{pmatrix}, \\quad \\sigma_z = \\begin{pmatrix}1 & 0\\\\ 0 & -1\\end{pmatrix}$$' }
+        { label: '(11.3) Pauli Spin Matrices', formula: '$$\\sigma_x = \\begin{pmatrix}0 & 1\\\\ 1 & 0\\end{pmatrix}, \\quad \\sigma_y = \\begin{pmatrix}0 & -i\\\\ i & 0\\end{pmatrix}, \\quad \\sigma_z = \\begin{pmatrix}1 & 0\\\\ 0 & -1\\end{pmatrix}$$' },
+        { label: '(11.5) Beta-Decay Energy–Momentum Balance (Pauli Neutrino)', formula: '$$n \\to p + e^- + \\bar{\\nu}_e, \\qquad Q_\\beta = T_e + T_{\\bar{\\nu}_e} + T_p$$' }
       ],
       seq: [
-        { k: 'sh', es: 'Observables no conmutativos, álgebra matricial, espín y principio de exclusión de Pauli', en: 'Non-Commuting Observables, Matrix Algebra, Spin & Pauli Exclusion Principle' },
-        { k: 'p', es: 'Presenta el tránsito de Heisenberg hacia las cantidades observables, la mecánica matricial de Born y Jordan, el espín electrónico y el principio de exclusión de Pauli.', en: 'Presents Heisenberg\'s shift to observable quantities, Born and Jordan\'s matrix mechanics, electron spin, and Pauli\'s exclusion principle.' }
+        { k: 'sh', es: 'Observables no conmutativos, espín, exclusión de Pauli y la hipótesis del neutrino (1930)', en: 'Non-Commuting Observables, Spin, Pauli Exclusion & the Neutrino Hypothesis (1930)' },
+        { k: 'p', es: 'Presenta el tránsito de Heisenberg hacia las cantidades observables, la mecánica matricial de Born y Jordan, el espín electrónico, el principio de exclusión de Pauli y su propuesta de 1930 del neutrino para conservar energía, impulso y espín en la desintegración beta.', en: 'Presents Heisenberg\'s shift to observable quantities, Born and Jordan\'s matrix mechanics, electron spin, Pauli\'s exclusion principle, and his 1930 neutrino proposal to conserve energy, momentum, and spin in beta decay.' }
       ]
     },
     {
       id: 'MENSURA-CAP-XII',
       group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Caput XII: Wave Mechanics, Probability & Dirac Equation',
+      title: 'Caput XII: Wave Mechanics, Dirac Equation & Beta-Decay / Neutrino Physics',
       status: 'Treatise Chapter',
       equations: [
         { label: '(12.1) Time-Dependent Schrödinger Equation', formula: '$$i\\hbar\\frac{\\partial\\psi}{\\partial t} = \\left(-\\frac{\\hbar^2}{2m}\\nabla^2 + V(\\mathbf{x})\\right)\\psi$$' },
         { label: '(12.2) Born Probability Density', formula: '$$\\rho(\\mathbf{x}, t) = |\\psi(\\mathbf{x}, t)|^2 = \\psi^*\\psi$$' },
-        { label: '(12.5) Dirac Relativistic Wave Equation', formula: '$$\\left(i\\hbar\\gamma^\\mu\\partial_\\mu - mc\\right)\\psi = 0$$' }
+        { label: '(12.5) Dirac Relativistic Wave Equation', formula: '$$\\left(i\\hbar\\gamma^\\mu\\partial_\\mu - mc\\right)\\psi = 0$$' },
+        { label: '(12.6) Fermi Four-Fermion Beta-Decay Current', formula: '$$\\mathcal{H}_{\\text{Fermi}} = \\frac{G_F}{\\sqrt{2}}\\left[\\bar{\\psi}_p\\gamma^\\mu(1 - g_A\\gamma^5)\\psi_n\\right]\\left[\\bar{\\psi}_e\\gamma_\\mu(1 - \\gamma^5)\\psi_{\\nu_e}\\right]$$' }
       ],
       seq: [
-        { k: 'sh', es: 'Ecuación de Schrödinger, interpretación probabilística de Born y ecuación relativista de Dirac', en: 'Schrödinger Equation, Born Probability Interpretation & Dirac Relativistic Equation' },
-        { k: 'p', es: 'Examina la mecánica ondulatoria de Schrödinger, la regla probabilística de Born y la formulación relativista de Dirac con el espín semientero y la antipartícula.', en: 'Examines Schrödinger\'s wave mechanics, Born\'s probability rule, and Dirac\'s relativistic wave equation yielding half-integer spin and antiparticles.' }
+        { k: 'sh', es: 'Ecuación de Schrödinger, regla de Born, ecuación de Dirac y teoría del decaimiento beta', en: 'Schrödinger Equation, Born Rule, Dirac Equation & Beta-Decay Theory' },
+        { k: 'p', es: 'Examina la mecánica ondulatoria de Schrödinger, la regla probabilística de Born, la ecuación relativista de Dirac y el marco de desintegración beta asociado al neutrino.', en: 'Examines Schrödinger\'s wave mechanics, Born\'s probability rule, Dirac\'s relativistic wave equation, and the beta-decay framework associated with the neutrino.' }
       ]
     },
     {
