@@ -374,6 +374,8 @@ h2 em {
 .phase-seg.done { background: var(--red); }
 .phase-seg.verify { background: var(--gold); }
 .phase-seg.planned { background: transparent; }
+.phase-seg.partial { background: linear-gradient(to right, var(--red) var(--pct, 0%), transparent var(--pct, 0%)); }
+.phase-seg.blocked { background: repeating-linear-gradient(45deg, transparent 0 4px, rgba(128,128,128,.35) 4px 6px); }
 
 .box {
   border: 3px double var(--red);

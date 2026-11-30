@@ -65,6 +65,7 @@
     <section class="panel" id="panel-analytics" hidden>
       <div class="subtabs" role="tablist" aria-label="Tracking and progress analytics sub-tabs">
         <button type="button" class="subtab" role="tab" data-analytics-tab="mensura-progress" aria-selected="true">Mensura 27-Phase Progress</button>
+        <button type="button" class="subtab" role="tab" data-analytics-tab="urbano-ledger" aria-selected="false">Urbano Phase Ledger</button>
         <button type="button" class="subtab" role="tab" data-analytics-tab="urbano-recert" aria-selected="false">Urbano Coverage &amp; Recertification</button>
       </div>
 
@@ -109,6 +110,53 @@
           <div class="table-wrap">
             <table id="phases-table">
               <thead><tr><th>Phase</th><th>Work</th><th>Part</th><th>Weight</th><th>Status &amp; Marker Controls</th><th>Run</th><th>Deliverable</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <div class="subpanel" id="subpanel-urbano-ledger" hidden>
+        <section class="nested-section">
+          <h2>I. Urbano Edition Ledger<em>Transcription, translation and recertification, weighted by Spanish words handled</em></h2>
+          <div class="kpi-grid" id="uledger-kpis"></div>
+          <div class="phase-strip" id="uledger-strip" aria-label="Weighted completion by phase"></div>
+          <p style="font-size:0.9rem;color:var(--soft);margin-top:4px;" id="uledger-note"></p>
+        </section>
+
+        <section class="nested-section">
+          <h2>II. All Phases<em>Open items are measured from the data by <code>tools/urbano_ledger.py</code>; the item list is <code>data/recertification/worklist.json</code></em></h2>
+          <div class="controls">
+            <select id="uledger-filter" aria-label="Filter phases">
+              <option value="all">All phases</option>
+              <option value="open">Not done</option>
+              <option value="Done">Completed only</option>
+              <option value="Blocked">Blocked</option>
+            </select>
+          </div>
+          <div class="table-wrap">
+            <table id="uledger-table">
+              <thead><tr><th>Phase</th><th>Work</th><th>Part</th><th>Weight</th><th>Status</th><th>Complete</th><th>Open items</th><th>Claimed by</th><th>Deliverable</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="nested-section">
+          <h2>III. Open Items by Kind<em>What the remaining work consists of</em></h2>
+          <div class="table-wrap">
+            <table id="uledger-kinds">
+              <thead><tr><th>Kind</th><th>Open items</th><th>Meaning</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="nested-section">
+          <h2>IV. Runs<em>Working sessions on the edition, by Claude and Gemini</em></h2>
+          <div class="table-wrap">
+            <table id="uledger-runs">
+              <thead><tr><th>Run</th><th>Date</th><th>By</th><th>Phases</th><th>Delivered</th></tr></thead>
               <tbody></tbody>
             </table>
           </div>
