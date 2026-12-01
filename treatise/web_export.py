@@ -125,6 +125,23 @@ def expand_inputs(src, seen=None):
 
 
 # ----------------------------------------------------------------- build data
+_LINES = {}
+
+
+def written_picture_end(src):
+    """True if file:line names a line of the sources that ends a tikzpicture or circuitikz written in the text."""
+    if not src or ':' not in src:
+        return False
+    f, _, n = src.rpartition(':')
+    if not n.isdigit() or not os.path.exists(os.path.join(HERE, f)):
+        return False
+    if f not in _LINES:
+        _LINES[f] = read(f).split('\n')
+    lines = _LINES[f]
+    k = int(n) - 1
+    return 0 <= k < len(lines) and re.search(r'\\end\{(tikzpicture|circuitikz)\}', lines[k]) is not None
+
+
 def load_aux(part):
     t = read(part + '.aux')
     labels = {}
@@ -132,7 +149,10 @@ def load_aux(part):
         labels.setdefault(m.group(1), (m.group(2), m.group(3)))
     bib = dict(re.findall(r'\\bibcite\{([^}]+)\}\{([^}]+)\}', t))
     dias = {}
-    for m in re.finditer(r'\\zref@newlabel\{mxd([be])(\d+)\}\{\\posx\{(\d+)\}\\posy\{(\d+)\}\\abspage\{(\d+)\}\\mxfigno\{[^}]*\}\\mxh\{([\d.]+)pt\}\}', t):
+    for m in re.finditer(r'\\zref@newlabel\{mxd([be])(\d+)\}\{\\posx\{(\d+)\}\\posy\{(\d+)\}\\abspage\{(\d+)\}\\mxfigno\{[^}]*\}'
+                         r'\\mxh\{([\d.]+)pt\}(?:\\mxsrc\{([^}]*)\})?\}', t):
+        if not written_picture_end(m.group(7)):
+            continue          # a picture a package drew for itself (a box frame, an ornament), not one in the text
         dias.setdefault(int(m.group(2)), {})[m.group(1)] = (int(m.group(3)), int(m.group(4)), int(m.group(5)), float(m.group(6)))
     figs = {}
     for m in re.finditer(r'\\zref@newlabel\{mxf([tbc])(\d+)\}\{\\posx\{(\d+)\}\\posy\{(\d+)\}\\abspage\{(\d+)\}\\mxfigno\{([^}]*)\}\}', t):

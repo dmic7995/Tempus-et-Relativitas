@@ -233,13 +233,19 @@
 \gdef\mx@pich{0pt}
 \zref@newprop{mxh}{\mx@pich}
 \zref@addprop{savepos}{mxh}
+% the source file and line of the picture's end, so the export can tell a picture written in the text
+% from one a package draws for itself (box frames, ornaments)
+\gdef\mx@src{}
+\zref@newprop{mxsrc}{\mx@src}
+\zref@addprop{savepos}{mxsrc}
 % pictures drawn at shipout (the page frame) are not text and are not counted
 \newif\ifmx@inship
 \AddToHook{shipout/before}{\global\mx@inshiptrue}
 \AddToHook{shipout/after}{\global\mx@inshipfalse}
 \def\mx@diabegin{\global\advance\mx@tdepth 1
   \ifmx@inship\else\ifmx@infig\else\ifnum\mx@tdepth=1 \stepcounter{mxdia}\fi\fi\fi}
-\def\mx@diaend{\ifmx@inship\else\ifmx@infig\else\ifnum\mx@tdepth=1 \zsavepos{mxde\themxdia}\fi\fi\fi
+\def\mx@diaend{\ifmx@inship\else\ifmx@infig\else\ifnum\mx@tdepth=1
+  \xdef\mx@src{\CurrentFile:\the\inputlineno}\zsavepos{mxde\themxdia}\fi\fi\fi
   \global\advance\mx@tdepth -1 }
 \AtBeginEnvironment{tikzpicture}{\mx@diabegin}
 \AfterEndEnvironment{tikzpicture}{\mx@diaend}
