@@ -510,7 +510,7 @@
 
     $('#overview-kpis').innerHTML = [
       kpi('Mensura Complete', `${pctNum}%`, `${doneCount} of ${mensura.total_phases} phases done`),
-      kpi('Next Treatise Phase', 'Phase 5', 'Chapter III: The Æther and Maxwell'),
+      kpi('Next Treatise Phase', (mensura.next_phase || '—').split(':')[0], (mensura.next_phase || '').split(': ').slice(1).join(': ')),
       kpi('Urbano Book Coverage', `${urbano.summary.verified_sections_in_v28_report} / ${urbano.summary.book_sections_total}`, `${urbano.summary.divus_thomas_modules} Divus Thomas modules`),
       kpi('Reader Chapters', `${allReaderEntries.length}`, `${mensuraChapters.length} Mensura · ${bookItems.length} Book · ${articleItems.length} Articles`)
     ].join('');

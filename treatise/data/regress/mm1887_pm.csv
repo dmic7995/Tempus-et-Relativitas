@@ -1,0 +1,22 @@
+# source: Michelson and Morley, "On the Relative Motion of the Earth and the Luminiferous Ether", American Journal of Science (3) 34 (1887), 333-345, table on p. 340 (P. M. observations, July 8, 9, 12), row "Mean in w. l." (mean of the three days; each day's figure is itself the mean of six turns of the apparatus; readings in divisions of the micrometer, one division = 0.02 wave-length)
+# status: verified
+# checked: en.wikisource.org Page:On_the_Relative_Motion_of_the_Earth_and_the_Luminiferous_Ether.djvu/8 (proofread transcription of the AJS page); means recomputed from the three daily rows, and 'Mean in w. l.' = Mean / 50, agree to the printed figure
+# note: pos = 0 is the mark '16.' at the start of the turn, pos = 1..16 the sixteenth-marks 1.-16.; azimuth = 22.5 * pos degrees; pos 16 closes the full turn
+pos,d
+0,1.026
+1,1.038
+2,1.050
+3,1.078
+4,1.076
+5,1.082
+6,1.086
+7,1.074
+8,1.068
+9,1.086
+10,1.076
+11,1.084
+12,1.100
+13,1.136
+14,1.144
+15,1.154
+16,1.172

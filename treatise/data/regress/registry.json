@@ -133,5 +133,45 @@
    "tau": "-1/slope",
    "V0": "math.exp(intercept)"
   }
+ },
+ "mm1887_noon": {
+  "file": "mm1887_noon.csv",
+  "model": "harmonic2",
+  "x": "pos",
+  "y": "d",
+  "step": 22.5,
+  "sig": 2,
+  "expected_amp": 0.2,
+  "theory_scale": 0.125,
+  "derived": {
+   "frac": "amp/expected",
+   "vratio": "math.sqrt(amp/expected)"
+  }
+ },
+ "mm1887_pm": {
+  "file": "mm1887_pm.csv",
+  "model": "harmonic2",
+  "x": "pos",
+  "y": "d",
+  "step": 22.5,
+  "sig": 2,
+  "expected_amp": 0.2,
+  "theory_scale": 0.125,
+  "derived": {
+   "frac": "amp/expected",
+   "vratio": "math.sqrt(amp/expected)"
+  }
+ },
+ "spec_e6_line": {
+  "file": "spec_e6_line.csv",
+  "x": "I",
+  "y": "V",
+  "sig": 3,
+  "derived": {
+   "loss6": "1.0**2*slope",
+   "loss12": "0.5**2*slope",
+   "eff6": "100*(6.0-1.0**2*slope)/6.0",
+   "eff12": "100*(6.0-0.5**2*slope)/6.0"
+  }
  }
 }

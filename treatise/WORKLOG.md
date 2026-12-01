@@ -136,3 +136,31 @@ Source: /home/claude/rel. Build: `./build.sh` (two parts). Checks: `python3 chec
   figdata, data registries, tools, fonts vendored (preamble Path=fonts/), check.py scratch dir local (.check/).
   Rebuilt from the repo copy: 197 + 74 pages, text identical to the 2026-11-13 build; check.py: no hard failures.
   Added site_manifest.py and the GitHub Actions workflow (build, check, Pages deploy).
+- 2026-11-30 Phase 5 (Chapter III: The Æther and the Equations of Maxwell) done — ch01.tex:
+  - §III.3 Ratio Thomistica "whether light is a body, and whether it takes time": S.Th. I q.67 a.2 (illuminatio fit
+    in instanti; east-to-west argument) and a.3 (lux qualitas activa consequens formam substantialem solis);
+    De anima II.7 418b20-26 / In II De anima lect. 14 (Empedocles). Premise refuted by Rømer/Fizeau; conclusion
+    (light not a body but a state of the medium) set against corpuscles vs. waves; question of the subject left open.
+  - New §III.4 "Alternating Currents, the Transformer and Hertz's Waves" (the a.c. part deferred from Ch. II, §wiring):
+    r.m.s., reactance; aeq box:lc (Thomson 1853, Feddersen; eq:lc, eq:impedance) with derivation; Exemplum (mains,
+    capacitor, tuned circuit); transformer history 1882-1891 (Gaulard-Gibbs, ZBD, Stanley, Ferranti/Deptford,
+    Lauffen-Frankfurt); aeq box:transformer with derivation; Exemplum (high-voltage transmission); Exp. E6
+    (ISC 866 project 5) exp:acline, specimen e6_line (R from fit, losses at 6 V and 12 V as fit-derived values);
+    Usus: the transformer; Hertz 1886-1888 (papers 1887, 1888 x2, 1889).
+  - §III.6 Michelson-Morley: regression on the printed means of July 1887 (noon and evening, 17 marks each):
+    new regfit model "harmonic2" (drift + cos 2θ + sin 2θ; amplitude, s.e., phase; theory curve) with selftest vs
+    scipy. Half-turn amplitude 0.0083 ± 0.0066 (noon), 0.011 ± 0.0064 (evening) fringe vs 0.20 expected;
+    v ≤ ~0.2 of orbital speed, as M&M concluded. Fig. mmfit (1/8 theory curve as in M&M fig. 6).
+  - Closing Notanda: Urbano on the æther (ch. III art. 2 nn. 29-35: "came to fill a void", Ritz's "mathematical
+    phantom", fields as intermediary; ch. I art. 5 ninth conclusion "dormant æther"); what the null result refutes
+    (a determinate hypothesis about the medium, not the principle of contact action); Einstein, Leiden 1920.
+  - Checked existing text: Maxwell 1862 quotation and numbers (Phil. Mag. 23, p. 22) confirmed.
+  - New bib: hertz1887, hertz1888, hertz1888b, hertz1889, kapp1891; aquinasanima extended to lect. 14.
+  - Not done here: the Concordance of Equations (concord.tex) still has its pre-renumbering headings and lacks the
+    boxes of Phases 3-5; left for the appendices phase.
+  - Build 203 + 75; check.py: HARD FAILURES none (gaps 33, 117 and short pages as before).
+- 2026-11-30 Ledger: data/mensura_phases.json phases 3-16 renamed to the chapter files after the Phase 3
+  renumbering (I = chnewton ... XIV = ch12; ch13.tex never existed); run history rewritten from this log
+  (previous run dates were not from the log); next_phase added and read by the site's Overview.
+- 2026-11-30 Gemini drafts phase06-08_draft.md reviewed and corrected (targets, errors, sources); see each draft's
+  "Claude review" section. Not yet augmented into the chapters; Phases 6-8 remain Planned.

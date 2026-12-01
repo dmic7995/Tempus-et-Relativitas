@@ -1,77 +1,40 @@
 # Phase 6 Draft Dossier — *Mensura, Numerus, Pondus*
-**Status:** DRAFT — Awaiting Claude check & augmentation before `"Done"` marker is assigned.
-**Prepared by:** Gemini (information gathering & initial drafting)
-**Target Repository:** `dmic7995/Tempus-et-Relativitas` (`main`)
+**Status:** DRAFT, corrected by Claude 2026-11-30. Not yet built into the chapter; the phase stays `Planned` until the augmentation pass is done.
+**Prepared by:** Gemini (gathering and first draft); review and correction by Claude.
+**Target:** Chapter IV, *Lorentz, FitzGerald and Poincaré* — `treatise/ch02.tex` (label `ch:lorentz`).
 
 ---
 
-## 1. Phase Identification, Ledger Alignment & Workflow Rules
-* **Ledger Position:** Phase 6 in `data/mensura_phases.json` (*Michelson–Morley, FitzGerald–Lorentz & Poincaré* / *Pars Prima · Cap. III*, weight `16`, status `Planned` pending Claude review and final `"Done"` sign-off).
-* **Adjacent Treatise Phases:** Follows Phase 5 (*Caput II: Maxwell's Equations & Luminiferous Æther*, `treatise/ch02.tex`) and precedes Phase 7 (*Caput IV: Special Relativity (1905) & Kinematics*, `treatise/ch04.tex`).
-* **Primary Treatise & Apparatus Files:**
-  * `treatise/ch03.tex` — main narrative prose, optical-interferometric analysis, Lorentz/FitzGerald/Poincaré exposition, and *Scholion Thomisticum*.
-  * `treatise/appchron.tex` — chronological entries for æther drift, Michelson–Morley (1887), FitzGerald (1889), Lorentz (1892/1895/1904), and Poincaré (1898–1905).
-  * `treatise/apptheorems.tex` — formal propositions, theorems, and philosophical scholia linking empirical measurements to Scholastic principles.
-  * `data/mensura_phases.json` — 27-phase implementation plan and weighted progress tracker.
-  * `data/urbano_status.json` & `data/book_data.json` — Fr. Luis Urbano, O.P., *Einstein y Santo Tomás* (1926), Chapter III alignment and source pagination.
-* **Governing Phase Review Rule (`treatise/PHASE_REVIEW_RULE.md`):**
-  1. Gemini performs all information gathering and initial drafting across repository files, notebooks, and context.
-  2. Claude checks, verifies, and augments/expands the draft as necessary before final completion.
-  3. A `"Done"` marker is assigned only after Claude completes that review/augmentation pass.
-  4. All theological and philosophical remarks strictly use **pre-1955 Catholic/Scholastic sources**, with **zero study questions** and **zero commercial/buy-sell language**.
+## 0. Claude review (2026-11-30): what was wrong and what changed
 
----
+1. **Wrong target file.** The first draft aimed at `treatise/ch03.tex`, taking its chapter numbers from the old ledger names. After the Phase 3 renumbering (WORKLOG, *Conventions*), `ch03.tex` is Chapter V, the special theory. The contraction, local time and Poincaré material belongs in **`ch02.tex` (Chapter IV)**. Michelson–Morley itself is already in Chapter III (`ch01.tex`, §III.6), now with a regression on the 1887 readings (Phase 5). The ledger has been corrected.
+2. **Duplication.** `ch02.tex` already contains the Lorentz force, the contraction hypothesis (with an aeq box and figure), local time and the transformation of 1904, the invariance of the wave equation, and the mass of the moving electron, all with source footnotes. The draft's §§3.1–3.4 restated these at a lower level. They are kept below only as an outline, marked where each point is already covered.
+3. **Error: local time.** The draft gave Lorentz's local time of 1895 as `t' = γ(t − vx/c²)`. In 1895 (*Versuch*) Lorentz's *Ortszeit* was the first-order quantity `t' = t − vx/c²`, with no factor γ. The full transformation with γ came in 1899 and 1904, and Poincaré gave the exact form and named it in 1905. `ch02.tex` already states this correctly.
+4. **Error: source rule.** The Scholastic section rested on "the *Cursus* (*Biologia et Psychologia*, *De potentiis*)". The *Cursus* is the project's own course and is not a pre-1955 source. It has been removed. The Thomist material below cites St Thomas and Urbano by article and note.
+5. **Missing:** `ch02.tex` cites neither St Thomas nor Urbano. That gap is the real contribution this phase can make (§3).
 
-## 2. Historical, Experimental & Physical Scope (Pre-1955 Grounding)
-* **First-Order vs. Second-Order Optical Tests of the Æther:**
-  * Stellar aberration (Bradley) and Fizeau's moving-water experiment tested first-order $(v/c)$ effects, whereas uniform translational motion relative to a stationary æther requires second-order $(v/c)^2$ precision.
-* **Michelson–Morley Interferometry (1887):**
-  * Compares orthogonal light paths in a rotating interferometer to detect expected fringe shifts under æther drift:
-    $$\Delta N = \frac{2L}{\lambda}\left(\frac{v^2}{c^2}\right)$$
-  * The observed null (or far smaller-than-classical) result challenged a naive stationary-æther mechanical model without immediately resolving how electrodynamics and mechanics fit together.
-* **FitzGerald–Lorentz Length Contraction (1889–1892):**
-  * Proposes that a body moving at velocity $v$ through the æther undergoes longitudinal contraction relative to transverse dimensions:
-    $$L = L_0\sqrt{1 - \frac{v^2}{c^2}} = \frac{L_0}{\gamma}, \qquad \gamma = \frac{1}{\sqrt{1 - v^2/c^2}}$$
-  * Frames contraction dynamically in terms of intermolecular/electromagnetic forces acting on material bodies in motion.
-* **Lorentz Local Time & Transformation (1895–1904):**
-  * Develops the theorem of corresponding states and local time $t'$ to preserve Maxwellian electrodynamic covariance across inertial frames:
-    $$t' = \gamma\left(t - \frac{vx}{c^2}\right)$$
-  * Distinguishes *true* / *universal* time from local frame time while preparing the transformation algebra used in early twentieth-century electrodynamics.
-* **Henri Poincaré's Principle of Relativity & Conventionalism (1898–1905):**
-  * Formulates a general principle of relativity for physical laws, highlights optical clock synchronization and conventional choices in space/time measurement, and treats physical laws/conventions carefully without collapsing ontology into arbitrary nominalism.
+## 1. Scope (as in `ch02.tex`, for reference)
+- Contraction hypothesis: FitzGerald 1889, Lorentz 1892, dynamical argument 1895 §§89–92 — **covered** (box `fitzgerald-lorentz-contraction`).
+- Local time, 1895, and transformation, 1904 — **covered** (box "The Lorentz Transformation").
+- Poincaré, 1905: group property, invariance — **covered** in part (`poincare1905` cited).
+- Mass of the moving electron — **covered** (section exists, no data).
 
----
+## 2. Proposed additions to `ch02.tex` (to verify before building)
+- **Poincaré on the measurement of time (1898).** "La mesure du temps", *Revue de métaphysique et de morale* 6, 1–13 (1898): the simultaneity of distant events as a matter of convention, fixed by signals. This prepares §V.2 on simultaneity. *To verify against the text; add `poincare1898` to `bib.tex`.*
+- **Poincaré's principle of relativity (1904).** St Louis address, "L'état actuel et l'avenir de la physique mathématique", *Bull. Sci. Math.* 28 (1904). *To verify.*
+- **Real-data regression (house practice since Phase 3).** Bucherer's 1908 measurements of e/m for β-rays against velocity, tested against Lorentz's γ and Abraham's rigid electron. The data must be taken from the printed table (*Phys. Z.* 9, 755 (1908)) and fitted with `regfit.py`. *Source to obtain; no number from memory.*
 
-## 3. Scholastic & Thomistic Methodological Notes (Pre-1955 Only)
-* **Strict Pre-1955 Source Boundary:** All philosophical and theological commentary draws only on pre-1955 Catholic and Scholastic traditions (St. Thomas Aquinas, classical Aristotelian-Thomistic natural philosophy, and Fr. Luis Urbano, O.P., *Einstein y Santo Tomás*, 1926), with no study questions and no buy/sell language.
-* **Saving the Appearances vs. Ontological Truth:**
-  * In keeping with Scholastic distinctions regarding hypotheses that "save the appearances" (*S. Th.* I, q. 32, a. 1, ad 2; Urbano 1926), mathematical/compensatory constructs that reproduce measurements are distinct from demonstrations of intrinsic physical or metaphysical causes.
-* **Measurement (*Mensura*), Substance, and Powers (*Potentiae*):**
-  * Aligns with *Mensura, Numerus, Pondus* (*Sap.* xi. 21) and *Cursus* *Natural Philosophy* + *Biologia et Psychologia* (*De potentiis* and composite principles): quantitative measurements and instrumental readings remain ordered to real corporeal natures, substantial/accidental forms, and operative powers rather than reducing all reality to mere coordinate conventions.
+## 3. Thomist and Urbano material (sources checked 2026-11-30)
+**Notanda draft: local time, a device or a reality?**
+Urbano distinguishes the two readings of local time. Lorentz "admitted it as a mathematical device in opposition to absolute time", while Einstein held that there is no means of determining absolute time, of "extracting it", as Born put it, from the equally legitimate local times of the moving frames (*Einstein y Santo Tomás*, ch. II, art. 3, nn. 42–43, quoting Cabrera 1923 ch. IV p. 128 and Born). Against the critic Fr de Medio, for whom local time was "either a vulgarity or a notable falsehood", Urbano replies that the objection is "not an objection, it is a philippic". The objector's own example, he says, shows that each place on Earth has its own time even when compared with one motion common to the globe (ch. II, art. 6, fourth objection).
+- Link to the Prolegomena's "saving the appearances" (*S.Th.* I, q. 32, a. 1, ad 2; already verified in Phase 2). Lorentz's local time is a textbook case of a hypothesis that saves the appearances without claiming to state the cause. Einstein's reading is the claim that nothing beyond the appearances is there to be saved.
+- Sources: `data/book_data.json` C2A3 seq 21–22, C2A6 seq 11 (project transcription, ES and EN). Log in `SOURCES.csv` when built.
 
----
+## 4. Draft text retained from Gemini (corrected), for the opening of §IV.1
+By the late nineteenth century first-order optical tests (aberration; Fizeau's moving water, 1851) had not overturned a stationary æther once Fresnel's partial drag was assumed. Michelson and Morley's experiment of 1887 reached the second order, `(v/c)²`, and found less than a twentieth of the expected effect (Chapter III, §III.6; fig. `mmfit`). The question was then which premise to give up. The contraction hypothesis of FitzGerald (1889) and Lorentz (1892) kept the æther and made the null result the effect of a real shortening of moving bodies by `√(1 − v²/c²)`, produced by the molecular forces themselves.
 
-## 4. Comprehensive Section-by-Section Draft for `treatise/ch03.tex`
-
-### §3.1 — From Luminiferous Æther to the Michelson–Morley Null Result
-By the late nineteenth century, Maxwell's electrodynamics and optical experiments faced a sharp structural tension. First-order optical tests in $(v/c)$ had not overturned a stationary æther hypothesis when paired with Fresnel's drag coefficient, yet Michelson and Morley's 1887 interferometric apparatus probed second-order sensitivity in $(v/c)^2$. Rotating the interferometer through ninety degrees was designed to shift interference fringes by $\Delta N = \frac{2L}{\lambda}(v^2/c^2)$ if Earth moved through a stationary luminiferous medium. The absence of the expected classical shift forced physicists to confront whether the æther was dragged, whether the apparatus itself was affected by its motion, or whether the classical mechanical picture of light propagation required re-examination.
-
-### §3.2 — The FitzGerald–Lorentz Contraction & Dynamical Compensation
-To account for the Michelson–Morley null result while retaining an æther medium, FitzGerald (1889) and Lorentz (1892) independently suggested that matter moving through the æther contracts along the direction of motion by the factor $\sqrt{1 - v^2/c^2} = 1/\gamma$. Rather than treating the null result as proof that motion relative to the æther is nonexistent, this hypothesis treats the contraction as a physical/dynamical effect on material dimensions and cohesive forces. In *Mensura, Numerus, Pondus*, this step is examined both for its empirical ingenuity and for its philosophical limits: a compensating contraction explains why an interferometric ruler and optical path offset each other in measurement, while still requiring careful scrutiny of what is being measured and how physical causality operates.
-
-### §3.3 — Lorentz's Theorem of Corresponding States & Local Time
-Across his 1895–1904 electrodynamic studies, Lorentz extended the analysis from length contraction to local time, $t' = \gamma(t - vx/c^2)$, establishing transformation relations ("corresponding states") so that the equations of electromagnetism take a consistent form for observers in uniform translation. In the treatise's historical arc, Lorentz's local time marks a decisive transition point: it reveals the mathematical symmetry of electrodynamics under transformation while still preserving a conceptual distinction between transformed coordinates and fundamental physical time.
-
-### §3.4 — Henri Poincaré's Relativity Principle & Conventionalism
-Henri Poincaré carried the inquiry further by framing the relativity of motion as a broad physical principle across mechanics and electrodynamics, while probing the operational role of light signals in comparing times at separated locations. At the same time, Poincaré's conventionalism emphasizes the role of human definition and selection in framing scientific postulates and geometry. In the style of *Mensura* and Urbano (1926), Poincaré's analysis sharpens our awareness of how conventions enter physical description while reminding us that physical reality is not merely a product of arbitrary convention.
-
-### §3.5 — *Scholion Thomisticum* (Pre-1955)
-Viewed through pre-1955 Scholastic natural philosophy and Fr. Luis Urbano's *Einstein y Santo Tomás* (1926), the sequence from Michelson–Morley through FitzGerald, Lorentz, and Poincaré follows the same sober method as the earlier chapters: distinguishing *ratio cognoscendi* (how we measure and infer via instruments, optical paths, and mathematical models) from *ratio essendi* (the intrinsic ontological constitution of corporeal things). In continuity with the *Cursus* (*Biologia et Psychologia* on composite principles and *De potentiis*, alongside *Natural Philosophy* and the earlier *Mensura* chapters), quantitative measurement (*mensura*) is essential to natural science, yet instruments measure under determinate conditions and abstractions; therefore, experimental null results and coordinate transformations must be read with calm metaphysical discipline—preserving what is genuinely established while refusing both naive mechanical absolutism and skeptical reductionism.
-
----
-
-## 5. Claude Check & Augmentation Checklist Before Marking `"Done"`
-* [ ] Cross-check section headings, labels, and equations against `treatise/ch03.tex`, `treatise/appchron.tex`, and `treatise/apptheorems.tex`.
-* [ ] Expand or refine prose passages, citations, or *Scholion Thomisticum* remarks to match the exact depth of `treatise/ch02.tex` and `treatise/ch04.tex`.
-* [ ] Confirm strictly pre-1955 Catholic/Scholastic sources, zero study questions, and zero buy/sell language.
-* [ ] Update Phase 6 status to `"Done"` in `data/mensura_phases.json` (and mirror files if applicable) once Claude completes the check and augmentation.
+## 5. Checklist before `"Done"`
+- [ ] Build §2 items into `ch02.tex` with verified sources (bib, `SOURCES.csv`).
+- [ ] Add the §3 Notanda (or a Ratio Thomistica box) to `ch02.tex`.
+- [ ] `./build.sh 3` and `python3 check.py` → `HARD FAILURES: none`; look at every new page.
+- [ ] `WORKLOG.md` entry; Phase 6 `Done` in `data/mensura_phases.json`, `next_phase` → 7.
