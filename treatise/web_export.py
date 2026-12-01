@@ -844,7 +844,8 @@ def main():
                 'figures': len(conv.figout), 'words': words, 'html': html})
             print(f'{part} {label:14s} {title[:50]:50s} {words:6d} words, {len(secs):2d} sections, {len(conv.figout):2d} figures')
         if conv.dia_counter != len(conv.dias):
-            raise SystemExit(f'{part}: {conv.dia_counter} diagrams outside figures in the sources, {len(conv.dias)} recorded in the PDF')
+            raise SystemExit(f'{part}: {conv.dia_counter} diagrams outside figures in the sources, {len(conv.dias)} recorded '
+                             f'in the PDF, on pages {[d["e"][2] for d in conv.dias][:40]}')
     with open(os.path.join(OUT, 'mensura_text.json'), 'w', encoding='utf-8') as fh:
         json.dump(out, fh, ensure_ascii=False)
     print(f'web_export: {len(out["chapters"])} chapters -> {os.path.relpath(OUT, HERE)}/mensura_text.json')

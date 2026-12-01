@@ -233,9 +233,13 @@
 \gdef\mx@pich{0pt}
 \zref@newprop{mxh}{\mx@pich}
 \zref@addprop{savepos}{mxh}
+% pictures drawn at shipout (the page frame) are not text and are not counted
+\newif\ifmx@inship
+\AddToHook{shipout/before}{\global\mx@inshiptrue}
+\AddToHook{shipout/after}{\global\mx@inshipfalse}
 \def\mx@diabegin{\global\advance\mx@tdepth 1
-  \ifmx@infig\else\ifnum\mx@tdepth=1 \stepcounter{mxdia}\fi\fi}
-\def\mx@diaend{\ifmx@infig\else\ifnum\mx@tdepth=1 \zsavepos{mxde\themxdia}\fi\fi
+  \ifmx@inship\else\ifmx@infig\else\ifnum\mx@tdepth=1 \stepcounter{mxdia}\fi\fi\fi}
+\def\mx@diaend{\ifmx@inship\else\ifmx@infig\else\ifnum\mx@tdepth=1 \zsavepos{mxde\themxdia}\fi\fi\fi
   \global\advance\mx@tdepth -1 }
 \AtBeginEnvironment{tikzpicture}{\mx@diabegin}
 \AfterEndEnvironment{tikzpicture}{\mx@diaend}
