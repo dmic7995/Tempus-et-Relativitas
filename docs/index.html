@@ -67,6 +67,7 @@
         <button type="button" class="subtab" role="tab" data-analytics-tab="mensura-progress" aria-selected="true">Mensura 27-Phase Progress</button>
         <button type="button" class="subtab" role="tab" data-analytics-tab="urbano-recert" aria-selected="false">Urbano Coverage &amp; Recertification</button>
         <button type="button" class="subtab" role="tab" data-analytics-tab="urbano-ledger" aria-selected="false">Urbano Phase Ledger</button>
+        <button type="button" class="subtab" role="tab" data-analytics-tab="recert-analytics" aria-selected="false">Recertification Analytics</button>
       </div>
 
       <div class="subpanel" id="subpanel-mensura-progress">
@@ -160,6 +161,56 @@
               <thead><tr><th>Run</th><th>Date</th><th>By</th><th>Phases</th><th>Delivered</th></tr></thead>
               <tbody></tbody>
             </table>
+          </div>
+        </section>
+      </div>
+
+      <div class="subpanel ra-root" id="subpanel-recert-analytics" hidden>
+        <section class="nested-section">
+          <h2>I. Recertification Analytics<em>Every open item in Urbano&rsquo;s book and the Divus Thomas articles, measured by <code>tools/recert_analytics.py</code> with the ledger&rsquo;s own checks</em></h2>
+          <div class="ra-controls" role="group" aria-label="Filters">
+            <label>Text <select id="ra-source" aria-label="Which text">
+              <option value="book">Einstein y Santo Tomás (1926)</option>
+              <option value="dt">Divus Thomas (1925–1927)</option>
+              <option value="all">Both, and the index</option>
+            </select></label>
+            <label>Order <select id="ra-sort" aria-label="Order of the rows">
+              <option value="book">Book order</option>
+              <option value="open">Most open items</option>
+              <option value="clean">Least clean text</option>
+              <option value="density">Most flags per 1,000 words</option>
+            </select></label>
+            <span class="ra-asof" id="ra-asof"></span>
+          </div>
+          <div class="kpi-grid" id="ra-kpis"></div>
+        </section>
+
+        <section class="nested-section">
+          <h2>II. How Much of the Text Is Clean<em>Share of the Spanish words that sit in items with no open flag</em></h2>
+          <div class="ra-chart" id="ra-clean" role="img" aria-label="Clean-text share by chapter"></div>
+        </section>
+
+        <section class="nested-section">
+          <h2>III. What Kind of Work Remains<em>Open items by chapter: paragraph continuity, translation fidelity, scholarly apparatus</em></h2>
+          <div class="ra-legend" id="ra-family-legend"></div>
+          <div class="ra-chart" id="ra-family" role="img" aria-label="Open items by chapter and kind of work"></div>
+        </section>
+
+        <section class="nested-section">
+          <h2>IV. The Recertification Matrix<em>Open items by section and kind; darker cells hold more. Hover a cell for its count</em></h2>
+          <div class="table-wrap ra-matrix-wrap"><table id="ra-matrix" class="ra-matrix"></table></div>
+          <p class="ra-note" id="ra-matrix-note"></p>
+        </section>
+
+        <section class="nested-section ra-two">
+          <div>
+            <h2>V. Where to Start<em>Sections ranked by open items, with the running share of all open work; the solid bars together hold 80%</em></h2>
+            <div class="ra-chart" id="ra-pareto" role="img" aria-label="Sections ranked by open items"></div>
+          </div>
+          <div>
+            <h2>VI. Where Flags Fall in a Section<em>Book flags by tenth of each section, first item to last</em></h2>
+            <div class="ra-chart" id="ra-bands" role="img" aria-label="Flags by position within sections"></div>
+            <p class="ra-note" id="ra-bands-note"></p>
           </div>
         </section>
       </div>

@@ -28,4 +28,4 @@ This repository hosts the modular **Tempus et Relativitas** project (*Mensura, N
 
 ## Urbano work queue (shared with Claude)
 - The remaining Urbano work is in `data/urbano_phases.json` (phases U0–U21, weighted ledger) and `data/recertification/worklist.json` (every open item, by phase). Read `data/recertification/WORKPLAN.md` before starting.
-- Take the phase in `next_phase`, claim it (`claimed_by`, `branch`, draft PR), work only on its sections, and run `python3 tools/urbano_ledger.py` before committing. One phase per pull request; never merge straight into `main`.
+- Take the phase in `next_phase`, claim it (`claimed_by`, `branch`, draft PR), work only on its sections, and run `python3 tools/urbano_ledger.py` and `python3 tools/recert_analytics.py` before committing (CI fails if `data/recertification/analytics.json` is out of date). One phase per pull request; never merge straight into `main`.

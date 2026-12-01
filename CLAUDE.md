@@ -20,7 +20,7 @@ Shared dual-model contract for `dmic7995/Tempus-et-Relativitas` (co-maintained w
 - `data/recertification/scan_report.json` grades each section *clean*, *minor* (check by hand) or *restructure*. Restructure sections from the scan following Stage 2 of `skills/search-identify-translate.md`, one section per pull request, then re-run the scanner and update `scan_report.json`, `manifest.json` and `urbano_status.json`.
 
 ## Urbano work queue (shared with Gemini)
-- `data/urbano_phases.json` is the Urbano ledger (U0–U21), `data/recertification/worklist.json` the item-level queue, `data/recertification/WORKPLAN.md` the procedure. `python3 tools/urbano_ledger.py` re-measures both; CI runs it with `--check`.
+- `data/urbano_phases.json` is the Urbano ledger (U0–U21), `data/recertification/worklist.json` the item-level queue, `data/recertification/WORKPLAN.md` the procedure. `python3 tools/urbano_ledger.py` re-measures both; CI runs it with `--check`. `python3 tools/recert_analytics.py` regenerates `data/recertification/analytics.json` for the site's Recertification Analytics tab; CI fails if it is stale.
 - Claim a phase before starting (`claimed_by`, `branch`, draft PR) and check that Gemini has not claimed it.
 
 ## Protected main and the finished-work guard
