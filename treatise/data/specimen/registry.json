@@ -551,5 +551,47 @@
     "sd": 0.08
    }
   }
+ },
+ "e6_line": {
+  "seed": 866005,
+  "x": {
+   "name": "I",
+   "values": [
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8
+   ],
+   "least_count": 0.01
+  },
+  "y": {
+   "name": "V",
+   "model": "1.60*x",
+   "least_count": 0.01,
+   "noise": {
+    "kind": "absolute",
+    "sd": 0.012
+   }
+  },
+  "derived": [
+   {
+    "expr": "x*y",
+    "dec": 3
+   }
+  ],
+  "fit": {
+   "x": "I",
+   "y": "V",
+   "sig": 3,
+   "derived": {
+    "loss6": "1.0**2*slope",
+    "loss12": "0.5**2*slope",
+    "eff6": "100*(6.0-1.0**2*slope)/6.0",
+    "eff12": "100*(6.0-0.5**2*slope)/6.0"
+   }
+  }
  }
 }

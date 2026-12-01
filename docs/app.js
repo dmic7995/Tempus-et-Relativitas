@@ -58,14 +58,16 @@
     return null;
   };
 
-  const [mensura, urbano, recert, bookData, dtData, urbanoLedger, mensuraNotes] = await Promise.all([
+  const [mensura, urbano, recert, bookData, dtData, urbanoLedger, mensuraNotes, uplan, recertA] = await Promise.all([
     loadJson('data/mensura_phases.json'),
     loadJson('data/urbano_status.json'),
     loadJson('data/recertification/manifest.json'),
     loadJson('data/book_data.json'),
     loadJson('data/thomist/divus_thomas_1925_1927.json'),
     loadJson('data/thomist/urbano_1926_edition_ledger.json'),
-    loadJson('data/thomist/mensura_thomist_notes.json')
+    loadJson('data/thomist/mensura_thomist_notes.json'),
+    loadJson('data/urbano_phases.json'),
+    loadJson('data/recertification/analytics.json')
   ]);
 
   // Interactive status, Claude work dispatch & placeholder state
@@ -510,8 +512,10 @@
 
     $('#overview-kpis').innerHTML = [
       kpi('Mensura Complete', `${pctNum}%`, `${doneCount} of ${mensura.total_phases} phases done`),
-      kpi('Next Treatise Phase', 'Phase 5', 'Chapter III: The Æther and Maxwell'),
-      kpi('Urbano Book Coverage', `${urbano.summary.verified_sections_in_v28_report} / ${urbano.summary.book_sections_total}`, `${urbano.summary.divus_thomas_modules} Divus Thomas modules`),
+      kpi('Next Treatise Phase', (mensura.next_phase || 'Phase 5: Chapter III: The Æther and Maxwell').split(':')[0], (mensura.next_phase || 'Phase 5: Chapter III: The Æther and Maxwell').split(': ').slice(1).join(': ')),
+      uplan
+        ? kpi('Urbano Edition', `${uplan.overall_complete_pct}%`, `${uplan.completed_phases} of ${uplan.total_phases} phases done · ${Number(uplan.open_items_total).toLocaleString()} open items`)
+        : kpi('Urbano Book Coverage', `${urbano.summary.verified_sections_in_v28_report} / ${urbano.summary.book_sections_total}`, `${urbano.summary.divus_thomas_modules} Divus Thomas modules`),
       kpi('Reader Chapters', `${allReaderEntries.length}`, `${mensuraChapters.length} Mensura · ${bookItems.length} Book · ${articleItems.length} Articles`)
     ].join('');
   };
@@ -552,7 +556,7 @@
       kpi('Overall Complete', `${pctNum}%`, 'Weighted by estimated pages'),
       kpi('Phases Complete', `${doneCount} / ${mensura.total_phases}`, 'Phases 0 to 26'),
       kpi('Implementation Runs', `${mensura.runs.length}`, `Latest run: ${mensura.runs[mensura.runs.length - 1]?.date || '—'}`),
-      kpi('Next Up', 'Phase 5', 'Chapter III: The Æther and Maxwell')
+      kpi('Next Up', (mensura.next_phase || 'Phase 5: Chapter III: The Æther and Maxwell').split(':')[0], (mensura.next_phase || 'Phase 5: Chapter III: The Æther and Maxwell').split(': ').slice(1).join(': '))
     ].join('');
 
     const pctLabelEl = $('#realtime-progress-pct');
@@ -625,6 +629,211 @@
           <td>${esc(p.deliverable)}</td>
         </tr>`;
     }).join('');
+  };
+
+  // Urbano Phase Ledger (data/urbano_phases.json)
+  let renderULedgerTable = () => {};
+  const renderUrbanoLedger = () => {
+    if (uplan && $('#uledger-kpis')) {
+      const ph = uplan.phases || [];
+      const pending = ph.filter((p) => p.status !== 'Done');
+      const claimed = ph.filter((p) => p.claimed_by);
+      $('#uledger-kpis').innerHTML = [
+        kpi('Overall Complete', `${uplan.overall_complete_pct}%`, 'Weighted by Spanish words handled'),
+        kpi('Phases Complete', `${uplan.completed_phases} / ${uplan.total_phases}`, `${ph.filter((p) => p.status === 'Blocked').length} blocked on source pages`),
+        kpi('Open Items', Number(uplan.open_items_total).toLocaleString(), `Across ${pending.filter((p) => p.open).length} phases`),
+        kpi('Next Up', uplan.next_phase.split(':')[0], claimed.length ? `In hand: ${claimed.map((p) => `${p.phase} (${p.claimed_by})`).join(', ')}` : uplan.next_phase.split(': ').slice(1).join(': '))
+      ].join('');
+      const totalW = ph.reduce((a, p) => a + (p.weight || 0), 0) || 1;
+      $('#uledger-strip').innerHTML = ph.map((p) => {
+        const cls = p.status === 'Done' ? 'done' : p.status === 'Blocked' ? 'blocked' : p.complete > 0 ? 'partial' : 'planned';
+        return `<div class="phase-seg ${cls}" style="width:${((p.weight / totalW) * 100).toFixed(2)}%;--pct:${p.complete}%" title="${esc(p.phase)}: ${esc(p.work)} (${p.complete}%, ${p.status})"></div>`;
+      }).join('');
+      $('#uledger-note').textContent = `Crimson marks completed work (${uplan.overall_complete_pct}% weighted, as of ${uplan.as_of}); hatched phases wait for journal scans. ${uplan.weighting || ''}`;
+      const stCls = (s) => s === 'Done' ? 'b-done' : s === 'In progress' ? 'b-part' : 'b-plan';
+      renderULedgerTable = () => {
+        const f = $('#uledger-filter').value;
+        const rows = ph.filter((p) => f === 'all' || (f === 'open' ? p.status !== 'Done' : p.status === f));
+        $('#uledger-table tbody').innerHTML = rows.map((p) => `
+          <tr>
+            <td>${esc(p.phase)}</td>
+            <td>${esc(p.work)}${p.reference ? `<div style="font-size:0.85rem;color:var(--soft)">${esc(p.reference)}</div>` : ''}</td>
+            <td>${esc(p.part)}</td>
+            <td>${esc(p.weight)}</td>
+            <td><span class="badge ${stCls(p.status)}">${esc(p.status)}</span></td>
+            <td>${esc(p.complete)}%</td>
+            <td>${p.open == null ? '—' : esc(p.open)}</td>
+            <td>${esc(p.claimed_by || '—')}${p.branch ? `<div style="font-size:0.85rem;color:var(--soft)">${esc(p.branch)}</div>` : ''}</td>
+            <td>${esc(p.deliverable)}${p.notes ? `<div style="font-size:0.85rem;color:var(--soft)">${esc(p.notes)}</div>` : ''}</td>
+          </tr>`).join('');
+      };
+      renderULedgerTable();
+      const MEANING = {
+        ABRUPT_OPEN_ES: 'Spanish paragraph begins mid-sentence (page-break split)',
+        ABRUPT_OPEN_EN: 'English paragraph begins mid-sentence',
+        TRUNCATED_OR_SPLIT_ES: 'Spanish paragraph breaks off without ending',
+        TRUNCATED_OR_SPLIT_EN: 'English paragraph breaks off without ending',
+        ORPHAN_FRAGMENT: 'Fragment to merge with the next item',
+        WORD_SPLIT: 'Word split by a hyphen across items',
+        EMBEDDED_FN: 'Footnote embedded in body text',
+        SHORT_JUNK: 'Page number or running head left in the text',
+        HIGH_WC_RATIO: 'English much longer than the Spanish',
+        LOW_WC_RATIO: 'English much shorter than the Spanish',
+        MISALIGNED_EN: 'English renders a different passage; translate again',
+        CITE_ARTIFACT: 'Stray “[cite: N]” tag',
+        UNTRANSLATED: 'No English yet',
+        INDEX_EN_MISSING: 'Analytical index entry without English',
+        TITLE_NO_BRACKET: 'Foreign title without [English translation]',
+        UNTRANSLATED_ES: 'Spanish words left in the English',
+        DUPLICATE: 'Item repeated'
+      };
+      $('#uledger-kinds tbody').innerHTML = Object.entries(uplan.open_by_kind || {}).map(([k, n]) =>
+        `<tr><td>${esc(k)}</td><td>${esc(n)}</td><td>${esc(MEANING[k] || '')}</td></tr>`).join('');
+      $('#uledger-runs tbody').innerHTML = (uplan.runs || []).map((r) => `
+        <tr><td>Run ${esc(r.run)}</td><td>${esc(r.date)}</td><td>${esc(r.by)}</td><td>${esc(r.phases)}</td><td>${esc(r.delivered)}</td></tr>`).join('');
+    }
+  };
+
+  // Recertification Analytics (data/recertification/analytics.json, by tools/recert_analytics.py)
+  const raTip = (() => { const d = document.createElement('div'); d.className = 'ra-tip'; d.setAttribute('role', 'tooltip'); document.body.appendChild(d); return d; })();
+  const raShow = (ev, html) => { raTip.innerHTML = html; raTip.style.display = 'block'; const x = Math.min(ev.clientX + 14, window.innerWidth - raTip.offsetWidth - 8); const y = Math.max(8, ev.clientY - raTip.offsetHeight - 12); raTip.style.left = `${x}px`; raTip.style.top = `${y}px`; };
+  const raHide = () => { raTip.style.display = 'none'; };
+  const raBindTips = (host) => {
+    host.querySelectorAll('[data-tip]').forEach((el) => {
+      el.addEventListener('mousemove', (ev) => raShow(ev, el.getAttribute('data-tip')));
+      el.addEventListener('mouseleave', raHide);
+    });
+  };
+  const fmt = (n) => (n == null ? '—' : Number(n).toLocaleString());
+  const RA_FAMS = ['Continuity', 'Translation', 'Apparatus'];
+  const RA_FAM_NOTE = { Continuity: 'paragraphs split or broken at page breaks, orphans, embedded notes', Translation: 'English that renders another passage, or is far longer or shorter than the Spanish', Apparatus: 'foreign titles without [English], index entries without English, stray tags' };
+  const RA_KIND_SHORT = { ABRUPT_OPEN_ES: 'Abrupt start ES', ABRUPT_OPEN_EN: 'Abrupt start EN', TRUNCATED_OR_SPLIT_ES: 'Broken end ES', TRUNCATED_OR_SPLIT_EN: 'Broken end EN', ORPHAN_FRAGMENT: 'Orphan fragment', WORD_SPLIT: 'Split word', EMBEDDED_FN: 'Embedded note', SHORT_JUNK: 'Page residue', DUPLICATE: 'Duplicate', MISALIGNED_EN: 'Misaligned EN', HIGH_WC_RATIO: 'EN too long', LOW_WC_RATIO: 'EN too short', UNTRANSLATED: 'No English', UNTRANSLATED_ES: 'Spanish left in EN', TITLE_NO_BRACKET: 'Title w/o [EN]', INDEX_EN_MISSING: 'Index w/o EN', CITE_ARTIFACT: 'Stray tag' };
+
+  const renderRecertAnalytics = () => {
+    const A = recertA;
+    if (!A || !$('#ra-kpis')) return;
+    const T = A.totals;
+    const srcSel = $('#ra-source').value, sortSel = $('#ra-sort').value;
+    const inSrc = (u) => srcSel === 'all' || (srcSel === 'book' ? u.source === 'book' : u.source.startsWith('Divus Thomas'));
+    const roll = srcSel === 'dt' ? T.divus_thomas : T.book;
+    $('#ra-asof').textContent = `Measured ${A.as_of} · baseline scan ${T.baseline_scan.date}`;
+
+    // KPIs
+    const units = A.units.filter(inSrc);
+    const openSel = units.reduce((a, u) => a + u.open, 0);
+    const restr = units.filter((u) => u.grade === 'restructure').length;
+    const scanDelta = T.baseline_scan.now - T.baseline_scan.flags;
+    $('#ra-kpis').innerHTML = [
+      kpi('Open Items', fmt(openSel), srcSel === 'all' ? `in ${units.length} units (book, Divus Thomas, index)` : `in ${units.length} ${srcSel === 'book' ? 'book sections' : 'Divus Thomas modules'}`),
+      kpi('Clean Text', srcSel === 'all' ? `${T.book.clean_word_pct}% · ${T.divus_thomas.clean_word_pct}%` : `${roll.clean_word_pct}%`, srcSel === 'all' ? 'of the Spanish words: book · Divus Thomas' : `of ${fmt(roll.es_words)} Spanish words in items with no open flag`),
+      kpi('To Restructure', `${restr} of ${units.length}`, 'units with more than half their items flagged'),
+      kpi('Concentration', `${T.pareto_80_units} units`, `hold 80% of all ${fmt(T.open)} open items`),
+      kpi('Since Baseline', scanDelta === 0 ? 'No change' : `${scanDelta > 0 ? '+' : ''}${fmt(scanDelta)} flags`, `structural scan ${fmt(T.baseline_scan.flags)} (${T.baseline_scan.date}) → ${fmt(T.baseline_scan.now)} now`)
+    ].join('');
+
+    // II. Clean text by chapter (magnitude: single hue)
+    const chRows = A.chapters.filter((c) => c.es_words && (srcSel === 'all' || (srcSel === 'book' ? !c.chapter.startsWith('Divus') : c.chapter.startsWith('Divus'))));
+    {
+      const W = 720, rowH = 30, L = 170, R = 120, H = chRows.length * rowH + 26, pw = W - L - R;
+      let s = `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">`;
+      [0, 25, 50, 75, 100].forEach((t) => { const x = L + pw * t / 100; s += `<line class="ra-grid" x1="${x}" x2="${x}" y1="0" y2="${H - 20}"/><text x="${x}" y="${H - 6}" text-anchor="middle">${t}%</text>`; });
+      chRows.forEach((c, i) => {
+        const y = i * rowH + 6, w = Math.max(2, pw * c.clean_word_pct / 100);
+        const g = c.grades || {};
+        const tip = `<b>${esc(c.chapter)}</b><br>${c.clean_word_pct}% clean of ${fmt(c.es_words)} Spanish words<br>${fmt(c.open)} open items in ${c.units} units<br>clean ${g.clean || 0} · minor ${g.minor || 0} · restructure ${g.restructure || 0}`;
+        s += `<text x="${L - 10}" y="${y + 15}" text-anchor="end">${esc(c.chapter)}</text>`;
+        s += `<rect class="ra-mark" x="${L}" y="${y + 3}" width="${w}" height="${rowH - 12}" rx="4" fill="var(--ra-seq)" opacity="${0.35 + 0.65 * c.clean_word_pct / 100}"/>`;
+        s += `<text class="ra-val" x="${L + w + 6}" y="${y + 15}">${c.clean_word_pct}%  <tspan fill="var(--grey)">· ${fmt(c.open)} open</tspan></text>`;
+        s += `<rect class="ra-hit" x="0" y="${y}" width="${W}" height="${rowH}" data-tip="${esc(tip)}"/>`;
+      });
+      s += `<line class="ra-axis" x1="${L}" x2="${L}" y1="0" y2="${H - 20}"/></svg>`;
+      $('#ra-clean').innerHTML = s; raBindTips($('#ra-clean'));
+    }
+
+    // III. Open items by chapter and family (stacked, categorical 3)
+    $('#ra-family-legend').innerHTML = RA_FAMS.map((f, i) => `<span><i style="background:var(--ra-fam-${i + 1})"></i>${f} <small style="color:var(--grey)">— ${RA_FAM_NOTE[f]}</small></span>`).join('');
+    {
+      const rows = A.chapters.filter((c) => srcSel === 'all' || (srcSel === 'book' ? !c.chapter.startsWith('Divus') : c.chapter.startsWith('Divus')));
+      const max = Math.max(1, ...rows.map((c) => c.open));
+      const W = 720, rowH = 30, L = 170, R = 70, H = rows.length * rowH + 26, pw = W - L - R;
+      let s = `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">`;
+      const step = max > 500 ? 200 : max > 100 ? 50 : 10;
+      for (let t = 0; t <= max; t += step) { const x = L + pw * t / max; s += `<line class="ra-grid" x1="${x}" x2="${x}" y1="0" y2="${H - 20}"/><text x="${x}" y="${H - 6}" text-anchor="middle">${fmt(t)}</text>`; }
+      rows.forEach((c, i) => {
+        const y = i * rowH + 6; let x = L;
+        s += `<text x="${L - 10}" y="${y + 15}" text-anchor="end">${esc(c.chapter)}</text>`;
+        RA_FAMS.forEach((f, k) => {
+          const v = c.by_family[f] || 0; if (!v) return;
+          const w = Math.max(2, pw * v / max - 2);
+          s += `<rect class="ra-mark" x="${x}" y="${y + 3}" width="${w}" height="${rowH - 12}" rx="${k === RA_FAMS.length - 1 || !RA_FAMS.slice(k + 1).some((g) => c.by_family[g]) ? 4 : 1}" fill="var(--ra-fam-${k + 1})"/>`;
+          x += w + 2;
+        });
+        s += `<text class="ra-val" x="${x + 4}" y="${y + 15}">${fmt(c.open)}</text>`;
+        const tip = `<b>${esc(c.chapter)}</b><br>${RA_FAMS.map((f) => `${f}: ${fmt(c.by_family[f] || 0)}`).join('<br>')}<br>total ${fmt(c.open)}`;
+        s += `<rect class="ra-hit" x="0" y="${y}" width="${W}" height="${rowH}" data-tip="${esc(tip)}"/>`;
+      });
+      s += `<line class="ra-axis" x1="${L}" x2="${L}" y1="0" y2="${H - 20}"/></svg>`;
+      $('#ra-family').innerHTML = s; raBindTips($('#ra-family'));
+    }
+
+    // IV. Matrix: units × kinds (sequential shading + count in each cell)
+    {
+      const kinds = Object.values(A.families).flat().filter((k) => units.some((u) => u.by_kind[k]));
+      const famSpans = RA_FAMS.map((f) => [f, A.families[f].filter((k) => kinds.includes(k)).length]).filter(([, n]) => n);
+      const max = Math.max(1, ...units.flatMap((u) => kinds.map((k) => u.by_kind[k] || 0)));
+      const order = units.slice();
+      if (sortSel === 'open') order.sort((a, b) => b.open - a.open);
+      if (sortSel === 'clean') order.sort((a, b) => (a.clean_word_pct ?? 101) - (b.clean_word_pct ?? 101));
+      if (sortSel === 'density') order.sort((a, b) => (b.per_kwords ?? -1) - (a.per_kwords ?? -1));
+      let h = `<thead><tr><th colspan="3"></th>${famSpans.map(([f, n]) => `<th class="ra-fam" colspan="${n}">${f}</th>`).join('')}<th colspan="8"></th></tr>`;
+      h += `<tr><th>Unit</th><th>Title</th><th>Phase</th>${kinds.map((k) => `<th class="ra-kind" title="${esc(k)}">${RA_KIND_SHORT[k] || k}</th>`).join('')}<th>Open</th><th>Items</th><th>Flagged</th><th>Words (ES)</th><th>EN/ES</th><th>Clean</th><th>/1k words</th><th>Grade</th></tr></thead><tbody>`;
+      order.forEach((u) => {
+        const ph = Object.entries(u.phases || {}).map(([p, n]) => `${p}${Object.keys(u.phases).length > 1 ? ` (${n})` : ''}`).join(', ') || '—';
+        h += `<tr><td class="ra-id">${esc(u.id)}</td><td class="ra-title" title="${esc(u.title)}">${esc(u.title)}</td><td>${esc(ph)}</td>`;
+        kinds.forEach((k) => {
+          const v = u.by_kind[k] || 0; const p = v ? 18 + 82 * Math.sqrt(v / max) : 0;
+          const bg = v ? `background: color-mix(in oklab, var(--ra-seq) ${p.toFixed(0)}%, var(--card))` : '';
+          h += `<td class="ra-cell${v ? '' : ' zero'}${p > 55 ? ' hot' : ''}" style="${bg}" data-tip="${esc(`<b>${u.id}</b> · ${RA_KIND_SHORT[k] || k}<br>${v} open item${v === 1 ? '' : 's'}`)}">${v || '·'}</td>`;
+        });
+        h += `<td><b>${fmt(u.open)}</b></td><td>${fmt(u.items)}</td><td>${u.flagged_share == null ? '—' : Math.round(100 * u.flagged_share) + '%'}</td><td>${fmt(u.es_words)}</td><td>${u.en_es_ratio ?? '—'}</td><td>${u.clean_word_pct == null ? '—' : u.clean_word_pct + '%'}</td><td>${u.per_kwords ?? '—'}</td><td><span class="ra-grade ${u.grade}">${u.grade}</span></td></tr>`;
+      });
+      $('#ra-matrix').innerHTML = h + '</tbody>'; raBindTips($('#ra-matrix'));
+      $('#ra-matrix-note').textContent = 'Grades follow the scanner: clean = no flags; minor = at most half the items flagged (check by hand); restructure = more than half. "Clean" is the share of Spanish words in unflagged items. Phases are those of the Urbano ledger that will close the items. Divus Thomas II reprints Cap. II, arts. 4–6, and Divus Thomas III is the Apéndice, so their counts overlap the book\'s.';
+    }
+
+    // V. Pareto (ranked bars + running share as text; one axis)
+    {
+      const P = A.pareto.slice(0, 14), max = Math.max(1, ...P.map((p) => p.open));
+      const W = 520, rowH = 24, L = 70, R = 110, H = P.length * rowH + 8, pw = W - L - R;
+      let s = `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">`;
+      P.forEach((p, i) => {
+        const y = i * rowH + 4, w = Math.max(2, pw * p.open / max);
+        const u = A.units.find((x) => x.id === p.id) || {};
+        s += `<text x="${L - 8}" y="${y + 14}" text-anchor="end">${esc(p.id)}</text>`;
+        s += `<rect class="ra-mark" x="${L}" y="${y + 3}" width="${w}" height="${rowH - 9}" rx="4" fill="var(--ra-seq)" opacity="${p.cum_pct <= 80 ? 1 : 0.45}"/>`;
+        s += `<text class="ra-val" x="${L + w + 6}" y="${y + 14}">${fmt(p.open)} <tspan fill="var(--grey)">· ${p.cum_pct}%</tspan></text>`;
+        s += `<rect class="ra-hit" x="0" y="${y}" width="${W}" height="${rowH}" data-tip="${esc(`<b>${p.id}</b> ${esc(u.title || '')}<br>${fmt(p.open)} open items · ${u.source || ''}<br>these and all above: ${p.cum_pct}% of open work<br>phase ${Object.keys(u.phases || {}).join(', ') || '—'}`)}"/>`;
+      });
+      s += `<line class="ra-axis" x1="${L}" x2="${L}" y1="0" y2="${H}"/></svg>`;
+      $('#ra-pareto').innerHTML = s; raBindTips($('#ra-pareto'));
+    }
+
+    // VI. Position bands (book)
+    {
+      const B = A.bands_book, max = Math.max(1, ...B), W = 520, H = 200, L = 34, bw = (W - L - 10) / B.length;
+      let s = `<svg viewBox="0 0 ${W} ${H + 22}" xmlns="http://www.w3.org/2000/svg">`;
+      [0, 0.5, 1].forEach((t) => { const y = H - H * t * 0.9; s += `<line class="ra-grid" x1="${L}" x2="${W - 10}" y1="${y}" y2="${y}"/><text x="${L - 6}" y="${y + 4}" text-anchor="end">${Math.round(max * t)}</text>`; });
+      B.forEach((v, i) => {
+        const h = H * 0.9 * v / max, x = L + i * bw + 1;
+        s += `<rect class="ra-mark" x="${x}" y="${H - h}" width="${bw - 2}" height="${h}" rx="4" fill="var(--ra-seq)"/>`;
+        s += `<rect class="ra-hit" x="${x}" y="0" width="${bw - 2}" height="${H}" data-tip="${esc(`<b>${i * 10}–${i * 10 + 10}%</b> of the way through a section<br>${v} flags`)}"/>`;
+        s += `<text x="${x + bw / 2 - 1}" y="${H + 16}" text-anchor="middle">${i + 1}</text>`;
+      });
+      s += `<line class="ra-axis" x1="${L}" x2="${W - 10}" y1="${H}" y2="${H}"/></svg>`;
+      $('#ra-bands').innerHTML = s; raBindTips($('#ra-bands'));
+      const mean = B.reduce((a, b) => a + b, 0) / B.length, lo = Math.min(...B), hi = Math.max(...B);
+      $('#ra-bands-note').textContent = `Tenths 1–10 of each section. From ${lo} to ${hi} flags a tenth (mean ${Math.round(mean)}): the damage is spread through the sections, not gathered at their openings, as page-chunked OCR would leave it.`;
+    }
   };
 
   const renderUrbano = () => {
@@ -873,6 +1082,8 @@
   const renderAllViews = () => {
     renderOverview();
     renderMensura();
+    renderUrbanoLedger();
+    renderRecertAnalytics();
     renderUrbano();
     renderReader();
     renderDossiers();
@@ -892,6 +1103,10 @@
         triggerClaudePhaseWork(mensura?.phases || [], idx, 'start');
         renderMensura();
       }
+    } else if (target.id === 'ra-source' || target.id === 'ra-sort') {
+      renderRecertAnalytics();
+    } else if (target.id === 'uledger-filter') {
+      renderULedgerTable();
     } else if (target.id === 'urbano-group') {
       renderUrbano();
     } else if (target.id === 'reader-division') {

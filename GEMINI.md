@@ -2,6 +2,18 @@
 
 This repository hosts the modular **Tempus et Relativitas** project (*Mensura, Numerus, Pondus* + Fr. Luis Urbano's *Einstein y Santo Tomás*, 1926 + *Divus Thomas* treatises).
 
+## STOP — read first: how changes reach `main`
+`main` is protected. Direct pushes are rejected for everyone, including the owner's account. Every change goes through a pull request, and the pull request can merge only after the **Treatise and site** check passes.
+
+1. **Always work on a branch.** Before any edit run `git checkout -b gemini/<short-topic>` (with the GitHub MCP, `create_branch` first, then `create_or_update_file` / `push_files` **with `branch` set to that branch, never `main`**). Then open a pull request into `main`.
+2. **Never delete, replace or rewrite finished work.** Finished means: any chapter or file whose phase is `Done` in `data/mensura_phases.json` (Prolegomena, Chapters I–III and every file they `\input`), `treatise/epilogus.tex`, `treatise/bib.tex`, `treatise/pars1.tex`, `treatise/pars2.tex`, `treatise/preamble.tex`, `treatise/apptheorems.tex`, the site files `docs/index.html` and `docs/app.js`, and `data/book_data.json`.
+   - **Add, don't overwrite.** Put new material in a **new file** and add a single `\input{newfile}` line at the right place (for example `\input{chnewton_lagrangian_hamiltonian}` inside a section), or append a new section. Never write a whole file you have not first read in full from the current `main`. With the GitHub MCP, `create_or_update_file` **replaces the entire file**: fetch the current content with `get_file_contents`, change only what you mean to change, and send the whole file back.
+   - **Never replace a `\caput{...}` chapter with `\chapter{...}`**, and never put an appendix inside the Epilogue. Appendices are `\caput` files input in `pars2.tex`, or `\section`s inside an existing appendix.
+   - **Site:** edit `docs/app.js` and `docs/index.html` in place, starting from the current `main`. Never rebuild them from an older copy or from memory. Every `render…` function and every element `id` must survive.
+3. **The guard will stop you.** CI runs `python3 tools/guard_finished.py` first. It fails if a finished file loses more than 5 % of its words, any `\label`, or its opening `\caput`; if a site element id or `render…` function disappears; or if `data/book_data.json` loses sections or words. **Do not run `--update` to get past it.** A failed guard means the change removed finished work. Fix the change, or stop and ask Daniel.
+4. **Before opening the pull request, run** `cd treatise && ./build.sh 3 && python3 check.py` (must print `HARD FAILURES: none`) and `python3 tools/guard_finished.py` (must print `GUARD: ok`). If you cannot run them, open the pull request as a draft and say so; never merge a red pull request.
+5. **Drafts for Claude** (e.g. `treatise/phaseNN_draft.md`) go on a branch and in a pull request like everything else. They never change the chapter files themselves.
+
 ## Ground Rules
 1. **Catholic Sources:** Use pre-1955 editions and traditional Thomist sources only. Never invent citations, page numbers, or Latin quotations.
 2. **Modular Edits Only:** Never rewrite the entire `book_data.json` or full site HTML by hand. Work per-article (`INTRO`, `C1P`, `C1A1–C1A6`, `C2P`, `C2A1–C2A6`, `C3P`, `C3A1–C3A6`, `APENDICE`, `AP1–AP9`) or per-phase (`Phase 0–26`).
@@ -16,4 +28,4 @@ This repository hosts the modular **Tempus et Relativitas** project (*Mensura, N
 
 ## Urbano work queue (shared with Claude)
 - The remaining Urbano work is in `data/urbano_phases.json` (phases U0–U21, weighted ledger) and `data/recertification/worklist.json` (every open item, by phase). Read `data/recertification/WORKPLAN.md` before starting.
-- Take the phase in `next_phase`, claim it (`claimed_by`, `branch`, draft PR), work only on its sections, and run `python3 tools/urbano_ledger.py` before committing. One phase per pull request; never merge straight into `main`.
+- Take the phase in `next_phase`, claim it (`claimed_by`, `branch`, draft PR), work only on its sections, and run `python3 tools/urbano_ledger.py` and `python3 tools/recert_analytics.py` before committing (CI fails if `data/recertification/analytics.json` is out of date). One phase per pull request; never merge straight into `main`.

@@ -1,0 +1,3959 @@
+{
+ "generated_by": "tools/recert_analytics.py",
+ "as_of": "2026-11-30",
+ "measure": "tools/urbano_ledger.py measure() (scan_recertify.py flags plus translation and apparatus checks), accepted flags excluded",
+ "families": {
+  "Continuity": [
+   "ABRUPT_OPEN_ES",
+   "ABRUPT_OPEN_EN",
+   "TRUNCATED_OR_SPLIT_ES",
+   "TRUNCATED_OR_SPLIT_EN",
+   "ORPHAN_FRAGMENT",
+   "WORD_SPLIT",
+   "EMBEDDED_FN",
+   "SHORT_JUNK",
+   "DUPLICATE"
+  ],
+  "Translation": [
+   "MISALIGNED_EN",
+   "HIGH_WC_RATIO",
+   "LOW_WC_RATIO",
+   "UNTRANSLATED",
+   "UNTRANSLATED_ES"
+  ],
+  "Apparatus": [
+   "TITLE_NO_BRACKET",
+   "INDEX_EN_MISSING",
+   "CITE_ARTIFACT"
+  ]
+ },
+ "totals": {
+  "open": 2051,
+  "units": 76,
+  "book": {
+   "units": 33,
+   "items": 1119,
+   "es_words": 116679,
+   "en_words": 119439,
+   "open": 1602,
+   "flagged_items": 484,
+   "clean_word_pct": 47.0,
+   "grades": {
+    "minor": 10,
+    "clean": 13,
+    "restructure": 10
+   },
+   "by_family": {
+    "Continuity": 1485,
+    "Translation": 69,
+    "Apparatus": 48
+   }
+  },
+  "divus_thomas": {
+   "units": 42,
+   "items": 494,
+   "es_words": 35479,
+   "en_words": 38582,
+   "open": 408,
+   "flagged_items": 124,
+   "clean_word_pct": 60.7,
+   "grades": {
+    "minor": 13,
+    "clean": 20,
+    "restructure": 9
+   },
+   "by_family": {
+    "Continuity": 364,
+    "Translation": 43,
+    "Apparatus": 1
+   }
+  },
+  "by_kind": {
+   "ABRUPT_OPEN_ES": 380,
+   "ABRUPT_OPEN_EN": 370,
+   "TRUNCATED_OR_SPLIT_ES": 385,
+   "TRUNCATED_OR_SPLIT_EN": 328,
+   "ORPHAN_FRAGMENT": 312,
+   "WORD_SPLIT": 32,
+   "EMBEDDED_FN": 29,
+   "SHORT_JUNK": 13,
+   "MISALIGNED_EN": 65,
+   "HIGH_WC_RATIO": 39,
+   "LOW_WC_RATIO": 7,
+   "UNTRANSLATED": 1,
+   "TITLE_NO_BRACKET": 47,
+   "INDEX_EN_MISSING": 41,
+   "CITE_ARTIFACT": 2
+  },
+  "by_family": {
+   "Continuity": 1849,
+   "Translation": 112,
+   "Apparatus": 90
+  },
+  "pareto_80_units": 11,
+  "baseline_scan": {
+   "date": "2026-11-28",
+   "flags": 1516,
+   "now": 1516
+  },
+  "ledger": {
+   "overall_complete_pct": 76.2,
+   "completed_phases": 4,
+   "total_phases": 22,
+   "next_phase": "U4: Cap. II, Art. 4 + Divus Thomas II B01–B11"
+  }
+ },
+ "chapters": [
+  {
+   "chapter": "Introducción",
+   "units": 1,
+   "items": 60,
+   "es_words": 9813,
+   "en_words": 10120,
+   "open": 6,
+   "flagged_items": 6,
+   "clean_word_pct": 75.0,
+   "grades": {
+    "minor": 1
+   },
+   "by_family": {
+    "Continuity": 4,
+    "Translation": 2,
+    "Apparatus": 0
+   }
+  },
+  {
+   "chapter": "Cap. I — Space",
+   "units": 7,
+   "items": 302,
+   "es_words": 23920,
+   "en_words": 24788,
+   "open": 40,
+   "flagged_items": 23,
+   "clean_word_pct": 91.6,
+   "grades": {
+    "minor": 4,
+    "clean": 3
+   },
+   "by_family": {
+    "Continuity": 32,
+    "Translation": 8,
+    "Apparatus": 0
+   }
+  },
+  {
+   "chapter": "Cap. II — Time",
+   "units": 7,
+   "items": 265,
+   "es_words": 30787,
+   "en_words": 32070,
+   "open": 677,
+   "flagged_items": 199,
+   "clean_word_pct": 17.8,
+   "grades": {
+    "restructure": 5,
+    "minor": 2
+   },
+   "by_family": {
+    "Continuity": 620,
+    "Translation": 48,
+    "Apparatus": 9
+   }
+  },
+  {
+   "chapter": "Cap. III — Motion",
+   "units": 8,
+   "items": 397,
+   "es_words": 46022,
+   "en_words": 46117,
+   "open": 878,
+   "flagged_items": 255,
+   "clean_word_pct": 30.5,
+   "grades": {
+    "restructure": 5,
+    "clean": 1,
+    "minor": 2
+   },
+   "by_family": {
+    "Continuity": 829,
+    "Translation": 11,
+    "Apparatus": 38
+   }
+  },
+  {
+   "chapter": "Apéndice",
+   "units": 10,
+   "items": 95,
+   "es_words": 6137,
+   "en_words": 6344,
+   "open": 1,
+   "flagged_items": 1,
+   "clean_word_pct": 97.6,
+   "grades": {
+    "minor": 1,
+    "clean": 9
+   },
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 1
+   }
+  },
+  {
+   "chapter": "Divus Thomas I",
+   "units": 22,
+   "items": 242,
+   "es_words": 11287,
+   "en_words": 11555,
+   "open": 49,
+   "flagged_items": 24,
+   "clean_word_pct": 89.7,
+   "grades": {
+    "minor": 8,
+    "clean": 14
+   },
+   "by_family": {
+    "Continuity": 47,
+    "Translation": 2,
+    "Apparatus": 0
+   }
+  },
+  {
+   "chapter": "Divus Thomas II",
+   "units": 14,
+   "items": 157,
+   "es_words": 18055,
+   "en_words": 20683,
+   "open": 358,
+   "flagged_items": 99,
+   "clean_word_pct": 29.9,
+   "grades": {
+    "clean": 1,
+    "minor": 4,
+    "restructure": 9
+   },
+   "by_family": {
+    "Continuity": 317,
+    "Translation": 41,
+    "Apparatus": 0
+   }
+  },
+  {
+   "chapter": "Divus Thomas III",
+   "units": 6,
+   "items": 95,
+   "es_words": 6137,
+   "en_words": 6344,
+   "open": 1,
+   "flagged_items": 1,
+   "clean_word_pct": 97.6,
+   "grades": {
+    "minor": 1,
+    "clean": 5
+   },
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 1
+   }
+  },
+  {
+   "chapter": "Index",
+   "units": 1,
+   "items": 0,
+   "es_words": 0,
+   "en_words": 0,
+   "open": 41,
+   "flagged_items": 0,
+   "clean_word_pct": null,
+   "grades": {
+    "restructure": 1
+   },
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 41
+   }
+  }
+ ],
+ "sources": [
+  {
+   "source": "book",
+   "units": 33,
+   "items": 1119,
+   "es_words": 116679,
+   "en_words": 119439,
+   "open": 1602,
+   "flagged_items": 484,
+   "clean_word_pct": 47.0,
+   "grades": {
+    "minor": 10,
+    "clean": 13,
+    "restructure": 10
+   },
+   "by_family": {
+    "Continuity": 1485,
+    "Translation": 69,
+    "Apparatus": 48
+   }
+  },
+  {
+   "source": "Divus Thomas I",
+   "units": 22,
+   "items": 242,
+   "es_words": 11287,
+   "en_words": 11555,
+   "open": 49,
+   "flagged_items": 24,
+   "clean_word_pct": 89.7,
+   "grades": {
+    "minor": 8,
+    "clean": 14
+   },
+   "by_family": {
+    "Continuity": 47,
+    "Translation": 2,
+    "Apparatus": 0
+   }
+  },
+  {
+   "source": "Divus Thomas II",
+   "units": 14,
+   "items": 157,
+   "es_words": 18055,
+   "en_words": 20683,
+   "open": 358,
+   "flagged_items": 99,
+   "clean_word_pct": 29.9,
+   "grades": {
+    "clean": 1,
+    "minor": 4,
+    "restructure": 9
+   },
+   "by_family": {
+    "Continuity": 317,
+    "Translation": 41,
+    "Apparatus": 0
+   }
+  },
+  {
+   "source": "Divus Thomas III",
+   "units": 6,
+   "items": 95,
+   "es_words": 6137,
+   "en_words": 6344,
+   "open": 1,
+   "flagged_items": 1,
+   "clean_word_pct": 97.6,
+   "grades": {
+    "minor": 1,
+    "clean": 5
+   },
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 1
+   }
+  },
+  {
+   "source": "book back matter",
+   "units": 1,
+   "items": 0,
+   "es_words": 0,
+   "en_words": 0,
+   "open": 41,
+   "flagged_items": 0,
+   "clean_word_pct": null,
+   "grades": {
+    "restructure": 1
+   },
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 41
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "INTRO",
+   "source": "book",
+   "chapter": "Introducción",
+   "title": "Introducción General",
+   "pages": "ix–xxix",
+   "phase": "U16",
+   "phases": {
+    "U16": 6
+   },
+   "items": 60,
+   "es_words": 9813,
+   "en_words": 10120,
+   "en_es_ratio": 1.031,
+   "open": 6,
+   "flagged_items": 6,
+   "flagged_share": 0.1,
+   "clean_word_pct": 75.0,
+   "per_kwords": 0.6,
+   "grade": "minor",
+   "by_kind": {
+    "TRUNCATED_OR_SPLIT_EN": 4,
+    "HIGH_WC_RATIO": 2
+   },
+   "by_family": {
+    "Continuity": 4,
+    "Translation": 2,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    2,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C1P",
+   "source": "book",
+   "chapter": "Cap. I — Space",
+   "title": "Preámbulo",
+   "pages": "1–2",
+   "phase": "U16",
+   "phases": {
+    "U16": 1
+   },
+   "items": 13,
+   "es_words": 966,
+   "en_words": 1106,
+   "en_es_ratio": 1.145,
+   "open": 1,
+   "flagged_items": 1,
+   "flagged_share": 0.077,
+   "clean_word_pct": 88.0,
+   "per_kwords": 1.0,
+   "grade": "minor",
+   "by_kind": {
+    "HIGH_WC_RATIO": 1
+   },
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 1,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C1A1",
+   "source": "book",
+   "chapter": "Cap. I — Space",
+   "title": "Importancia de la cuestión planteada",
+   "pages": "3–5",
+   "phase": "",
+   "phases": {},
+   "items": 7,
+   "es_words": 541,
+   "en_words": 572,
+   "en_es_ratio": 1.057,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C1A2",
+   "source": "book",
+   "chapter": "Cap. I — Space",
+   "title": "Se exponen los argumentos de los contrarios",
+   "pages": "6–11",
+   "phase": "",
+   "phases": {},
+   "items": 31,
+   "es_words": 3377,
+   "en_words": 3505,
+   "en_es_ratio": 1.038,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C1A3",
+   "source": "book",
+   "chapter": "Cap. I — Space",
+   "title": "Exposición de las doctrinas relativistas acerca del espacio",
+   "pages": "12–24",
+   "phase": "U16",
+   "phases": {
+    "U16": 30
+   },
+   "items": 91,
+   "es_words": 5654,
+   "en_words": 5789,
+   "en_es_ratio": 1.024,
+   "open": 30,
+   "flagged_items": 17,
+   "flagged_share": 0.187,
+   "clean_word_pct": 68.0,
+   "per_kwords": 5.3,
+   "grade": "minor",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 8,
+    "ABRUPT_OPEN_EN": 8,
+    "TRUNCATED_OR_SPLIT_ES": 1,
+    "TRUNCATED_OR_SPLIT_EN": 1,
+    "ORPHAN_FRAGMENT": 7,
+    "HIGH_WC_RATIO": 5
+   },
+   "by_family": {
+    "Continuity": 25,
+    "Translation": 5,
+    "Apparatus": 0
+   },
+   "bands": [
+    3,
+    7,
+    1,
+    4,
+    4,
+    3,
+    2,
+    2,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "C1A4",
+   "source": "book",
+   "chapter": "Cap. I — Space",
+   "title": "Las doctrinas del Angélico Doctor",
+   "pages": "25–43",
+   "phase": "U16",
+   "phases": {
+    "U16": 7
+   },
+   "items": 102,
+   "es_words": 9414,
+   "en_words": 9681,
+   "en_es_ratio": 1.028,
+   "open": 7,
+   "flagged_items": 3,
+   "flagged_share": 0.029,
+   "clean_word_pct": 99.5,
+   "per_kwords": 0.7,
+   "grade": "minor",
+   "by_kind": {
+    "TRUNCATED_OR_SPLIT_ES": 3,
+    "TRUNCATED_OR_SPLIT_EN": 3,
+    "SHORT_JUNK": 1
+   },
+   "by_family": {
+    "Continuity": 7,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "C1A5",
+   "source": "book",
+   "chapter": "Cap. I — Space",
+   "title": "Conclusiones harmónicas",
+   "pages": "44–46",
+   "phase": "",
+   "phases": {},
+   "items": 26,
+   "es_words": 1390,
+   "en_words": 1411,
+   "en_es_ratio": 1.015,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C1A6",
+   "source": "book",
+   "chapter": "Cap. I — Space",
+   "title": "Se responde a las objeciones",
+   "pages": "47–53",
+   "phase": "U16",
+   "phases": {
+    "U16": 2
+   },
+   "items": 32,
+   "es_words": 2578,
+   "en_words": 2724,
+   "en_es_ratio": 1.057,
+   "open": 2,
+   "flagged_items": 2,
+   "flagged_share": 0.062,
+   "clean_word_pct": 98.5,
+   "per_kwords": 0.8,
+   "grade": "minor",
+   "by_kind": {
+    "HIGH_WC_RATIO": 2
+   },
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 2,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C2P",
+   "source": "book",
+   "chapter": "Cap. II — Time",
+   "title": "Preámbulo",
+   "pages": "54",
+   "phase": "U15",
+   "phases": {
+    "U15": 6,
+    "U18": 1
+   },
+   "items": 3,
+   "es_words": 230,
+   "en_words": 287,
+   "en_es_ratio": 1.248,
+   "open": 7,
+   "flagged_items": 2,
+   "flagged_share": 0.667,
+   "clean_word_pct": 3.0,
+   "per_kwords": 30.4,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 1,
+    "ABRUPT_OPEN_EN": 1,
+    "TRUNCATED_OR_SPLIT_ES": 2,
+    "TRUNCATED_OR_SPLIT_EN": 1,
+    "SHORT_JUNK": 1,
+    "TITLE_NO_BRACKET": 1
+   },
+   "by_family": {
+    "Continuity": 6,
+    "Translation": 0,
+    "Apparatus": 1
+   },
+   "bands": [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C2A1",
+   "source": "book",
+   "chapter": "Cap. II — Time",
+   "title": "Planteo y dificultad de la cuestión",
+   "pages": "55–58",
+   "phase": "U12",
+   "phases": {
+    "U12": 30
+   },
+   "items": 16,
+   "es_words": 1866,
+   "en_words": 1827,
+   "en_es_ratio": 0.979,
+   "open": 30,
+   "flagged_items": 12,
+   "flagged_share": 0.75,
+   "clean_word_pct": 18.1,
+   "per_kwords": 16.1,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 6,
+    "ABRUPT_OPEN_EN": 6,
+    "TRUNCATED_OR_SPLIT_ES": 5,
+    "TRUNCATED_OR_SPLIT_EN": 5,
+    "ORPHAN_FRAGMENT": 3,
+    "EMBEDDED_FN": 3,
+    "MISALIGNED_EN": 2
+   },
+   "by_family": {
+    "Continuity": 28,
+    "Translation": 2,
+    "Apparatus": 0
+   },
+   "bands": [
+    4,
+    2,
+    1,
+    6,
+    2,
+    2,
+    4,
+    2,
+    5,
+    2
+   ]
+  },
+  {
+   "id": "C2A2",
+   "source": "book",
+   "chapter": "Cap. II — Time",
+   "title": "Se exponen los argumentos en contrario",
+   "pages": "59–65",
+   "phase": "U11",
+   "phases": {
+    "U11": 36,
+    "U18": 1
+   },
+   "items": 28,
+   "es_words": 2987,
+   "en_words": 2730,
+   "en_es_ratio": 0.914,
+   "open": 37,
+   "flagged_items": 12,
+   "flagged_share": 0.429,
+   "clean_word_pct": 51.2,
+   "per_kwords": 12.4,
+   "grade": "minor",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 9,
+    "ABRUPT_OPEN_EN": 9,
+    "TRUNCATED_OR_SPLIT_ES": 7,
+    "TRUNCATED_OR_SPLIT_EN": 6,
+    "ORPHAN_FRAGMENT": 3,
+    "WORD_SPLIT": 2,
+    "TITLE_NO_BRACKET": 1
+   },
+   "by_family": {
+    "Continuity": 36,
+    "Translation": 0,
+    "Apparatus": 1
+   },
+   "bands": [
+    3,
+    8,
+    3,
+    2,
+    0,
+    0,
+    9,
+    0,
+    12,
+    0
+   ]
+  },
+  {
+   "id": "C2A3",
+   "source": "book",
+   "chapter": "Cap. II — Time",
+   "title": "Teorías relativistas acerca del tiempo",
+   "pages": "66–83",
+   "phase": "U5",
+   "phases": {
+    "U5": 158,
+    "U18": 5
+   },
+   "items": 77,
+   "es_words": 7461,
+   "en_words": 6721,
+   "en_es_ratio": 0.901,
+   "open": 163,
+   "flagged_items": 58,
+   "flagged_share": 0.753,
+   "clean_word_pct": 10.9,
+   "per_kwords": 21.8,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 26,
+    "ABRUPT_OPEN_EN": 24,
+    "TRUNCATED_OR_SPLIT_ES": 38,
+    "TRUNCATED_OR_SPLIT_EN": 21,
+    "ORPHAN_FRAGMENT": 19,
+    "WORD_SPLIT": 2,
+    "EMBEDDED_FN": 14,
+    "SHORT_JUNK": 2,
+    "MISALIGNED_EN": 5,
+    "HIGH_WC_RATIO": 1,
+    "LOW_WC_RATIO": 4,
+    "TITLE_NO_BRACKET": 5,
+    "CITE_ARTIFACT": 2
+   },
+   "by_family": {
+    "Continuity": 146,
+    "Translation": 10,
+    "Apparatus": 7
+   },
+   "bands": [
+    25,
+    18,
+    16,
+    10,
+    13,
+    17,
+    12,
+    22,
+    17,
+    13
+   ]
+  },
+  {
+   "id": "C2A4",
+   "source": "book",
+   "chapter": "Cap. II — Time",
+   "title": "Las doctrinas tomistas",
+   "pages": "84–106",
+   "phase": "U4",
+   "phases": {
+    "U4": 386
+   },
+   "items": 104,
+   "es_words": 11754,
+   "en_words": 14079,
+   "en_es_ratio": 1.198,
+   "open": 386,
+   "flagged_items": 95,
+   "flagged_share": 0.913,
+   "clean_word_pct": 6.9,
+   "per_kwords": 32.8,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 74,
+    "ABRUPT_OPEN_EN": 71,
+    "TRUNCATED_OR_SPLIT_ES": 70,
+    "TRUNCATED_OR_SPLIT_EN": 55,
+    "ORPHAN_FRAGMENT": 70,
+    "WORD_SPLIT": 10,
+    "SHORT_JUNK": 3,
+    "MISALIGNED_EN": 22,
+    "HIGH_WC_RATIO": 11
+   },
+   "by_family": {
+    "Continuity": 353,
+    "Translation": 33,
+    "Apparatus": 0
+   },
+   "bands": [
+    41,
+    31,
+    45,
+    24,
+    37,
+    45,
+    34,
+    41,
+    38,
+    50
+   ]
+  },
+  {
+   "id": "C2A5",
+   "source": "book",
+   "chapter": "Cap. II — Time",
+   "title": "Conclusiones harmónicas",
+   "pages": "107–110",
+   "phase": "U13",
+   "phases": {
+    "U13": 22
+   },
+   "items": 10,
+   "es_words": 1902,
+   "en_words": 1880,
+   "en_es_ratio": 0.988,
+   "open": 22,
+   "flagged_items": 7,
+   "flagged_share": 0.7,
+   "clean_word_pct": 25.0,
+   "per_kwords": 11.6,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 5,
+    "ABRUPT_OPEN_EN": 5,
+    "TRUNCATED_OR_SPLIT_ES": 5,
+    "TRUNCATED_OR_SPLIT_EN": 3,
+    "ORPHAN_FRAGMENT": 4
+   },
+   "by_family": {
+    "Continuity": 22,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    5,
+    4,
+    2,
+    0,
+    0,
+    3,
+    5,
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "C2A6",
+   "source": "book",
+   "chapter": "Cap. II — Time",
+   "title": "Solución de las objeciones",
+   "pages": "111–122",
+   "phase": "U9",
+   "phases": {
+    "U9": 32
+   },
+   "items": 27,
+   "es_words": 4587,
+   "en_words": 4546,
+   "en_es_ratio": 0.991,
+   "open": 32,
+   "flagged_items": 13,
+   "flagged_share": 0.481,
+   "clean_word_pct": 33.1,
+   "per_kwords": 7.0,
+   "grade": "minor",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 7,
+    "ABRUPT_OPEN_EN": 7,
+    "TRUNCATED_OR_SPLIT_ES": 5,
+    "TRUNCATED_OR_SPLIT_EN": 7,
+    "ORPHAN_FRAGMENT": 2,
+    "WORD_SPLIT": 1,
+    "MISALIGNED_EN": 3
+   },
+   "by_family": {
+    "Continuity": 29,
+    "Translation": 3,
+    "Apparatus": 0
+   },
+   "bands": [
+    11,
+    2,
+    6,
+    2,
+    2,
+    1,
+    0,
+    3,
+    5,
+    0
+   ]
+  },
+  {
+   "id": "C3P",
+   "source": "book",
+   "chapter": "Cap. III — Motion",
+   "title": "Preámbulo",
+   "pages": "123–124",
+   "phase": "U14",
+   "phases": {
+    "U14": 10,
+    "U18": 1
+   },
+   "items": 7,
+   "es_words": 1159,
+   "en_words": 1176,
+   "en_es_ratio": 1.015,
+   "open": 11,
+   "flagged_items": 4,
+   "flagged_share": 0.571,
+   "clean_word_pct": 38.5,
+   "per_kwords": 9.5,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 2,
+    "ABRUPT_OPEN_EN": 1,
+    "TRUNCATED_OR_SPLIT_ES": 3,
+    "TRUNCATED_OR_SPLIT_EN": 2,
+    "ORPHAN_FRAGMENT": 1,
+    "EMBEDDED_FN": 1,
+    "TITLE_NO_BRACKET": 1
+   },
+   "by_family": {
+    "Continuity": 10,
+    "Translation": 0,
+    "Apparatus": 1
+   },
+   "bands": [
+    4,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    3,
+    3,
+    0
+   ]
+  },
+  {
+   "id": "C3A1",
+   "source": "book",
+   "chapter": "Cap. III — Motion",
+   "title": "Ideas relativistas referentes al movimiento",
+   "pages": "125–143",
+   "phase": "U7",
+   "phases": {
+    "U7": 182,
+    "U18": 21
+   },
+   "items": 75,
+   "es_words": 8205,
+   "en_words": 7888,
+   "en_es_ratio": 0.961,
+   "open": 203,
+   "flagged_items": 62,
+   "flagged_share": 0.827,
+   "clean_word_pct": 4.0,
+   "per_kwords": 24.7,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 34,
+    "ABRUPT_OPEN_EN": 32,
+    "TRUNCATED_OR_SPLIT_ES": 41,
+    "TRUNCATED_OR_SPLIT_EN": 32,
+    "ORPHAN_FRAGMENT": 25,
+    "EMBEDDED_FN": 11,
+    "SHORT_JUNK": 1,
+    "MISALIGNED_EN": 1,
+    "HIGH_WC_RATIO": 2,
+    "LOW_WC_RATIO": 3,
+    "TITLE_NO_BRACKET": 21
+   },
+   "by_family": {
+    "Continuity": 176,
+    "Translation": 6,
+    "Apparatus": 21
+   },
+   "bands": [
+    23,
+    15,
+    23,
+    5,
+    26,
+    23,
+    20,
+    20,
+    23,
+    25
+   ]
+  },
+  {
+   "id": "C3A2",
+   "source": "book",
+   "chapter": "Cap. III — Motion",
+   "title": "El puente colgante de Isaac Newton",
+   "pages": "144–157",
+   "phase": "U8",
+   "phases": {
+    "U8": 172,
+    "U18": 2
+   },
+   "items": 53,
+   "es_words": 6245,
+   "en_words": 6276,
+   "en_es_ratio": 1.005,
+   "open": 174,
+   "flagged_items": 48,
+   "flagged_share": 0.906,
+   "clean_word_pct": 3.6,
+   "per_kwords": 27.9,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 34,
+    "ABRUPT_OPEN_EN": 34,
+    "TRUNCATED_OR_SPLIT_ES": 33,
+    "TRUNCATED_OR_SPLIT_EN": 33,
+    "ORPHAN_FRAGMENT": 32,
+    "WORD_SPLIT": 2,
+    "SHORT_JUNK": 1,
+    "MISALIGNED_EN": 3,
+    "TITLE_NO_BRACKET": 2
+   },
+   "by_family": {
+    "Continuity": 169,
+    "Translation": 3,
+    "Apparatus": 2
+   },
+   "bands": [
+    11,
+    11,
+    19,
+    14,
+    22,
+    20,
+    21,
+    19,
+    26,
+    11
+   ]
+  },
+  {
+   "id": "C3A3",
+   "source": "book",
+   "chapter": "Cap. III — Motion",
+   "title": "La oposición escolástica",
+   "pages": "158–162",
+   "phase": "U10",
+   "phases": {
+    "U10": 69
+   },
+   "items": 21,
+   "es_words": 2717,
+   "en_words": 2697,
+   "en_es_ratio": 0.993,
+   "open": 69,
+   "flagged_items": 20,
+   "flagged_share": 0.952,
+   "clean_word_pct": 0.6,
+   "per_kwords": 25.4,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 14,
+    "ABRUPT_OPEN_EN": 14,
+    "TRUNCATED_OR_SPLIT_ES": 13,
+    "TRUNCATED_OR_SPLIT_EN": 13,
+    "ORPHAN_FRAGMENT": 12,
+    "WORD_SPLIT": 1,
+    "MISALIGNED_EN": 2
+   },
+   "by_family": {
+    "Continuity": 67,
+    "Translation": 2,
+    "Apparatus": 0
+   },
+   "bands": [
+    10,
+    5,
+    9,
+    8,
+    9,
+    7,
+    5,
+    7,
+    7,
+    2
+   ]
+  },
+  {
+   "id": "C3A4",
+   "source": "book",
+   "chapter": "Cap. III — Motion",
+   "title": "Las doctrinas del Angélico Doctor",
+   "pages": "163–197",
+   "phase": "U6",
+   "phases": {
+    "U6": 404
+   },
+   "items": 114,
+   "es_words": 13670,
+   "en_words": 13796,
+   "en_es_ratio": 1.009,
+   "open": 404,
+   "flagged_items": 106,
+   "flagged_share": 0.93,
+   "clean_word_pct": 3.5,
+   "per_kwords": 29.6,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 82,
+    "ABRUPT_OPEN_EN": 82,
+    "TRUNCATED_OR_SPLIT_ES": 80,
+    "TRUNCATED_OR_SPLIT_EN": 77,
+    "ORPHAN_FRAGMENT": 77,
+    "WORD_SPLIT": 5,
+    "SHORT_JUNK": 1
+   },
+   "by_family": {
+    "Continuity": 404,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    37,
+    49,
+    42,
+    50,
+    39,
+    39,
+    42,
+    43,
+    42,
+    21
+   ]
+  },
+  {
+   "id": "C3A5",
+   "source": "book",
+   "chapter": "Cap. III — Motion",
+   "title": "El ser completo del movimiento no existe en la naturaleza, sino en el alma",
+   "pages": "198–202",
+   "phase": "U16",
+   "phases": {},
+   "items": 47,
+   "es_words": 5214,
+   "en_words": 5279,
+   "en_es_ratio": 1.012,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C3A5b",
+   "source": "book",
+   "chapter": "Cap. III — Motion",
+   "title": "Florilegio de conclusiones harmónicas",
+   "pages": "203–207",
+   "phase": "U16",
+   "phases": {
+    "U16": 3
+   },
+   "items": 16,
+   "es_words": 3765,
+   "en_words": 3779,
+   "en_es_ratio": 1.004,
+   "open": 3,
+   "flagged_items": 3,
+   "flagged_share": 0.188,
+   "clean_word_pct": 67.5,
+   "per_kwords": 0.8,
+   "grade": "minor",
+   "by_kind": {
+    "TRUNCATED_OR_SPLIT_ES": 2,
+    "ORPHAN_FRAGMENT": 1
+   },
+   "by_family": {
+    "Continuity": 3,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C3A6",
+   "source": "book",
+   "chapter": "Cap. III — Motion",
+   "title": "Solución de las objeciones",
+   "pages": "208–218",
+   "phase": "",
+   "phases": {
+    "U18": 14
+   },
+   "items": 64,
+   "es_words": 5047,
+   "en_words": 5226,
+   "en_es_ratio": 1.035,
+   "open": 14,
+   "flagged_items": 12,
+   "flagged_share": 0.188,
+   "clean_word_pct": 95.3,
+   "per_kwords": 2.8,
+   "grade": "minor",
+   "by_kind": {
+    "TITLE_NO_BRACKET": 14
+   },
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 14
+   },
+   "bands": [
+    4,
+    1,
+    2,
+    0,
+    2,
+    2,
+    1,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "APENDICE",
+   "source": "book",
+   "chapter": "Apéndice",
+   "title": "",
+   "pages": "219",
+   "phase": "",
+   "phases": {
+    "U18": 1
+   },
+   "items": 4,
+   "es_words": 262,
+   "en_words": 271,
+   "en_es_ratio": 1.034,
+   "open": 1,
+   "flagged_items": 1,
+   "flagged_share": 0.25,
+   "clean_word_pct": 43.9,
+   "per_kwords": 3.8,
+   "grade": "minor",
+   "by_kind": {
+    "TITLE_NO_BRACKET": 1
+   },
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 1
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "AP1",
+   "source": "book",
+   "chapter": "Apéndice",
+   "title": "Aclaraciones acerca del Espacio",
+   "pages": "219–220",
+   "phase": "",
+   "phases": {},
+   "items": 5,
+   "es_words": 498,
+   "en_words": 507,
+   "en_es_ratio": 1.018,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "AP2",
+   "source": "book",
+   "chapter": "Apéndice",
+   "title": "Observaciones relativas al Tiempo",
+   "pages": "221–222",
+   "phase": "",
+   "phases": {},
+   "items": 9,
+   "es_words": 635,
+   "en_words": 648,
+   "en_es_ratio": 1.02,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "AP3",
+   "source": "book",
+   "chapter": "Apéndice",
+   "title": "Nuevo análisis del movimiento local",
+   "pages": "222–223",
+   "phase": "",
+   "phases": {},
+   "items": 7,
+   "es_words": 832,
+   "en_words": 865,
+   "en_es_ratio": 1.04,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "AP4",
+   "source": "book",
+   "chapter": "Apéndice",
+   "title": "Influencia del alma en el tiempo",
+   "pages": "224–225",
+   "phase": "",
+   "phases": {},
+   "items": 10,
+   "es_words": 896,
+   "en_words": 917,
+   "en_es_ratio": 1.023,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "AP5",
+   "source": "book",
+   "chapter": "Apéndice",
+   "title": "Confusión de lo subjetivo y lo objetivo",
+   "pages": "225–226",
+   "phase": "",
+   "phases": {},
+   "items": 6,
+   "es_words": 708,
+   "en_words": 730,
+   "en_es_ratio": 1.031,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "AP6",
+   "source": "book",
+   "chapter": "Apéndice",
+   "title": "Ni el astrónomo en la luna, ni la luna en el Observatorio",
+   "pages": "226–227",
+   "phase": "",
+   "phases": {},
+   "items": 6,
+   "es_words": 670,
+   "en_words": 696,
+   "en_es_ratio": 1.039,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "AP7",
+   "source": "book",
+   "chapter": "Apéndice",
+   "title": "El asombro del nuevo crítico",
+   "pages": "227–228",
+   "phase": "",
+   "phases": {},
+   "items": 6,
+   "es_words": 493,
+   "en_words": 516,
+   "en_es_ratio": 1.047,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "AP8",
+   "source": "book",
+   "chapter": "Apéndice",
+   "title": "Textos comprobatorios",
+   "pages": "229–231",
+   "phase": "",
+   "phases": {},
+   "items": 37,
+   "es_words": 915,
+   "en_words": 948,
+   "en_es_ratio": 1.036,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "AP9",
+   "source": "book",
+   "chapter": "Apéndice",
+   "title": "Concluso para sentencia",
+   "pages": "231–232",
+   "phase": "",
+   "phases": {},
+   "items": 5,
+   "es_words": 228,
+   "en_words": 246,
+   "en_es_ratio": 1.079,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A01",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A01",
+   "pages": "",
+   "phase": "U15",
+   "phases": {
+    "U17": 1
+   },
+   "items": 5,
+   "es_words": 303,
+   "en_words": 276,
+   "en_es_ratio": 0.911,
+   "open": 1,
+   "flagged_items": 1,
+   "flagged_share": 0.2,
+   "clean_word_pct": 95.0,
+   "per_kwords": 3.3,
+   "grade": "minor",
+   "by_kind": {
+    "UNTRANSLATED": 1
+   },
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 1,
+    "Apparatus": 0
+   },
+   "bands": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A02",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A02",
+   "pages": "",
+   "phase": "U12",
+   "phases": {},
+   "items": 6,
+   "es_words": 501,
+   "en_words": 559,
+   "en_es_ratio": 1.116,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A03",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A03",
+   "pages": "",
+   "phase": "U12",
+   "phases": {},
+   "items": 11,
+   "es_words": 682,
+   "en_words": 719,
+   "en_es_ratio": 1.054,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A04",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A04",
+   "pages": "",
+   "phase": "U12",
+   "phases": {},
+   "items": 13,
+   "es_words": 638,
+   "en_words": 689,
+   "en_es_ratio": 1.08,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A05",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A05",
+   "pages": "",
+   "phase": "U11",
+   "phases": {},
+   "items": 9,
+   "es_words": 574,
+   "en_words": 569,
+   "en_es_ratio": 0.991,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A06",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A06",
+   "pages": "",
+   "phase": "U11",
+   "phases": {},
+   "items": 5,
+   "es_words": 396,
+   "en_words": 404,
+   "en_es_ratio": 1.02,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A07",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A07",
+   "pages": "",
+   "phase": "U11",
+   "phases": {},
+   "items": 4,
+   "es_words": 245,
+   "en_words": 246,
+   "en_es_ratio": 1.004,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A08",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A08",
+   "pages": "",
+   "phase": "U11",
+   "phases": {},
+   "items": 7,
+   "es_words": 264,
+   "en_words": 273,
+   "en_es_ratio": 1.034,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A09",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A09",
+   "pages": "",
+   "phase": "U11",
+   "phases": {},
+   "items": 8,
+   "es_words": 298,
+   "en_words": 288,
+   "en_es_ratio": 0.966,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A10",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A10",
+   "pages": "",
+   "phase": "U11",
+   "phases": {},
+   "items": 5,
+   "es_words": 270,
+   "en_words": 279,
+   "en_es_ratio": 1.033,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A11",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A11",
+   "pages": "",
+   "phase": "U11",
+   "phases": {},
+   "items": 8,
+   "es_words": 367,
+   "en_words": 379,
+   "en_es_ratio": 1.033,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A12",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A12",
+   "pages": "",
+   "phase": "U5",
+   "phases": {},
+   "items": 11,
+   "es_words": 778,
+   "en_words": 787,
+   "en_es_ratio": 1.012,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A13",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A13",
+   "pages": "",
+   "phase": "U5",
+   "phases": {
+    "U5": 2
+   },
+   "items": 10,
+   "es_words": 818,
+   "en_words": 850,
+   "en_es_ratio": 1.039,
+   "open": 2,
+   "flagged_items": 1,
+   "flagged_share": 0.1,
+   "clean_word_pct": 84.4,
+   "per_kwords": 2.4,
+   "grade": "minor",
+   "by_kind": {
+    "TRUNCATED_OR_SPLIT_ES": 1,
+    "TRUNCATED_OR_SPLIT_EN": 1
+   },
+   "by_family": {
+    "Continuity": 2,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A14",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A14",
+   "pages": "",
+   "phase": "U5",
+   "phases": {
+    "U5": 4
+   },
+   "items": 9,
+   "es_words": 216,
+   "en_words": 223,
+   "en_es_ratio": 1.032,
+   "open": 4,
+   "flagged_items": 2,
+   "flagged_share": 0.222,
+   "clean_word_pct": 71.8,
+   "per_kwords": 18.5,
+   "grade": "minor",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 2,
+    "ABRUPT_OPEN_EN": 2
+   },
+   "by_family": {
+    "Continuity": 4,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A15",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A15",
+   "pages": "",
+   "phase": "U5",
+   "phases": {
+    "U5": 3
+   },
+   "items": 20,
+   "es_words": 533,
+   "en_words": 528,
+   "en_es_ratio": 0.991,
+   "open": 3,
+   "flagged_items": 2,
+   "flagged_share": 0.1,
+   "clean_word_pct": 88.0,
+   "per_kwords": 5.6,
+   "grade": "minor",
+   "by_kind": {
+    "ABRUPT_OPEN_EN": 1,
+    "TRUNCATED_OR_SPLIT_ES": 1,
+    "TRUNCATED_OR_SPLIT_EN": 1
+   },
+   "by_family": {
+    "Continuity": 3,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A16",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A16",
+   "pages": "",
+   "phase": "U5",
+   "phases": {},
+   "items": 5,
+   "es_words": 421,
+   "en_words": 416,
+   "en_es_ratio": 0.988,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A17",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A17",
+   "pages": "",
+   "phase": "U5",
+   "phases": {
+    "U5": 13
+   },
+   "items": 24,
+   "es_words": 457,
+   "en_words": 470,
+   "en_es_ratio": 1.028,
+   "open": 13,
+   "flagged_items": 5,
+   "flagged_share": 0.208,
+   "clean_word_pct": 79.2,
+   "per_kwords": 28.4,
+   "grade": "minor",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 3,
+    "ABRUPT_OPEN_EN": 3,
+    "TRUNCATED_OR_SPLIT_ES": 3,
+    "TRUNCATED_OR_SPLIT_EN": 3,
+    "SHORT_JUNK": 1
+   },
+   "by_family": {
+    "Continuity": 13,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    2,
+    2,
+    0,
+    5,
+    2,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A18",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A18",
+   "pages": "",
+   "phase": "U5",
+   "phases": {
+    "U5": 6
+   },
+   "items": 15,
+   "es_words": 427,
+   "en_words": 436,
+   "en_es_ratio": 1.021,
+   "open": 6,
+   "flagged_items": 3,
+   "flagged_share": 0.2,
+   "clean_word_pct": 64.9,
+   "per_kwords": 14.1,
+   "grade": "minor",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 1,
+    "ABRUPT_OPEN_EN": 1,
+    "TRUNCATED_OR_SPLIT_ES": 2,
+    "TRUNCATED_OR_SPLIT_EN": 2
+   },
+   "by_family": {
+    "Continuity": 6,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A19",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A19",
+   "pages": "",
+   "phase": "U5",
+   "phases": {
+    "U5": 18
+   },
+   "items": 24,
+   "es_words": 793,
+   "en_words": 835,
+   "en_es_ratio": 1.053,
+   "open": 18,
+   "flagged_items": 9,
+   "flagged_share": 0.375,
+   "clean_word_pct": 28.6,
+   "per_kwords": 22.7,
+   "grade": "minor",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 3,
+    "ABRUPT_OPEN_EN": 3,
+    "TRUNCATED_OR_SPLIT_ES": 5,
+    "TRUNCATED_OR_SPLIT_EN": 6,
+    "HIGH_WC_RATIO": 1
+   },
+   "by_family": {
+    "Continuity": 17,
+    "Translation": 1,
+    "Apparatus": 0
+   },
+   "bands": [
+    2,
+    0,
+    2,
+    2,
+    2,
+    3,
+    2,
+    3,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "A20",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A20",
+   "pages": "",
+   "phase": "U5",
+   "phases": {},
+   "items": 20,
+   "es_words": 907,
+   "en_words": 937,
+   "en_es_ratio": 1.033,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A21",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A21",
+   "pages": "",
+   "phase": "U5",
+   "phases": {},
+   "items": 8,
+   "es_words": 701,
+   "en_words": 683,
+   "en_es_ratio": 0.974,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "A22",
+   "source": "Divus Thomas I",
+   "chapter": "Divus Thomas I",
+   "title": "A22",
+   "pages": "",
+   "phase": "U5",
+   "phases": {
+    "U5": 2
+   },
+   "items": 15,
+   "es_words": 698,
+   "en_words": 709,
+   "en_es_ratio": 1.016,
+   "open": 2,
+   "flagged_items": 1,
+   "flagged_share": 0.067,
+   "clean_word_pct": 88.8,
+   "per_kwords": 2.9,
+   "grade": "minor",
+   "by_kind": {
+    "TRUNCATED_OR_SPLIT_ES": 1,
+    "TRUNCATED_OR_SPLIT_EN": 1
+   },
+   "by_family": {
+    "Continuity": 2,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "B01",
+   "source": "Divus Thomas II",
+   "chapter": "Divus Thomas II",
+   "title": "B01",
+   "pages": "",
+   "phase": "U4",
+   "phases": {},
+   "items": 4,
+   "es_words": 189,
+   "en_words": 192,
+   "en_es_ratio": 1.016,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "B02",
+   "source": "Divus Thomas II",
+   "chapter": "Divus Thomas II",
+   "title": "B02",
+   "pages": "",
+   "phase": "U4",
+   "phases": {
+    "U4": 4
+   },
+   "items": 15,
+   "es_words": 1518,
+   "en_words": 1606,
+   "en_es_ratio": 1.058,
+   "open": 4,
+   "flagged_items": 4,
+   "flagged_share": 0.267,
+   "clean_word_pct": 82.9,
+   "per_kwords": 2.6,
+   "grade": "minor",
+   "by_kind": {
+    "MISALIGNED_EN": 3,
+    "HIGH_WC_RATIO": 1
+   },
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 4,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "B03",
+   "source": "Divus Thomas II",
+   "chapter": "Divus Thomas II",
+   "title": "B03",
+   "pages": "",
+   "phase": "U4",
+   "phases": {
+    "U4": 3
+   },
+   "items": 10,
+   "es_words": 945,
+   "en_words": 1066,
+   "en_es_ratio": 1.128,
+   "open": 3,
+   "flagged_items": 3,
+   "flagged_share": 0.3,
+   "clean_word_pct": 74.1,
+   "per_kwords": 3.2,
+   "grade": "minor",
+   "by_kind": {
+    "MISALIGNED_EN": 1,
+    "HIGH_WC_RATIO": 2
+   },
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 3,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "B04",
+   "source": "Divus Thomas II",
+   "chapter": "Divus Thomas II",
+   "title": "B04",
+   "pages": "",
+   "phase": "U4",
+   "phases": {
+    "U4": 4
+   },
+   "items": 13,
+   "es_words": 548,
+   "en_words": 610,
+   "en_es_ratio": 1.113,
+   "open": 4,
+   "flagged_items": 2,
+   "flagged_share": 0.154,
+   "clean_word_pct": 84.5,
+   "per_kwords": 7.3,
+   "grade": "minor",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 1,
+    "ABRUPT_OPEN_EN": 1,
+    "TRUNCATED_OR_SPLIT_ES": 1,
+    "TRUNCATED_OR_SPLIT_EN": 1
+   },
+   "by_family": {
+    "Continuity": 4,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "B05",
+   "source": "Divus Thomas II",
+   "chapter": "Divus Thomas II",
+   "title": "B05",
+   "pages": "",
+   "phase": "U4",
+   "phases": {
+    "U4": 29
+   },
+   "items": 7,
+   "es_words": 621,
+   "en_words": 615,
+   "en_es_ratio": 0.99,
+   "open": 29,
+   "flagged_items": 7,
+   "flagged_share": 1.0,
+   "clean_word_pct": 0.0,
+   "per_kwords": 46.7,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 7,
+    "ABRUPT_OPEN_EN": 7,
+    "TRUNCATED_OR_SPLIT_ES": 3,
+    "TRUNCATED_OR_SPLIT_EN": 4,
+    "ORPHAN_FRAGMENT": 6,
+    "WORD_SPLIT": 1,
+    "MISALIGNED_EN": 1
+   },
+   "by_family": {
+    "Continuity": 28,
+    "Translation": 1,
+    "Apparatus": 0
+   },
+   "bands": [
+    3,
+    5,
+    5,
+    0,
+    3,
+    6,
+    0,
+    5,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "B06",
+   "source": "Divus Thomas II",
+   "chapter": "Divus Thomas II",
+   "title": "B06",
+   "pages": "",
+   "phase": "U4",
+   "phases": {
+    "U4": 22
+   },
+   "items": 10,
+   "es_words": 994,
+   "en_words": 982,
+   "en_es_ratio": 0.988,
+   "open": 22,
+   "flagged_items": 6,
+   "flagged_share": 0.6,
+   "clean_word_pct": 28.3,
+   "per_kwords": 22.1,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 5,
+    "ABRUPT_OPEN_EN": 5,
+    "TRUNCATED_OR_SPLIT_ES": 3,
+    "TRUNCATED_OR_SPLIT_EN": 2,
+    "ORPHAN_FRAGMENT": 4,
+    "WORD_SPLIT": 1,
+    "MISALIGNED_EN": 2
+   },
+   "by_family": {
+    "Continuity": 20,
+    "Translation": 2,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    3,
+    6,
+    3,
+    3,
+    0,
+    5,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "B07",
+   "source": "Divus Thomas II",
+   "chapter": "Divus Thomas II",
+   "title": "B07",
+   "pages": "",
+   "phase": "U4",
+   "phases": {
+    "U4": 36
+   },
+   "items": 9,
+   "es_words": 1041,
+   "en_words": 1000,
+   "en_es_ratio": 0.961,
+   "open": 36,
+   "flagged_items": 9,
+   "flagged_share": 1.0,
+   "clean_word_pct": 0.0,
+   "per_kwords": 34.6,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 7,
+    "ABRUPT_OPEN_EN": 7,
+    "TRUNCATED_OR_SPLIT_ES": 7,
+    "TRUNCATED_OR_SPLIT_EN": 6,
+    "ORPHAN_FRAGMENT": 7,
+    "MISALIGNED_EN": 2
+   },
+   "by_family": {
+    "Continuity": 34,
+    "Translation": 2,
+    "Apparatus": 0
+   },
+   "bands": [
+    3,
+    5,
+    5,
+    4,
+    2,
+    5,
+    5,
+    5,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "B08",
+   "source": "Divus Thomas II",
+   "chapter": "Divus Thomas II",
+   "title": "B08",
+   "pages": "",
+   "phase": "U4",
+   "phases": {
+    "U4": 44
+   },
+   "items": 11,
+   "es_words": 1105,
+   "en_words": 1095,
+   "en_es_ratio": 0.991,
+   "open": 44,
+   "flagged_items": 10,
+   "flagged_share": 0.909,
+   "clean_word_pct": 24.5,
+   "per_kwords": 39.8,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 9,
+    "ABRUPT_OPEN_EN": 9,
+    "TRUNCATED_OR_SPLIT_ES": 8,
+    "TRUNCATED_OR_SPLIT_EN": 8,
+    "ORPHAN_FRAGMENT": 8,
+    "WORD_SPLIT": 1,
+    "MISALIGNED_EN": 1
+   },
+   "by_family": {
+    "Continuity": 43,
+    "Translation": 1,
+    "Apparatus": 0
+   },
+   "bands": [
+    4,
+    3,
+    3,
+    5,
+    6,
+    3,
+    6,
+    5,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "B09",
+   "source": "Divus Thomas II",
+   "chapter": "Divus Thomas II",
+   "title": "B09",
+   "pages": "",
+   "phase": "U4",
+   "phases": {
+    "U4": 53
+   },
+   "items": 15,
+   "es_words": 977,
+   "en_words": 1814,
+   "en_es_ratio": 1.857,
+   "open": 53,
+   "flagged_items": 13,
+   "flagged_share": 0.867,
+   "clean_word_pct": 5.6,
+   "per_kwords": 54.2,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 9,
+    "ABRUPT_OPEN_EN": 11,
+    "TRUNCATED_OR_SPLIT_ES": 10,
+    "TRUNCATED_OR_SPLIT_EN": 9,
+    "ORPHAN_FRAGMENT": 7,
+    "SHORT_JUNK": 2,
+    "MISALIGNED_EN": 2,
+    "HIGH_WC_RATIO": 3
+   },
+   "by_family": {
+    "Continuity": 48,
+    "Translation": 5,
+    "Apparatus": 0
+   },
+   "bands": [
+    6,
+    0,
+    7,
+    5,
+    11,
+    0,
+    9,
+    3,
+    10,
+    2
+   ]
+  },
+  {
+   "id": "B10",
+   "source": "Divus Thomas II",
+   "chapter": "Divus Thomas II",
+   "title": "B10",
+   "pages": "",
+   "phase": "U4",
+   "phases": {
+    "U4": 39
+   },
+   "items": 11,
+   "es_words": 1596,
+   "en_words": 2326,
+   "en_es_ratio": 1.457,
+   "open": 39,
+   "flagged_items": 10,
+   "flagged_share": 0.909,
+   "clean_word_pct": 12.5,
+   "per_kwords": 24.4,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 6,
+    "ABRUPT_OPEN_EN": 4,
+    "TRUNCATED_OR_SPLIT_ES": 9,
+    "TRUNCATED_OR_SPLIT_EN": 2,
+    "ORPHAN_FRAGMENT": 6,
+    "WORD_SPLIT": 2,
+    "MISALIGNED_EN": 6,
+    "HIGH_WC_RATIO": 4
+   },
+   "by_family": {
+    "Continuity": 29,
+    "Translation": 10,
+    "Apparatus": 0
+   },
+   "bands": [
+    9,
+    2,
+    3,
+    3,
+    5,
+    5,
+    0,
+    4,
+    5,
+    3
+   ]
+  },
+  {
+   "id": "B11",
+   "source": "Divus Thomas II",
+   "chapter": "Divus Thomas II",
+   "title": "B11",
+   "pages": "",
+   "phase": "U4",
+   "phases": {
+    "U4": 70
+   },
+   "items": 15,
+   "es_words": 2035,
+   "en_words": 2954,
+   "en_es_ratio": 1.452,
+   "open": 70,
+   "flagged_items": 15,
+   "flagged_share": 1.0,
+   "clean_word_pct": 0.0,
+   "per_kwords": 34.4,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 13,
+    "ABRUPT_OPEN_EN": 10,
+    "TRUNCATED_OR_SPLIT_ES": 13,
+    "TRUNCATED_OR_SPLIT_EN": 9,
+    "ORPHAN_FRAGMENT": 12,
+    "WORD_SPLIT": 3,
+    "MISALIGNED_EN": 6,
+    "HIGH_WC_RATIO": 4
+   },
+   "by_family": {
+    "Continuity": 60,
+    "Translation": 10,
+    "Apparatus": 0
+   },
+   "bands": [
+    9,
+    3,
+    8,
+    5,
+    12,
+    5,
+    13,
+    6,
+    7,
+    2
+   ]
+  },
+  {
+   "id": "B12",
+   "source": "Divus Thomas II",
+   "chapter": "Divus Thomas II",
+   "title": "B12",
+   "pages": "",
+   "phase": "U13",
+   "phases": {
+    "U13": 22
+   },
+   "items": 10,
+   "es_words": 1902,
+   "en_words": 1880,
+   "en_es_ratio": 0.988,
+   "open": 22,
+   "flagged_items": 7,
+   "flagged_share": 0.7,
+   "clean_word_pct": 25.0,
+   "per_kwords": 11.6,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 5,
+    "ABRUPT_OPEN_EN": 5,
+    "TRUNCATED_OR_SPLIT_ES": 5,
+    "TRUNCATED_OR_SPLIT_EN": 3,
+    "ORPHAN_FRAGMENT": 4
+   },
+   "by_family": {
+    "Continuity": 22,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    5,
+    4,
+    2,
+    0,
+    0,
+    3,
+    5,
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "B13",
+   "source": "Divus Thomas II",
+   "chapter": "Divus Thomas II",
+   "title": "B13",
+   "pages": "",
+   "phase": "U9",
+   "phases": {
+    "U9": 19
+   },
+   "items": 9,
+   "es_words": 1599,
+   "en_words": 1562,
+   "en_es_ratio": 0.977,
+   "open": 19,
+   "flagged_items": 6,
+   "flagged_share": 0.667,
+   "clean_word_pct": 2.4,
+   "per_kwords": 11.9,
+   "grade": "restructure",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 4,
+    "ABRUPT_OPEN_EN": 4,
+    "TRUNCATED_OR_SPLIT_ES": 3,
+    "TRUNCATED_OR_SPLIT_EN": 4,
+    "ORPHAN_FRAGMENT": 1,
+    "WORD_SPLIT": 1,
+    "MISALIGNED_EN": 2
+   },
+   "by_family": {
+    "Continuity": 17,
+    "Translation": 2,
+    "Apparatus": 0
+   },
+   "bands": [
+    2,
+    5,
+    4,
+    0,
+    2,
+    0,
+    2,
+    0,
+    4,
+    0
+   ]
+  },
+  {
+   "id": "B14",
+   "source": "Divus Thomas II",
+   "chapter": "Divus Thomas II",
+   "title": "B14",
+   "pages": "",
+   "phase": "U9",
+   "phases": {
+    "U9": 13
+   },
+   "items": 18,
+   "es_words": 2985,
+   "en_words": 2981,
+   "en_es_ratio": 0.999,
+   "open": 13,
+   "flagged_items": 7,
+   "flagged_share": 0.389,
+   "clean_word_pct": 49.4,
+   "per_kwords": 4.4,
+   "grade": "minor",
+   "by_kind": {
+    "ABRUPT_OPEN_ES": 3,
+    "ABRUPT_OPEN_EN": 3,
+    "TRUNCATED_OR_SPLIT_ES": 2,
+    "TRUNCATED_OR_SPLIT_EN": 3,
+    "ORPHAN_FRAGMENT": 1,
+    "MISALIGNED_EN": 1
+   },
+   "by_family": {
+    "Continuity": 12,
+    "Translation": 1,
+    "Apparatus": 0
+   },
+   "bands": [
+    2,
+    0,
+    3,
+    0,
+    0,
+    1,
+    2,
+    3,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "C01",
+   "source": "Divus Thomas III",
+   "chapter": "Divus Thomas III",
+   "title": "C01",
+   "pages": "",
+   "phase": "",
+   "phases": {
+    "U18": 1
+   },
+   "items": 9,
+   "es_words": 760,
+   "en_words": 778,
+   "en_es_ratio": 1.024,
+   "open": 1,
+   "flagged_items": 1,
+   "flagged_share": 0.111,
+   "clean_word_pct": 80.7,
+   "per_kwords": 1.3,
+   "grade": "minor",
+   "by_kind": {
+    "TITLE_NO_BRACKET": 1
+   },
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 1
+   },
+   "bands": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C02",
+   "source": "Divus Thomas III",
+   "chapter": "Divus Thomas III",
+   "title": "C02",
+   "pages": "",
+   "phase": "",
+   "phases": {},
+   "items": 16,
+   "es_words": 1467,
+   "en_words": 1513,
+   "en_es_ratio": 1.031,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C03",
+   "source": "Divus Thomas III",
+   "chapter": "Divus Thomas III",
+   "title": "C03",
+   "pages": "",
+   "phase": "",
+   "phases": {},
+   "items": 16,
+   "es_words": 1604,
+   "en_words": 1647,
+   "en_es_ratio": 1.027,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C04",
+   "source": "Divus Thomas III",
+   "chapter": "Divus Thomas III",
+   "title": "C04",
+   "pages": "",
+   "phase": "",
+   "phases": {},
+   "items": 12,
+   "es_words": 1163,
+   "en_words": 1212,
+   "en_es_ratio": 1.042,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C05",
+   "source": "Divus Thomas III",
+   "chapter": "Divus Thomas III",
+   "title": "C05",
+   "pages": "",
+   "phase": "",
+   "phases": {},
+   "items": 37,
+   "es_words": 915,
+   "en_words": 948,
+   "en_es_ratio": 1.036,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "C06",
+   "source": "Divus Thomas III",
+   "chapter": "Divus Thomas III",
+   "title": "C06",
+   "pages": "",
+   "phase": "",
+   "phases": {},
+   "items": 5,
+   "es_words": 228,
+   "en_words": 246,
+   "en_es_ratio": 1.079,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 0
+   },
+   "bands": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "INDEX",
+   "source": "book back matter",
+   "chapter": "Index",
+   "title": "Índice analítico",
+   "pages": "",
+   "phase": "U17",
+   "phases": {
+    "U17": 41
+   },
+   "items": null,
+   "es_words": null,
+   "en_words": null,
+   "en_es_ratio": null,
+   "open": 41,
+   "flagged_items": 41,
+   "flagged_share": null,
+   "clean_word_pct": null,
+   "per_kwords": null,
+   "grade": "restructure",
+   "by_kind": {
+    "INDEX_EN_MISSING": 41
+   },
+   "by_family": {
+    "Continuity": 0,
+    "Translation": 0,
+    "Apparatus": 41
+   },
+   "bands": null
+  }
+ ],
+ "pareto": [
+  {
+   "id": "C3A4",
+   "open": 404,
+   "cum_pct": 19.7
+  },
+  {
+   "id": "C2A4",
+   "open": 386,
+   "cum_pct": 38.5
+  },
+  {
+   "id": "C3A1",
+   "open": 203,
+   "cum_pct": 48.4
+  },
+  {
+   "id": "C3A2",
+   "open": 174,
+   "cum_pct": 56.9
+  },
+  {
+   "id": "C2A3",
+   "open": 163,
+   "cum_pct": 64.8
+  },
+  {
+   "id": "B11",
+   "open": 70,
+   "cum_pct": 68.3
+  },
+  {
+   "id": "C3A3",
+   "open": 69,
+   "cum_pct": 71.6
+  },
+  {
+   "id": "B09",
+   "open": 53,
+   "cum_pct": 74.2
+  },
+  {
+   "id": "B08",
+   "open": 44,
+   "cum_pct": 76.4
+  },
+  {
+   "id": "INDEX",
+   "open": 41,
+   "cum_pct": 78.4
+  },
+  {
+   "id": "B10",
+   "open": 39,
+   "cum_pct": 80.3
+  },
+  {
+   "id": "C2A2",
+   "open": 37,
+   "cum_pct": 82.1
+  },
+  {
+   "id": "B07",
+   "open": 36,
+   "cum_pct": 83.8
+  },
+  {
+   "id": "C2A6",
+   "open": 32,
+   "cum_pct": 85.4
+  },
+  {
+   "id": "C1A3",
+   "open": 30,
+   "cum_pct": 86.8
+  },
+  {
+   "id": "C2A1",
+   "open": 30,
+   "cum_pct": 88.3
+  },
+  {
+   "id": "B05",
+   "open": 29,
+   "cum_pct": 89.7
+  },
+  {
+   "id": "C2A5",
+   "open": 22,
+   "cum_pct": 90.8
+  },
+  {
+   "id": "B06",
+   "open": 22,
+   "cum_pct": 91.9
+  },
+  {
+   "id": "B12",
+   "open": 22,
+   "cum_pct": 92.9
+  },
+  {
+   "id": "B13",
+   "open": 19,
+   "cum_pct": 93.9
+  },
+  {
+   "id": "A19",
+   "open": 18,
+   "cum_pct": 94.7
+  },
+  {
+   "id": "C3A6",
+   "open": 14,
+   "cum_pct": 95.4
+  },
+  {
+   "id": "A17",
+   "open": 13,
+   "cum_pct": 96.1
+  },
+  {
+   "id": "B14",
+   "open": 13,
+   "cum_pct": 96.7
+  },
+  {
+   "id": "C3P",
+   "open": 11,
+   "cum_pct": 97.2
+  },
+  {
+   "id": "C1A4",
+   "open": 7,
+   "cum_pct": 97.6
+  },
+  {
+   "id": "C2P",
+   "open": 7,
+   "cum_pct": 97.9
+  },
+  {
+   "id": "INTRO",
+   "open": 6,
+   "cum_pct": 98.2
+  },
+  {
+   "id": "A18",
+   "open": 6,
+   "cum_pct": 98.5
+  },
+  {
+   "id": "A14",
+   "open": 4,
+   "cum_pct": 98.7
+  },
+  {
+   "id": "B02",
+   "open": 4,
+   "cum_pct": 98.9
+  },
+  {
+   "id": "B04",
+   "open": 4,
+   "cum_pct": 99.1
+  },
+  {
+   "id": "C3A5b",
+   "open": 3,
+   "cum_pct": 99.2
+  },
+  {
+   "id": "A15",
+   "open": 3,
+   "cum_pct": 99.4
+  },
+  {
+   "id": "B03",
+   "open": 3,
+   "cum_pct": 99.5
+  },
+  {
+   "id": "C1A6",
+   "open": 2,
+   "cum_pct": 99.6
+  },
+  {
+   "id": "A13",
+   "open": 2,
+   "cum_pct": 99.7
+  },
+  {
+   "id": "A22",
+   "open": 2,
+   "cum_pct": 99.8
+  },
+  {
+   "id": "C1P",
+   "open": 1,
+   "cum_pct": 99.9
+  },
+  {
+   "id": "APENDICE",
+   "open": 1,
+   "cum_pct": 99.9
+  },
+  {
+   "id": "A01",
+   "open": 1,
+   "cum_pct": 100.0
+  },
+  {
+   "id": "C01",
+   "open": 1,
+   "cum_pct": 100.0
+  }
+ ],
+ "bands_book": [
+  186,
+  154,
+  170,
+  126,
+  160,
+  165,
+  159,
+  167,
+  183,
+  132
+ ],
+ "baseline_delta": [
+  {
+   "id": "INTRO",
+   "baseline": 6,
+   "now": 6,
+   "state_baseline": "minor"
+  },
+  {
+   "id": "C1P",
+   "baseline": 1,
+   "now": 1,
+   "state_baseline": "minor"
+  },
+  {
+   "id": "C1A1",
+   "baseline": 0,
+   "now": 0,
+   "state_baseline": "clean"
+  },
+  {
+   "id": "C1A2",
+   "baseline": 0,
+   "now": 0,
+   "state_baseline": "clean"
+  },
+  {
+   "id": "C1A3",
+   "baseline": 30,
+   "now": 30,
+   "state_baseline": "minor"
+  },
+  {
+   "id": "C1A4",
+   "baseline": 7,
+   "now": 7,
+   "state_baseline": "minor"
+  },
+  {
+   "id": "C1A5",
+   "baseline": 0,
+   "now": 0,
+   "state_baseline": "clean"
+  },
+  {
+   "id": "C1A6",
+   "baseline": 2,
+   "now": 2,
+   "state_baseline": "minor"
+  },
+  {
+   "id": "C2P",
+   "baseline": 6,
+   "now": 6,
+   "state_baseline": "restructure"
+  },
+  {
+   "id": "C2A1",
+   "baseline": 28,
+   "now": 28,
+   "state_baseline": "restructure"
+  },
+  {
+   "id": "C2A2",
+   "baseline": 36,
+   "now": 36,
+   "state_baseline": "restructure"
+  },
+  {
+   "id": "C2A3",
+   "baseline": 151,
+   "now": 151,
+   "state_baseline": "restructure"
+  },
+  {
+   "id": "C2A4",
+   "baseline": 364,
+   "now": 364,
+   "state_baseline": "restructure"
+  },
+  {
+   "id": "C2A5",
+   "baseline": 22,
+   "now": 22,
+   "state_baseline": "restructure"
+  },
+  {
+   "id": "C2A6",
+   "baseline": 29,
+   "now": 29,
+   "state_baseline": "restructure"
+  },
+  {
+   "id": "C3P",
+   "baseline": 10,
+   "now": 10,
+   "state_baseline": "restructure"
+  },
+  {
+   "id": "C3A1",
+   "baseline": 181,
+   "now": 181,
+   "state_baseline": "restructure"
+  },
+  {
+   "id": "C3A2",
+   "baseline": 169,
+   "now": 169,
+   "state_baseline": "restructure"
+  },
+  {
+   "id": "C3A3",
+   "baseline": 67,
+   "now": 67,
+   "state_baseline": "restructure"
+  },
+  {
+   "id": "C3A4",
+   "baseline": 404,
+   "now": 404,
+   "state_baseline": "restructure"
+  },
+  {
+   "id": "C3A5",
+   "baseline": 0,
+   "now": 0,
+   "state_baseline": "clean"
+  },
+  {
+   "id": "C3A5b",
+   "baseline": 3,
+   "now": 3,
+   "state_baseline": "minor"
+  },
+  {
+   "id": "C3A6",
+   "baseline": 0,
+   "now": 0,
+   "state_baseline": "clean"
+  },
+  {
+   "id": "APENDICE",
+   "baseline": 0,
+   "now": 0,
+   "state_baseline": "clean"
+  },
+  {
+   "id": "AP1",
+   "baseline": 0,
+   "now": 0,
+   "state_baseline": "clean"
+  },
+  {
+   "id": "AP2",
+   "baseline": 0,
+   "now": 0,
+   "state_baseline": "clean"
+  },
+  {
+   "id": "AP3",
+   "baseline": 0,
+   "now": 0,
+   "state_baseline": "clean"
+  },
+  {
+   "id": "AP4",
+   "baseline": 0,
+   "now": 0,
+   "state_baseline": "clean"
+  },
+  {
+   "id": "AP5",
+   "baseline": 0,
+   "now": 0,
+   "state_baseline": "clean"
+  },
+  {
+   "id": "AP6",
+   "baseline": 0,
+   "now": 0,
+   "state_baseline": "clean"
+  },
+  {
+   "id": "AP7",
+   "baseline": 0,
+   "now": 0,
+   "state_baseline": "clean"
+  },
+  {
+   "id": "AP8",
+   "baseline": 0,
+   "now": 0,
+   "state_baseline": "clean"
+  },
+  {
+   "id": "AP9",
+   "baseline": 0,
+   "now": 0,
+   "state_baseline": "clean"
+  }
+ ]
+}

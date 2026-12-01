@@ -28,6 +28,11 @@ def git(*args: str, check: bool = True) -> subprocess.CompletedProcess:
 def git_push_files(paths: list[Path], message: str, no_git: bool) -> None:
     if no_git:
         return
+    branch = git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
+    if branch in ("main", "HEAD"):
+        raise SystemExit("parallel_handoff: refusing to commit on main. Create a working branch first "
+                         "(e.g. git checkout -b gemini/<batch>) and open a pull request; main accepts "
+                         "changes only through pull requests that pass the checks.")
     for p in paths:
         if p.exists():
             git("add", str(p))

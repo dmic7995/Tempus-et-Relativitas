@@ -1,61 +1,287 @@
 {
-  "title": "Mensura, Numerus, Pondus — 27-Phase Implementation Plan",
-  "overall_complete_pct": 20.7,
-  "completed_phases": 5,
-  "total_phases": 27,
-  "runs": [
-    {
-      "run": 1,
-      "date": "2026-04-12",
-      "started": "10:15",
-      "finished": "11:40",
-      "phases": "0–1",
-      "delivered": "Prolegomena skeleton, seven questions, and initial classical/Thomist notes"
-    },
-    {
-      "run": 2,
-      "date": "2026-04-14",
-      "started": "09:30",
-      "finished": "11:05",
-      "phases": "2",
-      "delivered": "Prolegomena stances, æther senses, and Kelvin's two clouds"
-    },
-    {
-      "run": 3,
-      "date": "2026-04-18",
-      "started": "14:00",
-      "finished": "15:50",
-      "phases": "3–4",
-      "delivered": "Caput I pre-Maxwell electricity & magnetism and baseline build checks"
-    }
-  ],
-  "phases": [
-    { "phase": 0, "work": "Prolegomena: Scope, Method & Seven Questions", "part": "Prolegomena", "weight": 8, "status": "Done", "run": "1", "deliverable": "treatise/prolog.tex" },
-    { "phase": 1, "work": "Prolegomena: Classical & Thomist Foundations", "part": "Prolegomena", "weight": 8, "status": "Done", "run": "1", "deliverable": "treatise/prolog.tex" },
-    { "phase": 2, "work": "Prolegomena: Three Thomist Stances & Two Clouds", "part": "Prolegomena", "weight": 12, "status": "Done", "run": "2", "deliverable": "treatise/prolog.tex" },
-    { "phase": 3, "work": "Caput I: Electrostatics & Magnetism before Maxwell", "part": "Pars Prima", "weight": 14, "status": "Done", "run": "3", "deliverable": "treatise/ch01.tex" },
-    { "phase": 4, "work": "Caput I: Pre-Maxwell Field & Induction Laws", "part": "Pars Prima", "weight": 12, "status": "Done", "run": "3", "deliverable": "treatise/ch01.tex" },
-    { "phase": 5, "work": "Caput II: Maxwell's Equations & Luminiferous Æther", "part": "Pars Prima", "weight": 16, "status": "Planned", "run": "", "deliverable": "treatise/ch02.tex" },
-    { "phase": 6, "work": "Caput III: Michelson–Morley, Lorentz & Poincaré", "part": "Pars Prima", "weight": 16, "status": "Planned", "run": "", "deliverable": "treatise/ch03.tex" },
-    { "phase": 7, "work": "Caput IV: Special Relativity (1905) & Kinematics", "part": "Pars Prima", "weight": 18, "status": "Planned", "run": "", "deliverable": "treatise/ch04.tex" },
-    { "phase": 8, "work": "Caput V: Minkowski Spacetime & Four-Geometry", "part": "Pars Prima", "weight": 14, "status": "Planned", "run": "", "deliverable": "treatise/ch05.tex" },
-    { "phase": 9, "work": "Caput VI: General Relativity & Gravitation", "part": "Pars Prima", "weight": 20, "status": "Planned", "run": "", "deliverable": "treatise/ch06.tex" },
-    { "phase": 10, "work": "Caput VII: Planck & Quantum of Action (1900)", "part": "Pars Secunda", "weight": 12, "status": "Planned", "run": "", "deliverable": "treatise/ch07.tex" },
-    { "phase": 11, "work": "Caput VIII: Light Quanta — Einstein & Compton", "part": "Pars Secunda", "weight": 12, "status": "Planned", "run": "", "deliverable": "treatise/ch08.tex" },
-    { "phase": 12, "work": "Caput IX: Bohr–Sommerfeld Atomic Quantization", "part": "Pars Secunda", "weight": 14, "status": "Planned", "run": "", "deliverable": "treatise/ch09.tex" },
-    { "phase": 13, "work": "Caput X: de Broglie Waves & Bose–Einstein Statistics", "part": "Pars Secunda", "weight": 14, "status": "Planned", "run": "", "deliverable": "treatise/ch10.tex" },
-    { "phase": 14, "work": "Caput XI: Matrix Mechanics & Pauli Exclusion", "part": "Pars Secunda", "weight": 16, "status": "Planned", "run": "", "deliverable": "treatise/ch11.tex" },
-    { "phase": 15, "work": "Caput XII: Schrödinger, Born & Dirac Equations", "part": "Pars Secunda", "weight": 18, "status": "Planned", "run": "", "deliverable": "treatise/ch12.tex" },
-    { "phase": 16, "work": "Caput XIII: Indeterminacy & Bohr–Einstein Debate", "part": "Pars Secunda", "weight": 16, "status": "Planned", "run": "", "deliverable": "treatise/ch13.tex" },
-    { "phase": 17, "work": "Neutrino Hypothesis (Pauli, 1930) & Beta-Decay Conservation [Cursus Biologia et Psychologia · Tract. II–III: form, composite & potentiae]", "part": "Pars Secunda", "weight": 10, "status": "Planned", "run": "", "deliverable": "treatise/ch11.tex" },
-    { "phase": 18, "work": "Neutrino Detection, Flavors & Thomistic Matter/Form Notes [Cursus Biologia et Psychologia · Tract. II Q. II–III & Tract. III Q. I (De potentiis)]", "part": "Pars Secunda", "weight": 10, "status": "Planned", "run": "", "deliverable": "treatise/ch12.tex" },
-    { "phase": 19, "work": "Appendices: Theorems, Chronology & Sources", "part": "Appendix", "weight": 14, "status": "Planned", "run": "", "deliverable": "treatise/apptheorems.tex" },
-    { "phase": 20, "work": "Bilingual Urbano Collation: Intro & Cap. I", "part": "Urbano 1926", "weight": 12, "status": "Planned", "run": "", "deliverable": "data/book_data.json" },
-    { "phase": 21, "work": "Bilingual Urbano Collation: Cap. II", "part": "Urbano 1926", "weight": 14, "status": "Planned", "run": "", "deliverable": "data/book_data.json" },
-    { "phase": 22, "work": "Bilingual Urbano Collation: Cap. III Articles", "part": "Urbano 1926", "weight": 16, "status": "Planned", "run": "", "deliverable": "data/book_data.json" },
-    { "phase": 23, "work": "Bilingual Urbano Collation: Appendix", "part": "Urbano 1926", "weight": 14, "status": "Planned", "run": "", "deliverable": "data/book_data.json" },
-    { "phase": 24, "work": "Paragraph-Continuity Recertification Audit", "part": "Recertification", "weight": 12, "status": "Planned", "run": "", "deliverable": "data/recertification/manifest.json" },
-    { "phase": 25, "work": "XeLaTeX & US Letter PDF Build Pipeline", "part": "Build & Pages", "weight": 10, "status": "Planned", "run": "", "deliverable": "treatise/build.sh" },
-    { "phase": 26, "work": "Full Site & Data Mirror Verification", "part": "Build & Pages", "weight": 8, "status": "Planned", "run": "", "deliverable": "docs/index.html" }
-  ]
+ "title": "Mensura, Numerus, Pondus — 27-Phase Implementation Plan",
+ "overall_complete_pct": 19.4,
+ "completed_phases": 6,
+ "total_phases": 27,
+ "runs": [
+  {
+   "run": 1,
+   "date": "2026-11-03",
+   "phases": "0–1",
+   "delivered": "Two-Part build, covers, part-titles, Proœmium and Admonitio drafts; epigraphs verified (WORKLOG 2026-11-03)"
+  },
+  {
+   "run": 2,
+   "date": "2026-11-03",
+   "phases": "2",
+   "delivered": "Prolegomena done: chapter refs, seven-questions table, quotations checked; Kelvin's clouds corrected 2026-11-05"
+  },
+  {
+   "run": 3,
+   "date": "2026-11-07",
+   "phases": "3",
+   "delivered": "Chapter I (Galileo, Newton, Calculus): 9 boxes, Kepler regression, 8 Experimenta; renumbering of all chapters"
+  },
+  {
+   "run": 4,
+   "date": "2026-11-13",
+   "phases": "4",
+   "delivered": "Chapter II (Electricity & Magnetism): Coulomb and Ohm regressions, electrolysis, circuits, dynamos, wiring; Urbano/Thomist Notanda"
+  },
+  {
+   "run": 5,
+   "date": "2026-11-30",
+   "phases": "5",
+   "delivered": "Chapter III (Maxwell & æther): regression on Michelson–Morley's 1887 readings, a.c./transformer/Hertz section with Exp. E6, Ratio Thomistica on light (S.Th. I q.67), Urbano Notanda on the æther; ledger renumbered to the chapter files"
+  }
+ ],
+ "phases": [
+  {
+   "phase": 0,
+   "work": "Prolegomena: Scope, Method & Seven Questions",
+   "part": "Prolegomena",
+   "weight": 8,
+   "status": "Done",
+   "run": "1",
+   "deliverable": "treatise/prolog.tex"
+  },
+  {
+   "phase": 1,
+   "work": "Prolegomena: Classical & Thomist Foundations",
+   "part": "Prolegomena",
+   "weight": 8,
+   "status": "Done",
+   "run": "1",
+   "deliverable": "treatise/prolog.tex"
+  },
+  {
+   "phase": 2,
+   "work": "Prolegomena: Three Thomist Stances & Two Clouds",
+   "part": "Prolegomena",
+   "weight": 12,
+   "status": "Done",
+   "run": "2",
+   "deliverable": "treatise/prolog.tex"
+  },
+  {
+   "phase": 3,
+   "work": "Caput I: Galileo, Newton & the Calculus",
+   "part": "Pars Prima",
+   "weight": 14,
+   "status": "Done",
+   "run": "3",
+   "deliverable": "treatise/chnewton.tex"
+  },
+  {
+   "phase": 4,
+   "work": "Caput II: Electricity & Magnetism before Maxwell",
+   "part": "Pars Prima",
+   "weight": 12,
+   "status": "Done",
+   "run": "4",
+   "deliverable": "treatise/ch00.tex (+ ch00_circuits.tex, ch00_machines.tex)"
+  },
+  {
+   "phase": 5,
+   "work": "Caput III: The Æther & the Equations of Maxwell (Michelson–Morley)",
+   "part": "Pars Prima",
+   "weight": 16,
+   "status": "Done",
+   "run": "5",
+   "deliverable": "treatise/ch01.tex (+ cmeasure.tex)"
+  },
+  {
+   "phase": 6,
+   "work": "Caput IV: Lorentz, FitzGerald & Poincaré",
+   "part": "Pars Prima",
+   "weight": 16,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "treatise/ch02.tex",
+   "notes": "Gemini draft treatise/phase06_draft.md reviewed by Claude 2026-11-30 and retargeted to treatise/ch02.tex; not yet augmented (Claude check pass pending)."
+  },
+  {
+   "phase": 7,
+   "work": "Caput V: Einstein, 1905 — the Special Theory",
+   "part": "Pars Prima",
+   "weight": 18,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "treatise/ch03.tex",
+   "notes": "Gemini draft treatise/phase07_draft.md reviewed by Claude 2026-11-30 and retargeted to treatise/ch03.tex; not yet augmented (Claude check pass pending)."
+  },
+  {
+   "phase": 8,
+   "work": "Caput VI: Minkowski — Space & Time United",
+   "part": "Pars Prima",
+   "weight": 14,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "treatise/ch04.tex",
+   "notes": "Gemini draft treatise/phase08_draft.md reviewed by Claude 2026-11-30 and retargeted to treatise/ch04.tex; not yet augmented (Claude check pass pending)."
+  },
+  {
+   "phase": 9,
+   "work": "Caput VII: The General Theory of Relativity",
+   "part": "Pars Prima",
+   "weight": 20,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "treatise/ch05.tex"
+  },
+  {
+   "phase": 10,
+   "work": "Caput VIII: Planck & the Quantum of Action",
+   "part": "Pars Secunda",
+   "weight": 12,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "treatise/ch06.tex"
+  },
+  {
+   "phase": 11,
+   "work": "Caput IX: Light Quanta — Einstein, Millikan, Compton",
+   "part": "Pars Secunda",
+   "weight": 12,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "treatise/ch07.tex"
+  },
+  {
+   "phase": 12,
+   "work": "Caput X: Rutherford, Bohr & Sommerfeld",
+   "part": "Pars Secunda",
+   "weight": 14,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "treatise/ch08.tex"
+  },
+  {
+   "phase": 13,
+   "work": "Caput XI: De Broglie — Waves of Matter (+ Bose–Einstein)",
+   "part": "Pars Secunda",
+   "weight": 14,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "treatise/ch09.tex (+ bose.tex)"
+  },
+  {
+   "phase": 14,
+   "work": "Caput XII: Matrix Mechanics — Heisenberg, Born, Jordan, Pauli",
+   "part": "Pars Secunda",
+   "weight": 16,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "treatise/ch10.tex"
+  },
+  {
+   "phase": 15,
+   "work": "Caput XIII: Schrödinger, Born & Dirac",
+   "part": "Pars Secunda",
+   "weight": 18,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "treatise/ch11.tex"
+  },
+  {
+   "phase": 16,
+   "work": "Caput XIV: Uncertainty, Complementarity, Copenhagen",
+   "part": "Pars Secunda",
+   "weight": 16,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "treatise/ch12.tex"
+  },
+  {
+   "phase": 17,
+   "work": "Neutrino Hypothesis (Pauli, 1930) & Beta-Decay Conservation [Cursus Biologia et Psychologia · Tract. II–III: form, composite & potentiae]",
+   "part": "Pars Secunda",
+   "weight": 10,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "treatise/ch11.tex"
+  },
+  {
+   "phase": 18,
+   "work": "Neutrino Detection, Flavors & Thomistic Matter/Form Notes [Cursus Biologia et Psychologia · Tract. II Q. II–III & Tract. III Q. I (De potentiis)]",
+   "part": "Pars Secunda",
+   "weight": 10,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "treatise/ch12.tex"
+  },
+  {
+   "phase": 19,
+   "work": "Appendices: Theorems, Chronology & Sources",
+   "part": "Appendix",
+   "weight": 14,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "treatise/apptheorems.tex"
+  },
+  {
+   "phase": 20,
+   "work": "Bilingual Urbano Collation: Intro & Cap. I",
+   "part": "Urbano 1926",
+   "weight": 12,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "data/book_data.json"
+  },
+  {
+   "phase": 21,
+   "work": "Bilingual Urbano Collation: Cap. II",
+   "part": "Urbano 1926",
+   "weight": 14,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "data/book_data.json"
+  },
+  {
+   "phase": 22,
+   "work": "Bilingual Urbano Collation: Cap. III Articles",
+   "part": "Urbano 1926",
+   "weight": 16,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "data/book_data.json"
+  },
+  {
+   "phase": 23,
+   "work": "Bilingual Urbano Collation: Appendix",
+   "part": "Urbano 1926",
+   "weight": 14,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "data/book_data.json"
+  },
+  {
+   "phase": 24,
+   "work": "Paragraph-Continuity Recertification Audit",
+   "part": "Recertification",
+   "weight": 12,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "data/recertification/manifest.json"
+  },
+  {
+   "phase": 25,
+   "work": "XeLaTeX & US Letter PDF Build Pipeline",
+   "part": "Build & Pages",
+   "weight": 10,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "treatise/build.sh"
+  },
+  {
+   "phase": 26,
+   "work": "Full Site & Data Mirror Verification",
+   "part": "Build & Pages",
+   "weight": 8,
+   "status": "Planned",
+   "run": "",
+   "deliverable": "docs/index.html"
+  }
+ ],
+ "next_phase": "Phase 6: Caput IV: Lorentz, FitzGerald & Poincaré"
 }
