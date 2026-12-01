@@ -599,7 +599,7 @@ tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap;
 .mnp-chapter { max-width: 62rem; margin: 0 auto; line-height: 1.65; font-size: 1.1rem; }
 .mnp-head { text-align: center; margin-bottom: 1.4rem; }
 .mnp-label { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; color: var(--red); letter-spacing: 0.06em; }
-.mnp-title { font-size: 1.55rem; margin: 0.2rem 0 0.8rem; color: var(--ink); }
+.mnp-title { font-family: 'UnifrakturMaguntia', 'EB Garamond', serif; font-weight: 400; font-size: 2rem; line-height: 1.25; margin: 0.2rem 0 0.8rem; color: var(--ink); }
 .mnp-epigraph { margin: 0.6rem auto 0.8rem; max-width: 34rem; }
 .mnp-latin { font-style: italic; }
 .mnp-douay { font-size: 0.92rem; color: var(--soft); margin-top: 2px; }
@@ -608,14 +608,14 @@ tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap;
 .mnp-draft { margin: 0.7rem auto 0; max-width: 34rem; font-size: 0.9rem; font-style: italic; color: var(--soft);
   border: 1px dashed var(--hair); padding: 6px 10px; border-radius: 4px; }
 .mnp-body p { margin: 0 0 0.75rem; text-align: justify; hyphens: auto; }
-.mnp-body h3 { font-size: 1.25rem; color: var(--red); margin: 2rem 0 0.7rem; border-bottom: 1px solid var(--hair); padding-bottom: 3px; scroll-margin-top: 80px; }
-.mnp-body h4 { font-size: 1.08rem; font-style: italic; margin: 1.4rem 0 0.5rem; scroll-margin-top: 80px; }
+.mnp-body h3 { font-family: 'IM Fell English', 'EB Garamond', Georgia, serif; font-weight: 400; font-size: 1.42rem; color: var(--red); margin: 1.9rem 0 0.55rem; scroll-margin-top: 80px; }
+.mnp-body h4 { font-family: 'IM Fell English', 'EB Garamond', Georgia, serif; font-weight: 400; font-size: 1.18rem; font-style: italic; margin: 1.3rem 0 0.4rem; scroll-margin-top: 80px; }
 .mnp-body h5, .mnp-body h6 { font-size: 1.02rem; font-weight: 600; margin: 1rem 0 0.35rem; color: var(--ink); }
 .mnp-body .mx-math { overflow-x: auto; overflow-y: hidden; margin: 0.4rem 0 0.8rem; text-align: center; }
 .mnp-body .mx-box { border: 1px solid var(--red); border-left-width: 3px; border-radius: 3px; padding: 0.7rem 0.9rem 0.3rem;
   margin: 1rem 0 1.1rem; background: color-mix(in oklab, var(--card) 88%, var(--red)); }
 .mnp-body .mx-box .mx-box { background: var(--card); }
-.mnp-body .mx-box-title { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; color: var(--red); margin-bottom: 0.45rem; font-size: 1.02rem; }
+.mnp-body .mx-box-title { font-family: 'IM Fell English', 'EB Garamond', Georgia, serif; color: var(--red); margin-bottom: 0.45rem; font-size: 1.04rem; }
 .mnp-body .mx-aeq { border-width: 1px 1px 1px 1px; outline: 1px solid var(--red); outline-offset: 2px; }
 .mnp-body .mx-aeq > .mx-box-title { text-align: center; font-style: italic; }
 .mnp-body .mx-notanda, .mnp-body .mx-thomistica { border-color: var(--red); background: color-mix(in oklab, var(--card) 80%, var(--red)); }
@@ -623,7 +623,8 @@ tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap;
 .mnp-body .mx-fons, .mnp-body .mx-sensus { font-size: 0.9rem; line-height: 1.5; border-top: 1px dashed var(--hair); padding-top: 4px; }
 .mnp-body .mx-sensus { border-top: none; padding-top: 0; }
 .mnp-body .mx-lbl { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; color: var(--red); }
-.mnp-body .mx-quaestio { font-style: italic; color: var(--soft); }
+.mnp-body .mx-quaestio { font-style: italic; color: var(--soft); font-size: 0.95rem; }
+.mnp-body .mx-quaestio > em:first-child { font-family: 'IM Fell English', 'EB Garamond', Georgia, serif; color: var(--red); font-size: 1.05rem; }
 .mnp-body .mx-cite { color: var(--red); cursor: help; white-space: nowrap; }
 .mnp-body .mx-fig { margin: 1.1rem 0; text-align: center; }
 .mnp-body .mx-fig img { max-width: 100%; height: auto; border-radius: 3px; }
@@ -631,12 +632,21 @@ tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap;
 .mnp-body .mx-fig figcaption { font-size: 0.9rem; text-align: left; line-height: 1.45; margin-top: 4px; }
 .mnp-body .mx-pdf { font-size: 0.8rem; white-space: nowrap; }
 .mnp-body .mx-diagram { font-size: 0.85rem; color: var(--soft); font-style: italic; }
+.mnp-body .mx-dia-p { text-align: center; margin: 0.8rem 0 1rem; }
+.mnp-body .mx-dia { display: inline-block; max-width: 100%; }
+.mnp-body .mx-dia img { display: block; max-width: 100%; height: auto; margin: 0 auto 2px; border-radius: 3px; }
+:root[data-theme="nocturne"] .mnp-body .mx-dia img { filter: brightness(0.92); }
 .mnp-body table { border-collapse: collapse; margin: 0.6rem auto 0.9rem; font-size: 0.9rem; }
 .mnp-body th, .mnp-body td { padding: 3px 8px; border-bottom: 1px solid var(--hair); }
 .mnp-body hr.mx-divider { border: none; text-align: center; margin: 1.2rem 0; }
 .mnp-body hr.mx-divider::after { content: '❦'; color: var(--red); font-size: 1.2rem; }
 .mnp-body .footnotes { font-size: 0.88rem; border-top: 1px solid var(--hair); margin-top: 2rem; }
 .mnp-body blockquote { margin: 0.6rem 1.4rem; font-style: italic; }
+.mnp-body blockquote.mx-quote { font-style: normal; font-size: 0.97rem; margin: 0.8rem auto 1rem; max-width: 86%; }
+.mnp-body blockquote.mx-quote p { text-align: left; hyphens: manual; margin-bottom: 0.2rem; }
+.mnp-body blockquote.mx-q-it { font-style: italic; }
+.mnp-body blockquote.mx-q-it em { font-style: normal; }
+.mnp-body .mx-attr { text-align: right !important; font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; font-style: normal; color: var(--red); font-size: 0.86rem; margin-top: 0.15rem; }
 .mnp-chapter a { color: var(--red); }
 .mnp-chapter a:hover { color: var(--red-hover); }
 
@@ -662,4 +672,64 @@ html { scroll-behavior: smooth; }
   .toc-pop, .toc-pop > *, .fab-icon line, #reader-host, #reader-status-bar { transition: none; }
   .toc-pop { clip-path: none; }
   html { scroll-behavior: auto; }
+}
+
+/* ---------- the treatise's own typography (matching the PDF) ---------- */
+.mnp-body .mx-tlab { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; }
+.mnp-body .mx-tname { font-family: 'IM Fell English', 'EB Garamond', Georgia, serif; font-style: italic; }
+.mnp-body .mx-twho { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; font-style: normal; font-size: 0.82em; }
+.mnp-body .mx-tsep { margin: 0 0.15em; }
+.mnp-body .mx-tright { float: right; font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; font-style: normal; font-size: 0.82em; margin-left: 1em; }
+.mnp-body .mx-syl { display: block; text-align: right; font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; font-size: 0.74rem; color: var(--soft); margin-top: 2px; }
+.mnp-body .mx-aeq > .mx-box-title .mx-tname { font-size: 1.06em; }
+/* the laboratory boxes carry their title on a dark band, as in the PDF */
+.mnp-body .mx-experimentum > .mx-box-title { background: #4b463f; color: #f4ecd8; margin: -0.7rem -0.9rem 0.6rem; padding: 0.35rem 0.9rem; border-radius: 1px; }
+.mnp-body .mx-experimentum > .mx-box-title .mx-syl { color: #d9cfb8; }
+.mnp-body .mx-experimentum { border-color: #4b463f; }
+:root[data-theme="nocturne"] .mnp-body .mx-experimentum > .mx-box-title { background: #2a3349; }
+.mnp-body .mx-lab { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; color: var(--red); }
+.mnp-body .mx-spec { font-size: 0.78rem; font-style: italic; color: var(--soft); text-align: left; margin-top: -0.4rem; }
+.mnp-body .mx-prae { font-size: 0.92rem; color: var(--soft); }
+.mnp-body .mx-tabcap { font-size: 0.9rem; text-align: left; max-width: 46rem; margin: -0.3rem auto 1rem; }
+.mnp-body .mx-tabcap .mx-lbl { margin-right: 0.3em; }
+.mnp-body .mx-bibitem { text-align: left; padding-left: 2.6em; text-indent: -2.6em; font-size: 0.95rem; margin-bottom: 0.45rem; scroll-margin-top: 80px; }
+.mnp-body .mx-bibno { display: inline-block; min-width: 2.6em; text-indent: 0; color: var(--red); }
+.mnp-body table td, .mnp-body table th { vertical-align: top; }
+.mnp-body ol[type="i"] { list-style-type: lower-roman; } .mnp-body ol[type="a"] { list-style-type: lower-alpha; }
+.mnp-body ol[type="I"] { list-style-type: upper-roman; } .mnp-body ol[type="A"] { list-style-type: upper-alpha; }
+/* the opening of each chapter: a three-line drop capital in fraktur, the first words in small capitals */
+.mnp-body .mx-init { float: left; font-family: 'UnifrakturMaguntia', 'EB Garamond', serif; color: var(--red);
+  font-size: 4.35em; line-height: 0.82; margin: 0.06em 0.08em -0.05em 0; }
+.mnp-body .mx-initsc { font-variant: small-caps; letter-spacing: 0.02em; }
+.mnp-body .mx-initsc > .mx-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* footnotes stay where they are called; the number opens the note in place */
+.mnp-body .mx-fn { position: relative; }
+.mnp-body .mx-fnref { font: inherit; font-size: 0.72em; line-height: 1; position: relative; top: -0.55em; color: var(--red);
+  background: none; border: none; padding: 0.1em 0.2em; margin: 0 0.05em; cursor: pointer; min-width: 1.1em; }
+.mnp-body .mx-fnref:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; border-radius: 2px; }
+.mnp-body .mx-fnbody { display: none; }
+.mnp-body .mx-fn.open .mx-fnbody { display: block; margin: 0.4rem 0 0.6rem; padding: 0.5rem 0.75rem; font-size: 0.9rem; line-height: 1.5;
+  background: var(--card); border: 1px solid var(--hair); border-left: 3px solid var(--red); border-radius: 3px; text-align: left;
+  animation: mxFadeIn 260ms ease both; }
+.mnp-body .mx-fnnum { color: var(--red); margin-right: 0.3em; }
+.mnp-body .mx-secno { white-space: nowrap; }
+/* set-off passages that the PDF centres, with their own sizes, faces and inks */
+.mnp-body blockquote.mx-q-c, .mnp-body blockquote.mx-q-c p { text-align: center !important; }
+.mnp-body .mx-g-it { font-style: italic; } .mnp-body .mx-g-up { font-style: normal; }
+.mnp-body .mx-g-sm { font-size: 0.92em; } .mnp-body .mx-g-fsm { font-size: 0.84em; }
+.mnp-body .mx-g-lg { font-size: 1.17em; } .mnp-body .mx-g-xl { font-size: 1.38em; }
+.mnp-body .mx-g-fell { font-family: 'IM Fell English', 'EB Garamond', Georgia, serif; }
+.mnp-body .mx-g-sc { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; }
+.mnp-body .mx-g-rubric { color: var(--red); } .mnp-body .mx-g-faded { color: var(--soft); }
+.mnp-body blockquote.mx-q-c p { line-height: 1.75; }
+/* the treatise's tables number their rows plainly (the site's red first column is for the Urbano tables) */
+.mnp-body tbody td:first-child { color: inherit; font-weight: inherit; white-space: normal; }
+.mnp-body th { font-family: inherit; font-weight: 400; font-size: 0.95em; }
+@media (max-width: 600px) {
+  .mnp-title { font-size: 1.6rem; }
+  .mnp-chapter { font-size: 1.03rem; }
+  .mnp-body p { text-align: left; }            /* a phone column is too narrow to justify without rivers */
+  .mnp-body .mx-init { font-size: 3.9em; }
+  .mnp-body .mx-tright { float: none; display: block; margin: 2px 0 0; }
+  .mnp-body blockquote.mx-quote { max-width: none; margin-left: 0.6rem; margin-right: 0.6rem; }
 }

@@ -223,8 +223,25 @@
 \zref@addprop{savepos}{mxfigno}
 \newcounter{mxfig}
 \def\mx@figtype{figure}
-\appto\@floatboxreset{\ifx\@captype\mx@figtype\stepcounter{mxfig}\zsavepos{mxft\themxfig}%
+\appto\@floatboxreset{\ifx\@captype\mx@figtype\mx@infigtrue\stepcounter{mxfig}\zsavepos{mxft\themxfig}%
   \let\mx@caption\caption\def\caption{\zsavepos{mxfc\themxfig}\mx@caption}\fi}
+% diagrams outside figures (e.g. graphs inside an Experimentum): one mark just after the picture
+% (its page and foot) with the picture's height, so the reader can cut it out too. No mark before
+% the picture: a whatsit there can stay at the foot of a breaking box when the picture moves on.
+\newif\ifmx@infig
+\newcounter{mxdia}\newcount\mx@tdepth
+\gdef\mx@pich{0pt}
+\zref@newprop{mxh}{\mx@pich}
+\zref@addprop{savepos}{mxh}
+\def\mx@diabegin{\global\advance\mx@tdepth 1
+  \ifmx@infig\else\ifnum\mx@tdepth=1 \stepcounter{mxdia}\fi\fi}
+\def\mx@diaend{\ifmx@infig\else\ifnum\mx@tdepth=1 \zsavepos{mxde\themxdia}\fi\fi
+  \global\advance\mx@tdepth -1 }
+\AtBeginEnvironment{tikzpicture}{\mx@diabegin}
+\AfterEndEnvironment{tikzpicture}{\mx@diaend}
+\def\mx@sethgt{\ifdim\pgf@picmaxy<\pgf@picminy \xdef\mx@pich{0pt}\else
+  \dimen@=\pgf@picmaxy\relax\advance\dimen@ by -\pgf@picminy\relax\xdef\mx@pich{\the\dimen@}\fi}
+\AtBeginDocument{\tikzset{every picture/.append style={execute at end picture={\mx@sethgt}}}}
 \AtEndEnvironment{figure}{\zsavepos{mxfb\themxfig}}
 \makeatother
 

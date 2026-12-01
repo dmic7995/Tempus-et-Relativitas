@@ -177,3 +177,22 @@ Source: /home/claude/rel. Build: `./build.sh` (two parts). Checks: `python3 chec
   the typeset PDF at positions recorded by a zref hook added to preamble.tex (no change to the layout: 204 + 74 pp).
   Checked: 24 parts, 3,692 formulas, no MathJax errors, no unresolved references, figure order verified against
   the PDF. CI runs the export and publishes it with the PDFs (pdf/web/).
+- 2026-12-01 Site reader, fidelity to the typeset text (branch claude/reader-text-fidelity). A word-by-word
+  comparison of every chapter with the PDF found words and passages lost or moved by web_export.py; fixed:
+  words fused or lost where a font or spacing command was dropped (\itshapeWhat, \quad); \noindent groups;
+  the lab-box labels (Calculatio et Eventus, Ratio physica ...), \praerequisita, table captions (Tabula N.),
+  long tables and \multicolumn rows (all 104 rows of the Concordance), lettered and Roman enumerations; the
+  full specimen-readings note (read from \specimennote in parts.tex); footnotes kept where they are called
+  (the number opens the note); the set-off quotations with their attributions ragged left in rubric small
+  capitals (8, e.g. Physics IV.4, 212a20), and the centred Job verse and seven questions of the Prolegomena
+  with their sizes and inks; numbers of Theorema/Definitio/Scholium/Postulatum (20, all as in the PDF) and of
+  the Experimenta, Usus and Opera (24, as in the PDF; the specimen boxes of the front text unnumbered); the
+  seven graphs and diagrams that stand outside figures, now cut from the PDF (a second zref mark records each
+  picture's foot, page and height); the Proœmium, the Admonitio and the Fontes added to the reader; citation
+  tooltips rendered by pandoc (quotes, |ψ|², doi). Typography as in the PDF: chapter titles in UnifrakturMaguntia,
+  "§ I.1." section heads and subsection heads in IM Fell English, box titles as label in Fell small capitals +
+  name in Fell italic + author/date, the Experimentum title on its dark band with the syllabus line, the
+  three-line fraktur drop capital with small capitals, mathematics in MathJax 4 with the Pagella (Palatino) font
+  as mathpazo sets it. Re-measured: 26 parts; what the comparison still reports is running heads, contents
+  pages, epigraphs (shown in the chapter head), the colophon and labels drawn inside figures. Headless check of
+  all 26 parts: no MathJax errors, raw TeX, leftover markers, broken images or page errors; desktop and phone.
