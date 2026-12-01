@@ -21,6 +21,8 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
+      - name: Guard finished work (no deletion or replacement of finished chapters, site sections or data)
+        run: python3 tools/guard_finished.py
       - name: Tools for the checks
         run: |
           apt-get update -qq

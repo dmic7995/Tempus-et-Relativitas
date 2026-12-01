@@ -22,3 +22,8 @@ Shared dual-model contract for `dmic7995/Tempus-et-Relativitas` (co-maintained w
 ## Urbano work queue (shared with Gemini)
 - `data/urbano_phases.json` is the Urbano ledger (U0–U21), `data/recertification/worklist.json` the item-level queue, `data/recertification/WORKPLAN.md` the procedure. `python3 tools/urbano_ledger.py` re-measures both; CI runs it with `--check`.
 - Claim a phase before starting (`claimed_by`, `branch`, draft PR) and check that Gemini has not claimed it.
+
+## Protected main and the finished-work guard
+- `main` accepts only pull requests that pass the *Treatise and site* check; its first step is `python3 tools/guard_finished.py`, which fails if finished treatise files, site elements or Urbano data are removed or replaced.
+- When a phase is marked `Done`, or a reviewed change deliberately removes finished text, run `python3 tools/guard_finished.py --update` in the same pull request so the new state is protected, and say so in the description.
+- Review Gemini pull requests for whole-file rewrites (`create_or_update_file` replaces entire files) before merging.
