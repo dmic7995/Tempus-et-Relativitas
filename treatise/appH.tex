@@ -1,6 +1,27 @@
 \chapter{Appendix H: Higher-Derivative Mechanics and Energy in Ostrogradsky}
 \label{app:ostrogradsky}
 
+\section{Lagrangians and Hamiltonians in Classical Mechanics}
+Before turning to higher-order time derivatives, it is helpful to state the baseline structure of Lagrangian and Hamiltonian mechanics as a formal reformulation of classical dynamics:
+
+\begin{itemize}
+  \item \textbf{Lagrangian Mechanics ($L(q, \dot{q}, t)$):} Rather than treating vector forces $\mathbf{F}$ as primitive in every coordinate chart, Lagrangian mechanics forms a scalar function $L = T - V$ (in standard conservative systems where kinetic energy is $T$ and potential energy is $V$) over generalized coordinates $q_i$ and generalized velocities $\dot{q}_i$. Stationary action $\delta \int L\,dt = 0$ yields the Euler--Lagrange equations:
+  \[
+    \frac{d}{dt}\left(\frac{\partial L}{\partial \dot{q}_i}\right) - \frac{\partial L}{\partial q_i} = 0.
+  \]
+  This formulation makes coordinate covariance and constraints transparent while remaining equivalent to Newton's second law for standard second-order systems.
+
+  \item \textbf{Hamiltonian Mechanics ($H(q, p, t)$):} Via a Legendre transformation from generalized velocities $\dot{q}_i$ to generalized momenta $p_i = \frac{\partial L}{\partial \dot{q}_i}$, the Hamiltonian is defined as:
+  \[
+    H(q, p, t) = \sum_i p_i \dot{q}_i - L(q, \dot{q}, t),
+  \]
+  governing evolution on phase space $(q_i, p_i)$ through Hamilton's canonical equations:
+  \[
+    \dot{q}_i = \frac{\partial H}{\partial p_i}, \qquad \dot{p}_i = -\frac{\partial H}{\partial q_i}.
+  \]
+  When $L$ has no explicit time dependence ($\partial L/\partial t = 0$), $H$ is conserved along trajectories and corresponds in standard mechanical systems to total mechanical energy $T + V$.
+\end{itemize}
+
 \section{Historical and Analytical Synopsis}
 Mikhail Vasilyevich Ostrogradsky (1801--1862), Russian mathematician and mechanician, investigated variational principles and canonical mechanics involving Lagrangians dependent on higher-order time derivatives of generalized coordinates beyond first-order velocities. Whereas standard Newtonian and Lagrangian mechanics formulate equations of motion and energy integrals through first and second time derivatives of position (velocity and acceleration), Ostrogradsky's 1850 analysis (\emph{M\'emoires sur les \'equations diff\'erentielles relatives au probl\`eme des isop\'erim\`etres}) systematically derived the generalized Euler--Lagrange equations and canonical Hamiltonian structure for higher-derivative systems.
 
