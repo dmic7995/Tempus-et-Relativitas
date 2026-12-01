@@ -213,4 +213,19 @@
 \let\origsubsection\subsection
 \renewcommand{\subsection}{\needspace{5\baselineskip}\origsubsection}
 
+% ---------- figure positions for the web reader (tools: web_export.py) ----------
+% Records where each figure float sits on its page, so the site can show the typeset figure.
+% Writes zref labels only; it changes nothing on the page.
+\usepackage[savepos,abspage]{zref}
+\makeatletter
+\zref@addprop{savepos}{abspage}
+\zref@newprop{mxfigno}{\thefigure}
+\zref@addprop{savepos}{mxfigno}
+\newcounter{mxfig}
+\def\mx@figtype{figure}
+\appto\@floatboxreset{\ifx\@captype\mx@figtype\stepcounter{mxfig}\zsavepos{mxft\themxfig}%
+  \let\mx@caption\caption\def\caption{\zsavepos{mxfc\themxfig}\mx@caption}\fi}
+\AtEndEnvironment{figure}{\zsavepos{mxfb\themxfig}}
+\makeatother
+
 \input{parts}
