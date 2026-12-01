@@ -23,7 +23,7 @@
     };
   </script>
   <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-  <link rel="stylesheet" href="styles.css?v=20261201a">
+  <link rel="stylesheet" href="styles.css?v=20261201c">
 </head>
 <body>
   <div class="page-frame">
@@ -263,10 +263,11 @@
 
       <div class="subpanel" id="subpanel-bilingual-editions">
         <section class="nested-section">
-          <h2>I. Inline E-Book Reader<em>Select division &amp; document, switch chapters within that document, jump via collapsible contents sidebar, and attach placeholders</em></h2>
+          <h2>I. Inline E-Book Reader<em>Choose a work and a chapter; the round contents button at the bottom left opens the chapters and sections</em></h2>
           <div class="controls">
             <select id="reader-division" aria-label="Select primary reader division">
-              <option value="mensura">Mensura, Numerus, Pondus</option>
+              <option value="mensura1">Mensura, Numerus, Pondus — Pars Prima</option>
+              <option value="mensura2">Mensura, Numerus, Pondus — Pars Secunda</option>
               <option value="other">Book &amp; Articles (Urbano &amp; Divus Thomas)</option>
             </select>
             <select id="reader-other-section" aria-label="Select book or articles section" hidden>
@@ -281,17 +282,9 @@
             </select>
             <button type="button" class="theme-btn" id="prev-chapter-btn">← Prev Chapter</button>
             <button type="button" class="theme-btn" id="next-chapter-btn">Next Chapter →</button>
-            <button type="button" class="theme-btn" id="toggle-toc-drawer">Contents Drawer</button>
           </div>
           <div id="reader-status-bar"></div>
           <div class="ebook-shell" id="ebook-shell">
-            <aside class="ebook-toc" id="ebook-toc" aria-label="Chapters, sections, and equations contents">
-              <div class="ebook-toc-head">
-                <strong>Contents (Chapters, Sections &amp; Equations)</strong>
-                <button type="button" class="theme-btn" id="collapse-toc-btn" title="Collapse contents">Hide</button>
-              </div>
-              <div id="ebook-toc-body"></div>
-            </aside>
             <div class="ebook-main" id="ebook-main">
               <div id="reader-host"></div>
               <section class="placeholder-panel" id="reader-placeholders" aria-label="Reader placeholders and notes">
@@ -313,6 +306,18 @@
             </div>
           </div>
         </section>
+        <button type="button" class="toc-fab" id="toggle-toc-drawer" aria-controls="ebook-toc" aria-expanded="false" aria-label="Contents" title="Contents">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="fab-icon">
+            <line class="l1" x1="4" y1="6" x2="20" y2="6"/><line class="l2" x1="4" y1="12" x2="20" y2="12"/><line class="l3" x1="4" y1="18" x2="20" y2="18"/>
+          </svg>
+        </button>
+        <aside class="ebook-toc toc-pop" id="ebook-toc" role="dialog" aria-label="Contents: chapters and sections" hidden>
+          <div class="ebook-toc-head">
+            <strong>Contents</strong>
+            <button type="button" class="toc-close" id="collapse-toc-btn" aria-label="Close contents" title="Close">×</button>
+          </div>
+          <div id="ebook-toc-body"></div>
+        </aside>
       </div>
 
       <div class="subpanel" id="subpanel-treatise-apparatus" hidden>
@@ -331,6 +336,6 @@
     <div class="fin">✠</div>
     <div class="colophon">Tempus et Relativitas · Anno Domini MMXXVI</div>
   </div>
-  <script src="app.js?v=20261201a"></script>
+  <script src="app.js?v=20261201c"></script>
 </body>
 </html>
