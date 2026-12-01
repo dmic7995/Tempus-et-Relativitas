@@ -1,0 +1,16 @@
+\subsection{Lagrangian and Hamiltonian Formulations}
+\label{sec:lagrangian-hamiltonian}
+
+Alongside Newtonian force-vector dynamics, analytical mechanics reformulates classical motion through scalar variational and phase-space structures:
+
+\begin{itemize}
+  \item \textbf{Lagrangian Formulation:} Using generalized coordinates $q_i$ and generalized velocities $\dot{q}_i$, the Lagrangian $L(q, \dot{q}, t)$ (for standard conservative systems, $L = T - V$) yields the Euler--Lagrange equations from stationary action $\delta \int L\,dt = 0$:
+  \[
+    \frac{d}{dt}\left(\frac{\partial L}{\partial \dot{q}_i}\right) - \frac{\partial L}{\partial q_i} = 0.
+  \]
+  \item \textbf{Hamiltonian Formulation:} Defining canonical momenta $p_i = \frac{\partial L}{\partial \dot{q}_i}$ via a Legendre transformation gives the Hamiltonian:
+  \[
+    H(q, p, t) = \sum_i p_i \dot{q}_i - L(q, \dot{q}, t),
+  \]
+  with canonical equations $\dot{q}_i = \frac{\partial H}{\partial p_i}$ and $\dot{p}_i = -\frac{\partial H}{\partial q_i}$. When $\partial L/\partial t = 0$, $H$ is conserved and equals total mechanical energy $T + V$ in standard conservative systems.
+\end{itemize}
