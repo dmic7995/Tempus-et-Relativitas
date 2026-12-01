@@ -43,7 +43,7 @@
 ---
 
 ## 3. Scholastic & Thomistic Methodological Notes (Pre-1955 Only)
-* **Strict Pre-1955 Source Boundary:** Every philosophical or theological point draws only on pre-1955 Catholic and Scholastic traditions (St. Thomas Aquinas, classical Aristotelian-Thomistic natural philosophy, and Fr. Luis Urbano, O.P., *Einstein y Santo Tomás*, 1926), with no study questions and no buy/sell language.
+* **Strict Pre-1955 Source Boundary:** All philosophical and theological commentary draws only on pre-1955 Catholic and Scholastic traditions (St. Thomas Aquinas, classical Aristotelian-Thomistic natural philosophy, and Fr. Luis Urbano, O.P., *Einstein y Santo Tomás*, 1926), with no study questions and no buy/sell language.
 * **Saving the Appearances vs. Ontological Truth:**
   * In keeping with Scholastic distinctions regarding hypotheses that "save the appearances" (*S. Th.* I, q. 32, a. 1, ad 2; Urbano 1926), mathematical/compensatory constructs that reproduce measurements are distinct from demonstrations of intrinsic physical or metaphysical causes.
 * **Measurement (*Mensura*), Substance, and Powers (*Potentiae*):**
@@ -66,12 +66,12 @@ Across his 1895–1904 electrodynamic studies, Lorentz extended the analysis fro
 Henri Poincaré carried the inquiry further by framing the relativity of motion as a broad physical principle across mechanics and electrodynamics, while probing the operational role of light signals in comparing times at separated locations. At the same time, Poincaré's conventionalism emphasizes the role of human definition and selection in framing scientific postulates and geometry. In the style of *Mensura* and Urbano (1926), Poincaré's analysis sharpens our awareness of how conventions enter physical description while reminding us that physical reality is not merely a product of arbitrary convention.
 
 ### §3.5 — *Scholion Thomisticum* (Pre-1955)
-Viewed through pre-1955 Scholastic natural philosophy and Fr. Luis Urbano's *Einstein y Santo Tomás* (1926), the sequence from Michelson–Morley through FitzGerald, Lorentz, and Poincaré illustrates the difference between *ratio cognoscendi* (how we measure and infer via instruments and mathematical models) and *ratio essendi* (the intrinsic ontological constitution of things). Quantitative measurement (*mensura*) is indispensable to natural science, yet instruments measure under specific conditions and abstractions; therefore, experimental null results and coordinate transformations must be interpreted with sober metaphysical discipline—avoiding both naive mechanical absolutism and skeptical reductionism.
+Viewed through pre-1955 Scholastic natural philosophy and Fr. Luis Urbano's *Einstein y Santo Tomás* (1926), the sequence from Michelson–Morley through FitzGerald, Lorentz, and Poincaré follows the same sober method as the earlier chapters: distinguishing *ratio cognoscendi* (how we measure and infer via instruments, optical paths, and mathematical models) from *ratio essendi* (the intrinsic ontological constitution of corporeal things). In continuity with the *Cursus* (*Biologia et Psychologia* on composite principles and *De potentiis*, alongside *Natural Philosophy* and the earlier *Mensura* chapters), quantitative measurement (*mensura*) is essential to natural science, yet instruments measure under determinate conditions and abstractions; therefore, experimental null results and coordinate transformations must be read with calm metaphysical discipline—preserving what is genuinely established while refusing both naive mechanical absolutism and skeptical reductionism.
 
 ---
 
 ## 5. Claude Check & Augmentation Checklist Before Marking `"Done"`
 * [ ] Cross-check section headings, labels, and equations against `treatise/ch03.tex`, `treatise/appchron.tex`, and `treatise/apptheorems.tex`.
-* [ ] Expand or refine any prose passages, citations, or *Scholion Thomisticum* remarks to match the exact depth of `treatise/ch02.tex` and `treatise/ch04.tex`.
+* [ ] Expand or refine prose passages, citations, or *Scholion Thomisticum* remarks to match the exact depth of `treatise/ch02.tex` and `treatise/ch04.tex`.
 * [ ] Confirm strictly pre-1955 Catholic/Scholastic sources, zero study questions, and zero buy/sell language.
 * [ ] Update Phase 6 status to `"Done"` in `data/mensura_phases.json` (and mirror files if applicable) once Claude completes the check and augmentation.
