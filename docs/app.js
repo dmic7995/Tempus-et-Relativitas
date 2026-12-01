@@ -957,14 +957,14 @@
     } else if (target.id === 'reader-division') {
       activeDivision = ['mensura1', 'mensura2', 'other'].includes(target.value) ? target.value : 'mensura1';
       activeDocChapterIdx = 0;
-      renderReader();
+      crossfadeReader(renderReader);
     } else if (target.id === 'reader-other-section') {
       activeOtherSection = target.value === 'articles' ? 'articles' : 'book';
       activeDocChapterIdx = 0;
-      renderReader();
+      crossfadeReader(renderReader);
     } else if (target.id === 'reader-article') {
       activeDocChapterIdx = Number(target.value || 0);
-      renderReader();
+      crossfadeReader(renderReader);
     } else if (target.id === 'reader-lang') {
       renderReader();
     } else if (target.id === 'art-translation-select') {
@@ -987,15 +987,41 @@
   });
 
   // Contents: a floating round button (bottom left) opens a panel with the chapters and sections
+  // It grows out of the button (clip circle, CSS) and folds back into it before it is hidden.
+  const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)');
+  let tocCloseTimer = null;
   const setTocOpen = (open) => {
     const pop = $('#ebook-toc'), fab = $('#toggle-toc-drawer');
     if (!pop || !fab) return;
-    pop.hidden = !open;
+    clearTimeout(tocCloseTimer);
     fab.setAttribute('aria-expanded', String(open));
     if (open) {
+      pop.querySelectorAll('.toc-list li').forEach((li, i) => li.style.setProperty('--i', String(Math.min(i, 16))));
+      pop.classList.remove('closing');
+      pop.hidden = false;
+      const r = parseFloat(getComputedStyle(pop).getPropertyValue('--fab-r')) || 28;
+      pop.style.setProperty('--open-r', `${Math.ceil(Math.hypot(pop.offsetWidth - r, pop.offsetHeight - r)) + 2}px`);
+      void pop.offsetWidth;                       // start from the closed circle
+      pop.classList.add('open');
       const active = pop.querySelector('.toc-link.active');
       if (active) active.scrollIntoView({ block: 'nearest' });
+    } else {
+      pop.classList.add('closing');
+      pop.classList.remove('open');
+      tocCloseTimer = setTimeout(() => { if (!pop.classList.contains('open')) { pop.hidden = true; pop.classList.remove('closing'); } }, reduceMotion?.matches ? 0 : 450);
     }
+  };
+  // a new chapter: the old one fades out, the new one fades in
+  const crossfadeReader = (fn) => {
+    const els = [$('#reader-host'), $('#reader-status-bar')].filter(Boolean);
+    if (reduceMotion?.matches) { fn(); return; }
+    els.forEach((el) => el.classList.add('mx-leaving'));
+    setTimeout(() => { fn(); els.forEach((el) => el.classList.remove('mx-leaving')); }, 180);
+  };
+  const arriveAt = (el) => {
+    if (!el) return;
+    el.classList.remove('mx-arrive'); void el.offsetWidth; el.classList.add('mx-arrive');
+    setTimeout(() => el.classList.remove('mx-arrive'), 1900);
   };
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && !$('#ebook-toc')?.hidden) { setTocOpen(false); $('#toggle-toc-drawer')?.focus(); }
@@ -1039,7 +1065,7 @@
     if (target.id === 'prev-chapter-btn') {
       if (activeDocChapterIdx > 0) {
         activeDocChapterIdx -= 1;
-        renderReader();
+        crossfadeReader(renderReader);
       }
       return;
     }
@@ -1048,7 +1074,7 @@
       const docChapters = getDocumentChapters(activeDivision, activeOtherSection);
       if (activeDocChapterIdx < docChapters.length - 1) {
         activeDocChapterIdx += 1;
-        renderReader();
+        crossfadeReader(renderReader);
       }
       return;
     }
@@ -1067,8 +1093,10 @@
     if (jumpDocChapBtn) {
       activeDocChapterIdx = Number(jumpDocChapBtn.dataset.jumpDocChapter || 0);
       setTocOpen(false);
-      renderReader();
-      $('#reader-status-bar')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      crossfadeReader(() => {
+        renderReader();
+        $('#reader-status-bar')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
       return;
     }
 
@@ -1076,7 +1104,7 @@
     if (jumpAnchorBtn) {
       const el = document.getElementById(jumpAnchorBtn.dataset.jumpAnchor);
       setTocOpen(false);
-      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); setTimeout(() => arriveAt(el), 350); }
       return;
     }
 
