@@ -45,11 +45,13 @@
   wireSubtabs('data-analytics-tab', 'subpanel');
   wireSubtabs('data-texts-tab', 'subpanel');
 
-  // Load JSON datasets
+  // Load JSON datasets with cache-busting query so back-end refreshes are picked up
+  const cacheBust = Date.now();
   const loadJson = async (relPath) => {
-    for (const candidate of ['./' + relPath, '../' + relPath]) {
+    for (const base of ['./' + relPath, '../' + relPath]) {
+      const candidate = `${base}${base.includes('?') ? '&' : '?'}v=${cacheBust}`;
       try {
-        const r = await fetch(candidate);
+        const r = await fetch(candidate, { cache: 'no-store' });
         if (r.ok) return await r.json();
       } catch (_) {}
     }
