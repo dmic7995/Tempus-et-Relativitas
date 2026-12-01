@@ -169,3 +169,11 @@ Source: /home/claude/rel. Build: `./build.sh` (two parts). Checks: `python3 chec
   dropped by the site rewrite 1e40fbc, re-applied. Gemini's additions kept: chnewton_lagrangian_hamiltonian.tex in
   §I.6; appH.tex as App. D §D.4 (Ostrogradsky, 1850), not yet reviewed against the source rules (its Scholion cites
   Urbano without a place and calls the formalism an ens rationis without a source).
+- 2026-11-30 Site reader: the treatise's full text replaces the hand-typed summaries (two sentences and a few
+  equations per chapter, with the old chapter numbering and Chapter I missing) that had been put into docs/app.js
+  on 2026-11-29. New treatise/web_export.py converts every chapter, the Epilogue and the appendices after the
+  build (pandoc for prose; maths passed to MathJax with the preamble's macros; equation, figure, section and
+  experiment numbers, citations and pages from the .aux files; fitted values from figdata). Figures are cut from
+  the typeset PDF at positions recorded by a zref hook added to preamble.tex (no change to the layout: 204 + 74 pp).
+  Checked: 24 parts, 3,692 formulas, no MathJax errors, no unresolved references, figure order verified against
+  the PDF. CI runs the export and publishes it with the PDFs (pdf/web/).

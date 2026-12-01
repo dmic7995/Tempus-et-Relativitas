@@ -26,7 +26,7 @@ jobs:
       - name: Tools for the checks
         run: |
           apt-get update -qq
-          apt-get install -y -qq --no-install-recommends poppler-utils python3-numpy python3-pil python3-scipy >/dev/null
+          apt-get install -y -qq --no-install-recommends poppler-utils pandoc python3-numpy python3-pil python3-scipy >/dev/null
       - name: Build Pars Prima and Pars Secunda
         working-directory: treatise
         run: ./build.sh 3
@@ -36,6 +36,9 @@ jobs:
       - name: Describe the build for the site
         working-directory: treatise
         run: python3 site_manifest.py build.json --commit "$GITHUB_SHA"
+      - name: Full chapter text and figures for the site's reader
+        working-directory: treatise
+        run: python3 web_export.py web
       - name: Scan the Urbano edition (report only)
         run: python3 tools/scan_recertify.py data/book_data.json --summary --fail-on DUPLICATE
       - name: Urbano ledger
@@ -49,6 +52,7 @@ jobs:
             treatise/Mensura_Numerus_Pondus_Pars_Prima.pdf
             treatise/Mensura_Numerus_Pondus_Pars_Secunda.pdf
             treatise/build.json
+            treatise/web/
           retention-days: 30
 
   pages:

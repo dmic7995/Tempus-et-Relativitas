@@ -12,7 +12,8 @@ This repository hosts the modular **Tempus et Relativitas** project (*Mensura, N
    - **Site:** edit `docs/app.js` and `docs/index.html` in place, starting from the current `main`. Never rebuild them from an older copy or from memory. Every `render…` function and every element `id` must survive.
 3. **The guard will stop you.** CI runs `python3 tools/guard_finished.py` first. It fails if a finished file loses more than 5 % of its words, any `\label`, or its opening `\caput`; if a site element id or `render…` function disappears; or if `data/book_data.json` loses sections or words. **Do not run `--update` to get past it.** A failed guard means the change removed finished work. Fix the change, or stop and ask Daniel.
 4. **Before opening the pull request, run** `cd treatise && ./build.sh 3 && python3 check.py` (must print `HARD FAILURES: none`) and `python3 tools/guard_finished.py` (must print `GUARD: ok`). If you cannot run them, open the pull request as a draft and say so; never merge a red pull request.
-5. **Drafts for Claude** (e.g. `treatise/phaseNN_draft.md`) go on a branch and in a pull request like everything else. They never change the chapter files themselves.
+5. **The treatise text on the site is generated, not written.** The reader's *Mensura, Numerus, Pondus* chapters come from `treatise/web_export.py`, which converts the LaTeX sources after each build (figures cut from the typeset PDF). Never type chapter summaries, equations or text for the treatise into `docs/app.js`; change the `.tex` sources and the site follows.
+6. **Drafts for Claude** (e.g. `treatise/phaseNN_draft.md`) go on a branch and in a pull request like everything else. They never change the chapter files themselves.
 
 ## Ground Rules
 1. **Catholic Sources:** Use pre-1955 editions and traditional Thomist sources only. Never invent citations, page numbers, or Latin quotations.

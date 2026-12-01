@@ -799,3 +799,48 @@ tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap;
 .ra-tip b { font-weight: 600; }
 :root[data-theme="nocturne"] .ra-matrix td.ra-cell.hot { color: #0B1528; }
 .ra-matrix td.ra-title { max-width: 180px; }
+
+/* ---------- Mensura, Numerus, Pondus: full chapter text in the reader ---------- */
+.mnp-chapter { max-width: 46rem; margin: 0 auto; line-height: 1.62; font-size: 1.06rem; }
+.mnp-head { text-align: center; margin-bottom: 1.4rem; }
+.mnp-label { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; color: var(--red); letter-spacing: 0.06em; }
+.mnp-title { font-size: 1.55rem; margin: 0.2rem 0 0.8rem; color: var(--ink); }
+.mnp-epigraph { margin: 0.6rem auto 0.8rem; max-width: 34rem; }
+.mnp-latin { font-style: italic; }
+.mnp-douay { font-size: 0.92rem; color: var(--soft); margin-top: 2px; }
+.mnp-cit { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; font-size: 0.82rem; color: var(--red); margin-top: 3px; }
+.mnp-meta { font-size: 0.86rem; color: var(--soft); }
+.mnp-draft { margin: 0.7rem auto 0; max-width: 34rem; font-size: 0.9rem; font-style: italic; color: var(--soft);
+  border: 1px dashed var(--hair); padding: 6px 10px; border-radius: 4px; }
+.mnp-body p { margin: 0 0 0.75rem; text-align: justify; hyphens: auto; }
+.mnp-body h3 { font-size: 1.25rem; color: var(--red); margin: 2rem 0 0.7rem; border-bottom: 1px solid var(--hair); padding-bottom: 3px; scroll-margin-top: 80px; }
+.mnp-body h4 { font-size: 1.08rem; font-style: italic; margin: 1.4rem 0 0.5rem; scroll-margin-top: 80px; }
+.mnp-body h5, .mnp-body h6 { font-size: 1.02rem; font-weight: 600; margin: 1rem 0 0.35rem; color: var(--ink); }
+.mnp-body .mx-math { overflow-x: auto; overflow-y: hidden; margin: 0.4rem 0 0.8rem; text-align: center; }
+.mnp-body .mx-box { border: 1px solid var(--red); border-left-width: 3px; border-radius: 3px; padding: 0.7rem 0.9rem 0.3rem;
+  margin: 1rem 0 1.1rem; background: color-mix(in oklab, var(--card) 88%, var(--red)); }
+.mnp-body .mx-box .mx-box { background: var(--card); }
+.mnp-body .mx-box-title { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; color: var(--red); margin-bottom: 0.45rem; font-size: 1.02rem; }
+.mnp-body .mx-aeq { border-width: 1px 1px 1px 1px; outline: 1px solid var(--red); outline-offset: 2px; }
+.mnp-body .mx-aeq > .mx-box-title { text-align: center; font-style: italic; }
+.mnp-body .mx-notanda, .mnp-body .mx-thomistica { border-color: var(--red); background: color-mix(in oklab, var(--card) 80%, var(--red)); }
+.mnp-body .mx-proof { border-style: dashed; border-left-style: solid; }
+.mnp-body .mx-fons, .mnp-body .mx-sensus { font-size: 0.9rem; line-height: 1.5; border-top: 1px dashed var(--hair); padding-top: 4px; }
+.mnp-body .mx-sensus { border-top: none; padding-top: 0; }
+.mnp-body .mx-lbl { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; color: var(--red); }
+.mnp-body .mx-quaestio { font-style: italic; color: var(--soft); }
+.mnp-body .mx-cite { color: var(--red); cursor: help; white-space: nowrap; }
+.mnp-body .mx-fig { margin: 1.1rem 0; text-align: center; }
+.mnp-body .mx-fig img { max-width: 100%; height: auto; border-radius: 3px; }
+:root[data-theme="nocturne"] .mnp-body .mx-fig img { filter: brightness(0.92); }
+.mnp-body .mx-fig figcaption { font-size: 0.9rem; text-align: left; line-height: 1.45; margin-top: 4px; }
+.mnp-body .mx-pdf { font-size: 0.8rem; white-space: nowrap; }
+.mnp-body .mx-diagram { font-size: 0.85rem; color: var(--soft); font-style: italic; }
+.mnp-body table { border-collapse: collapse; margin: 0.6rem auto 0.9rem; font-size: 0.9rem; }
+.mnp-body th, .mnp-body td { padding: 3px 8px; border-bottom: 1px solid var(--hair); }
+.mnp-body hr.mx-divider { border: none; text-align: center; margin: 1.2rem 0; }
+.mnp-body hr.mx-divider::after { content: '❦'; color: var(--red); font-size: 1.2rem; }
+.mnp-body .footnotes { font-size: 0.88rem; border-top: 1px solid var(--hair); margin-top: 2rem; }
+.mnp-body blockquote { margin: 0.6rem 1.4rem; font-style: italic; }
+.mnp-chapter a { color: var(--red); }
+.mnp-chapter a:hover { color: var(--red-hover); }

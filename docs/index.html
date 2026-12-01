@@ -9,7 +9,16 @@
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=IM+FELL+English+SC&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
   <script>
     window.MathJax = {
-      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        // the treatise's own macros (treatise/preamble.tex), so its equations render as in the PDF
+        macros: {
+          dd: '\\mathrm{d}', ee: '\\mathrm{e}', ii: '\\mathrm{i}', hb: '\\hbar',
+          vect: ['\\boldsymbol{#1}', 1], pd: ['\\frac{\\partial #1}{\\partial #2}', 2], tdiff: ['\\frac{\\mathrm{d} #1}{\\mathrm{d} #2}', 2],
+          bra: ['\\langle #1|', 1], ket: ['|#1\\rangle', 1], braket: ['\\langle #1|#2\\rangle', 2],
+          expval: ['\\langle #1\\rangle', 1], comm: ['[#1,#2]', 2], textup: ['\\text{#1}', 1]
+        }
+      },
       options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
     };
   </script>

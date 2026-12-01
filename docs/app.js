@@ -58,7 +58,7 @@
     return null;
   };
 
-  const [mensura, urbano, recert, bookData, dtData, urbanoLedger, mensuraNotes, uplan, recertA] = await Promise.all([
+  const [mensura, urbano, recert, bookData, dtData, urbanoLedger, mensuraNotes, uplan, recertA, mensuraText] = await Promise.all([
     loadJson('data/mensura_phases.json'),
     loadJson('data/urbano_status.json'),
     loadJson('data/recertification/manifest.json'),
@@ -67,7 +67,8 @@
     loadJson('data/thomist/urbano_1926_edition_ledger.json'),
     loadJson('data/thomist/mensura_thomist_notes.json'),
     loadJson('data/urbano_phases.json'),
-    loadJson('data/recertification/analytics.json')
+    loadJson('data/recertification/analytics.json'),
+    loadJson('pdf/web/mensura_text.json')
   ]);
 
   // Interactive status, Claude work dispatch & placeholder state
@@ -207,218 +208,23 @@
   const kpi = (label, val, sub) =>
     `<div class="kpi"><div class="kpi-label">${esc(label)}</div><div class="kpi-val">${esc(val)}</div><div class="kpi-sub">${esc(sub)}</div></div>`;
 
-  // Complete chapter-by-chapter equation sets for Mensura, Numerus, Pondus (Prolegomena & Cap. I–XIII)
-  const mensuraChapters = [
-    {
-      id: 'MENSURA-PROLEGOMENA',
-      group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Prolegomena: The Seven Questions, Thomist Stances & Two Clouds',
-      status: 'Phase 2 Complete',
-      equations: [
-        { label: '(P.1) Newton’s Laws & Gravitation', formula: '$$F = \\frac{dp}{dt} = m\\dot{x}, \\qquad F_{12} = -\\frac{Gm_1m_2}{r^2}\\hat{r}_{12}$$' },
-        { label: '(P.2) Galilean Transformation', formula: '$$t\' = t, \\quad x\' = x - vt, \\quad y\' = y, \\quad z\' = z$$' },
-        { label: '(P.3) Bradley’s Aberration Angle', formula: '$$\\tan\\alpha \\approx \\frac{v}{c} \\approx \\frac{3\\times 10^4\\text{ m/s}}{3\\times 10^8\\text{ m/s}} = 10^{-4}\\text{ rad} \\approx 20.5\'\'$$' }
-      ],
-      seq: [
-        { k: 'sh', es: 'Las siete preguntas y las tres posturas tomistas (1919–1955)', en: 'The Seven Questions and the Three Thomist Stances (1919–1955)' },
-        { k: 'p', es: 'Los Prolegómenos plantean las siete preguntas fundamentales —espacio, tiempo, movimiento, luz, percepción del movimiento, observador en movimiento y término del regreso— desde Aristóteles, Agustín y Santo Tomás hasta Newton, Leibniz, Kant, Mach y Einstein, distinguiendo las posturas tomistas crítica, separadora y comprometida.', en: 'The Prolegomena pose the seven central questions—space, time, motion, light, perceiving motion, the moving observer, and the end of the regress—from Aristotle, Augustine, and St. Thomas through Newton, Leibniz, Kant, Mach, and Einstein, distinguishing the critical, separating, and engaging Thomist stances.' },
-        { k: 'p', es: 'También examinan las hipótesis que «salvan las apariencias» (S. Th. I, q. 32, a. 1, ad 2), los tres sentidos históricos del éter y las «dos nubes» de Lord Kelvin (1900).', en: 'They also examine hypotheses that "save the appearances" (S. Th. I, q. 32, a. 1, ad 2), the three historical senses of the æther, and Lord Kelvin\'s "two clouds" (1900).' }
-      ]
-    },
-    {
-      id: 'MENSURA-CAP-I',
-      group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Caput I: Electricity and Magnetism before Maxwell (1600–1855)',
-      status: 'Phase 4 Complete',
-      equations: [
-        { label: '(1.2) Coulomb’s Law', formula: '$$F = \\frac{1}{4\\pi\\epsilon_0}\\frac{q_1q_2}{r^2}$$' },
-        { label: '(1.3) Gauss’s Law (Integral Form)', formula: '$$\\oint_S \\mathbf{E}\\cdot d\\mathbf{S} = \\frac{Q_{\\text{enc}}}{\\epsilon_0} \\iff \\nabla\\cdot\\mathbf{E} = \\frac{\\rho}{\\epsilon_0}$$' },
-        { label: '(1.8) Faraday’s Law of Induction', formula: '$$\\mathcal{E} = \\oint_C \\mathbf{E}\\cdot d\\mathbf{l} = -\\frac{d\\Phi_B}{dt} \\iff \\nabla\\times\\mathbf{E} = -\\frac{\\partial\\mathbf{B}}{\\partial t}$$' }
-      ],
-      seq: [
-        { k: 'sh', es: 'De Gilbert y Coulomb hasta Faraday y las cuatro leyes pre-maxwellianas', en: 'From Gilbert and Coulomb to Faraday and the Four Pre-Maxwell Laws' },
-        { k: 'p', es: 'Recorre las mediciones eléctricas y magnéticas desde Gilbert, Cavendish, Coulomb y Gauss hasta Volta, Ohm, Joule, Ørsted, Biot-Savart, Ampère y Faraday, preparando la síntesis de campo de Maxwell.', en: 'Traces electrical and magnetic measurements from Gilbert, Cavendish, Coulomb, and Gauss through Volta, Ohm, Joule, Ørsted, Biot-Savart, Ampère, and Faraday, preparing Maxwell\'s field synthesis.' }
-      ]
-    },
-    {
-      id: 'MENSURA-CAP-II',
-      group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Caput II: Maxwell’s Equations and the Luminiferous Æther',
-      status: 'Phase 5 Next',
-      equations: [
-        { label: '(2.1) Ampère–Maxwell Law', formula: '$$\\nabla\\times\\mathbf{B} = \\mu_0\\mathbf{J} + \\mu_0\\epsilon_0\\frac{\\partial\\mathbf{E}}{\\partial t}$$' },
-        { label: '(2.3) Electromagnetic Wave Equation & Speed of Light', formula: '$$\\nabla^2\\mathbf{E} - \\frac{1}{c^2}\\frac{\\partial^2\\mathbf{E}}{\\partial t^2} = 0, \\qquad c = \\frac{1}{\\sqrt{\\mu_0\\epsilon_0}}$$' },
-        { label: '(2.6) Poynting Flux Vector', formula: '$$\\mathbf{S} = \\frac{1}{\\mu_0}(\\mathbf{E}\\times\\mathbf{B})$$' }
-      ],
-      seq: [
-        { k: 'sh', es: 'Síntesis electromagnética de Maxwell, corriente de desplazamiento y ondas transversales', en: 'Maxwell’s Electromagnetic Synthesis, Displacement Current & Transverse Waves' },
-        { k: 'p', es: 'Analiza la introducción de la corriente de desplazamiento por Maxwell, la unificación de la óptica con el electromagnetismo y los límites mecánicos del éter luminífero.', en: 'Examines Maxwell\'s introduction of the displacement current, the unification of optics with electromagnetism, and the mechanical strains of the luminiferous æther.' }
-      ]
-    },
-    {
-      id: 'MENSURA-CAP-III',
-      group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Caput III: Michelson–Morley, Lorentz, FitzGerald & Poincaré',
-      status: 'Treatise Chapter',
-      equations: [
-        { label: '(3.1) Michelson–Morley Fringe Shift', formula: '$$\\Delta N = \\frac{2L}{\\lambda}\\left(\\frac{v^2}{c^2}\\right)$$' },
-        { label: '(3.2) FitzGerald–Lorentz Length Contraction', formula: '$$L = L_0\\sqrt{1 - \\frac{v^2}{c^2}} = \\frac{L_0}{\\gamma}$$' },
-        { label: '(3.4) Lorentz Local Time', formula: '$$t\' = \\gamma\\left(t - \\frac{vx}{c^2}\\right), \\qquad \\gamma = \\frac{1}{\\sqrt{1 - v^2/c^2}}$$' }
-      ],
-      seq: [
-        { k: 'sh', es: 'Resultado nulo interferométrico, contracción compensadora y tiempo local', en: 'Interferometric Null Result, Compensating Contraction & Local Time' },
-        { k: 'p', es: 'Estudia el experimento de Michelson-Morley, la hipótesis de contracción de FitzGerald y Lorentz, el tiempo local y la formulación de Poincaré sobre el principio de relatividad.', en: 'Studies the Michelson-Morley experiment, the FitzGerald-Lorentz contraction hypothesis, local time, and Poincaré\'s formulation of the relativity principle.' }
-      ]
-    },
-    {
-      id: 'MENSURA-CAP-IV',
-      group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Caput IV: Einstein’s Special Relativity (1905) & Relativistic Kinematics',
-      status: 'Treatise Chapter',
-      equations: [
-        { label: '(4.1) Lorentz Velocity Addition', formula: '$$u_x\' = \\frac{u_x - v}{1 - u_x v / c^2}$$' },
-        { label: '(4.2) Proper Time & Time Dilation', formula: '$$d\\tau = \\frac{dt}{\\gamma} = dt\\sqrt{1 - \\frac{v^2}{c^2}}$$' },
-        { label: '(4.5) Relativistic Mass–Energy Equivalence', formula: '$$E = \\gamma mc^2, \\qquad E_0 = mc^2$$' }
-      ],
-      seq: [
-        { k: 'sh', es: 'Sincronía de relojes, dilatación temporal, composición de velocidades e inercia de la energía', en: 'Clock Synchrony, Time Dilation, Velocity Composition & Inertia of Energy' },
-        { k: 'p', es: 'Deriva la cinemática relativista a partir de los dos postulados de 1905, redefiniendo la simultaneidad a distancia y estableciendo la equivalencia entre masa y energía.', en: 'Derives relativistic kinematics from the two 1905 postulates, redefining distant simultaneity and establishing the equivalence of mass and energy.' }
-      ]
-    },
-    {
-      id: 'MENSURA-CAP-V',
-      group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Caput V: Minkowski Spacetime & Four-Dimensional Geometry',
-      status: 'Treatise Chapter',
-      equations: [
-        { label: '(5.1) Spacetime Interval & Minkowski Metric', formula: '$$ds^2 = -c^2dt^2 + dx^2 + dy^2 + dz^2 = \\eta_{\\mu\\nu}dx^\\mu dx^\\nu$$' },
-        { label: '(5.3) Four-Velocity & Four-Momentum Norm', formula: '$$U^\\mu = \\frac{dx^\\mu}{d\\tau}, \\qquad p_\\mu p^\\mu = -m^2c^2$$' }
-      ],
-      seq: [
-        { k: 'sh', es: 'El continuo tetradimensional, el cono luminoso y los cuadrivectores invariantes', en: 'Four-Dimensional Continuum, Light-Cone & Lorentz-Invariant Four-Vectors' },
-        { k: 'p', es: 'Expone la reformulación geométrica de Minkowski, la clasificación causal de intervalos (temporal, lumínico, espacial) y el análisis filosófico sobre espacio-tiempo y realidad sucesiva.', en: 'Sets out Minkowski\'s geometric reformulation, the causal classification of intervals (timelike, lightlike, spacelike), and philosophical notes on spacetime and successive reality.' }
-      ]
-    },
-    {
-      id: 'MENSURA-CAP-VI',
-      group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Caput VI: General Relativity (1907–1917), Gravitation & Cosmology',
-      status: 'Treatise Chapter',
-      equations: [
-        { label: '(6.1) Geodesic Equation in Curved Spacetime', formula: '$$\\frac{d^2x^\\mu}{d\\tau^2} + \\Gamma^\\mu_{\\alpha\\beta}\\frac{dx^\\alpha}{d\\tau}\\frac{dx^\\beta}{d\\tau} = 0$$' },
-        { label: '(6.4) Einstein Field Equations', formula: '$$R_{\\mu\\nu} - \\frac{1}{2}g_{\\mu\\nu}R + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^4}T_{\\mu\\nu}$$' },
-        { label: '(6.7) Schwarzschild Line Element', formula: '$$ds^2 = -\\left(1 - \\frac{2GM}{c^2r}\\right)c^2dt^2 + \\left(1 - \\frac{2GM}{c^2r}\\right)^{-1}dr^2 + r^2d\\Omega^2$$' }
-      ],
-      seq: [
-        { k: 'sh', es: 'Principio de equivalencia, covariancia general, métrica de Schwarzschild y cosmología relativista', en: 'Equivalence Principle, General Covariance, Schwarzschild Metric & Relativistic Cosmology' },
-        { k: 'p', es: 'Traza el paso de la equivalencia entre inercia y gravitación a la geometría riemanniana, las ecuaciones de campo, las pruebas clásicas y los modelos cosmológicos de Einstein, de Sitter, Friedmann y Lemaître.', en: 'Traces the passage from inertial-gravitational equivalence to Riemannian geometry, the field equations, classical tests, and relativistic cosmological models.' }
-      ]
-    },
-    {
-      id: 'MENSURA-CAP-VII',
-      group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Caput VII: Planck & the Quantum of Action (1900)',
-      status: 'Treatise Chapter',
-      equations: [
-        { label: '(7.1) Planck’s Energy Quantum', formula: '$$E = nh\\nu, \\qquad h \\approx 6.626 \\times 10^{-34}\\text{ J}\\cdot\\text{s}$$' },
-        { label: '(7.3) Planck Black-Body Spectral Distribution', formula: '$$u(\\nu, T) = \\frac{8\\pi h\\nu^3}{c^3}\\frac{1}{e^{h\\nu/k_BT} - 1}$$' }
-      ],
-      seq: [
-        { k: 'sh', es: 'La catástrofe ultravioleta y la discontinuidad elemental de la acción', en: 'Ultraviolet Catastrophe & Elementary Discontinuity of Action' },
-        { k: 'p', es: 'Examines black-body thermodynamics, Wien and Rayleigh-Jeans laws, and Planck\'s discretization of oscillator energy that inaugurated quantum theory.', en: 'Examines black-body thermodynamics, the Wien and Rayleigh-Jeans laws, and Planck\'s energy discretization that inaugurated quantum theory.' }
-      ]
-    },
-    {
-      id: 'MENSURA-CAP-VIII',
-      group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Caput VIII: Light Quanta — Einstein, Millikan & Compton',
-      status: 'Treatise Chapter',
-      equations: [
-        { label: '(8.1) Einstein Photoelectric Relation', formula: '$$K_{\\max} = h\\nu - \\Phi_0$$' },
-        { label: '(8.3) Compton Scattering Wavelength Shift', formula: '$$\\Delta\\lambda = \\lambda\' - \\lambda = \\frac{h}{m_ec}(1 - \\cos\\theta)$$' }
-      ],
-      seq: [
-        { k: 'sh', es: 'Cuantos de luz localizados, umbral fotoeléctrico y dispersión de Compton', en: 'Localized Light Quanta, Photoelectric Threshold & Compton Scattering' },
-        { k: 'p', es: 'Recorre la hipótesis heurística de Einstein de 1905 sobre los cuantos de luz, las mediciones de Millikan y el impulso fotónico confirmado por Compton.', en: 'Traces Einstein\'s 1905 light-quantum hypothesis, Millikan\'s photoelectric measurements, and photon momentum confirmed by Compton scattering.' }
-      ]
-    },
-    {
-      id: 'MENSURA-CAP-IX',
-      group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Caput IX: The Quantum Atom — Rutherford, Bohr & Sommerfeld',
-      status: 'Treatise Chapter',
-      equations: [
-        { label: '(9.1) Bohr Angular Momentum Quantization', formula: '$$L = mvr = n\\hbar, \\qquad n = 1, 2, 3, \\dots$$' },
-        { label: '(9.2) Bohr Energy Levels & Transition Frequency', formula: '$$E_n = -\\frac{m_ee^4}{8\\epsilon_0^2h^2n^2}, \\qquad h\\nu = E_i - E_f$$' },
-        { label: '(9.4) Sommerfeld Wilson–Sommerfeld Phase Integral', formula: '$$\\oint p_q\\,dq = n_q h$$' }
-      ],
-      seq: [
-        { k: 'sh', es: 'Núcleo atómico, estados estacionarios, líneas espectrales y cuantización de Sommerfeld', en: 'Atomic Nucleus, Stationary States, Spectral Lines & Sommerfeld Quantization' },
-        { k: 'p', es: 'Analiza el modelo nuclear de Rutherford, los postulados de Bohr sobre estados estacionarios y saltos cuánticos, y la generalización elíptica y relativista de Sommerfeld.', en: 'Examines Rutherford\'s nuclear model, Bohr\'s postulates of stationary states and quantum transitions, and Sommerfeld\'s elliptical and relativistic quantization.' }
-      ]
-    },
-    {
-      id: 'MENSURA-CAP-X',
-      group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Caput X: Matter Waves & Quantum Statistics — de Broglie, Bose & Einstein',
-      status: 'Treatise Chapter',
-      equations: [
-        { label: '(10.1) de Broglie Wavelength', formula: '$$\\lambda = \\frac{h}{p} = \\frac{h}{\\gamma mv}$$' },
-        { label: '(10.4) Bose–Einstein Occupation Number', formula: '$$\\langle n_i \\rangle = \\frac{1}{e^{(\\epsilon_i - \\mu)/k_BT} - 1}$$' }
-      ],
-      seq: [
-        { k: 'sh', es: 'Ondas asociadas a la materia, indistinguibilidad cuántica y condensación de Bose-Einstein', en: 'Matter Waves, Quantum Indistinguishability & Bose–Einstein Statistics' },
-        { k: 'p', es: 'Estudia la extensión de la dualidad onda-corpúsculo a las partículas materiales de de Broglie y las estadísticas cuánticas de Bose-Einstein (y Fermi-Dirac).', en: 'Studies de Broglie\'s extension of wave-particle duality to material particles and the quantum statistics of Bose-Einstein (and Fermi-Dirac).' }
-      ]
-    },
-    {
-      id: 'MENSURA-CAP-XI',
-      group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Caput XI: Matrix Mechanics, Pauli Exclusion & Neutrino Hypothesis (1930)',
-      status: 'Treatise Chapter',
-      equations: [
-        { label: '(11.1) Canonical Commutation Relation', formula: '$$[\\hat{x}, \\hat{p}_x] = \\hat{x}\\hat{p}_x - \\hat{p}_x\\hat{x} = i\\hbar$$' },
-        { label: '(11.3) Pauli Spin Matrices', formula: '$$\\sigma_x = \\begin{pmatrix}0 & 1\\\\ 1 & 0\\end{pmatrix}, \\quad \\sigma_y = \\begin{pmatrix}0 & -i\\\\ i & 0\\end{pmatrix}, \\quad \\sigma_z = \\begin{pmatrix}1 & 0\\\\ 0 & -1\\end{pmatrix}$$' },
-        { label: '(11.5) Beta-Decay Energy–Momentum Balance (Pauli Neutrino)', formula: '$$n \\to p + e^- + \\bar{\\nu}_e, \\qquad Q_\\beta = T_e + T_{\\bar{\\nu}_e} + T_p$$' }
-      ],
-      seq: [
-        { k: 'sh', es: 'Observables no conmutativos, espín, exclusión de Pauli y la hipótesis del neutrino (1930)', en: 'Non-Commuting Observables, Spin, Pauli Exclusion & the Neutrino Hypothesis (1930)' },
-        { k: 'p', es: 'Presenta el tránsito de Heisenberg hacia las cantidades observables, la mecánica matricial de Born y Jordan, el espín electrónico, el principio de exclusión de Pauli y su propuesta de 1930 del neutrino para conservar energía, impulso y espín en la desintegración beta.', en: 'Presents Heisenberg\'s shift to observable quantities, Born and Jordan\'s matrix mechanics, electron spin, Pauli\'s exclusion principle, and his 1930 neutrino proposal to conserve energy, momentum, and spin in beta decay.' },
-        { k: 'p', es: 'Puente del Cursus (Biologia et Psychologia · Tract. II Q. II–III y Tract. III Q. I De potentiis; Filosofía Natural): cómo los principios compositivos (materia y forma) y las potencias especificadas por sus actos ordenan la lectura física de entidades débilmente acopladas.', en: 'Cursus Bridge (Biologia et Psychologia · Tract. II Q. II–III & Tract. III Q. I De potentiis; Natural Philosophy): how compositive principles (matter and form) and powers specified by their acts inform the philosophical reading of weakly coupled physical entities.' }
-      ]
-    },
-    {
-      id: 'MENSURA-CAP-XII',
-      group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Caput XII: Wave Mechanics, Dirac Equation & Beta-Decay / Neutrino Physics',
-      status: 'Treatise Chapter',
-      equations: [
-        { label: '(12.1) Time-Dependent Schrödinger Equation', formula: '$$i\\hbar\\frac{\\partial\\psi}{\\partial t} = \\left(-\\frac{\\hbar^2}{2m}\\nabla^2 + V(\\mathbf{x})\\right)\\psi$$' },
-        { label: '(12.2) Born Probability Density', formula: '$$\\rho(\\mathbf{x}, t) = |\\psi(\\mathbf{x}, t)|^2 = \\psi^*\\psi$$' },
-        { label: '(12.5) Dirac Relativistic Wave Equation', formula: '$$\\left(i\\hbar\\gamma^\\mu\\partial_\\mu - mc\\right)\\psi = 0$$' },
-        { label: '(12.6) Fermi Four-Fermion Beta-Decay Current', formula: '$$\\mathcal{H}_{\\text{Fermi}} = \\frac{G_F}{\\sqrt{2}}\\left[\\bar{\\psi}_p\\gamma^\\mu(1 - g_A\\gamma^5)\\psi_n\\right]\\left[\\bar{\\psi}_e\\gamma_\\mu(1 - \\gamma^5)\\psi_{\\nu_e}\\right]$$' }
-      ],
-      seq: [
-        { k: 'sh', es: 'Ecuación de Schrödinger, regla de Born, ecuación de Dirac y teoría del decaimiento beta', en: 'Schrödinger Equation, Born Rule, Dirac Equation & Beta-Decay Theory' },
-        { k: 'p', es: 'Examina la mecánica ondulatoria de Schrödinger, la regla probabilística de Born, la ecuación relativista de Dirac y el marco de desintegración beta asociado al neutrino.', en: 'Examines Schrödinger\'s wave mechanics, Born\'s probability rule, Dirac\'s relativistic wave equation, and the beta-decay framework associated with the neutrino.' },
-        { k: 'p', es: 'Puente del Cursus (Biologia et Psychologia · De unione formae/materiae y De potentiis; Filosofía Natural): relación entre unidad compositiva, potencias operativas y signos experimentales en la filosofía de la naturaleza.', en: 'Cursus Bridge (Biologia et Psychologia · De unione formae/materiae & De potentiis; Natural Philosophy): relation between compositive unity, operative powers, and experimental signs in natural philosophy.' }
-      ]
-    },
-    {
-      id: 'MENSURA-CAP-XIII',
-      group: 'Mensura, Numerus, Pondus (Treatise)',
-      title: 'Caput XIII: Indeterminacy, Complementarity & the Bohr–Einstein Debate (1927–1935)',
-      status: 'Treatise Chapter',
-      equations: [
-        { label: '(13.1) Position–Momentum Uncertainty Relation', formula: '$$\\Delta x\\,\\Delta p_x \\ge \\frac{\\hbar}{2}$$' },
-        { label: '(13.2) Time–Energy Uncertainty Relation', formula: '$$\\Delta E\\,\\Delta t \\ge \\frac{\\hbar}{2}$$' }
-      ],
-      seq: [
-        { k: 'sh', es: 'Relaciones de indeterminación, complementariedad de Bohr y discusión con Einstein (1927–1935)', en: 'Indeterminacy Relations, Bohr’s Complementarity & Debate with Einstein (1927–1935)' },
-        { k: 'p', es: 'Concluye el tratado con el principio de indeterminación de Heisenberg, la complementariedad de Bohr, las objeciones de Einstein en Solvay (1927, 1930) y EPR (1935), y su valoración filosófica.', en: 'Concludes the treatise with Heisenberg\'s indeterminacy principle, Bohr\'s complementarity, Einstein\'s objections at Solvay (1927, 1930) and EPR (1935), and philosophical evaluation.' }
-      ]
-    }
-  ];
+  // Mensura, Numerus, Pondus: the full text of every chapter, converted from the LaTeX sources at each build
+  // by treatise/web_export.py and published with the PDFs (pdf/web/mensura_text.json).
+  const PHASE_WORD = { Done: 'Finished', 'In progress': 'In progress', Planned: 'Draft' };
+  const mensuraChapters = (mensuraText?.chapters || []).map((c) => ({
+    id: c.id,
+    group: c.part === 'pars1' ? 'Mensura, Numerus, Pondus · Pars Prima' : 'Mensura, Numerus, Pondus · Pars Secunda',
+    title: c.label === c.title ? c.title : `${c.label}: ${c.short}`,
+    status: c.phase != null ? `${PHASE_WORD[c.status] || c.status} · Phase ${c.phase}` : 'Treatise text',
+    mnp: c, seq: [], equations: []
+  }));
+  if (!mensuraChapters.length) {
+    mensuraChapters.push({
+      id: 'MNP-UNAVAILABLE', group: 'Mensura, Numerus, Pondus', title: 'The treatise text is built with the site',
+      status: 'Not loaded', equations: [], seq: [],
+      mnp: { html: '<p>The chapter text is generated from the treatise sources each time the site is published, and could not be loaded here. The typeset volumes: <a href="pdf/Mensura_Numerus_Pondus_Pars_Prima.pdf" target="_blank" rel="noopener">Pars Prima (PDF)</a> · <a href="pdf/Mensura_Numerus_Pondus_Pars_Secunda.pdf" target="_blank" rel="noopener">Pars Secunda (PDF)</a>.</p>', sections: [] }
+    });
+  }
 
   const bookItems = [];
   const articleItems = [];
@@ -891,14 +697,23 @@
   const tocBody = $('#ebook-toc-body');
   const phListEl = $('#placeholder-list');
 
+  // MathJax runs one at a time (a run started while another is still working on the same
+  // element fails), and the old chapter's maths is cleared before the reader replaces it.
   let mathJaxTimer = null;
+  let mathJaxQueue = Promise.resolve();
+  window.mxMathQueue = () => mathJaxQueue;
+  const clearReaderMath = () => {
+    try { window.MathJax?.typesetClear?.([host]); } catch (_) {}
+  };
   const typesetReaderMath = () => {
     if (!host) return;
     if (mathJaxTimer) clearTimeout(mathJaxTimer);
     mathJaxTimer = setTimeout(() => {
-      if (window.MathJax?.typesetPromise) {
-        window.MathJax.typesetPromise([host]).catch(() => {});
-      }
+      if (!window.MathJax?.typesetPromise) return;
+      mathJaxQueue = mathJaxQueue
+        .then(() => window.MathJax.startup?.promise)
+        .then(() => window.MathJax.typesetPromise([host]))
+        .catch(() => {});
     }, 60);
   };
 
@@ -919,6 +734,7 @@
   };
 
   const renderReader = () => {
+    clearReaderMath();
     if (divSel) divSel.value = activeDivision;
     if (otherSecSel) {
       otherSecSel.hidden = activeDivision !== 'other';
@@ -987,6 +803,32 @@
         </div>
         ${st.note ? `<div class="marker-note">${esc(st.note)}</div>` : ''}
       </div>`;
+
+    if (a.mnp) {
+      const c = a.mnp;
+      statusBar.innerHTML = `<div class="reader-status-card"><div class="reader-status-grid"><div class="marker-group"><span class="marker-label">Document &amp; Chapter:</span> <strong>${esc(docLabel)}</strong> <span>· ${esc(a.title)}</span></div></div></div>`;
+      const pdfHref = c.pdf ? `${mensuraText?.pdf_base || 'pdf/'}${c.pdf}${c.pdf_page ? `#page=${c.pdf_page}` : ''}` : '';
+      tocBody.innerHTML = `
+        <div class="toc-group-title">${esc(docLabel)} (${docChapters.length})</div>
+        <ul class="toc-list">${docChapters.map((item, i) => `
+          <li><button type="button" class="toc-link ${i === activeDocChapterIdx ? 'active' : ''}" data-jump-doc-chapter="${i}">${esc(item.title || item.id)}</button></li>`).join('')}</ul>
+        ${(c.sections || []).length ? `<div class="toc-group-title">Sections in This Chapter</div><ul class="toc-list">${c.sections.map((x) => `<li><button type="button" class="toc-link" data-jump-anchor="${esc(x.id)}">§ ${esc(x.title)}</button></li>`).join('')}</ul>` : ''}`;
+      const epi = c.epigraph ? `<div class="mnp-epigraph"><div class="mnp-latin">${c.epigraph.latin}</div><div class="mnp-douay">${c.epigraph.douay}</div><div class="mnp-cit">${c.epigraph.citation}</div></div>` : '';
+      host.innerHTML = `
+        <article class="mnp-chapter">
+          <header class="mnp-head">
+            <div class="mnp-label">${esc(c.label || '')}</div>
+            <h3 class="mnp-title">${esc(c.title || a.title)}</h3>
+            ${epi}
+            <div class="mnp-meta">${esc(a.status)}${c.words ? ` · ${Number(c.words).toLocaleString()} words` : ''}${c.figures ? ` · ${c.figures} figures` : ''}${pdfHref ? ` · <a href="${pdfHref}" target="_blank" rel="noopener">Open in the typeset PDF${c.pdf_page ? ` (p. ${c.pdf_page})` : ''}</a>` : ''}</div>
+            ${c.status && c.status !== 'Done' ? `<div class="mnp-draft">This chapter is an earlier draft; it will be revised and completed in Phase ${esc(String(c.phase))} of the plan of work.</div>` : ''}
+          </header>
+          <div class="mnp-body">${c.html}</div>
+        </article>`;
+      renderPlaceholders(a.id);
+      typesetReaderMath();
+      return;
+    }
 
     const body = (a.seq || []).filter((x) => x.k !== 'fn');
     const fns = (a.seq || []).filter((x) => x.k === 'fn');
