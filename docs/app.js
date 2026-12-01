@@ -58,14 +58,15 @@
     return null;
   };
 
-  const [mensura, urbano, recert, bookData, dtData, urbanoLedger, mensuraNotes] = await Promise.all([
+  const [mensura, urbano, recert, bookData, dtData, urbanoLedger, mensuraNotes, uplan] = await Promise.all([
     loadJson('data/mensura_phases.json'),
     loadJson('data/urbano_status.json'),
     loadJson('data/recertification/manifest.json'),
     loadJson('data/book_data.json'),
     loadJson('data/thomist/divus_thomas_1925_1927.json'),
     loadJson('data/thomist/urbano_1926_edition_ledger.json'),
-    loadJson('data/thomist/mensura_thomist_notes.json')
+    loadJson('data/thomist/mensura_thomist_notes.json'),
+    loadJson('data/urbano_phases.json')
   ]);
 
   // Interactive status, Claude work dispatch & placeholder state
@@ -510,8 +511,10 @@
 
     $('#overview-kpis').innerHTML = [
       kpi('Mensura Complete', `${pctNum}%`, `${doneCount} of ${mensura.total_phases} phases done`),
-      kpi('Next Treatise Phase', (mensura.next_phase || '—').split(':')[0], (mensura.next_phase || '').split(': ').slice(1).join(': ')),
-      kpi('Urbano Book Coverage', `${urbano.summary.verified_sections_in_v28_report} / ${urbano.summary.book_sections_total}`, `${urbano.summary.divus_thomas_modules} Divus Thomas modules`),
+      kpi('Next Treatise Phase', (mensura.next_phase || 'Phase 5: Chapter III: The Æther and Maxwell').split(':')[0], (mensura.next_phase || 'Phase 5: Chapter III: The Æther and Maxwell').split(': ').slice(1).join(': ')),
+      uplan
+        ? kpi('Urbano Edition', `${uplan.overall_complete_pct}%`, `${uplan.completed_phases} of ${uplan.total_phases} phases done · ${Number(uplan.open_items_total).toLocaleString()} open items`)
+        : kpi('Urbano Book Coverage', `${urbano.summary.verified_sections_in_v28_report} / ${urbano.summary.book_sections_total}`, `${urbano.summary.divus_thomas_modules} Divus Thomas modules`),
       kpi('Reader Chapters', `${allReaderEntries.length}`, `${mensuraChapters.length} Mensura · ${bookItems.length} Book · ${articleItems.length} Articles`)
     ].join('');
   };
@@ -552,7 +555,7 @@
       kpi('Overall Complete', `${pctNum}%`, 'Weighted by estimated pages'),
       kpi('Phases Complete', `${doneCount} / ${mensura.total_phases}`, 'Phases 0 to 26'),
       kpi('Implementation Runs', `${mensura.runs.length}`, `Latest run: ${mensura.runs[mensura.runs.length - 1]?.date || '—'}`),
-      kpi('Next Up', 'Phase 5', 'Chapter III: The Æther and Maxwell')
+      kpi('Next Up', (mensura.next_phase || 'Phase 5: Chapter III: The Æther and Maxwell').split(':')[0], (mensura.next_phase || 'Phase 5: Chapter III: The Æther and Maxwell').split(': ').slice(1).join(': '))
     ].join('');
 
     const pctLabelEl = $('#realtime-progress-pct');
@@ -625,6 +628,69 @@
           <td>${esc(p.deliverable)}</td>
         </tr>`;
     }).join('');
+  };
+
+  // Urbano Phase Ledger (data/urbano_phases.json)
+  let renderULedgerTable = () => {};
+  const renderUrbanoLedger = () => {
+    if (uplan && $('#uledger-kpis')) {
+      const ph = uplan.phases || [];
+      const pending = ph.filter((p) => p.status !== 'Done');
+      const claimed = ph.filter((p) => p.claimed_by);
+      $('#uledger-kpis').innerHTML = [
+        kpi('Overall Complete', `${uplan.overall_complete_pct}%`, 'Weighted by Spanish words handled'),
+        kpi('Phases Complete', `${uplan.completed_phases} / ${uplan.total_phases}`, `${ph.filter((p) => p.status === 'Blocked').length} blocked on source pages`),
+        kpi('Open Items', Number(uplan.open_items_total).toLocaleString(), `Across ${pending.filter((p) => p.open).length} phases`),
+        kpi('Next Up', uplan.next_phase.split(':')[0], claimed.length ? `In hand: ${claimed.map((p) => `${p.phase} (${p.claimed_by})`).join(', ')}` : uplan.next_phase.split(': ').slice(1).join(': '))
+      ].join('');
+      const totalW = ph.reduce((a, p) => a + (p.weight || 0), 0) || 1;
+      $('#uledger-strip').innerHTML = ph.map((p) => {
+        const cls = p.status === 'Done' ? 'done' : p.status === 'Blocked' ? 'blocked' : p.complete > 0 ? 'partial' : 'planned';
+        return `<div class="phase-seg ${cls}" style="width:${((p.weight / totalW) * 100).toFixed(2)}%;--pct:${p.complete}%" title="${esc(p.phase)}: ${esc(p.work)} (${p.complete}%, ${p.status})"></div>`;
+      }).join('');
+      $('#uledger-note').textContent = `Crimson marks completed work (${uplan.overall_complete_pct}% weighted, as of ${uplan.as_of}); hatched phases wait for journal scans. ${uplan.weighting || ''}`;
+      const stCls = (s) => s === 'Done' ? 'b-done' : s === 'In progress' ? 'b-part' : 'b-plan';
+      renderULedgerTable = () => {
+        const f = $('#uledger-filter').value;
+        const rows = ph.filter((p) => f === 'all' || (f === 'open' ? p.status !== 'Done' : p.status === f));
+        $('#uledger-table tbody').innerHTML = rows.map((p) => `
+          <tr>
+            <td>${esc(p.phase)}</td>
+            <td>${esc(p.work)}${p.reference ? `<div style="font-size:0.85rem;color:var(--soft)">${esc(p.reference)}</div>` : ''}</td>
+            <td>${esc(p.part)}</td>
+            <td>${esc(p.weight)}</td>
+            <td><span class="badge ${stCls(p.status)}">${esc(p.status)}</span></td>
+            <td>${esc(p.complete)}%</td>
+            <td>${p.open == null ? '—' : esc(p.open)}</td>
+            <td>${esc(p.claimed_by || '—')}${p.branch ? `<div style="font-size:0.85rem;color:var(--soft)">${esc(p.branch)}</div>` : ''}</td>
+            <td>${esc(p.deliverable)}${p.notes ? `<div style="font-size:0.85rem;color:var(--soft)">${esc(p.notes)}</div>` : ''}</td>
+          </tr>`).join('');
+      };
+      renderULedgerTable();
+      const MEANING = {
+        ABRUPT_OPEN_ES: 'Spanish paragraph begins mid-sentence (page-break split)',
+        ABRUPT_OPEN_EN: 'English paragraph begins mid-sentence',
+        TRUNCATED_OR_SPLIT_ES: 'Spanish paragraph breaks off without ending',
+        TRUNCATED_OR_SPLIT_EN: 'English paragraph breaks off without ending',
+        ORPHAN_FRAGMENT: 'Fragment to merge with the next item',
+        WORD_SPLIT: 'Word split by a hyphen across items',
+        EMBEDDED_FN: 'Footnote embedded in body text',
+        SHORT_JUNK: 'Page number or running head left in the text',
+        HIGH_WC_RATIO: 'English much longer than the Spanish',
+        LOW_WC_RATIO: 'English much shorter than the Spanish',
+        MISALIGNED_EN: 'English renders a different passage; translate again',
+        CITE_ARTIFACT: 'Stray “[cite: N]” tag',
+        UNTRANSLATED: 'No English yet',
+        INDEX_EN_MISSING: 'Analytical index entry without English',
+        TITLE_NO_BRACKET: 'Foreign title without [English translation]',
+        UNTRANSLATED_ES: 'Spanish words left in the English',
+        DUPLICATE: 'Item repeated'
+      };
+      $('#uledger-kinds tbody').innerHTML = Object.entries(uplan.open_by_kind || {}).map(([k, n]) =>
+        `<tr><td>${esc(k)}</td><td>${esc(n)}</td><td>${esc(MEANING[k] || '')}</td></tr>`).join('');
+      $('#uledger-runs tbody').innerHTML = (uplan.runs || []).map((r) => `
+        <tr><td>Run ${esc(r.run)}</td><td>${esc(r.date)}</td><td>${esc(r.by)}</td><td>${esc(r.phases)}</td><td>${esc(r.delivered)}</td></tr>`).join('');
+    }
   };
 
   const renderUrbano = () => {
@@ -873,6 +939,7 @@
   const renderAllViews = () => {
     renderOverview();
     renderMensura();
+    renderUrbanoLedger();
     renderUrbano();
     renderReader();
     renderDossiers();
@@ -892,6 +959,8 @@
         triggerClaudePhaseWork(mensura?.phases || [], idx, 'start');
         renderMensura();
       }
+    } else if (target.id === 'uledger-filter') {
+      renderULedgerTable();
     } else if (target.id === 'urbano-group') {
       renderUrbano();
     } else if (target.id === 'reader-division') {
