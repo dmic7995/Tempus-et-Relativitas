@@ -164,3 +164,8 @@ Source: /home/claude/rel. Build: `./build.sh` (two parts). Checks: `python3 chec
   (previous run dates were not from the log); next_phase added and read by the site's Overview.
 - 2026-11-30 Gemini drafts phase06-08_draft.md reviewed and corrected (targets, errors, sources); see each draft's
   "Claude review" section. Not yet augmented into the chapters; Phases 6-8 remain Planned.
+- 2026-11-30 Recovery (PR #8): chnewton.tex (finished Chapter I, cut to a 4-line stub in 6e35fbd) and epilogus.tex
+  (skeleton and ep: labels, replaced in a59750a) restored from git history; the Urbano Phase Ledger sub-tab of PR #6,
+  dropped by the site rewrite 1e40fbc, re-applied. Gemini's additions kept: chnewton_lagrangian_hamiltonian.tex in
+  §I.6; appH.tex as App. D §D.4 (Ostrogradsky, 1850), not yet reviewed against the source rules (its Scholion cites
+  Urbano without a place and calls the formalism an ens rationis without a source).
