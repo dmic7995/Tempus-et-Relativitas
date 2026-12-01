@@ -436,7 +436,7 @@ class Converter:
         h = re.sub(r'<p>\s*MXMATH(D)(\d+)Z\s*</p>', math, h)
         h = re.sub(r'MXMATH([DI])(\d+)Z', math, h)
         # number the sections as the PDF does
-        secs, n = [], 0
+        secs, n = [], getattr(self, 'sec_start', 0)
 
         def sec(m):
             nonlocal n
@@ -446,7 +446,9 @@ class Converter:
             if lvl == '1':
                 n += 1
                 label = f'{self.chap_num}.{n}' if self.chap_num and 'unnumbered' not in attrs else ''
-                secs.append({'id': sid, 'title': (label + '  ' if label else '') + re.sub('<[^>]+>', '', title)})
+                plain = re.sub('<[^>]+>', '', title)
+                plain = re.sub(r'\\\((.*?)\\\)', lambda q: re.sub(r'\\[A-Za-z]+\s*|[{}]', '', q.group(1)), plain)  # \(c\) -> c
+                secs.append({'id': sid, 'title': (label + '  ' if label else '') + plain})
                 return f'<h3 id="{sid}">{(label + " ") if label else ""}{title}</h3>'
             return f'<h{int(lvl) + 2} id="{sid}">{title}</h{int(lvl) + 2}>'
         h = re.sub(r'<h([1-4])([^>]*)>(.*?)</h\1>', sec, h, flags=re.S)
@@ -516,6 +518,20 @@ def main():
         for f in chapters_of(part):
             src = expand_inputs(strip_comments(read(f + '.tex')), {f})
             numbered = '\\caput' in src
+            own_heading = numbered or '\\epilogus' in src or re.search(r'\\chapter\*?[\[{]', src)
+            prev = out['chapters'][-1] if out['chapters'] and out['chapters'][-1]['part'] == part else None
+            if not own_heading and prev:
+                # a file without a chapter heading continues the previous chapter (e.g. primerX: App. C, §§9-15)
+                conv.sec_start = len(prev['sections'])
+                html, secs = conv.convert(src, prev['id'] + '-' + f, prev['number'])
+                conv.sec_start = 0
+                prev['html'] += html
+                prev['sections'] += secs
+                prev['figures'] += len(conv.figout)
+                prev['words'] += len(re.findall(r'[A-Za-zÀ-ÿ]{2,}', re.sub(r'<[^>]+>|\\\(.*?\\\)', ' ', html)))
+                prev['file'] += f' + {f}.tex'
+                print(f'{part}   + {f}.tex continues {prev["label"]} ({len(secs)} sections)')
+                continue
             if part == 'pars1' and numbered:
                 chap_counter += 1
                 roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'][chap_counter - 1]

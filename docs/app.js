@@ -247,11 +247,14 @@
   const globalIndexOf = (item) => allReaderEntries.indexOf(item);
 
   const getDocumentChapters = (division, otherSection) => {
-    if (division === 'mensura') return mensuraChapters;
+    if (division === 'mensura1' || division === 'mensura2') {
+      const part = division === 'mensura1' ? 'pars1' : 'pars2';
+      return mensuraChapters.filter((c) => !c.mnp?.part || c.mnp.part === part);
+    }
     return otherSection === 'book' ? bookItems : articleItems;
   };
 
-  let activeDivision = 'mensura';
+  let activeDivision = 'mensura1';
   let activeOtherSection = 'book';
   let activeDocChapterIdx = 0;
 
@@ -753,7 +756,7 @@
     if (activeDocChapterIdx < 0) activeDocChapterIdx = 0;
     if (activeDocChapterIdx >= docChapters.length) activeDocChapterIdx = docChapters.length - 1;
 
-    artSel.innerHTML = docChapters.map((a, i) => `<option value="${i}">${esc(a.id)} — ${esc(a.title || a.id)}</option>`).join('');
+    artSel.innerHTML = docChapters.map((a, i) => `<option value="${i}">${a.mnp ? '' : `${esc(a.id)} — `}${esc(a.title || a.id)}</option>`).join('');
     artSel.value = String(activeDocChapterIdx);
 
     const a = docChapters[activeDocChapterIdx] || docChapters[0];
@@ -769,8 +772,8 @@
     const trCls = st.translation === 'Completed' ? 'b-done' : st.translation === 'Needs Verification' ? 'b-part' : 'b-plan';
     const rcCls = st.recertification === 'Recertified & Verified' ? 'b-done' : st.recertification === 'Needs Verification' ? 'b-part' : 'b-plan';
 
-    const docLabel = activeDivision === 'mensura'
-      ? 'Mensura, Numerus, Pondus'
+    const docLabel = activeDivision === 'mensura1' ? 'Mensura, Numerus, Pondus · Pars Prima'
+      : activeDivision === 'mensura2' ? 'Mensura, Numerus, Pondus · Pars Secunda'
       : (activeOtherSection === 'book' ? 'Book · Einstein y Santo Tomás (1926)' : 'Articles · Divus Thomas & Editions');
 
     statusBar.innerHTML = `
@@ -809,10 +812,10 @@
       statusBar.innerHTML = `<div class="reader-status-card"><div class="reader-status-grid"><div class="marker-group"><span class="marker-label">Document &amp; Chapter:</span> <strong>${esc(docLabel)}</strong> <span>· ${esc(a.title)}</span></div></div></div>`;
       const pdfHref = c.pdf ? `${mensuraText?.pdf_base || 'pdf/'}${c.pdf}${c.pdf_page ? `#page=${c.pdf_page}` : ''}` : '';
       tocBody.innerHTML = `
+        ${(c.sections || []).length ? `<div class="toc-group-title">In ${esc(c.label || 'this chapter')}</div><ul class="toc-list">${c.sections.map((x) => `<li><button type="button" class="toc-link" data-jump-anchor="${esc(x.id)}">§ ${esc(x.title)}</button></li>`).join('')}</ul>` : ''}
         <div class="toc-group-title">${esc(docLabel)} (${docChapters.length})</div>
         <ul class="toc-list">${docChapters.map((item, i) => `
-          <li><button type="button" class="toc-link ${i === activeDocChapterIdx ? 'active' : ''}" data-jump-doc-chapter="${i}">${esc(item.title || item.id)}</button></li>`).join('')}</ul>
-        ${(c.sections || []).length ? `<div class="toc-group-title">Sections in This Chapter</div><ul class="toc-list">${c.sections.map((x) => `<li><button type="button" class="toc-link" data-jump-anchor="${esc(x.id)}">§ ${esc(x.title)}</button></li>`).join('')}</ul>` : ''}`;
+          <li><button type="button" class="toc-link ${i === activeDocChapterIdx ? 'active' : ''}" data-jump-doc-chapter="${i}">${esc(item.title || item.id)}</button></li>`).join('')}</ul>`;
       const epi = c.epigraph ? `<div class="mnp-epigraph"><div class="mnp-latin">${c.epigraph.latin}</div><div class="mnp-douay">${c.epigraph.douay}</div><div class="mnp-cit">${c.epigraph.citation}</div></div>` : '';
       host.innerHTML = `
         <article class="mnp-chapter">
@@ -952,7 +955,7 @@
     } else if (target.id === 'urbano-group') {
       renderUrbano();
     } else if (target.id === 'reader-division') {
-      activeDivision = target.value === 'other' ? 'other' : 'mensura';
+      activeDivision = ['mensura1', 'mensura2', 'other'].includes(target.value) ? target.value : 'mensura1';
       activeDocChapterIdx = 0;
       renderReader();
     } else if (target.id === 'reader-other-section') {
@@ -983,13 +986,25 @@
     }
   });
 
-  const setTocCollapsed = (collapsed) => {
-    const shell = $('#ebook-shell');
-    if (!shell) return;
-    shell.classList.toggle('toc-collapsed', collapsed);
-    const togBtn = $('#toggle-toc-drawer');
-    if (togBtn) togBtn.textContent = collapsed ? 'Show Contents Drawer' : 'Contents Drawer';
+  // Contents: a floating round button (bottom left) opens a panel with the chapters and sections
+  const setTocOpen = (open) => {
+    const pop = $('#ebook-toc'), fab = $('#toggle-toc-drawer');
+    if (!pop || !fab) return;
+    pop.hidden = !open;
+    fab.setAttribute('aria-expanded', String(open));
+    if (open) {
+      const active = pop.querySelector('.toc-link.active');
+      if (active) active.scrollIntoView({ block: 'nearest' });
+    }
   };
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !$('#ebook-toc')?.hidden) { setTocOpen(false); $('#toggle-toc-drawer')?.focus(); }
+  });
+  document.addEventListener('click', (e) => {
+    const pop = $('#ebook-toc');
+    if (!pop || pop.hidden) return;
+    if (!e.target.closest?.('#ebook-toc') && !e.target.closest?.('#toggle-toc-drawer')) setTocOpen(false);
+  }, true);
 
   document.addEventListener('click', async (e) => {
     const target = e.target;
@@ -1038,28 +1053,30 @@
       return;
     }
 
-    if (target.id === 'toggle-toc-drawer') {
-      const shell = $('#ebook-shell');
-      if (shell) setTocCollapsed(!shell.classList.contains('toc-collapsed'));
+    if (target.closest?.('#toggle-toc-drawer')) {
+      setTocOpen($('#ebook-toc')?.hidden);
       return;
     }
 
-    if (target.id === 'collapse-toc-btn') {
-      setTocCollapsed(true);
+    if (target.closest?.('#collapse-toc-btn')) {
+      setTocOpen(false);
       return;
     }
 
     const jumpDocChapBtn = target.closest?.('[data-jump-doc-chapter]');
     if (jumpDocChapBtn) {
       activeDocChapterIdx = Number(jumpDocChapBtn.dataset.jumpDocChapter || 0);
+      setTocOpen(false);
       renderReader();
+      $('#reader-status-bar')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
       return;
     }
 
     const jumpAnchorBtn = target.closest?.('[data-jump-anchor]');
     if (jumpAnchorBtn) {
       const el = document.getElementById(jumpAnchorBtn.dataset.jumpAnchor);
-      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      setTocOpen(false);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
       return;
     }
 
