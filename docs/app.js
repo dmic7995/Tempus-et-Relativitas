@@ -720,6 +720,16 @@
     }, 60);
   };
 
+  // a footnote number opens its note in place, and closes it again
+  host?.addEventListener('click', (ev) => {
+    const btn = ev.target.closest('.mx-fnref');
+    if (!btn || !host.contains(btn)) return;
+    const fn = btn.closest('.mx-fn');
+    const open = !fn.classList.contains('open');
+    fn.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
   const renderPlaceholders = (chapterId) => {
     const items = placeholders.filter((item) => item.chapterId === chapterId);
     if (!items.length) {

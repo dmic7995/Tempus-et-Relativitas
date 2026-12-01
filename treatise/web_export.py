@@ -27,6 +27,7 @@ SITE_PDF = 'pdf/'          # where the Pages job puts the PDFs (and web/ beside 
 SITE_FIG = 'pdf/web/fig/'
 SP_TO_BP = 72.0 / 72.27 / 65536.0
 SKIP_FILES = {'preamble', 'front_common', 'front1', 'front2', 'colophon', 'appsetup'}
+FRONT_LABEL = {'proem': 'Proœmium', 'admonitio': 'Admonitio', 'fontes1': 'Fontes'}
 
 
 # ----------------------------------------------------------------- helpers
@@ -124,15 +125,41 @@ def expand_inputs(src, seen=None):
 
 
 # ----------------------------------------------------------------- build data
+_LINES = {}
+
+
+def written_picture_end(src):
+    """True if file:line names a line of the sources that ends a tikzpicture or circuitikz written in the text."""
+    if not src or ':' not in src:
+        return False
+    f, _, n = src.rpartition(':')
+    if not n.isdigit() or not os.path.exists(os.path.join(HERE, f)):
+        return False
+    if f not in _LINES:
+        _LINES[f] = read(f).split('\n')
+    lines = _LINES[f]
+    k = int(n) - 1
+    return 0 <= k < len(lines) and re.search(r'\\end\{(tikzpicture|circuitikz)\}', lines[k]) is not None
+
+
 def load_aux(part):
     t = read(part + '.aux')
     labels = {}
     for m in re.finditer(r'\\newlabel\{([^}]+)\}\{\{((?:[^{}]|\{[^{}]*\})*)\}\{([^{}]*)\}', t):
         labels.setdefault(m.group(1), (m.group(2), m.group(3)))
     bib = dict(re.findall(r'\\bibcite\{([^}]+)\}\{([^}]+)\}', t))
+    dias = {}
+    for m in re.finditer(r'\\zref@newlabel\{mxd([be])(\d+)\}\{\\posx\{(\d+)\}\\posy\{(\d+)\}\\abspage\{(\d+)\}\\mxfigno\{[^}]*\}'
+                         r'\\mxh\{([\d.]+)pt\}(?:\\mxsrc\{([^}]*)\})?\}', t):
+        if not written_picture_end(m.group(7)):
+            continue          # a picture a package drew for itself (a box frame, an ornament), not one in the text
+        dias.setdefault(int(m.group(2)), {})[m.group(1)] = (int(m.group(3)), int(m.group(4)), int(m.group(5)), float(m.group(6)))
     figs = {}
     for m in re.finditer(r'\\zref@newlabel\{mxf([tbc])(\d+)\}\{\\posx\{(\d+)\}\\posy\{(\d+)\}\\abspage\{(\d+)\}\\mxfigno\{([^}]*)\}\}', t):
         figs.setdefault(int(m.group(2)), {})[m.group(1)] = (int(m.group(3)), int(m.group(4)), int(m.group(5)), m.group(6))
+    for m in re.finditer(r'\\zref@newlabel\{mxf([tbc])(\d+)\}\{\\posx\{(\d+)\}\\posy\{(\d+)\}\\abspage\{(\d+)\}\\mxfigno\{([^}]*)\}\\mxh', t):
+        figs.setdefault(int(m.group(2)), {}).setdefault(m.group(1), (int(m.group(3)), int(m.group(4)), int(m.group(5)), m.group(6)))
+    figs['_dias'] = dias
     return labels, bib, figs
 
 
@@ -172,13 +199,57 @@ def page_size(pdf):
     return float(m.group(1)), float(m.group(2))
 
 
+def lab_labels():
+    """\\propositum -> 'Propositum', \\calculatio -> 'Calculatio et Eventus', ... as defined in parts.tex."""
+    return dict(re.findall(r'\\newcommand\\(\w+)\{\\labpart\{([^}]*)\}\}', read('parts.tex')))
+
+
+def colspec(spec):
+    """A LaTeX column specification reduced to l/c/r letters pandoc understands."""
+    out, i = [], 0
+    while i < len(spec):
+        ch = spec[i]
+        if ch in 'lcr':
+            out.append(ch); i += 1
+        elif ch in 'pmbX' or ch == 'S':
+            out.append('l'); i += 1
+            if i < len(spec) and spec[i] == '{':
+                _, i = arg(spec, i)
+        elif ch in '@!><':
+            i += 1
+            if i < len(spec) and spec[i] == '{':
+                _, i = arg(spec, i)
+        elif ch == '*':
+            n, j = arg(spec, i + 1); inner, j = arg(spec, j)
+            out.extend(colspec(inner) * int(n)); i = j
+        else:
+            i += 1
+    return ''.join(out) or 'l'
+
+
 # ----------------------------------------------------------------- conversion
 class Converter:
     def __init__(self, part, pdf, labels, bib, bibtext, regvals, dests, figs, tw, psize):
         self.part, self.pdf, self.labels, self.bib, self.bibtext = part, pdf, labels, bib, bibtext
         self.regvals, self.dests, self.figs, self.tw, self.psize = regvals, dests, figs, tw, psize
-        self.math, self.fig_counter = [], 0
+        self.math, self.fig_counter, self.dia_counter = [], 0, 0
+        # the colophon is the last page of each Part and is not exported; its seal is not a diagram
+        self.npages = int(re.search(r'Pages:\s+(\d+)', subprocess.run(['pdfinfo', pdf], capture_output=True, text=True).stdout).group(1))
+        self.labs = lab_labels()
+        # pictures outside figures: taller than an ornament, in the main matter, in document order
+        dias = figs.pop('_dias', {})
+        first = min([p for k, p in dests.items() if k.startswith('chapter.') or k.startswith('appendix.')] or [0])
+        if part == 'pars2':
+            first = min([p for k, p in dests.items() if k.startswith('chapter*.')] or [0]) if not first else first
+        self.dias = [v for k, v in sorted(dias.items()) if 'e' in v and v['e'][0] != 0
+                     and v['e'][2] >= first and v['e'][3] > 40 and v['e'][2] < self.npages]
         self.figout = []
+        # left text margin on odd and even pages, from the figure marks (taken at the left of each float box)
+        self.margin = {}
+        for k, v in figs.items():
+            if isinstance(k, int) and 't' in v and v['t'][0]:
+                side = v['t'][2] % 2
+                self.margin[side] = min(self.margin.get(side, v['t'][0]), v['t'][0])
 
     # references -----------------------------------------------------------
     def num(self, key):
@@ -252,6 +323,29 @@ class Converter:
         self.figout.append({'n': k, 'number': num, 'img': img, 'page': page})
         return f'\n\nMXFIGOPEN{k}Z\n\n' + (cap or '') + '\n\nMXFIGCLOSEZ\n\n'
 
+    def diagram(self):
+        """A picture outside a figure (e.g. a graph in an Experimentum), cut from the PDF."""
+        self.dia_counter += 1
+        d = self.dias[self.dia_counter - 1] if self.dia_counter - 1 < len(self.dias) else None
+        img = None
+        if d:
+            # the end mark is taken after the picture box: its page, its baseline (the picture's foot) and the
+            # picture's height. The start mark can fall on the page before when the picture is pushed over a break.
+            (xe, ye, pe, h) = d['e']
+            pw, ph = self.psize
+            sc = DPI / 72.0
+            top = ph - ye * SP_TO_BP - h * 72 / 72.27 - (14 if h > 90 else 5)   # room for tick labels above a graph frame
+            bot = ph - ye * SP_TO_BP + 1                      # the mark sits ~3pt under the foot; stop before the next line
+            left = self.margin.get(pe % 2, min(self.margin.values() or [72 / SP_TO_BP])) * SP_TO_BP - 6
+            name = f'{self.part}-d{self.dia_counter}'
+            os.makedirs(os.path.join(OUT, 'fig'), exist_ok=True)
+            subprocess.run(['pdftoppm', '-f', str(pe), '-l', str(pe), '-r', str(DPI), '-singlefile', '-png',
+                            '-x', str(int(left * sc)), '-y', str(int(top * sc)), '-W', str(int((self.tw + 12) * sc)),
+                            '-H', str(int((bot - top) * sc)), os.path.join(HERE, self.pdf), os.path.join(OUT, 'fig', name)], check=True)
+            img = (SITE_FIG + f'{name}.png', pe)
+        self.diaout.append(img)
+        return f' MXDIAGRAM{len(self.diaout) - 1}Z '
+
     def crop(self, k, pos):
         (xt, yt, pt, _), (xb, yb, pb, _) = pos['t'], pos['b']
         if 'c' in pos and pos['c'][2] == pt:
@@ -299,24 +393,51 @@ class Converter:
                 inner = s[j:be]
                 s = s[:b] + f'\n\nMXOPEN{name}Z\n\nMXTITLE {title} MXTITLEEND\n\n' + inner + '\n\nMXCLOSEZ\n\n' + s[e:]
 
-        s = env_loop(s, 'aeq', 2, lambda o, t, w: f'{t} \\textup{{({w})}}')
-        s = env_loop(s, 'exemplum', 1, lambda o, t: f'Exemplum: {t}')
+        # titles keep the PDF's parts: a small-caps label, a separator, the name in italic, and the author/date or syllabus
+        L = lambda x: f' MXTL {x} MXTLE '
+        N = lambda x: f' MXTN {x} MXTNE '
+        W = lambda x: f' MXTW {x} MXTWE '
+        s = env_loop(s, 'aeq', 2, lambda o, t, w: N(t) + W(f'({w})'))
+        s = env_loop(s, 'exemplum', 1, lambda o, t: L('Exemplum:') + N(t))
 
-        def exp_title(kind, word):
-            def f(o, t, *rest):
-                exp_no[kind] += 1
-                tag = f' [{o}]' if o else ''
-                return f'{word} {self.chap_num + "." if self.chap_num else ""}{exp_no[kind]}: {t}{tag}'
+        def num(kind):
+            exp_no[kind] += 1
+            return f'{self.chap_num}.{exp_no[kind]}' if self.chap_num else ''   # the specimen boxes of the front text are unnumbered
+        s = env_loop(s, 'experimentum', 1, lambda o, t: L(f'Experimentum {num("experimentum")}'.strip()) + ' MXTX ✠ MXTXE ' + N(t)
+                     + (f' MXSYL Syllabus: {o} MXSYLE ' if o else ''), opt_after=True)
+        s = env_loop(s, 'usus', 2, lambda o, t, w: L(f'Usus {num("usus")}'.strip()) + ' MXTX · MXTXE ' + N(t) + f' MXTR {w} MXTRE ')
+        s = env_loop(s, 'opus', 1, lambda o, t: L(f'Opus {num("opus")}'.strip()) + ' MXTX ✠ MXTXE ' + N(t)
+                     + (f' MXSYL Syllabus: {o} MXSYLE ' if o else ''), opt_after=True)
+        s = env_loop(s, 'thomistica', 1, lambda o, t: ' MXTX ✠ MXTXE ' + L('Ratio Thomistica:') + N(t))
+        s = env_loop(s, 'notanda', 0, lambda o: L('Notanda pro Philosopho'))
+        # Theorema, Lemma, Definitio, Scholium and Corollarium share one counter; Postulatum has its own; both
+        # restart with each chapter (a continuation file keeps counting)
+        if getattr(self, 'thm_chap', None) != self.chap_num:
+            self.thm_chap, self.thm_no = self.chap_num, {'theorema': 0, 'postulatum': 0}
+
+        def thm(word, ctr):
+            def f(o):
+                self.thm_no[ctr] += 1
+                n = f'{self.chap_num}.{self.thm_no[ctr]}' if self.chap_num else str(self.thm_no[ctr])
+                return L(f'{word} {n}') + (f' ({o})' if o else '')
             return f
-        s = env_loop(s, 'experimentum', 1, exp_title('experimentum', 'Experimentum'), opt_after=True)
-        s = env_loop(s, 'usus', 2, lambda o, t, w: exp_title('usus', 'Usus')(None, t) + f' ({w})')
-        s = env_loop(s, 'opus', 1, exp_title('opus', 'Opus'), opt_after=True)
-        s = env_loop(s, 'thomistica', 1, lambda o, t: f'Ratio Thomistica: {t}')
-        s = env_loop(s, 'notanda', 0, lambda o: 'Notanda pro Philosopho')
-        for th, word in [('theorema', 'Theorema'), ('postulatum', 'Postulatum'), ('definitio', 'Definitio'),
-                         ('scholium', 'Scholium'), ('lemma', 'Lemma'), ('corollarium', 'Corollarium')]:
-            s = env_loop(s, th, 0, lambda o, word=word: word + (f' ({o})' if o else ''), opt_before=True)
-        s = env_loop(s, 'proof', 0, lambda o: (o or 'Demonstratio'), opt_before=True)
+        # in document order, so the shared counter advances as in the PDF
+        names = {'theorema': 'Theorema', 'postulatum': 'Postulatum', 'definitio': 'Definitio',
+                 'scholium': 'Scholium', 'lemma': 'Lemma', 'corollarium': 'Corollarium'}
+        while True:
+            m = re.search(r'\\begin\{(' + '|'.join(names) + r')\}', s)
+            if not m:
+                break
+            th = m.group(1)
+            f = find_env(s, th)
+            b, bs, be, e = f
+            j = bs
+            o, j2 = arg(s, j, '[', ']')
+            if o is not None:
+                j = j2
+            title = thm(names[th], 'postulatum' if th == 'postulatum' else 'theorema')(o)
+            s = s[:b] + f'\n\nMXOPEN{th}Z\n\nMXTITLE {title} MXTITLEEND\n\n' + s[j:be] + '\n\nMXCLOSEZ\n\n' + s[e:]
+        s = env_loop(s, 'proof', 0, lambda o: L(o or 'Demonstratio'), opt_before=True)
         return s
 
     def commands(self, s):
@@ -326,27 +447,45 @@ class Converter:
         s = replace_cmd(s, 'fs', 2, lambda o, a, b: f'\n\nMXFONS {a}\n\nMXSENSUS {b}\n\n')
         s = replace_cmd(s, 'fonsnote', 2, lambda o, a, b: f'\n\nMXFONS {a}\n\nMXSENSUS {b}\n\n')
         s = replace_cmd(s, 'quaestio', 2, lambda o, a, b: f'\n\nMXQUAESTIO \\emph{{{a}}} {b}\n\n')
-        s = replace_cmd(s, 'initium', 2, lambda o, a, b: a + b)
+        s = replace_cmd(s, 'initium', 2, lambda o, a, b: f'MXINIT{a}MXINITZ{b}MXINSCZ')   # lettrine: drop capital + small caps
         s = replace_cmd(s, 'inpraeparatione', 1, lambda o, n: f'\n\n\\emph{{In praeparatione: this section will be written in Phase {n} of the plan of work.}}\n\n')
         s = replace_cmd(s, 'cite', 1, lambda o, k: 'MXCITE' + (k + '|' + (o or '')).encode('utf-8').hex() + 'Z', opt=True)
         s = replace_cmd(s, 'doi', 1, lambda o, d: f'\\href{{https://doi.org/{d}}}{{doi:{d}}}')
         for c in ('textgreek', 'Rx', 'textup', 'mbox', 'hbox', 'textnormal', 'nolinkurl'):
             s = replace_cmd(s, c, 1, lambda o, x: x)
         for c in ('addcontentsline', 'markboth'):
-            s = replace_cmd(s, c, 3 if c == 'addcontentsline' else 2, lambda o, *a: '')
+            s = replace_cmd(s, c, 3 if c == 'addcontentsline' else 2, lambda o, *a: '{}')
         for c in ('vspace', 'hspace', 'needspace', 'color', 'pagecolor', 'setlength', 'addtocontents', 'enlargethispage',
                   'pgfmathsetmacro', 'renewcommand', 'titleformat', 'setcounter', 'label', 'index'):
-            s = replace_cmd(s, c, 2 if c in ('setlength', 'addtocontents', 'pgfmathsetmacro', 'renewcommand', 'setcounter') else 1, lambda o, *a: '')
-        for lp in ('propositum', 'apparatus', 'modus', 'observationes', 'calculatio', 'cautiones', 'connexio', 'opusmodus', 'materia', 'usura'):
-            word = lp.capitalize()
-            s = re.sub(r'\\' + lp + r'(?![A-Za-z])\s*', f'\n\n\\\\textbf{{{word}.}} ', s)
+            s = replace_cmd(s, c, 2 if c in ('setlength', 'addtocontents', 'pgfmathsetmacro', 'renewcommand', 'setcounter') else 1, lambda o, *a: '{}')
+        s = re.sub(r'\\setlength\s*\\[A-Za-z]+\s*\{[^}]*\}', '{}', s)
+        s = replace_cmd(s, 'linespread', 1, lambda o, *a: '{}')
+        s = replace_cmd(s, 'praerequisita', 1, lambda o, x: f'\n\nMXPRAE {x}\n\n')
+        s = replace_cmd(s, 'captionof', 2, lambda o, kind, x: self.table_caption(x))
+        s = replace_cmd(s, 'caption', 1, lambda o, x: self.table_caption(x), opt=True)
+        for lp, word in self.labs.items():
+            s = re.sub(r'\\' + lp + r'(?![A-Za-z])\s*', lambda m, word=word: f'\n\nMXLAB {word}. MXLABEND ', s)
         s = re.sub(r'\\labpart\{([^}]*)\}', r'\n\n\\textbf{\1.} ', s)
         s = re.sub(r'\\divider\b', '\n\nMXHRZ\n\n', s)
         s = re.sub(r'\\S(?![A-Za-z])\s*', '§', s)
-        s = re.sub(r'\\(fellsc|fell|fraktur|scriptsize|tiny|footnotesize|small|normalsize|large|Large|itshape|upshape|bfseries|'
-                   r'centering|raggedright|raggedleft|noindent|indent|smallskip|medskip|bigskip|par|phantomsection|clearpage|'
-                   r'newpage|selectfont|linebreak|nopagebreak|pagebreak|protect|ignorespaces|null|relax|specimennote|cross)(?![A-Za-z])\s*', ' ', s)
+        # font and layout switches: dropped, leaving {} so that "\\itshape\\color{x}What" cannot become "\\itshapeWhat"
+        s = re.sub(r'\\(fellsc|fell|fraktur|symb|greekfont|scriptsize|tiny|footnotesize|small|normalsize|large|Large|LARGE|huge|Huge|'
+                   r'itshape|upshape|bfseries|mdseries|scshape|rmfamily|sffamily|ttfamily|'
+                   r'centering|raggedright|raggedleft|raggedbottom|noindent|indent|smallskip|medskip|bigskip|par|phantomsection|clearpage|'
+                   r'newpage|selectfont|linebreak|nopagebreak|pagebreak|protect|ignorespaces|null|relax|specimennote|cross|'
+                   r'arraybackslash|leavevmode|endfirsthead|endhead|endfoot|endlastfoot|hfill|vfill|strut|break|newline|allowbreak)(?![A-Za-z])\s*', '{}', s)
+        # spacing commands become spaces (pandoc drops \\quad, \\enspace ... and the space with them)
+        s = re.sub(r'\\(quad|qquad|enspace|enskip|thinspace|negthinspace)(?![A-Za-z])\s*', ' ', s)
+        s = re.sub(r'\\[,;:](?![A-Za-z])', '\u2009', s)
+        s = re.sub(r'\\@|\\-|\\/', '', s)
         return s
+
+    def table_caption(self, x):
+        self.tab_no += 1
+        lab = re.search(r'\\label\{([^}]+)\}', x)
+        num = self.num(lab.group(1)) if lab else (f'{self.chap_num}.{self.tab_no}' if self.chap_num else str(self.tab_no))
+        x = re.sub(r'\\label\{[^}]*\}', '', x)
+        return f'\n\nMXTABCAP Tabula {num}. MXTABCAPEND {x}\n\n'
 
     def set_title(self, short, long):
         self.title, self.short = long, short
@@ -356,12 +495,68 @@ class Converter:
         self.epigraph = {'latin': latin, 'douay': douay, 'citation': cit}
         return ''
 
+    def lists(self, s):
+        self.ol_types = []
+        def en(m):
+            o = m.group(1) or ''
+            t = 'i' if '\\roman' in o else 'I' if '\\Roman' in o else 'a' if '\\alph' in o else 'A' if '\\Alph' in o else '1'
+            self.ol_types.append(t)
+            return '\\begin{enumerate}'
+        s = re.sub(r'\\begin\{enumerate\}(\[[^\]]*\])?', en, s)
+        s = re.sub(r'\\begin\{(itemize|description)\}\[[^\]]*\]', r'\\begin{\1}', s)
+        return s
+
+    def bibliography_env(self, s):
+        f = find_env(s, 'thebibliography')
+        if not f:
+            return s
+        b, bs, be, e = f
+        body = s[bs:be]
+        _, j = arg(body, 0)
+        body = body[j:] if _ is not None else body
+        items = re.split(r'\\bibitem(?:\[[^\]]*\])?\{([^}]+)\}', body)
+        out = []
+        for k in range(1, len(items), 2):
+            key, txt = items[k], items[k + 1]
+            n = self.bib.get(key) or self.other_bib.get(key, '?')
+            out.append(f'\n\nMXBIB {key}|{n} MXBIBEND {txt.strip()}\n\n')
+        return s[:b] + ''.join(out) + s[e:]
+
     def tables(self, s):
         s = re.sub(r'\\begin\{obstab\}\{([^}]*)\}', lambda m: '\\begin{tabular}{' + m.group(1) + '}\\toprule ', s)
-        s = s.replace('\\end{obstab}', '\\\\\\bottomrule\\end{tabular}\n\n\\emph{Specimen readings.}\n\n')
-        s = re.sub(r'\\begin\{tabularx\}\{[^}]*\}\{([^}]*)\}', lambda m: '\\begin{tabular}{' + re.sub(r'[X]', 'l', re.sub(r'>\{[^}]*\}', '', m.group(1))) + '}', s)
-        s = s.replace('\\end{tabularx}', '\\end{tabular}')
-        s = re.sub(r'\\begin\{tabular\}\{([^}]*)\}', lambda m: '\\begin{tabular}{' + re.sub(r'p\{[^}]*\}|>\{[^}]*\}|<\{[^}]*\}|@\{[^}]*\}|!\{[^}]*\}|\|', lambda q: 'l' if q.group(0).startswith('p') else '', m.group(1)) + '}', s)
+        s = s.replace('\\end{obstab}', '\\\\\\bottomrule\\end{tabular}\n\nMXSPEC ' + specimen_note() + ' MXSPECEND\n\n')
+        # every tabular-like environment becomes a plain tabular with a column spec pandoc reads
+        for env in ('tabularx', 'tabular*', 'longtable', 'tabulary', 'tabular'):
+            while True:
+                f = find_env(s, env)
+                if not f:
+                    break
+                b, bs, be, e = f
+                j = bs
+                if env in ('tabularx', 'tabular*', 'tabulary'):
+                    _, j = arg(s, j)                       # width
+                o, j2 = arg(s, j, '[', ']')
+                if o is not None:
+                    j = j2
+                spec, j = arg(s, j)
+                body = s[j:be]
+                if env == 'longtable':
+                    if '\\endfirsthead' in body:            # keep the first head once, drop the repeated one
+                        head, rest = body.split('\\endfirsthead', 1)
+                        body = head + (rest.split('\\endhead', 1)[1] if '\\endhead' in rest else rest)
+                    elif '\\endhead' in body:
+                        head, rest = body.split('\\endhead', 1)
+                        body = head + rest
+                    body = re.sub(r'\\(?:bottomrule|midrule|hline)?\s*\\endfoot', '', body)
+                    body = re.sub(r'\\(?:bottomrule)?\s*\\endlastfoot', '', body)
+                    body = body.replace('\\endfoot', '').replace('\\endlastfoot', '')
+                body = replace_cmd(body, 'multicolumn', 3, lambda o, n, sp, x: x + ' &' * (int(n) - 1) if n.strip().isdigit() else x)
+                body = replace_cmd(body, 'multirow', 3, lambda o, n, w, x: x)
+                body = replace_cmd(body, 'makecell', 1, lambda o, x: x.replace('\\\\', ' '), opt=True)
+                body = re.sub(r'\\cmidrule(\([^)]*\))?\{[^}]*\}', '', body)
+                body = re.sub(r'\\\\\s*\[[^\]]*\]', r'\\\\', body)   # \\[2pt] row ends
+                s = s[:b] + 'MXTABLEOPEN\\begin{mxtabular}{' + colspec(spec or 'l') + '}' + body + '\\end{mxtabular}' + s[e:]
+        s = s.replace('MXTABLEOPEN', '\n\n').replace('{mxtabular}', '{tabular}')
         for env in ('center', 'minipage', 'table', 'flushleft', 'flushright', 'multicols'):
             s = re.sub(r'\\begin\{' + env + r'\}(\[[^\]]*\])?(\{[^}]*\})?', '\n\n', s)
             s = s.replace('\\end{' + env + '}', '\n\n')
@@ -370,7 +565,7 @@ class Converter:
     # whole chapter ---------------------------------------------------------
     def convert(self, src, cid, chap_num):
         self.math, self.title, self.short, self.epigraph, self.chap_num = [], None, None, None, chap_num
-        self.figout = []
+        self.figout, self.tab_no, self.diaout = [], 0, []
         s = src
         # figures first (their captions keep math and refs)
         while True:
@@ -386,26 +581,62 @@ class Converter:
                 if not f:
                     break
                 b, bs, be, e = f
-                s = s[:b] + ' MXDIAGRAMZ ' + s[e:]
+                s = s[:b] + self.diagram() + s[e:]
         s = re.sub(r'\\S(?![A-Za-z])\s*', '§', s)
         s = self.protect_math(s)
         s = self.resolve_refs(s)
+        s = self.quotations(s)
         s = self.commands(s)
+        s = self.bibliography_env(s)
         s = self.boxes(s)
+        s = self.lists(s)
         s = self.tables(s)
         html = subprocess.run(['pandoc', '-f', 'latex', '-t', 'html', '--wrap=none', f'--id-prefix={cid.lower()}-'],
                               input=s, capture_output=True, text=True, check=True).stdout
         return self.post(html, cid)
+
+    def quotations(self, s):
+        """A set-off quotation (a centred minipage) with its attribution, set ragged left in rubric small capitals."""
+        def q(m):
+            body = m.group(1).strip()
+            it = False
+            while True:
+                k = re.match(r'\\(small|footnotesize|itshape|upshape|noindent)\b\s*', body)
+                if not k:
+                    break
+                it = it or k.group(1) == 'itshape'
+                body = body[k.end():]
+            attr = ''
+            a = re.search(r'\\par\s*((?:\\(?:upshape|raggedleft|footnotesize|small|fellsc|noindent)\b\s*|\\color\{rubric\}\s*)+)(.*)$', body, flags=re.S)
+            if a and 'raggedleft' in a.group(1):
+                attr = f'\n\nMXATTR {a.group(2).strip()} MXATTREND\n\n'
+                body = body[:a.start()]
+            centred = '\\centering' in body
+            body = styled_groups(body.replace('\\centering', '').replace('\\linespread{1.25}\\selectfont', ''))
+            kind = ('IT' if it else 'UP') + ('C' if centred else '')
+            return f'\n\n\\begin{{quote}}\nMXQ{kind} {body.strip()}{attr}\n\\end{{quote}}\n\n'
+        return re.sub(r'\\begin\{center\}\s*\\begin\{minipage\}(?:\[[^\]]*\])?\{[^}]*\}(.*?)\\end\{minipage\}\s*\\end\{center\}',
+                      q, s, flags=re.S)
 
     def post(self, h, cid):
         pdfname = self.pdf
         h = re.sub(r'<p>\s*MXOPEN(\w+)Z\s*</p>', lambda m: f'<div class="mx-box mx-{m.group(1)}">', h)
         h = re.sub(r'<p>\s*MXCLOSEZ\s*</p>', '</div>', h)
         h = re.sub(r'<p>\s*MXTITLE (.*?) MXTITLEEND\s*</p>', r'<div class="mx-box-title">\1</div>', h, flags=re.S)
+        for tok, cls in (('TL', 'mx-tlab'), ('TN', 'mx-tname'), ('TW', 'mx-twho'), ('TX', 'mx-tsep'), ('TR', 'mx-tright'), ('SYL', 'mx-syl')):
+            h = re.sub(r'\s*MX' + tok + r' (.*?) MX' + tok + r'E\s*', lambda m, c=cls: f' <span class="{c}">{m.group(1)}</span> ', h, flags=re.S)
+        h = re.sub(r'(<div class="mx-box-title">)\s+', r'\1', h)
+        h = re.sub(r'\s+</div>', '</div>', h)
         h = re.sub(r'<p>\s*MXFONS (.*?)</p>', r'<p class="mx-fons"><span class="mx-lbl">Fons.</span> \1</p>', h, flags=re.S)
         h = re.sub(r'<p>\s*MXSENSUS (.*?)</p>', r'<p class="mx-sensus"><span class="mx-lbl">Sensus.</span> \1</p>', h, flags=re.S)
         h = re.sub(r'<p>\s*MXQUAESTIO (.*?)</p>', r'<p class="mx-quaestio">\1</p>', h, flags=re.S)
         h = re.sub(r'<p>\s*MXHRZ\s*</p>', '<hr class="mx-divider">', h)
+        h = re.sub(r'<p>(\s*)MXINIT(.*?)MXINITZ(.*?)MXINSCZ', r'<p class="mx-initp">\1<span class="mx-init" aria-hidden="true">\2</span><span class="mx-initsc"><span class="mx-sr">\2</span>\3</span>', h, flags=re.S)
+        h = re.sub(r'MXINIT(.*?)MXINITZ(.*?)MXINSCZ', r'<span class="mx-init" aria-hidden="true">\1</span><span class="mx-initsc"><span class="mx-sr">\1</span>\2</span>', h, flags=re.S)
+        h = re.sub(r'<blockquote>\s*<p>\s*MXQ(IT|UP)(C?) ', lambda m: f'<blockquote class="mx-quote{" mx-q-it" if m.group(1) == "IT" else ""}{" mx-q-c" if m.group(2) else ""}">\n<p>', h)
+        h = re.sub(r'MXGS([a-z-]+)Z\s?', lambda m: '<span class="' + ' '.join('mx-g-' + c for c in m.group(1).split('-')) + '">', h)
+        h = re.sub(r'\s?MXGEZ', '</span>', h)
+        h = re.sub(r'<p>\s*MXATTR (.*?) MXATTREND\s*</p>', r'<p class="mx-attr">\1</p>', h, flags=re.S)
         figmap = {f['n']: f for f in self.figout}
 
         def fig_open(m):
@@ -416,7 +647,35 @@ class Converter:
         h = re.sub(r'<p>\s*MXFIGOPEN(\d+)Z\s*</p>', fig_open, h)
         h = re.sub(r'<!--link:(.*?)-->(.*?)<p>\s*MXFIGCLOSEZ\s*</p>', lambda m: m.group(2) + ' ' + m.group(1) + '</figcaption></figure>', h, flags=re.S)
         h = re.sub(r'(<!--fig\d+-->)(.*?)<p>\s*MXFIGCLOSEZ\s*</p>', lambda m: m.group(2) + '</figcaption></figure>', h, flags=re.S)
-        h = h.replace('MXDIAGRAMZ', f'<span class="mx-diagram">[diagram: see the PDF]</span>')
+        def dia(m):
+            d = self.diaout[int(m.group(1))]
+            if not d:
+                return '<span class="mx-diagram">[diagram: see the PDF]</span>'
+            return (f'<span class="mx-dia"><img src="{d[0]}" alt="Diagram" loading="lazy">'
+                    f'<a class="mx-pdf" href="{SITE_PDF}{pdfname}#page={d[1]}" target="_blank" rel="noopener">PDF p. {d[1]}</a></span>')
+        h = re.sub(r'<p>\s*MXDIAGRAM(\d+)Z\s*</p>', lambda m: '<p class="mx-dia-p">' + dia(m) + '</p>', h)
+        h = re.sub(r'MXDIAGRAM(\d+)Z', dia, h)
+        h = re.sub(r'<p>\s*MXSPEC (.*?) MXSPECEND\s*</p>', r'<p class="mx-spec">\1</p>', h, flags=re.S)
+        h = re.sub(r'<p>\s*MXPRAE (.*?)</p>', r'<p class="mx-prae"><span class="mx-lbl">Praerequisita.</span> <em>\1</em></p>', h, flags=re.S)
+        h = re.sub(r'MXLAB (.*?) MXLABEND\s*', r'<span class="mx-lbl mx-lab">\1</span> ', h)
+        h = re.sub(r'<p>\s*MXTABCAP (.*?) MXTABCAPEND\s*(.*?)</p>', r'<p class="mx-tabcap"><span class="mx-lbl">\1</span> \2</p>', h, flags=re.S)
+        h = re.sub(r'<p>\s*MXBIB ([^|]+)\|(\S+) MXBIBEND\s*(.*?)</p>', lambda m: f'<p class="mx-bibitem" id="bib-{escape(m.group(1))}"><span class="mx-bibno">[{m.group(2)}]</span> {m.group(3)}</p>', h, flags=re.S)
+        # numbered lists as in the PDF (i., ii., ... where the source says so)
+        types = iter(getattr(self, 'ol_types', []))
+        h = re.sub(r'<ol(?=[ >])', lambda m: f'<ol type="{next(types, "1")}"', h)
+        # footnotes: shown where they are referenced (tap or hover), not collected at the end
+        notes = {}
+        fn = re.search(r'<(?:aside|section) id="[^"]*footnotes"[^>]*>(.*?)</(?:aside|section)>', h, flags=re.S)
+        if fn:
+            for m in re.finditer(r'<li id="([^"]+)"[^>]*>(.*?)</li>', fn.group(1), flags=re.S):
+                body = re.sub(r'<a href="#[^"]*" class="footnote-back"[^>]*>.*?</a>', '', m.group(2), flags=re.S)
+                notes[m.group(1)] = re.sub(r'^\s*<p>|</p>\s*$', '', body.strip())
+            h = h[:fn.start()] + h[fn.end():]
+        def fnref(m):
+            nid, num = m.group(1), m.group(2)
+            return (f'<span class="mx-fn"><button type="button" class="mx-fnref" aria-expanded="false" aria-label="Note {num}">{num}</button>'
+                    f'<span class="mx-fnbody" role="note"><span class="mx-fnnum">{num}</span> {notes.get(nid, "")}</span></span>')
+        h = re.sub(r'<a href="#([^"]+)" class="footnote-ref"[^>]*><sup>(\d+)</sup></a>', fnref, h)
 
         def cite(m):
             keys, opt = bytes.fromhex(m.group(1)).decode('utf-8').split('|', 1)
@@ -449,7 +708,8 @@ class Converter:
                 plain = re.sub('<[^>]+>', '', title)
                 plain = re.sub(r'\\\((.*?)\\\)', lambda q: re.sub(r'\\[A-Za-z]+\s*|[{}]', '', q.group(1)), plain)  # \(c\) -> c
                 secs.append({'id': sid, 'title': (label + '  ' if label else '') + plain})
-                return f'<h3 id="{sid}">{(label + " ") if label else ""}{title}</h3>'
+                no = ('<span class="mx-secno">§ ' + label + '.</span> ') if label else ''
+                return f'<h3 id="{sid}">{no}{title}</h3>'
             return f'<h{int(lvl) + 2} id="{sid}">{title}</h{int(lvl) + 2}>'
         h = re.sub(r'<h([1-4])([^>]*)>(.*?)</h\1>', sec, h, flags=re.S)
         if '??' in re.sub(r'<[^>]+>', '', h):
@@ -469,23 +729,55 @@ def inline_html(tex, plain=False):
 
 # ----------------------------------------------------------------- driver
 def bibliography():
-    """key -> plain-text reference, for citation tooltips."""
+    """key -> plain-text reference, for citation tooltips (pandoc renders the TeX: quotes, accents, ψ, etc.)."""
     src = strip_comments(read('bib.tex'))
+    items = re.findall(r'\\bibitem(?:\[[^\]]*\])?\{([^}]+)\}(.*?)(?=\\bibitem|\\end\{thebibliography\})', src, flags=re.S)
+    doc = '\n\n'.join(f'MXKEY{n}Z ' + re.sub(r'\\doi\{([^}]*)\}', r'doi: \\verb|\1|', t.strip()) for n, (k, t) in enumerate(items))
+    plain = subprocess.run(['pandoc', '-f', 'latex', '-t', 'plain', '--wrap=none'], input=doc,
+                           capture_output=True, text=True, check=True).stdout
+    found = dict(re.findall(r'MXKEY(\d+)Z\s*(.*?)(?=\n\s*MXKEY\d+Z|\Z)', plain, flags=re.S))
     out = {}
-    for m in re.finditer(r'\\bibitem(?:\[[^\]]*\])?\{([^}]+)\}(.*?)(?=\\bibitem|\\end\{thebibliography\})', src, flags=re.S):
-        t = m.group(2)
-        t = re.sub(r'\$\\rightarrow\$', '→', t)
-        t = re.sub(r'\\(emph|textit|textsc|textbf|url|nolinkurl)\{([^}]*)\}', r'\2', t)
-        t = re.sub(r'\\href\{[^}]*\}\{([^}]*)\}', r'\1', t)
-        t = re.sub(r'\\[a-zA-Z]+\s*|[{}~]', lambda q: ' ' if q.group(0) == '~' else '', t)
-        out[m.group(1)] = re.sub(r'\s+', ' ', t).strip()
+    for n, (k, t) in enumerate(items):
+        out[k] = re.sub(r'\s+', ' ', found.get(str(n), t)).strip()
     return out
 
 
+GROUP_STYLE = {'itshape': 'it', 'small': 'sm', 'footnotesize': 'fsm', 'large': 'lg', 'Large': 'xl', 'fell': 'fell',
+               'fellsc': 'sc', 'upshape': 'up', 'scshape': 'sc'}
+
+
+def styled_groups(t):
+    """{\\fell\\large\\color{rubric} text} and the like -> MXGS<classes>Z text MXGEZ (spans on the site)."""
+    out, i = [], 0
+    while True:
+        m = re.compile(r'\{((?:\\(?:' + '|'.join(GROUP_STYLE) + r')\b\s*|\\color\{(?:rubric|faded)\}\s*)+)').search(t, i)
+        if not m:
+            out.append(t[i:]); return ''.join(out)
+        depth, j = 1, m.end()
+        while j < len(t) and depth:
+            depth += {'{': 1, '}': -1}.get(t[j], 0) if t[j - 1] != '\\' else 0
+            j += 1
+        cls = [GROUP_STYLE[w] for w in re.findall(r'\\(\w+)', m.group(1)) if w in GROUP_STYLE]
+        cls += re.findall(r'\\color\{(\w+)\}', m.group(1))
+        out.append(t[i:m.start()] + f'MXGS{"-".join(cls)}Z ' + t[m.end():j - 1] + ' MXGEZ')
+        i = j
+
+
+def specimen_note():
+    """The wording of \\specimennote, read from parts.tex so the site says what the PDF says."""
+    m = re.search(r'\\newcommand\\specimennote\{.*?\\color\{faded\}(.*?)\}\\par\}', read('parts.tex'))
+    return m.group(1).strip() if m else 'Specimen readings (illustrative).'
+
+
 def chapters_of(part):
+    """The text files of a Part in reading order: the front text (Proœmium / Admonitio), the main matter,
+    and, in Pars Prima, the Fontes."""
     master = strip_comments(read(part + '.tex'))
     main = master.split('\\startmainmatter', 1)[1]
-    return [f for f in re.findall(r'\\input\{([^}]+)\}', main) if f not in SKIP_FILES and f != 'fontes1' and f != 'fontes2']
+    front = strip_comments(read('front1.tex' if part == 'pars1' else 'front2.tex'))
+    lead = [f for f in re.findall(r'\\input\{([^}]+)\}', front) if f in ('proem', 'admonitio')]
+    body = [f for f in re.findall(r'\\input\{([^}]+)\}', main) if f not in SKIP_FILES]
+    return lead + body
 
 
 def phase_status():
@@ -515,6 +807,7 @@ def main():
         out['parts'].append({'part': part, 'name': pname, 'pdf': pdf})
         chap_counter = 0
         app_counter = 0
+        conv.dia_counter = 0
         for f in chapters_of(part):
             src = expand_inputs(strip_comments(read(f + '.tex')), {f})
             numbered = '\\caput' in src
@@ -561,7 +854,7 @@ def main():
                     if words and all(w in txt for w in words):
                         page = pg; break
             label = (f'Caput {cnum}' if part == 'pars1' and cnum else f'Appendix {cnum}' if cnum and cnum != 'Ep' else
-                     'Epilogus' if cnum == 'Ep' else title)
+                     'Epilogus' if cnum == 'Ep' else FRONT_LABEL.get(f, title))
             words = len(re.findall(r'[A-Za-zÀ-ÿ]{2,}', re.sub(r'<[^>]+>|\\\(.*?\\\)', ' ', html)))
             out['chapters'].append({
                 'id': cid, 'part': part, 'file': f'{f}.tex', 'label': label, 'number': cnum,
@@ -570,6 +863,9 @@ def main():
                 'pdf': pdf, 'pdf_page': page, 'sections': secs,
                 'figures': len(conv.figout), 'words': words, 'html': html})
             print(f'{part} {label:14s} {title[:50]:50s} {words:6d} words, {len(secs):2d} sections, {len(conv.figout):2d} figures')
+        if conv.dia_counter != len(conv.dias):
+            raise SystemExit(f'{part}: {conv.dia_counter} diagrams outside figures in the sources, {len(conv.dias)} recorded '
+                             f'in the PDF, on pages {[d["e"][2] for d in conv.dias][:40]}')
     with open(os.path.join(OUT, 'mensura_text.json'), 'w', encoding='utf-8') as fh:
         json.dump(out, fh, ensure_ascii=False)
     print(f'web_export: {len(out["chapters"])} chapters -> {os.path.relpath(OUT, HERE)}/mensura_text.json')
