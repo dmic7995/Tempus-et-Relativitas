@@ -42,7 +42,7 @@
 * **Successive Duration vs. Spatialized "Block" Metaphors:**
   * In pre-1955 Scholastic natural philosophy—and in *Mensura, Numerus, Pondus*—real physical becoming and temporal succession are not erased by representing worldlines or intervals in a four-dimensional mathematical manifold (*ens rationis* / geometric representation vs. real physical succession).
 * **Alignment with Urbano (1926) & *Cursus*:**
-  * Cross-references Fr. Luis Urbano's *Einstein y Santo Tomás* (1926) and connects with the *Cursus* natural philosophy and *Biologia et Psychologia* (*De potentiis* and composite principles) framework so geometric invariants and physical operations are kept in proper order alongside substance, accident, and *actus*/*potentia*.
+  * Cross-references Fr. Luis Urbano's *Einstein y Santo Tomás* (1926) and connects with the *Cursus* natural philosophy and *Biologia et Psychologia* (*De potentiis* and composite principles) framework so physical metrics and operational definitions are kept in proper order alongside substance, accident, and *actus*/*potentia*.
 
 ---
 
@@ -55,7 +55,7 @@ Building on relativistic kinematics, Minkowski reformulated space and time throu
 The sign of $ds^2$ partitions spacetime separations into timelike, lightlike, and spacelike regions bounded by the light-cone, while four-vectors such as $U^\mu = dx^\mu/d\tau$ and four-momentum $p^\mu$ express dynamical conservation and mass-shell invariance ($p_\mu p^\mu = -m^2c^2$) compactly. In *Mensura, Numerus, Pondus*, this formalism is treated as a powerful mathematical instrument of physical physics whose physical meaning depends on the concrete physical quantities and causal relations it models.
 
 ### §5.3 — *Scholion Thomisticum* on Spacetime & Successive Reality (Pre-1955)
-From the perspective of pre-1955 Catholic and Thomistic philosophy—including Fr. Luis Urbano's *Einstein y Santo Tomás* (1926)—a four-dimensional geometric representation of intervals and worldlines does not turn successive physical duration into a static, non-successive reality. Mathematical modeling abstracts from actualized succession and material change; preserving the distinction between mathematical/geometric representation and real physical change (*mensura* vs. *esse*) keeps the philosophical reading of relativity clear and disciplined.
+From the perspective of pre-1955 Catholic and Thomistic philosophy—including Fr. Luis Urbano's *Einstein y Santo Tomás* (1926) and the *Cursus* (*Biologia et Psychologia* on composite principles and *De potentiis*, alongside *Natural Philosophy* and the earlier *Mensura* chapters)—a four-dimensional geometric representation of intervals and worldlines is read with the same steady continuity as the preceding chapters, without turning successive physical duration into a static, non-successive reality. Mathematical modeling abstracts from actualized succession and material change; preserving the distinction between mathematical/geometric representation and real physical change (*mensura* vs. *esse*) keeps the philosophical reading of relativity clear and disciplined.
 
 ---
 
