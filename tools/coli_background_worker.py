@@ -204,6 +204,9 @@ def main():
             time.sleep(60)
             continue
         t0 = time.time()
+        # say what we are on before the (slow) model call, so a watcher can tell working from stopped
+        save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "asking", "asking_id": key, "asking_index": idx,
+                        "asking_since": now(), "active_model": model, "pid": os.getpid()})
         if est_tokens > ctl["max_prompt_tokens"]:
             v, reason, reply, el = "LONG", f"~{int(est_tokens)} tokens, over the local limit: cloud review", "", 0.0
         else:
