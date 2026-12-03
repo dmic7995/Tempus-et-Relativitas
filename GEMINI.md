@@ -15,6 +15,14 @@ This repository hosts the modular **Tempus et Relativitas** project (*Mensura, N
 5. **The treatise text on the site is generated, not written.** The reader's *Mensura, Numerus, Pondus* chapters come from `treatise/web_export.py`, which converts the LaTeX sources after each build (figures cut from the typeset PDF). Never type chapter summaries, equations or text for the treatise into `docs/app.js`; change the `.tex` sources and the site follows.
 6. **Drafts for Claude** (e.g. `treatise/phaseNN_draft.md`) go on a branch and in a pull request like everything else. They never change the chapter files themselves.
 
+## Where Gemini works: agy, in its own folder
+- **Use the Antigravity CLI (`agy`) for all repository work, started in `~/Tempus-gemini`** (a git worktree of this repository on Daniel's Mac). The Gemini web app's GitHub tool returns only a file's ID, not its text, so work done through it describes files it has not read. It is not to be used for reading or changing this repository.
+- **Never work in `~/Tempus-et-Relativitas`.** That folder belongs to the local triage worker (`tools/coli_background_worker.py`), which reads `data/book_data.json` and the ledger files there while it runs; switching branches or editing files there changes its queue under it.
+- **Start each session from the latest `main`:** `git fetch origin`, then `git checkout -b gemini/<topic> origin/main`.
+- **Check access before a task:** print the first lines of `treatise/ch05.tex` and `git log -1 --oneline`. The file opens with `\caput{The General Theory of Relativity}`; if anything else comes back, stop.
+- **Quote only what you have read in this folder.** Every section title, label, quotation and page given in a draft must be copied from the files, not from memory.
+- If git cannot write from inside `agy` (the worktree's git data lives in `~/Tempus-et-Relativitas/.git`), say so and leave the commit and push to Daniel.
+
 ## Ground Rules
 1. **Catholic Sources:** Use pre-1955 editions and traditional Thomist sources only. Never invent citations, page numbers, or Latin quotations.
 2. **Modular Edits Only:** Never rewrite the entire `book_data.json` or full site HTML by hand. Work per-article (`INTRO`, `C1P`, `C1A1–C1A6`, `C2P`, `C2A1–C2A6`, `C3P`, `C3A1–C3A6`, `APENDICE`, `AP1–AP9`) or per-phase (`Phase 0–26`).
