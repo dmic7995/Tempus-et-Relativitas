@@ -1,0 +1,14 @@
+{
+  "about": "Phrase tags for tools/rate_log.py: each observation records which tags its Spanish or English text matches, so rates can be compared by kind of text. Python regular expressions, case-insensitive. Add tags freely; ids must stay stable once used.",
+  "tags": [
+    {"id": "latin", "label": "Latin passage", "pattern": "\\b(dicendum|quod|sicut|enim|autem|ergo|secundum|utrum|videtur)\\b"},
+    {"id": "greek", "label": "Greek letters", "pattern": "[\\u0370-\\u03ff\\u1f00-\\u1fff]"},
+    {"id": "formula", "label": "Formula or equation", "pattern": "[=+\\u00d7\\u221a\\u222b\\u2202\\u2264\\u2265]|\\b[vtcxyz]\\s*[\\u00b2\\u00b3^]"},
+    {"id": "quotation", "label": "Quotation marks", "pattern": "[\\u00ab\\u00bb\\u201c\\u201d]"},
+    {"id": "note_call", "label": "Footnote call", "pattern": "\\[\\d+\\]"},
+    {"id": "citation", "label": "Page or article reference", "pattern": "\\b(p\\u00e1gs?\\.|pp?\\.|cap\\.|art\\.|q\\.|lect\\.|t\\.\\s?[IVX])"},
+    {"id": "aquinas", "label": "St Thomas named", "pattern": "Santo Tom\\u00e1s|St\\.? Thomas|Ang\\u00e9lico|Summa|S\\.\\s?Th"},
+    {"id": "einstein", "label": "Einstein named", "pattern": "\\bEinstein\\b"},
+    {"id": "foreign_title", "label": "French or German title", "pattern": "\\b(Th\\u00e9orie|principe|physique|Grundlagen|Relativit\\u00e4t\\w*|Raum|Zeit)\\b"}
+  ]
+}
