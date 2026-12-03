@@ -9,6 +9,16 @@ What it never does: write data/book_data.json, run git, or start or kill a model
 Rewriting the flagged items is done afterwards, with scan_recertify.py and Claude's check
 (PARALLEL_HANDOFF.md, L3/L4), before anything enters book_data.json.
 
+Which segments: the worker builds its queue from the repository's own records each loop
+(worker_plan.json shows it):
+  - only sections whose structure is sound in scan_report.json (state "minor" or "clean");
+    "restructure" sections are left until their U-phase rebuilds them from the scan;
+  - the minor sections of U16 first, then the clean sections, in book order;
+  - not a section in the scope of a ledger phase someone has claimed (urbano_phases.json
+    claimed_by), and not an item marked claimed_by "claude-cloud";
+  - an item is triaged again if its Spanish or English has changed since its verdict.
+  worker_control.json may set "sections": [...] to override the order, or "skip_sections".
+
 Files (under data/recertification/ unless stated):
   worker_control.json   {"paused": false, "emit_every_n": 25, "max_prompt_tokens": 1800, "model": "",
                          "reply": "word" (OK/FLAG only, fastest) or "reason" (adds a short reason)}
@@ -21,6 +31,7 @@ Run:  python3 tools/coli_background_worker.py            (loops; pause via worke
 Server: start the model with colibri first (it serves an OpenAI API on 127.0.0.1:8000).
 """
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -36,6 +47,9 @@ RECERT = REPO / "data" / "recertification"
 CONTROL = RECERT / "worker_control.json"
 PROGRESS = RECERT / "worker_progress.json"
 STATE = RECERT / "triage_state.json"
+PLAN = RECERT / "worker_plan.json"
+SCAN = RECERT / "scan_report.json"
+LEDGER = REPO / "data" / "urbano_phases.json"
 RAW = REPO / "data" / "staging" / "raw" / "TRIAGE"
 API = os.environ.get("COLI_API", "http://127.0.0.1:8000")
 
@@ -97,6 +111,41 @@ def items(book):
             if isinstance(it, dict):
                 n += 1
                 yield n, f"{sid}:{i}", sid, i, it
+
+
+def text_hash(it):
+    return hashlib.sha1(((it.get("es") or "") + "\x00" + (it.get("en") or "")).encode("utf-8")).hexdigest()[:12]
+
+
+def build_plan(book, ctl):
+    """The ordered segments to triage, from scan_report.json and the ledger."""
+    scan = {a["id"]: a for a in (load(SCAN, {}).get("articles") or [])}
+    ledger = load(LEDGER, {}).get("phases") or []
+    claimed, phase_of = {}, {}
+    for ph in ledger:
+        book_scope = (ph.get("scope") or {}).get("book") or []
+        for sid in book_scope:
+            phase_of.setdefault(sid, ph.get("phase"))
+            if ph.get("claimed_by") and ph.get("status") != "Done":
+                claimed[sid] = f'{ph.get("phase")} claimed by {ph.get("claimed_by")}'
+    order = [sid for sid, *_ in dict.fromkeys((sid,) for _, _, sid, _, _ in items(book))]
+    u16 = next(((ph.get("scope") or {}).get("book") or [] for ph in ledger if ph.get("phase") == "U16"), [])
+    skip = set(ctl.get("skip_sections") or [])
+    segs = []
+    for sid in order:
+        st = (scan.get(sid) or {}).get("state")
+        why = ("skipped in worker_control.json" if sid in skip else claimed.get(sid) or
+               (f"restructure first ({phase_of.get(sid, 'its phase')})" if st == "restructure" else
+                None if st in ("minor", "clean") else "no scan grade"))
+        segs.append({"section": sid, "state": st, "phase": phase_of.get(sid) or ("U16" if sid in u16 else ""),
+                     "eligible": why is None, "why_not": why or ""})
+    rank = {sid: i for i, sid in enumerate(ctl.get("sections") or [])}
+    elig = [g for g in segs if g["eligible"]]
+    elig.sort(key=lambda g: (0, rank[g["section"]]) if g["section"] in rank else
+              (1, 0 if g["state"] == "minor" else 1, order.index(g["section"])))
+    for n, g in enumerate(elig):
+        g["order"] = n + 1
+    return elig, [g for g in segs if not g["eligible"]]
 
 
 def plain(t):
@@ -173,21 +222,34 @@ def main():
         if book is None:
             time.sleep(30)
             continue
-        todo, total, counts = None, 0, {}
+        elig, held = build_plan(book, ctl)
+        by_sec = {}
         for idx, key, sid, i, it in items(book):
-            total += 1
-            v = state.get(key, {}).get("verdict")
-            if v:
-                counts[v] = counts.get(v, 0) + 1
-            elif todo is None and (it.get("es") or "").strip() and (it.get("en") or "").strip() \
-                    and it.get("claimed_by") != "claude-cloud":
-                todo = (idx, key, sid, i, it)
-        base = {"total_items": total, "triaged": sum(counts.values()), "counts": counts,
-                "writes_book_data": False, "updated_at": now()}
+            by_sec.setdefault(sid, []).append((idx, key, sid, i, it))
+        total = sum(len(v) for v in by_sec.values())
+        todo, counts, queue, qdone = None, {}, [], 0
+        for g in elig:
+            g["items"] = g["triaged"] = 0
+            for idx, key, sid, i, it in by_sec.get(g["section"], []):
+                if not ((it.get("es") or "").strip() and (it.get("en") or "").strip()) or it.get("claimed_by") == "claude-cloud":
+                    continue
+                g["items"] += 1
+                queue.append(key)
+                rec = state.get(key)
+                if rec and rec.get("hash") in (None, text_hash(it)):
+                    g["triaged"] += 1
+                    qdone += 1
+                    counts[rec["verdict"]] = counts.get(rec["verdict"], 0) + 1
+                elif todo is None:
+                    todo = (idx, key, sid, i, it)
+        save(PLAN, {"updated_at": now(), "segments": elig, "held_back": held, "queue": queue})
+        base = {"total_items": total, "queue_total": len(queue), "queue_done": qdone,
+                "triaged": sum(counts.values()), "counts": counts,
+                "segments": [g["section"] for g in elig], "writes_book_data": False, "updated_at": now()}
         if todo is None:
             if pending:
                 emit(pending, pending[-1]["model"]); pending = []
-            save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "complete", "local_cursor_index": total})
+            save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "complete", "local_cursor_index": total, "queue_position": len(queue)})
             if args.once:
                 return 0
             time.sleep(300)
@@ -221,13 +283,14 @@ def main():
             el = round(time.time() - t0, 1)
             v, reason = verdict(reply)
             durations = (durations + [el])[-20:]
-        rec = {"key": key, "section": sid, "seq": i, "pg": it.get("pg"), "verdict": v, "reason": reason,
+        rec = {"key": key, "section": sid, "seq": i, "pg": it.get("pg"), "verdict": v, "reason": reason, "hash": text_hash(it),
                "reply": reply[:200], "sec": el, "model": model, "at": now()}
         state[key] = rec
         save(STATE, state)
         counts[v] = counts.get(v, 0) + 1
         avg = round(sum(durations) / len(durations), 1) if durations else None
         save(PROGRESS, {**base, "status": "running", "triaged": sum(counts.values()), "counts": counts,
+                        "queue_done": qdone + 1, "queue_position": qdone + 1,
                         "local_cursor_index": idx, "local_cursor_id": key, "active_model": model,
                         "last_elapsed_sec": el, "rolling_avg_sec_per_para": avg,
                         "est_paras_per_hour": round(3600 / avg, 1) if avg else None})

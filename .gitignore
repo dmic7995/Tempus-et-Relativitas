@@ -7,3 +7,4 @@ data/recertification/worker_control.json
 data/recertification/worker_progress.json
 data/recertification/triage_state.json
 data/recertification/*.json.tmp
+data/recertification/worker_plan.json
