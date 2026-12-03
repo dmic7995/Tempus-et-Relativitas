@@ -8,56 +8,45 @@
 ## 1. Phase Identification, Ledger Alignment & Workflow Rules
 * **Ledger Position:** Phase 9 in `data/mensura_phases.json` (*General Relativity & Gravitation* / *Pars Prima · Cap. VI*, weight `20`, status `Planned` pending Claude review and final `"Done"` sign-off).
 * **Adjacent Treatise Phases:** Follows Phase 8 (*Caput V: Minkowski Spacetime & Four-Geometry*, `treatise/ch05.tex` / `treatise/phase08_draft.md`) and precedes Phase 10 (*Caput VII: Planck & Quantum of Action (1900)*, `treatise/ch07.tex` / `treatise/phase10_draft.md`).
-* **Primary Treatise & Apparatus Files:**
-  * `treatise/ch06.tex` — Chapter VI treatise prose covering the equivalence principle, curved spacetime geometry, field equations, classical tests, and relativistic cosmology, paired with philosophical scholia.
-  * `treatise/ch05.tex` & `treatise/ch07.tex` — upstream bridge from four-dimensional spacetime intervals and downstream transition to quantum action.
-  * `treatise/appchron.tex` & `treatise/apptheorems.tex` — chronological milestones (1907–1917 and subsequent classical tests/cosmology) and formal propositions/scholia.
-  * `data/mensura_phases.json`, `data/urbano_status.json` & `data/book_data.json` — ledger tracking and alignment with Fr. Luis Urbano, O.P., *Einstein y Santo Tomás* (1926).
-* **Governing Workflow Rules (`treatise/PHASE_REVIEW_RULE.md` & `PARALLEL_HANDOFF.md`):**
-  1. Gemini performs information gathering and initial drafting across repository sources and context.
-  2. Claude reviews, checks, and augments/expands the draft before final `"Done"` sign-off.
-  3. All theological and philosophical commentary uses strictly **pre-1955 Catholic/Scholastic sources**, with **zero study questions** and **zero commercial/buy-sell language**.
+* **Primary Treatise & Apparatus Files:** `treatise/ch06.tex` (Chapter VI treatise prose and scholia), `treatise/ch05.tex` and `treatise/ch07.tex` (adjacent chapter transitions), `treatise/appchron.tex` and `treatise/apptheorems.tex` (chronology and formal propositions/scholia), `data/mensura_phases.json`, `data/urbano_status.json`, and `data/book_data.json` (ledger tracking and alignment with Fr. Luis Urbano, O.P., *Einstein y Santo Tomás*, 1926).
+* **Governing Workflow Rules (`treatise/PHASE_REVIEW_RULE.md` & `PARALLEL_HANDOFF.md`):** Gemini gathers information and drafts initial phase text across available sources; Claude checks, verifies, and augments/expands the draft before any `"Done"` marker is assigned; all theological and philosophical commentary uses strictly **pre-1955 Catholic/Scholastic sources**, with **zero study questions** and **zero commercial/buy-sell language**.
 
 ---
 
 ## 2. Gravitational, Geometric & Cosmological Scope (Pre-1955 Grounding)
-* **Principle of Equivalence & Geodesic Motion:**
-  * Local indistinguishability of uniform acceleration and homogeneous gravitational fields, leading to free-fall trajectories modeled along geodesics in a curved metric manifold:
-    $$\frac{d^2x^\mu}{d\tau^2} + \Gamma^\mu_{\alpha\beta}\frac{dx^\alpha}{d\tau}\frac{dx^\beta}{d\tau} = 0$$
-* **Einstein Field Equations & Stress–Energy Coupling:**
-  * Relates spacetime curvature (Ricci tensor $R_{\mu\nu}$, scalar curvature $R$, metric $g_{\mu\nu}$, and cosmological term $\Lambda$) to the energy–momentum tensor $T_{\mu\nu}$:
-    $$R_{\mu\nu} - \frac{1}{2}g_{\mu\nu}R + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu}$$
-* **Schwarzschild Geometry & Classical Tests:**
-  * Static spherically symmetric exterior metric around a non-rotating mass $M$:
-    $$ds^2 = -\left(1 - \frac{2GM}{c^2r}\right)c^2dt^2 + \left(1 - \frac{2GM}{c^2r}\right)^{-1}dr^2 + r^2d\Omega^2$$
-  * Classical tests in the pre-1955 literature: perihelion precession of Mercury, gravitational deflection of starlight, and gravitational redshift.
-* **Relativistic Cosmology (Pre-1955):**
-  * Early relativistic cosmological models from Einstein (1917) and de Sitter through Friedmann and Lemaître, evaluated against observational and philosophical constraints.
+When physics moves from uniform inertial frames and invariant four-dimensional intervals into gravitation, the central question concerns how ponderable bodies move and how gravitational fields relate to geometry and cause. In the pre-1955 trajectory of *Mensura, Numerus, Pondus*, the local equivalence between uniform acceleration and a homogeneous gravitational field motivates describing free-fall motion along geodesics in a curved metric manifold, governed by:
+$$\frac{d^2x^\mu}{d\tau^2} + \Gamma^\mu_{\alpha\beta}\frac{dx^\alpha}{d\tau}\frac{dx^\beta}{d\tau} = 0$$
+
+Extending this geometric framework to extended mass-energy distributions leads to Einstein's field equations, where spacetime curvature—expressed through the Ricci tensor $R_{\mu\nu}$, scalar curvature $R$, metric tensor $g_{\mu\nu}$, and cosmological term $\Lambda$—is coupled to the stress–energy tensor $T_{\mu\nu}$:
+$$R_{\mu\nu} - \frac{1}{2}g_{\mu\nu}R + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu}$$
+
+For a static, spherically symmetric exterior region outside a non-rotating gravitating mass $M$, the Schwarzschild line element specifies the metric intervals in coordinates $(t, r, \theta, \phi)$:
+$$ds^2 = -\left(1 - \frac{2GM}{c^2r}\right)c^2dt^2 + \left(1 - \frac{2GM}{c^2r}\right)^{-1}dr^2 + r^2d\Omega^2$$
+
+Within the pre-1955 horizon, these equations are tested against empirical measurements—such as the perihelion advance of Mercury, gravitational light deflection, and gravitational redshift—and examined alongside early relativistic cosmological models from Einstein (1917) and de Sitter through Friedmann and Lemaître.
 
 ---
 
 ## 3. Scholastic & Thomistic Methodological Notes (Pre-1955 Only)
-* **Strict Pre-1955 Source Boundary:** All philosophical and theological commentary draws solely on pre-1955 Catholic and Scholastic sources (St. Thomas Aquinas, Aristotelian-Thomistic natural philosophy, and Fr. Luis Urbano, O.P., *Einstein y Santo Tomás*, 1926), with **no study questions** and **no commercial/buy-sell language**.
-* **Efficient & Final Causality vs. Geometric Curvature:**
-  * In Scholastic natural philosophy, a geometric or metric description of gravitation (geodesics and curvature tensors) models regularities of motion and spatial-temporal measure (*mensura*), whereas physical causation (*causa efficiens*), substantial nature, and teleological order (*causa finalis*) belong to natural philosophy and metaphysics and are not abolished by geometric representation.
-* **Continuity with *Cursus* & Urbano (1926):**
-  * Aligns with Fr. Luis Urbano's *Einstein y Santo Tomás* (1926) and the *Cursus* (*Biologia et Psychologia* on composite principles and *De potentiis*, alongside *Natural Philosophy* and earlier *Mensura* chapters) so physical models are assessed with precision and proportionality.
+All philosophical and theological remarks in Phase 9 adhere strictly to **pre-1955 Catholic/Scholastic sources** (St. Thomas Aquinas, classical Aristotelian-Thomistic natural philosophy, and Fr. Luis Urbano, O.P., *Einstein y Santo Tomás*, 1926), containing **no study questions** and **no commercial/buy-sell language**.
+
+In Scholastic natural philosophy, representing gravitational trajectories through curved metric geometry and connection coefficients provides a mathematical model for quantitative relations of motion and measure (*mensura*), but it does not by itself eliminate the distinction between formal/mathematical representation, efficient physical causation (*causa efficiens*), substantial nature, and teleological order (*causa finalis*). Maintaining continuity with the earlier *Mensura* chapters, Urbano's 1926 critique, and the *Cursus* (*Biologia et Psychologia* on composite principles and *De potentiis*, alongside *Natural Philosophy*) keeps quantitative modeling in its proper order without confusing mathematical geometry with intrinsic physical or metaphysical causes.
 
 ---
 
-## 4. Comprehensive Section-by-Section Draft for `treatise/ch06.tex`
+## 4. Chapter Draft for `treatise/ch06.tex`
 
 ### §6.1 — From Special Relativity to the Equivalence Principle
-Extending relativity beyond uniform inertial motion begins with the equivalence of inertial and gravitational mass and the local equivalence between acceleration and gravitation. In *Mensura, Numerus, Pondus*, this step is examined both as a physical insight into free fall and as a transition from flat-space kinematics to curved geometry.
+Where special relativity establishes invariance across inertial frames in uniform relative translation, gravitation confronts physics with accelerated motion and the gravitational attraction of material bodies. Observing that inertial mass and gravitational mass coincide in terrestrial and celestial measurements, the equivalence principle points to a local correspondence between uniform acceleration and a homogeneous gravitational field. In *Mensura, Numerus, Pondus*, this step is examined with measured care: it provides a fertile heuristic bridge from flat-space kinematics to curved geometry, while requiring careful distinction between local equivalence of observed accelerations and global identity of physical causes.
 
 ### §6.2 — Riemannian Geometry, Geodesics & Einstein's Field Equations
-Because gravity couples to energy and momentum across extended regions without a single rigid Euclidean frame, gravitational phenomena are formulated using differential geometry, Christoffel connection coefficients $\Gamma^\mu_{\alpha\beta}$, geodesic equations, and the Einstein field equations coupling geometry to $T_{\mu\nu}$.
+Once gravitation is treated through a variable metric rather than a rigid flat background, free motion is expressed by the geodesic equation with Christoffel symbols $\Gamma^\mu_{\alpha\beta}$, and the metric field itself is linked to matter and energy through Einstein's field equations. Rather than treating the field equations as a self-contained metaphysical ontology, the treatise reads them as a covariant mathematical law relating metric geometry to the stress–energy distribution $T_{\mu\nu}$ under specified boundary and coordinate conditions.
 
 ### §6.3 — Schwarzschild Solution, Classical Tests & Early Relativistic Cosmology
-The Schwarzschild solution provides the foundational spherically symmetric exterior metric used to compute relativistic corrections such as Mercury's perihelion advance and light deflection, while early relativistic cosmology examines global spacetime structure and cosmic evolution prior to mid-century developments.
+Applying the field equations to a static, spherically symmetric exterior metric yields the Schwarzschild solution, which supplies the standard relativistic expressions for planetary perihelion precession, light deflection near a massive body, and gravitational redshift. Beyond local gravitational fields, relativistic cosmology extends the metric framework to large-scale cosmic structure and history across the pre-1955 models of Einstein, de Sitter, Friedmann, and Lemaître, inviting careful scrutiny of what is observed, what is extrapolated, and what remains an idealization.
 
 ### §6.4 — *Scholion Thomisticum* on Gravitation, Measure & Cause (Pre-1955)
-In line with pre-1955 Catholic and Scholastic thought—including Fr. Luis Urbano's *Einstein y Santo Tomás* (1926) and the *Cursus*—geometric representation of gravitational trajectories clarifies quantitative relations of measure and motion (*mensura*) without collapsing real physical causes, substantial natures, or metaphysical principles into mere geometry.
+In accordance with pre-1955 Catholic and Thomistic philosophy—including Fr. Luis Urbano's *Einstein y Santo Tomás* (1926) and the *Cursus* (*Biologia et Psychologia* on composite principles and *De potentiis*, together with *Natural Philosophy* and the preceding *Mensura* chapters)—the geometrization of gravitation refines our quantitative instruments of measure (*mensura*) without abolishing substantial reality or physical causality. A curved spacetime metric models relations of interval, motion, and gravitational potentiality; real corporeal substances, their operative powers, and the ultimate ordering of nature remain governed by the principles of Scholastic natural philosophy and metaphysics.
 
 ---
 
