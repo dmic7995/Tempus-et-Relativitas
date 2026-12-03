@@ -41,6 +41,9 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import rate_log  # noqa: E402  (one JSON line per model call: data/recertification/rate_log.jsonl)
+
 REPO = Path(__file__).resolve().parent.parent
 BOOK = REPO / "data" / "book_data.json"
 RECERT = REPO / "data" / "recertification"
@@ -52,6 +55,8 @@ SCAN = RECERT / "scan_report.json"
 LEDGER = REPO / "data" / "urbano_phases.json"
 RAW = REPO / "data" / "staging" / "raw" / "TRIAGE"
 API = os.environ.get("COLI_API", "http://127.0.0.1:8000")
+UI = os.environ.get("COLI_UI", "http://127.0.0.1:8790")
+COLI_SETUP = Path.home() / "Library" / "Application Support" / "colibri" / "setup.json"
 
 # Each output token costs a full pass through the model (about 19 s on the Mac's CPU, measured
 # 2026-12-03), so the default asks for one word; "reply": "reason" adds a short reason.
@@ -175,7 +180,46 @@ def ask(model, es, en, reply="word"):
     }).encode()
     req = urllib.request.Request(API + "/v1/chat/completions", data=body, headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=1800) as r:
-        return json.loads(r.read().decode())["choices"][0]["message"]["content"].strip()
+        body = json.loads(r.read().decode())
+    return body["choices"][0]["message"]["content"].strip(), body.get("usage") or {}
+
+
+def run_config(model, ctl, reply):
+    """What this observation ran under, for grouping rates by configuration."""
+    setup = load(COLI_SETUP, {}).get("setup") or load(COLI_SETUP, {})
+    return {"model": model, "weights": ((setup.get("model") or {}).get("id") if isinstance(setup.get("model"), dict) else setup.get("model")),
+            "backend": setup.get("backend"), "engine": os.path.basename(str(setup.get("engine") or "")),
+            "reply": reply, "max_tokens": 24 if reply == "reason" else 3, "max_prompt_tokens": ctl.get("max_prompt_tokens"),
+            "temperature": 0, "host": os.uname().nodename if hasattr(os, "uname") else "", "cpus": os.cpu_count()}
+
+
+def server_turn():
+    try:
+        with urllib.request.urlopen(UI + "/web/status", timeout=3) as r:
+            return rate_log.find_last_turn(json.loads(r.read().decode()))
+    except Exception:
+        return None
+
+
+def backfill_rates(book, state):
+    """Seed the rate log from verdicts made before it existed (timings only, no server data)."""
+    if rate_log.LOG.exists() or not state:
+        return
+    phrases = rate_log.load_phrases()
+    meta = {key: (sid, i, it) for _, key, sid, i, it in items(book)}
+    for key, rec in sorted(state.items(), key=lambda kv: kv[1].get("at", "")):
+        if key not in meta or not rec.get("sec"):
+            continue
+        sid, i, it = meta[key]
+        es, en = plain(it.get("es")), plain(it.get("en"))
+        est = (len(es) + len(en)) / 3.5 + 150
+        text, tags = rate_log.features(es, en, est, phrases)
+        cfg = {"model": rec.get("model"), "reply": "word", "note": "backfilled"}
+        rate_log.append({"source": "backfill", "task": "triage", "config": cfg, "config_id": rate_log.config_id(cfg),
+                         "item": {"key": key, "section": sid, "seq": i, "kind": it.get("k"), "pg": it.get("pg")},
+                         "text": text, "tags": tags, "result": {"verdict": rec.get("verdict")},
+                         "timing": {"wall_s": rec["sec"], "s_per_est_token": round(rec["sec"] / est, 4)},
+                         "at_original": rec.get("at")})
 
 
 def verdict(reply):
@@ -222,6 +266,7 @@ def main():
         if book is None:
             time.sleep(30)
             continue
+        backfill_rates(book, state)
         elig, held = build_plan(book, ctl)
         by_sec = {}
         for idx, key, sid, i, it in items(book):
@@ -273,7 +318,7 @@ def main():
             v, reason, reply, el = "LONG", f"~{int(est_tokens)} tokens, over the local limit: cloud review", "", 0.0
         else:
             try:
-                reply = ask(model, es, en, ctl.get("reply") or "word")
+                reply, usage = ask(model, es, en, ctl.get("reply") or "word")
             except Exception as e:
                 save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "error", "error": str(e)[:200]})
                 if args.once:
@@ -282,6 +327,14 @@ def main():
                 continue
             el = round(time.time() - t0, 1)
             v, reason = verdict(reply)
+            text, tags = rate_log.features(es, en, est_tokens)
+            cfg = run_config(model, ctl, ctl.get("reply") or "word")
+            rate_log.append({"source": "worker", "task": "triage", "config": cfg, "config_id": rate_log.config_id(cfg),
+                             "item": {"key": key, "section": sid, "seq": i, "kind": it.get("k"), "pg": it.get("pg")},
+                             "text": text, "tags": tags, "result": {"verdict": v, "reply_chars": len(reply)},
+                             "timing": {"wall_s": el, "s_per_est_token": round(el / max(1.0, est_tokens), 4)},
+                             "usage": usage, "server": server_turn(),
+                             "load": round(os.getloadavg()[0], 2) if hasattr(os, "getloadavg") else None})
             durations = (durations + [el])[-20:]
         rec = {"key": key, "section": sid, "seq": i, "pg": it.get("pg"), "verdict": v, "reason": reason, "hash": text_hash(it),
                "reply": reply[:200], "sec": el, "model": model, "at": now()}
