@@ -342,7 +342,8 @@ class Converter:
             subprocess.run(['pdftoppm', '-f', str(pe), '-l', str(pe), '-r', str(DPI), '-singlefile', '-png',
                             '-x', str(int(left * sc)), '-y', str(int(top * sc)), '-W', str(int((self.tw + 12) * sc)),
                             '-H', str(int((bot - top) * sc)), os.path.join(HERE, self.pdf), os.path.join(OUT, 'fig', name)], check=True)
-            img = (SITE_FIG + f'{name}.png', pe)
+            nocturne_variant(os.path.join(OUT, 'fig', name + '.png'), os.path.join(OUT, 'fig', name + '-noct.png'))
+            img = (SITE_FIG + f'{name}.png', pe, SITE_FIG + f'{name}-noct.png')
         self.diaout.append(img)
         return f' MXDIAGRAM{len(self.diaout) - 1}Z '
 
@@ -651,7 +652,8 @@ class Converter:
             d = self.diaout[int(m.group(1))]
             if not d:
                 return '<span class="mx-diagram">[diagram: see the PDF]</span>'
-            return (f'<span class="mx-dia"><img src="{d[0]}" alt="Diagram" loading="lazy">'
+            return (f'<span class="mx-dia"><img class="mx-day" src="{d[0]}" alt="Diagram" loading="lazy">'
+                    f'<img class="mx-noct" src="{d[2]}" alt="Diagram" loading="lazy">'
                     f'<a class="mx-pdf" href="{SITE_PDF}{pdfname}#page={d[1]}" target="_blank" rel="noopener">PDF p. {d[1]}</a></span>')
         h = re.sub(r'<p>\s*MXDIAGRAM(\d+)Z\s*</p>', lambda m: '<p class="mx-dia-p">' + dia(m) + '</p>', h)
         h = re.sub(r'MXDIAGRAM(\d+)Z', dia, h)
@@ -767,6 +769,46 @@ def specimen_note():
     """The wording of \\specimennote, read from parts.tex so the site says what the PDF says."""
     m = re.search(r'\\newcommand\\specimennote\{.*?\\color\{faded\}(.*?)\}\\par\}', read('parts.tex'))
     return m.group(1).strip() if m else 'Specimen readings (illustrative).'
+
+
+# The Nocturne palette (the site's night theme): each pixel of a diagram is read as paper blended with one
+# ink of the PDF, and is redrawn as the same blend of the night ground and that ink's night colour.
+NOCT_INKS = [  # (PDF colour, night colour)
+    ((34, 25, 15), (0xEE, 0xF4, 0xFC)),      # black ink: axes, labels, points -> ivory ink
+    ((161, 26, 30), (0x56, 0xA8, 0xDC)),     # rubric red: fitted lines, accents -> azure (the site's night rubric)
+    ((203, 181, 129), (0x8C, 0x7A, 0x54)),   # tan graph-paper grid -> gold #DFB668, kept faint on the ground
+]
+# the paper a diagram stands on, and its night ground: the page itself, or the inside of a lab box (the
+# night theme draws boxes in card navy with a little azure, about #193150)
+NOCT_PAPERS = [((247, 240, 222), (0x0B, 0x15, 0x28)),
+               ((251, 248, 240), (0x19, 0x31, 0x50))]
+
+
+def nocturne_variant(src, dst):
+    """Write the Nocturne version of a diagram crop."""
+    import numpy as np
+    from PIL import Image
+    a = np.asarray(Image.open(src).convert('RGB'), dtype=float)
+    # the commonest colour is the paper; take the nearer of the two papers and its night ground
+    cols, counts = np.unique(a.reshape(-1, 3), axis=0, return_counts=True)
+    common = cols[counts.argmax()]
+    paper, ground = min(NOCT_PAPERS, key=lambda pg: np.linalg.norm(common - np.array(pg[0], float)))
+    P = np.array(paper, float)
+    d = a - P
+    best_res, best_t, best_k = None, None, None
+    for k, (c, _) in enumerate(NOCT_INKS):
+        v = np.array(c, float) - P
+        t = np.clip((d @ v) / (v @ v), 0, 1)                       # how much of this ink over the paper
+        res = np.linalg.norm(d - t[..., None] * v, axis=-1)        # how far the pixel is from that blend
+        if best_res is None:
+            best_res, best_t, best_k = res, t, np.zeros(t.shape, int)
+        else:
+            better = res < best_res
+            best_res, best_t, best_k = np.where(better, res, best_res), np.where(better, t, best_t), np.where(better, k, best_k)
+    ground = np.array(ground, float)
+    night = np.array([n for _, n in NOCT_INKS], float)[best_k]
+    out = ground + best_t[..., None] * (night - ground)
+    Image.fromarray(np.clip(out + 0.5, 0, 255).astype('uint8')).save(dst, optimize=True)
 
 
 def chapters_of(part):

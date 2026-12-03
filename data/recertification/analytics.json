@@ -1,6 +1,6 @@
 {
  "generated_by": "tools/recert_analytics.py",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-03",
  "measure": "tools/urbano_ledger.py measure() (scan_recertify.py flags plus translation and apparatus checks), accepted flags excluded",
  "families": {
   "Continuity": [
@@ -28,23 +28,23 @@
   ]
  },
  "totals": {
-  "open": 2051,
+  "open": 2044,
   "units": 76,
   "book": {
    "units": 33,
    "items": 1119,
    "es_words": 116679,
    "en_words": 119439,
-   "open": 1602,
-   "flagged_items": 484,
-   "clean_word_pct": 47.0,
+   "open": 1595,
+   "flagged_items": 481,
+   "clean_word_pct": 48.8,
    "grades": {
     "minor": 10,
     "clean": 13,
     "restructure": 10
    },
    "by_family": {
-    "Continuity": 1485,
+    "Continuity": 1478,
     "Translation": 69,
     "Apparatus": 48
    }
@@ -72,7 +72,7 @@
    "ABRUPT_OPEN_ES": 380,
    "ABRUPT_OPEN_EN": 370,
    "TRUNCATED_OR_SPLIT_ES": 385,
-   "TRUNCATED_OR_SPLIT_EN": 328,
+   "TRUNCATED_OR_SPLIT_EN": 321,
    "ORPHAN_FRAGMENT": 312,
    "WORD_SPLIT": 32,
    "EMBEDDED_FN": 29,
@@ -86,7 +86,7 @@
    "CITE_ARTIFACT": 2
   },
   "by_family": {
-   "Continuity": 1849,
+   "Continuity": 1842,
    "Translation": 112,
    "Apparatus": 90
   },
@@ -94,10 +94,10 @@
   "baseline_scan": {
    "date": "2026-11-28",
    "flags": 1516,
-   "now": 1516
+   "now": 1509
   },
   "ledger": {
-   "overall_complete_pct": 76.2,
+   "overall_complete_pct": 76.3,
    "completed_phases": 4,
    "total_phases": 22,
    "next_phase": "U4: Cap. II, Art. 4 + Divus Thomas II B01–B11"
@@ -110,14 +110,14 @@
    "items": 60,
    "es_words": 9813,
    "en_words": 10120,
-   "open": 6,
-   "flagged_items": 6,
-   "clean_word_pct": 75.0,
+   "open": 3,
+   "flagged_items": 3,
+   "clean_word_pct": 96.5,
    "grades": {
     "minor": 1
    },
    "by_family": {
-    "Continuity": 4,
+    "Continuity": 1,
     "Translation": 2,
     "Apparatus": 0
    }
@@ -166,7 +166,7 @@
    "items": 397,
    "es_words": 46022,
    "en_words": 46117,
-   "open": 878,
+   "open": 874,
    "flagged_items": 255,
    "clean_word_pct": 30.5,
    "grades": {
@@ -175,7 +175,7 @@
     "minor": 2
    },
    "by_family": {
-    "Continuity": 829,
+    "Continuity": 825,
     "Translation": 11,
     "Apparatus": 38
    }
@@ -283,16 +283,16 @@
    "items": 1119,
    "es_words": 116679,
    "en_words": 119439,
-   "open": 1602,
-   "flagged_items": 484,
-   "clean_word_pct": 47.0,
+   "open": 1595,
+   "flagged_items": 481,
+   "clean_word_pct": 48.8,
    "grades": {
     "minor": 10,
     "clean": 13,
     "restructure": 10
    },
    "by_family": {
-    "Continuity": 1485,
+    "Continuity": 1478,
     "Translation": 69,
     "Apparatus": 48
    }
@@ -383,35 +383,35 @@
    "pages": "ix–xxix",
    "phase": "U16",
    "phases": {
-    "U16": 6
+    "U16": 3
    },
    "items": 60,
    "es_words": 9813,
    "en_words": 10120,
    "en_es_ratio": 1.031,
-   "open": 6,
-   "flagged_items": 6,
-   "flagged_share": 0.1,
-   "clean_word_pct": 75.0,
-   "per_kwords": 0.6,
+   "open": 3,
+   "flagged_items": 3,
+   "flagged_share": 0.05,
+   "clean_word_pct": 96.5,
+   "per_kwords": 0.3,
    "grade": "minor",
    "by_kind": {
-    "TRUNCATED_OR_SPLIT_EN": 4,
+    "TRUNCATED_OR_SPLIT_EN": 1,
     "HIGH_WC_RATIO": 2
    },
    "by_family": {
-    "Continuity": 4,
+    "Continuity": 1,
     "Translation": 2,
     "Apparatus": 0
    },
    "bands": [
     0,
-    1,
     0,
     0,
+    0,
     1,
     1,
-    2,
+    0,
     1,
     0,
     0
@@ -1241,38 +1241,38 @@
    "pages": "163–197",
    "phase": "U6",
    "phases": {
-    "U6": 404
+    "U6": 400
    },
    "items": 114,
    "es_words": 13670,
    "en_words": 13796,
    "en_es_ratio": 1.009,
-   "open": 404,
+   "open": 400,
    "flagged_items": 106,
    "flagged_share": 0.93,
    "clean_word_pct": 3.5,
-   "per_kwords": 29.6,
+   "per_kwords": 29.3,
    "grade": "restructure",
    "by_kind": {
     "ABRUPT_OPEN_ES": 82,
     "ABRUPT_OPEN_EN": 82,
     "TRUNCATED_OR_SPLIT_ES": 80,
-    "TRUNCATED_OR_SPLIT_EN": 77,
+    "TRUNCATED_OR_SPLIT_EN": 73,
     "ORPHAN_FRAGMENT": 77,
     "WORD_SPLIT": 5,
     "SHORT_JUNK": 1
    },
    "by_family": {
-    "Continuity": 404,
+    "Continuity": 400,
     "Translation": 0,
     "Apparatus": 0
    },
    "bands": [
-    37,
-    49,
-    42,
+    36,
+    48,
+    41,
     50,
-    39,
+    38,
     39,
     42,
     43,
@@ -3530,8 +3530,8 @@
  "pareto": [
   {
    "id": "C3A4",
-   "open": 404,
-   "cum_pct": 19.7
+   "open": 400,
+   "cum_pct": 19.6
   },
   {
    "id": "C2A4",
@@ -3551,7 +3551,7 @@
   {
    "id": "C2A3",
    "open": 163,
-   "cum_pct": 64.8
+   "cum_pct": 64.9
   },
   {
    "id": "B11",
@@ -3561,12 +3561,12 @@
   {
    "id": "C3A3",
    "open": 69,
-   "cum_pct": 71.6
+   "cum_pct": 71.7
   },
   {
    "id": "B09",
    "open": 53,
-   "cum_pct": 74.2
+   "cum_pct": 74.3
   },
   {
    "id": "B08",
@@ -3591,106 +3591,106 @@
   {
    "id": "B07",
    "open": 36,
-   "cum_pct": 83.8
+   "cum_pct": 83.9
   },
   {
    "id": "C2A6",
    "open": 32,
-   "cum_pct": 85.4
+   "cum_pct": 85.5
   },
   {
    "id": "C1A3",
    "open": 30,
-   "cum_pct": 86.8
+   "cum_pct": 86.9
   },
   {
    "id": "C2A1",
    "open": 30,
-   "cum_pct": 88.3
+   "cum_pct": 88.4
   },
   {
    "id": "B05",
    "open": 29,
-   "cum_pct": 89.7
+   "cum_pct": 89.8
   },
   {
    "id": "C2A5",
    "open": 22,
-   "cum_pct": 90.8
+   "cum_pct": 90.9
   },
   {
    "id": "B06",
    "open": 22,
-   "cum_pct": 91.9
+   "cum_pct": 92.0
   },
   {
    "id": "B12",
    "open": 22,
-   "cum_pct": 92.9
+   "cum_pct": 93.1
   },
   {
    "id": "B13",
    "open": 19,
-   "cum_pct": 93.9
+   "cum_pct": 94.0
   },
   {
    "id": "A19",
    "open": 18,
-   "cum_pct": 94.7
+   "cum_pct": 94.9
   },
   {
    "id": "C3A6",
    "open": 14,
-   "cum_pct": 95.4
+   "cum_pct": 95.5
   },
   {
    "id": "A17",
    "open": 13,
-   "cum_pct": 96.1
+   "cum_pct": 96.2
   },
   {
    "id": "B14",
    "open": 13,
-   "cum_pct": 96.7
+   "cum_pct": 96.8
   },
   {
    "id": "C3P",
    "open": 11,
-   "cum_pct": 97.2
+   "cum_pct": 97.4
   },
   {
    "id": "C1A4",
    "open": 7,
-   "cum_pct": 97.6
+   "cum_pct": 97.7
   },
   {
    "id": "C2P",
    "open": 7,
-   "cum_pct": 97.9
-  },
-  {
-   "id": "INTRO",
-   "open": 6,
-   "cum_pct": 98.2
+   "cum_pct": 98.0
   },
   {
    "id": "A18",
    "open": 6,
-   "cum_pct": 98.5
+   "cum_pct": 98.3
   },
   {
    "id": "A14",
    "open": 4,
-   "cum_pct": 98.7
+   "cum_pct": 98.5
   },
   {
    "id": "B02",
    "open": 4,
-   "cum_pct": 98.9
+   "cum_pct": 98.7
   },
   {
    "id": "B04",
    "open": 4,
+   "cum_pct": 98.9
+  },
+  {
+   "id": "INTRO",
+   "open": 3,
    "cum_pct": 99.1
   },
   {
@@ -3745,13 +3745,13 @@
   }
  ],
  "bands_book": [
-  186,
-  154,
-  170,
+  185,
+  152,
+  169,
   126,
-  160,
-  165,
   159,
+  165,
+  157,
   167,
   183,
   132
@@ -3760,7 +3760,7 @@
   {
    "id": "INTRO",
    "baseline": 6,
-   "now": 6,
+   "now": 3,
    "state_baseline": "minor"
   },
   {
@@ -3874,7 +3874,7 @@
   {
    "id": "C3A4",
    "baseline": 404,
-   "now": 404,
+   "now": 400,
    "state_baseline": "restructure"
   },
   {

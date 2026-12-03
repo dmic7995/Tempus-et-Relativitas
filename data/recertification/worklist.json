@@ -1,6 +1,6 @@
 {
  "generated_by": "tools/urbano_ledger.py",
- "as_of": "2026-11-28",
+ "as_of": "2026-12-03",
  "how_to_use": "One phase per pull request. Fix the items listed for the phase in data/book_data.json (and data/divus_thomas.json where listed), re-run the tool, commit both files. Procedure: data/recertification/WORKPLAN.md.",
  "phases": [
   {
@@ -9009,15 +9009,15 @@
   {
    "phase": "U6",
    "work": "Cap. III, Art. 4",
-   "status": "Planned",
+   "status": "In progress",
    "claimed_by": "",
-   "open": 404,
+   "open": 400,
    "by_kind": {
     "ABRUPT_OPEN_ES": 82,
     "ABRUPT_OPEN_EN": 82,
     "TRUNCATED_OR_SPLIT_ES": 80,
-    "TRUNCATED_OR_SPLIT_EN": 77,
     "ORPHAN_FRAGMENT": 77,
+    "TRUNCATED_OR_SPLIT_EN": 73,
     "WORD_SPLIT": 5,
     "SHORT_JUNK": 1
    },
@@ -9278,16 +9278,6 @@
      "index": 9,
      "pg": "204",
      "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...a of things, which are called categories or predicaments.113\"",
-     "es": "Por eso el movimiento es acto, pero imperfecto, por la mezcla que tiene de potencialidad, pues significa el ir"
-    },
-    {
-     "section": "C3A4",
-     "source": "book",
-     "index": 9,
-     "pg": "204",
-     "k": "p",
      "kind": "ORPHAN_FRAGMENT",
      "detail": "[9]->[10] continues lowercase",
      "es": "Por eso el movimiento es acto, pero imperfecto, por la mezcla que tiene de potencialidad, pues significa el ir"
@@ -9491,16 +9481,6 @@
      "kind": "TRUNCATED_OR_SPLIT_EN",
      "detail": "EN lacks terminal punctuation: \"...um sumi ex diversitate praedicamentorum ad quae est motus et\"",
      "es": "más. Com. in Phys., lib. V, lect. VI, n. 2-3, demuestra muy bien esa tesis. Véase cómo comenta la misma idea J"
-    },
-    {
-     "section": "C3A4",
-     "source": "book",
-     "index": 14,
-     "pg": "204",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...t is, to the category of position, refers local movement.115\"",
-     "es": "¿Qué predicamentos pueden ser términos del movimiento? Para responder a esta pregunta, fijaremos las dos condi"
     },
     {
      "section": "C3A4",
@@ -9930,16 +9910,6 @@
      "k": "p",
      "kind": "ABRUPT_OPEN_EN",
      "detail": "EN paragraph starts lowercase: \"changing place, because water can very well be heated right there wher...\"",
-     "es": "cambiando de sitio, porque puede muy bien calentarse el agua allí mismo donde estaba helada; pero no es menos "
-    },
-    {
-     "section": "C3A4",
-     "source": "book",
-     "index": 24,
-     "pg": "204",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"..., but they would better be called operations of the soul.121\"",
      "es": "cambiando de sitio, porque puede muy bien calentarse el agua allí mismo donde estaba helada; pero no es menos "
     },
     {
@@ -10820,16 +10790,6 @@
      "k": "p",
      "kind": "ABRUPT_OPEN_EN",
      "detail": "EN paragraph starts lowercase: \"we suppose that it moves in water, the immense proportion that exists ...\"",
-     "es": "suponemos que se mueve en el agua, la inmensa proporción que hay entre las densidades de agua y aire, habrá en"
-    },
-    {
-     "section": "C3A4",
-     "source": "book",
-     "index": 46,
-     "pg": "204",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...ll not be able to alter its state of movement or of rest.137\"",
      "es": "suponemos que se mueve en el agua, la inmensa proporción que hay entre las densidades de agua y aire, habrá en"
     },
     {
@@ -19357,29 +19317,19 @@
   {
    "phase": "U16",
    "work": "Hand check of the minor sections",
-   "status": "Planned",
+   "status": "In progress",
    "claimed_by": "",
-   "open": 49,
+   "open": 46,
    "by_kind": {
     "HIGH_WC_RATIO": 10,
-    "TRUNCATED_OR_SPLIT_EN": 8,
     "ORPHAN_FRAGMENT": 8,
     "ABRUPT_OPEN_ES": 8,
     "ABRUPT_OPEN_EN": 8,
     "TRUNCATED_OR_SPLIT_ES": 6,
+    "TRUNCATED_OR_SPLIT_EN": 5,
     "SHORT_JUNK": 1
    },
    "items": [
-    {
-     "section": "INTRO",
-     "source": "book",
-     "index": 10,
-     "pg": "xii",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...r to make invariant, the expressions of the laws of nature.5\"",
-     "es": "Esta es la causa principal de la enemiga con que se han recibido las teorías del Dr. Einstein en el campo de l"
-    },
     {
      "section": "INTRO",
      "source": "book",
@@ -19399,26 +19349,6 @@
      "kind": "HIGH_WC_RATIO",
      "detail": "EN/ES ratio 1.46 (51/35)",
      "es": "23 P. Duhem: Le Système du Monde, Histoire des Doctrines Cosmologiques de Platon à Copernic, t. V, ps. 468 y s"
-    },
-    {
-     "section": "INTRO",
-     "source": "book",
-     "index": 37,
-     "pg": "xxi",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...capes overflowing with light and with ineffable harmonies.27\"",
-     "es": "Insistamos un momento en la contemplación del mismo panorama, mirando hacia Inglaterra. El gran físico Mr. Hen"
-    },
-    {
-     "section": "INTRO",
-     "source": "book",
-     "index": 41,
-     "pg": "xxiii",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...leads us to a construction possible by ruler and compass.»33\"",
-     "es": "Somos nosotros quienes debemos llevar a los labios científicos las aguas cristalinas de las enseñanzas tomista"
     },
     {
      "section": "INTRO",

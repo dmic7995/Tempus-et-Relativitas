@@ -1,18 +1,18 @@
 {
  "title": "Einstein y Santo Tomás (1926) and the Divus Thomas articles (1925–1927)",
  "subtitle": "Urbano edition: transcription, translation and recertification ledger",
- "as_of": "2026-11-28",
+ "as_of": "2026-12-03",
  "weighting": "Weights are thousands of Spanish words handled by each phase (book words where a phase covers both the book and the identical Divus Thomas text); U3, U17, U18, U21 have fixed weights. % complete of a pending phase = share of its baseline open items now closed (tools/urbano_ledger.py).",
  "total_phases": 22,
  "completed_phases": 4,
- "overall_complete_pct": 76.2,
+ "overall_complete_pct": 76.3,
  "next_phase": "U4: Cap. II, Art. 4 + Divus Thomas II B01–B11",
- "open_items_total": 2051,
+ "open_items_total": 2044,
  "open_by_kind": {
   "TRUNCATED_OR_SPLIT_ES": 385,
   "ABRUPT_OPEN_ES": 380,
   "ABRUPT_OPEN_EN": 370,
-  "TRUNCATED_OR_SPLIT_EN": 328,
+  "TRUNCATED_OR_SPLIT_EN": 321,
   "ORPHAN_FRAGMENT": 312,
   "MISALIGNED_EN": 65,
   "TITLE_NO_BRACKET": 47,
@@ -212,8 +212,8 @@
    "work": "Cap. III, Art. 4",
    "part": "Libro, Cap. III",
    "weight": 13.7,
-   "complete": 0,
-   "status": "Planned",
+   "complete": 1,
+   "status": "In progress",
    "run": "",
    "claimed_by": "",
    "branch": "",
@@ -225,7 +225,7 @@
     ]
    },
    "baseline_open": 404,
-   "open": 404
+   "open": 400
   },
   {
    "phase": "U7",
@@ -464,8 +464,8 @@
    "work": "Hand check of the minor sections",
    "part": "Libro",
    "weight": 5.7,
-   "complete": 0,
-   "status": "Planned",
+   "complete": 6,
+   "status": "In progress",
    "run": "",
    "claimed_by": "",
    "branch": "",
@@ -482,7 +482,7 @@
     ]
    },
    "baseline_open": 49,
-   "open": 49,
+   "open": 46,
    "notes": "Weight = Spanish words of the flagged items only (the rest of these sections is clean)."
   },
   {
