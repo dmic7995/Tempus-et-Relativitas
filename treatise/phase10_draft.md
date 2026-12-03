@@ -1,53 +1,59 @@
-# Phase 10 Draft Dossier — *Mensura, Numerus, Pondus*
-**Status:** DRAFT — Awaiting Claude check & augmentation before `"Done"` marker is assigned.
-**Prepared by:** Gemini (information gathering & initial drafting)
-**Target Repository:** `dmic7995/Tempus-et-Relativitas` (branch `gemini/mensura-phases-09-11-draft`)
+**Status:** DRAFT, awaiting Claude review
+**Prepared by:** Gemini
+**Target:** `treatise/ch06.tex`, Caput VIII, `\label{ch:gr}`
 
----
+## 0. What the chapter has and lacks
+* `\section{The Equivalence Principle: Gravity and Acceleration Are Locally Indistinguishable}` (`\label{sec:equivalence}`)
+* `\section{Curved Spacetime: Riemannian Geometry and the Metric Tensor}` (`\label{sec:curved-spacetime}`)
+* `\section{The Einstein Field Equations}` (`\label{sec:field-equations}`)
+* `\section{The Schwarzschild Solution and Classical Tests}` (`\label{sec:schwarzschild-tests}`)
+* `\section{Gravitational Waves, Black Holes, and Modern Tests}` (`\label{sec:gw-black-holes}`)
+* `\section{Philosophical Reflections: Geometrization of Gravity and Mach's Principle}` (`\label{sec:gr-philosophy}`)
+* Boxes in `treatise/ch06.tex`:
+  * `\begin{aeq}[a:equivalence-metric]`
+  * `\begin{aeq}[a:geodesic-equation]`
+  * `\begin{aeq}[a:einstein-field]`
+  * `\begin{aeq}[a:schwarzschild-metric]`
+  * `\begin{aeq}[a:perihelion-precession]`
+  * `\begin{ratio}[r:geometry-vs-force]`
+  * `\begin{scholion}[s:mach-principle]`
+  * `\begin{experimentum}[e:mercury-precession]`
+  * `\begin{experimentum}[e:light-deflection]`
+  * `\begin{exemplum}[x:elevator-thought]`
 
-## 1. Phase Identification, Ledger Alignment & Workflow Rules
-* **Ledger Position:** Phase 10 in `data/mensura_phases.json` (*Planck & Quantum of Action (1900)* / *Pars Secunda · Cap. VII*, weight `12`, status `Planned` pending Claude review and final `"Done"` sign-off).
-* **Adjacent Treatise Phases:** Follows Phase 9 (*Caput VI: General Relativity & Gravitation*, `treatise/ch06.tex` / `treatise/phase09_draft.md`) and precedes Phase 11 (*Caput VIII: Light Quanta — Einstein & Compton*, `treatise/ch08.tex` / `treatise/phase11_draft.md`).
-* **Primary Treatise & Apparatus Files:** `treatise/ch07.tex` (Chapter VII treatise prose opening *Pars Secunda* and scholia), `treatise/ch06.tex` and `treatise/ch08.tex` (transition from relativistic gravitation into quantum theory and light quanta), `treatise/appchron.tex` and `treatise/apptheorems.tex` (chronology and formal propositions/scholia), `data/mensura_phases.json`, `data/urbano_status.json`, and `data/book_data.json` (ledger tracking and alignment with Fr. Luis Urbano, O.P., *Einstein y Santo Tomás*, 1926).
-* **Governing Workflow Rules (`treatise/PHASE_REVIEW_RULE.md` & `PARALLEL_HANDOFF.md`):** Gemini gathers information and drafts initial phase text across available sources; Claude checks, verifies, and augments/expands the draft before any `"Done"` marker is assigned; all theological and philosophical commentary uses strictly **pre-1955 Catholic/Scholastic sources**, with **zero study questions** and **zero commercial/buy-sell language**.
+Although the chapter includes `\section{Philosophical Reflections: Geometrization of Gravity and Mach's Principle}` (`\label{sec:gr-philosophy}`), `\begin{ratio}[r:geometry-vs-force]`, and `\begin{scholion}[s:mach-principle]`, it has no citations to St. Thomas Aquinas (or Aristotle as text commented) and no passages from Fr. Luis Urbano's *Einstein y Santo Tomás* (1926). In addition, `\begin{experimentum}[e:mercury-precession]` and `\begin{experimentum}[e:light-deflection]` lack printed observational/eclipse table citations (author, journal, volume, page, year), and historical statements on Mach's principle or gravitational tests need verified source places.
 
----
+## 1. Thomist and Urbano material (sources checked)
+Source rule (one line): Use only pre-1955 Catholic or Scholastic sources (St. Thomas Aquinas, Aristotle as text commented, and Fr. Luis Urbano, O.P., *Einstein y Santo Tomás*, 1926), with no study questions and no commercial/buy-sell language.
 
-## 2. Black-Body Thermodynamics & Quantum of Action Scope (Pre-1955 Grounding)
-Opening *Pars Secunda* shifts attention from macroscopic field and gravitational geometry to thermal equilibrium radiation and the elementary scale of action. In classical thermodynamics and electrodynamics, electromagnetic radiation inside an isothermal cavity approaches a universal equilibrium distribution independent of wall material, yet applying classical equipartition uniformly across all normal modes produces an unphysical ultraviolet divergence at high frequencies.
+* **Urbano — *Einstein y Santo Tomás* (1926), Cap. II, Art. 1 (`book_data.json` section `C2A1`) [to verify exact paragraph number and `seq` index in `data/book_data.json`]:**
+  * Spanish: `[to verify exact quote in data/book_data.json]`
+  * English: `[to verify exact quote in data/book_data.json]`
+  * Placement: After `\section{The Equivalence Principle: Gravity and Acceleration Are Locally Indistinguishable}` (`\label{sec:equivalence}`) or `\begin{ratio}[r:geometry-vs-force]`.
+  * Question answered: How geometric representation of gravitational motion relates to real physical causes and the distinction between *mensura* (measure) and physical agency.
+* **Urbano — *Einstein y Santo Tomás* (1926), Cap. II, Art. 2 (`book_data.json` section `C2A2`) [to verify exact paragraph number and `seq` index in `data/book_data.json`]:**
+  * Spanish: `[to verify exact quote in data/book_data.json]`
+  * English: `[to verify exact quote in data/book_data.json]`
+  * Placement: After `\section{Philosophical Reflections: Geometrization of Gravity and Mach's Principle}` (`\label{sec:gr-philosophy}`) and `\begin{scholion}[s:mach-principle]`.
+  * Question answered: How generalized relativity and geometric formulations bear on philosophical notions of space, reference, and physical causality.
+  * Objection and reply: `[to verify from Urbano Cap. II, Art. 2]`
+* **St. Thomas Aquinas — *In octavo libro Physicorum*, lect. 17 (Marietti ed., lib. 8, lect. 17) [to verify exact Marietti paragraph number and Latin text on `https://isidore.co/aquinas/Physics.htm`]:**
+  * Latin: `[to verify exact Latin passage on page]`
+  * Placement: After `\section{The Einstein Field Equations}` (`\label{sec:field-equations}`) or `\begin{ratio}[r:geometry-vs-force]`.
+  * Question answered: How movers, moved bodies, and principles of motion are ordered in natural philosophy when accounting for physical change.
+* **St. Thomas Aquinas — *In libros De caelo et mundo*, lib. 1, lect. 8 [to verify exact Marietti/Leonine paragraph number and Latin text on `https://isidore.co/aquinas/DeCoelo.htm`]:**
+  * Latin: `[to verify exact Latin passage on page]`
+  * Placement: After `\section{Curved Spacetime: Riemannian Geometry and the Metric Tensor}` (`\label{sec:curved-spacetime}`).
+  * Question answered: How mathematical quantity/dimension relates to corporeal substance and natural motion in physical bodies.
 
-To resolve this discrepancy across the full spectrum, Planck introduced a discrete element of energy proportional to oscillation frequency $\nu$ through the quantum of action $h$:
-$$E = nh\nu, \qquad h \approx 6.626 \times 10^{-34}\text{ J}\cdot\text{s}$$
+## 2. Proposed additions (only what the chapter does not already have)
+* **Mercury Perihelion Precession Table (`\begin{experimentum}[e:mercury-precession]`):** `[table to obtain]` — specify author, journal, volume, page, and year.
+* **Gravitational Light Deflection Table (`\begin{experimentum}[e:light-deflection]`):** `[table to obtain]` — specify author, journal, volume, page, and year.
+* **Historical Corrections:** Any historical claims regarding Mach's principle, early general relativity reception, or eclipse observations require exact pre-1955 source citations `[to verify]`.
 
-With this quantization condition, the equilibrium spectral energy density per unit frequency and unit volume takes the form:
-$$u(\nu, T) = \frac{8\pi h\nu^3}{c^3}\frac{1}{e^{h\nu/k_BT} - 1}$$
-
-This expression reproduces empirical black-body measurements across both low-frequency and high-frequency regimes and introduces $h$ as a foundational constant of quantum physics, preparing the way for Einstein's light-quantum hypothesis and atomic quantization.
-
----
-
-## 3. Scholastic & Thomistic Methodological Notes (Pre-1955 Only)
-All philosophical and theological remarks in Phase 10 adhere strictly to **pre-1955 Catholic/Scholastic sources** (St. Thomas Aquinas, classical Aristotelian-Thomistic natural philosophy, and Fr. Luis Urbano, O.P., *Einstein y Santo Tomás*, 1926), containing **no study questions** and **no commercial/buy-sell language**.
-
-In the tradition of *Mensura, Numerus, Pondus* (*Sap.* xi. 21) and Scholastic natural philosophy, *numerus* and *mensura* belong to the order of quantity and measurement, whereas substantial form, *actus* and *potentia*, and composite corporeal nature belong to the metaphysical and natural-philosophical structure of beings. Observing discrete quantum steps in energy exchange or action in physical models does not overturn hylomorphic principles in corporeal substances; rather, it calls for careful distinction between mathematical/statistical descriptions of physical processes and intrinsic ontological principles, in continuity with Urbano (1926) and the *Cursus* (*Biologia et Psychologia* on composite principles and *De potentiis*, alongside *Natural Philosophy*).
-
----
-
-## 4. Chapter Draft for `treatise/ch07.tex`
-
-### §7.1 — Thermal Radiation & the Failure of Classical Equipartition
-As *Pars Secunda* opens, the inquiry turns from relativistic space, time, and gravitation to the thermodynamics of cavity radiation. Classical theory expected energy to be distributed evenly across vibrational modes in thermal equilibrium, yet that assumption led to a high-frequency divergence contradicted by experiment. In *Mensura, Numerus, Pondus*, this breakdown of a purely classical equipartition rule serves as a clear historical marker that continuous classical mechanics alone could not account for radiation equilibrium across all frequencies.
-
-### §7.2 — Planck's Quantum of Action & Spectral Distribution Law
-In 1900, Planck formulated the spectral law $u(\nu, T)$ by treating energy exchange in terms of discrete quanta $E = nh\nu$ governed by the constant $h$. Rather than viewing this step merely as an ad hoc curve-fitting device, the treatise traces how the quantum of action $h$ entered the statistical and radiative foundations of physics and opened a new chapter in how energy, frequency, and action are related quantitatively.
-
-### §7.3 — *Scholion Thomisticum* on Quantum Action, Measure & Nature (Pre-1955)
-Evaluated according to pre-1955 Catholic and Thomistic principles—including Fr. Luis Urbano's *Einstein y Santo Tomás* (1926) and the *Cursus* (*Biologia et Psychologia* on composite principles and *De potentiis*, alongside *Natural Philosophy* and the earlier *Mensura* chapters)—Planck's quantum of action belongs to the quantitative and physical ordering of nature (*mensura* and *numerus*). A discrete quantum of action in physical formulas does not abolish substantial form, potency and act, or the real order of causes in corporeal nature; instead, it invites careful philosophical discernment so that mathematical formalism and ontological principles are neither conflated nor set in false opposition.
-
----
-
-## 5. Claude Check & Augmentation Checklist Before Marking `"Done"`
-* [ ] Cross-check section labels, symbols, and equation numbers against `treatise/ch07.tex`, `treatise/ch06.tex`, `treatise/ch08.tex`, `treatise/appchron.tex`, and `treatise/apptheorems.tex`.
-* [ ] Expand derivations, historical background, and *Scholion Thomisticum* notes to match the surrounding treatise depth.
-* [ ] Verify strictly pre-1955 Catholic/Scholastic sources, zero study questions, and zero buy/sell language.
-* [ ] Update Phase 10 status to `"Done"` in `data/mensura_phases.json` (and mirror files if applicable) after Claude completes review and augmentation.
+## 3. Checklist before "Done"
+* [ ] Add verified Thomist and Urbano source entries to `treatise/ch06.tex` (and apparatus notes if required) without altering existing physics derivations.
+* [ ] Run `./build.sh 3` in `treatise/` and verify PDF build cleanly.
+* [ ] Run `python3 check.py` in `treatise/` and confirm zero warnings/errors.
+* [ ] Record the run and changes in `treatise/WORKLOG.md`.
+* [ ] Update Phase 10 status in `data/mensura_phases.json` (and mirror files if applicable) only after Claude completes review and augmentation.
