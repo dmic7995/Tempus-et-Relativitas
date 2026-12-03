@@ -196,3 +196,9 @@ Source: /home/claude/rel. Build: `./build.sh` (two parts). Checks: `python3 chec
   as mathpazo sets it. Re-measured: 26 parts; what the comparison still reports is running heads, contents
   pages, epigraphs (shown in the chapter head), the colophon and labels drawn inside figures. Headless check of
   all 26 parts: no MathJax errors, raw TeX, leftover markers, broken images or page errors; desktop and phone.
+- 2026-12-03 (claude/u16-intro-phase6-review). Nocturne diagrams: web_export.py now writes a night version of
+  each of the seven diagrams outside figures (paper -> #0B1528 page / box navy, ink -> #EEF4FC, rubric -> azure
+  #56A8DC, grid -> faint gold #DFB668), shown by the reader under the Nocturne theme. Phase 6 draft augmented
+  (sources checked, a non-existent Cabrera citation removed; §6 of phase06_draft.md); Phase 6 stays Planned.
+  Urbano U16: INTRO's six open items checked (three were scanner false positives, now fixed in
+  scan_recertify.py; findings staged in data/staging/raw/U16/), and C2A3 notes 42-43 found missing.

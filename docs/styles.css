@@ -635,7 +635,10 @@ tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap;
 .mnp-body .mx-dia-p { text-align: center; margin: 0.8rem 0 1rem; }
 .mnp-body .mx-dia { display: inline-block; max-width: 100%; }
 .mnp-body .mx-dia img { display: block; max-width: 100%; height: auto; margin: 0 auto 2px; border-radius: 3px; }
-:root[data-theme="nocturne"] .mnp-body .mx-dia img { filter: brightness(0.92); }
+.mnp-body .mx-dia img.mx-noct { display: none; }
+/* the diagrams have their own Nocturne colouring (night ground, ivory ink, azure rubric, gold grid) */
+:root[data-theme="nocturne"] .mnp-body .mx-dia img.mx-day { display: none; }
+:root[data-theme="nocturne"] .mnp-body .mx-dia img.mx-noct { display: block; }
 .mnp-body table { border-collapse: collapse; margin: 0.6rem auto 0.9rem; font-size: 0.9rem; }
 .mnp-body th, .mnp-body td { padding: 3px 8px; border-bottom: 1px solid var(--hair); }
 .mnp-body hr.mx-divider { border: none; text-align: center; margin: 1.2rem 0; }

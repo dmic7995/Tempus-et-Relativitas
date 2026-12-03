@@ -23,7 +23,10 @@ NOTE_MARK_RE = re.compile(r'(\s*(<sup>\s*\(?\d{1,3}\)?\s*</sup>|\(?\d{1,3}\)|[�
 
 def plain(text):
     """Text as a reader sees it: markup removed, trailing note markers dropped."""
-    t = TAG_RE.sub('', text or '').strip()
+    # drop a trailing note call while its <sup> markup is still there: once the tags are gone,
+    # "nature.<sup>5</sup>" reads "nature.5" and looks like an unfinished sentence
+    t = NOTE_MARK_RE.sub('', (text or '').strip())
+    t = TAG_RE.sub('', t).strip()
     return NOTE_MARK_RE.sub('', t).strip()
 HYPHEN_SPLIT_RE = re.compile(r'[a-záéíóúüñ]-$')
 EMBEDDED_FN_RE = re.compile(r'\s(\d{1,2})\s+([A-Z][a-záéíóúüñ]+(?:\s+[A-Z][a-záéíóúüñ]+)?)\s*:')
