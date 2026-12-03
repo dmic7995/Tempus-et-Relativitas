@@ -1,0 +1,308 @@
+#!/usr/bin/env python3
+"""Local colibri triage worker for the Urbano edition (L0, read-only).
+
+Asks the model one short question per paragraph -- does the English follow the Spanish
+completely and faithfully? -- and records the answer (OK / FLAG: reason / LONG / UNPARSED).
+Answers are a handful of tokens, so even a slow CPU model gets through many items a day.
+
+What it never does: write data/book_data.json, run git, or start or kill a model server.
+Rewriting the flagged items is done afterwards, with scan_recertify.py and Claude's check
+(PARALLEL_HANDOFF.md, L3/L4), before anything enters book_data.json.
+
+Which segments: the worker builds its queue from the repository's own records each loop
+(worker_plan.json shows it):
+  - only sections whose structure is sound in scan_report.json (state "minor" or "clean");
+    "restructure" sections are left until their U-phase rebuilds them from the scan;
+  - the minor sections of U16 first, then the clean sections, in book order;
+  - not a section in the scope of a ledger phase someone has claimed (urbano_phases.json
+    claimed_by), and not an item marked claimed_by "claude-cloud";
+  - an item is triaged again if its Spanish or English has changed since its verdict.
+  worker_control.json may set "sections": [...] to override the order, or "skip_sections".
+
+Files (under data/recertification/ unless stated):
+  worker_control.json   {"paused": false, "emit_every_n": 25, "max_prompt_tokens": 1800, "model": "",
+                         "reply": "word" (OK/FLAG only, fastest) or "reason" (adds a short reason)}
+  worker_progress.json  live progress: cursor, rolling seconds per item, counts
+  triage_state.json     every verdict so far (the worker resumes from it)
+  data/staging/raw/TRIAGE/chunk-NNN.json   handoff chunks, as parallel_handoff.py emit writes them
+
+Run:  python3 tools/coli_background_worker.py            (loops; pause via worker_control.json)
+      python3 tools/coli_background_worker.py --once     (one item, for testing)
+Server: start the model with colibri first (it serves an OpenAI API on 127.0.0.1:8000).
+"""
+import argparse
+import hashlib
+import json
+import os
+import re
+import sys
+import time
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent
+BOOK = REPO / "data" / "book_data.json"
+RECERT = REPO / "data" / "recertification"
+CONTROL = RECERT / "worker_control.json"
+PROGRESS = RECERT / "worker_progress.json"
+STATE = RECERT / "triage_state.json"
+PLAN = RECERT / "worker_plan.json"
+SCAN = RECERT / "scan_report.json"
+LEDGER = REPO / "data" / "urbano_phases.json"
+RAW = REPO / "data" / "staging" / "raw" / "TRIAGE"
+API = os.environ.get("COLI_API", "http://127.0.0.1:8000")
+
+# Each output token costs a full pass through the model (about 19 s on the Mac's CPU, measured
+# 2026-12-03), so the default asks for one word; "reply": "reason" adds a short reason.
+SYSTEM_WORD = (
+    "You check one paragraph of an English translation of a Spanish book (Urbano, 1926, "
+    "'Einstein y Santo Tomas'). Answer with one word only: OK or FLAG. Say FLAG if the English leaves "
+    "out or adds a sentence or clause, stops mid-sentence, drops or changes a footnote number [n], or "
+    "renders a philosophical, theological or scientific term wrongly."
+)
+SYSTEM = (
+    "You check one paragraph of an English translation of a Spanish book (Urbano, 1926, "
+    "'Einstein y Santo Tomas'). Answer with exactly one line: OK, or FLAG: followed by a reason "
+    "of at most twelve words. FLAG if the English leaves out or adds a sentence or clause, stops "
+    "mid-sentence, drops or changes a footnote number [n], or renders a philosophical, theological "
+    "or scientific term wrongly. Do not rewrite the text."
+)
+DEFAULT_CONTROL = {"paused": False, "emit_every_n": 25, "max_prompt_tokens": 1800, "model": "", "reply": "word"}
+SUP = re.compile(r"<sup[^>]*>\s*(\d+)\s*</sup>")
+TAG = re.compile(r"<[^>]+>")
+
+
+def now():
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def load(path, default):
+    try:
+        return json.loads(Path(path).read_text(encoding="utf-8"))
+    except Exception:
+        return default
+
+
+def save(path, data):
+    """Write JSON atomically, so a reader never sees half a file."""
+    path = Path(path)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    os.replace(tmp, path)
+
+
+def items(book):
+    """(book-order index, key, section, seq index, item) for every paragraph and note."""
+    sections = []
+    intro = book.get("intro") or {}
+    sections.append((intro.get("id") or "INTRO", intro))
+    for cap in book.get("caps") or []:
+        for art in cap.get("arts") or []:
+            sections.append((art.get("id"), art))
+    ap = book.get("apendice") or {}
+    if ap.get("seq"):
+        sections.append((ap.get("id") or "AP", ap))
+    for art in ap.get("arts") or []:
+        sections.append((art.get("id"), art))
+    n = 0
+    for sid, sec in sections:
+        for i, it in enumerate(sec.get("seq") or []):
+            if isinstance(it, dict):
+                n += 1
+                yield n, f"{sid}:{i}", sid, i, it
+
+
+def text_hash(it):
+    return hashlib.sha1(((it.get("es") or "") + "\x00" + (it.get("en") or "")).encode("utf-8")).hexdigest()[:12]
+
+
+def build_plan(book, ctl):
+    """The ordered segments to triage, from scan_report.json and the ledger."""
+    scan = {a["id"]: a for a in (load(SCAN, {}).get("articles") or [])}
+    ledger = load(LEDGER, {}).get("phases") or []
+    claimed, phase_of = {}, {}
+    for ph in ledger:
+        book_scope = (ph.get("scope") or {}).get("book") or []
+        for sid in book_scope:
+            phase_of.setdefault(sid, ph.get("phase"))
+            if ph.get("claimed_by") and ph.get("status") != "Done":
+                claimed[sid] = f'{ph.get("phase")} claimed by {ph.get("claimed_by")}'
+    order = [sid for sid, *_ in dict.fromkeys((sid,) for _, _, sid, _, _ in items(book))]
+    u16 = next(((ph.get("scope") or {}).get("book") or [] for ph in ledger if ph.get("phase") == "U16"), [])
+    skip = set(ctl.get("skip_sections") or [])
+    segs = []
+    for sid in order:
+        st = (scan.get(sid) or {}).get("state")
+        why = ("skipped in worker_control.json" if sid in skip else claimed.get(sid) or
+               (f"restructure first ({phase_of.get(sid, 'its phase')})" if st == "restructure" else
+                None if st in ("minor", "clean") else "no scan grade"))
+        segs.append({"section": sid, "state": st, "phase": phase_of.get(sid) or ("U16" if sid in u16 else ""),
+                     "eligible": why is None, "why_not": why or ""})
+    rank = {sid: i for i, sid in enumerate(ctl.get("sections") or [])}
+    elig = [g for g in segs if g["eligible"]]
+    elig.sort(key=lambda g: (0, rank[g["section"]]) if g["section"] in rank else
+              (1, 0 if g["state"] == "minor" else 1, order.index(g["section"])))
+    for n, g in enumerate(elig):
+        g["order"] = n + 1
+    return elig, [g for g in segs if not g["eligible"]]
+
+
+def plain(t):
+    return TAG.sub("", SUP.sub(r"[\1]", t or "")).strip()
+
+
+def server_model(wanted):
+    with urllib.request.urlopen(API + "/v1/models", timeout=5) as r:
+        ids = [m.get("id") for m in json.loads(r.read().decode()).get("data", []) if m.get("id")]
+    if not ids:
+        raise RuntimeError("no model loaded")
+    if wanted:
+        for i in ids:
+            if wanted.lower() in i.lower():
+                return i
+        raise RuntimeError(f"model '{wanted}' not loaded (server has {ids})")
+    return ids[0]
+
+
+def ask(model, es, en, reply="word"):
+    body = json.dumps({
+        "model": model,
+        "messages": [{"role": "system", "content": SYSTEM if reply == "reason" else SYSTEM_WORD},
+                     {"role": "user", "content": f"SPANISH:\n{es}\n\nENGLISH:\n{en}"}],
+        "max_tokens": 24 if reply == "reason" else 3,
+        "temperature": 0,
+    }).encode()
+    req = urllib.request.Request(API + "/v1/chat/completions", data=body, headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=1800) as r:
+        return json.loads(r.read().decode())["choices"][0]["message"]["content"].strip()
+
+
+def verdict(reply):
+    line = (reply or "").strip().splitlines()[0].strip() if (reply or "").strip() else ""
+    up = line.upper().lstrip("*# ")
+    if up.startswith("OK"):
+        return "OK", ""
+    if up.startswith("FLAG"):
+        return "FLAG", line.split(":", 1)[1].strip()[:160] if ":" in line else ""
+    return "UNPARSED", line[:160]
+
+
+def emit(pending, model):
+    """Write a staging chunk in parallel_handoff.py's format (no git: Claude/Gemini commit it)."""
+    RAW.mkdir(parents=True, exist_ok=True)
+    nums = [int(m.group(1)) for p in RAW.glob("chunk-*.json") for m in [re.match(r"chunk-(\d+)", p.stem)] if m]
+    chunk = RAW / f"chunk-{(max(nums) if nums else 0) + 1:03d}.json"
+    envelope = {"batch_id": "TRIAGE", "chunk": chunk.stem, "source": f"{pending[0]['key']}..{pending[-1]['key']}",
+                "collected_by": f"coli:{model}", "collected_at": now(),
+                "data": {"kind": "triage", "writes_book_data": False, "items": pending}}
+    chunk.write_text(json.dumps(envelope, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return chunk
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--once", action="store_true", help="triage one item and stop")
+    args = ap.parse_args()
+    if not CONTROL.exists():
+        save(CONTROL, DEFAULT_CONTROL)
+    state = load(STATE, {})
+    durations, pending = [], []
+    while True:
+        ctl = {**DEFAULT_CONTROL, **load(CONTROL, {})}
+        if ctl.get("paused"):
+            if pending:
+                emit(pending, pending[-1]["model"]); pending = []
+            save(PROGRESS, {**load(PROGRESS, {}), "status": "paused", "updated_at": now()})
+            if args.once:
+                return 0
+            time.sleep(30)
+            continue
+        book = load(BOOK, None)
+        if book is None:
+            time.sleep(30)
+            continue
+        elig, held = build_plan(book, ctl)
+        by_sec = {}
+        for idx, key, sid, i, it in items(book):
+            by_sec.setdefault(sid, []).append((idx, key, sid, i, it))
+        total = sum(len(v) for v in by_sec.values())
+        todo, counts, queue, qdone = None, {}, [], 0
+        for g in elig:
+            g["items"] = g["triaged"] = 0
+            for idx, key, sid, i, it in by_sec.get(g["section"], []):
+                if not ((it.get("es") or "").strip() and (it.get("en") or "").strip()) or it.get("claimed_by") == "claude-cloud":
+                    continue
+                g["items"] += 1
+                queue.append(key)
+                rec = state.get(key)
+                if rec and rec.get("hash") in (None, text_hash(it)):
+                    g["triaged"] += 1
+                    qdone += 1
+                    counts[rec["verdict"]] = counts.get(rec["verdict"], 0) + 1
+                elif todo is None:
+                    todo = (idx, key, sid, i, it)
+        save(PLAN, {"updated_at": now(), "segments": elig, "held_back": held, "queue": queue})
+        base = {"total_items": total, "queue_total": len(queue), "queue_done": qdone,
+                "triaged": sum(counts.values()), "counts": counts,
+                "segments": [g["section"] for g in elig], "writes_book_data": False, "updated_at": now()}
+        if todo is None:
+            if pending:
+                emit(pending, pending[-1]["model"]); pending = []
+            save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "complete", "local_cursor_index": total, "queue_position": len(queue)})
+            if args.once:
+                return 0
+            time.sleep(300)
+            continue
+        idx, key, sid, i, it = todo
+        es, en = plain(it.get("es")), plain(it.get("en"))
+        est_tokens = (len(es) + len(en)) / 3.5 + 150
+        try:
+            model = server_model(ctl.get("model") or "")
+        except Exception as e:
+            save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "waiting_for_server", "error": str(e)[:200]})
+            if args.once:
+                return 1
+            time.sleep(60)
+            continue
+        t0 = time.time()
+        # say what we are on before the (slow) model call, so a watcher can tell working from stopped
+        save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "asking", "asking_id": key, "asking_index": idx,
+                        "asking_since": now(), "active_model": model, "pid": os.getpid()})
+        if est_tokens > ctl["max_prompt_tokens"]:
+            v, reason, reply, el = "LONG", f"~{int(est_tokens)} tokens, over the local limit: cloud review", "", 0.0
+        else:
+            try:
+                reply = ask(model, es, en, ctl.get("reply") or "word")
+            except Exception as e:
+                save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "error", "error": str(e)[:200]})
+                if args.once:
+                    return 1
+                time.sleep(60)
+                continue
+            el = round(time.time() - t0, 1)
+            v, reason = verdict(reply)
+            durations = (durations + [el])[-20:]
+        rec = {"key": key, "section": sid, "seq": i, "pg": it.get("pg"), "verdict": v, "reason": reason, "hash": text_hash(it),
+               "reply": reply[:200], "sec": el, "model": model, "at": now()}
+        state[key] = rec
+        save(STATE, state)
+        counts[v] = counts.get(v, 0) + 1
+        avg = round(sum(durations) / len(durations), 1) if durations else None
+        save(PROGRESS, {**base, "status": "running", "triaged": sum(counts.values()), "counts": counts,
+                        "queue_done": qdone + 1, "queue_position": qdone + 1,
+                        "local_cursor_index": idx, "local_cursor_id": key, "active_model": model,
+                        "last_elapsed_sec": el, "rolling_avg_sec_per_para": avg,
+                        "est_paras_per_hour": round(3600 / avg, 1) if avg else None})
+        print(f"[{now()}] {key} (#{idx}/{total}) {v} {reason} [{el}s]", flush=True)
+        pending.append(rec)
+        if len(pending) >= int(ctl.get("emit_every_n") or 25):
+            emit(pending, model); pending = []
+        if args.once:
+            if pending:
+                emit(pending, model)
+            return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
