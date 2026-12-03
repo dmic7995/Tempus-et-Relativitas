@@ -10,7 +10,8 @@ Rewriting the flagged items is done afterwards, with scan_recertify.py and Claud
 (PARALLEL_HANDOFF.md, L3/L4), before anything enters book_data.json.
 
 Files (under data/recertification/ unless stated):
-  worker_control.json   {"paused": false, "emit_every_n": 25, "max_prompt_tokens": 1800, "model": ""}
+  worker_control.json   {"paused": false, "emit_every_n": 25, "max_prompt_tokens": 1800, "model": "",
+                         "reply": "word" (OK/FLAG only, fastest) or "reason" (adds a short reason)}
   worker_progress.json  live progress: cursor, rolling seconds per item, counts
   triage_state.json     every verdict so far (the worker resumes from it)
   data/staging/raw/TRIAGE/chunk-NNN.json   handoff chunks, as parallel_handoff.py emit writes them
@@ -38,6 +39,14 @@ STATE = RECERT / "triage_state.json"
 RAW = REPO / "data" / "staging" / "raw" / "TRIAGE"
 API = os.environ.get("COLI_API", "http://127.0.0.1:8000")
 
+# Each output token costs a full pass through the model (about 19 s on the Mac's CPU, measured
+# 2026-12-03), so the default asks for one word; "reply": "reason" adds a short reason.
+SYSTEM_WORD = (
+    "You check one paragraph of an English translation of a Spanish book (Urbano, 1926, "
+    "'Einstein y Santo Tomas'). Answer with one word only: OK or FLAG. Say FLAG if the English leaves "
+    "out or adds a sentence or clause, stops mid-sentence, drops or changes a footnote number [n], or "
+    "renders a philosophical, theological or scientific term wrongly."
+)
 SYSTEM = (
     "You check one paragraph of an English translation of a Spanish book (Urbano, 1926, "
     "'Einstein y Santo Tomas'). Answer with exactly one line: OK, or FLAG: followed by a reason "
@@ -45,7 +54,7 @@ SYSTEM = (
     "mid-sentence, drops or changes a footnote number [n], or renders a philosophical, theological "
     "or scientific term wrongly. Do not rewrite the text."
 )
-DEFAULT_CONTROL = {"paused": False, "emit_every_n": 25, "max_prompt_tokens": 1800, "model": ""}
+DEFAULT_CONTROL = {"paused": False, "emit_every_n": 25, "max_prompt_tokens": 1800, "model": "", "reply": "word"}
 SUP = re.compile(r"<sup[^>]*>\s*(\d+)\s*</sup>")
 TAG = re.compile(r"<[^>]+>")
 
@@ -107,12 +116,12 @@ def server_model(wanted):
     return ids[0]
 
 
-def ask(model, es, en):
+def ask(model, es, en, reply="word"):
     body = json.dumps({
         "model": model,
-        "messages": [{"role": "system", "content": SYSTEM},
+        "messages": [{"role": "system", "content": SYSTEM if reply == "reason" else SYSTEM_WORD},
                      {"role": "user", "content": f"SPANISH:\n{es}\n\nENGLISH:\n{en}"}],
-        "max_tokens": 24,
+        "max_tokens": 24 if reply == "reason" else 3,
         "temperature": 0,
     }).encode()
     req = urllib.request.Request(API + "/v1/chat/completions", data=body, headers={"Content-Type": "application/json"})
@@ -199,7 +208,7 @@ def main():
             v, reason, reply, el = "LONG", f"~{int(est_tokens)} tokens, over the local limit: cloud review", "", 0.0
         else:
             try:
-                reply = ask(model, es, en)
+                reply = ask(model, es, en, ctl.get("reply") or "word")
             except Exception as e:
                 save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "error", "error": str(e)[:200]})
                 if args.once:
