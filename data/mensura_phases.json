@@ -1,7 +1,7 @@
 {
  "title": "Mensura, Numerus, Pondus — 27-Phase Implementation Plan",
- "overall_complete_pct": 23.9,
- "completed_phases": 7,
+ "overall_complete_pct": 28.9,
+ "completed_phases": 8,
  "total_phases": 27,
  "runs": [
   {
@@ -39,6 +39,12 @@
    "date": "2026-12-03",
    "phases": "6",
    "delivered": "Chapter IV (Lorentz, FitzGerald, Poincaré): regression on Bucherer's 1909 table of e/m0 (Lorentz against Abraham) with Bestelmeyer's critique; Poincaré 1898 on the measurement of time; Ratio Thomistica on local time (Urbano ch. II; S.Th. I q.32 a.1 ad 2)"
+  },
+  {
+   "run": 7,
+   "date": "2026-12-03",
+   "phases": "7",
+   "delivered": "Chapter V (Einstein 1905): Ratio Thomistica on time as the number of motion and distant simultaneity (Gemini build, checked); Rossi–Hall 1941 result from the published abstract; Einstein's radium-salts test (Ann. Phys. 18, p. 641, from the scan); cross-reference to Bucherer's data. Regression owed (tables paywalled)."
   }
  ],
  "phases": [
@@ -110,10 +116,10 @@
    "work": "Caput V: Einstein, 1905 — the Special Theory",
    "part": "Pars Prima",
    "weight": 18,
-   "status": "Planned",
-   "run": "",
+   "status": "Done",
+   "run": "7",
    "deliverable": "treatise/ch03.tex",
-   "notes": "Gemini draft treatise/phase07_draft.md reviewed by Claude 2026-11-30 and retargeted to treatise/ch03.tex; not yet augmented (Claude check pass pending)."
+   "notes": "Real-data regression still owed: the printed tables of Ives and Stilwell (J. Opt. Soc. Am. 28, 1938) and Rossi and Hall (Phys. Rev. 59, 1941) are paywalled and were not available; add one when a copy is obtained."
   },
   {
    "phase": 8,
@@ -288,5 +294,5 @@
    "deliverable": "docs/index.html"
   }
  ],
- "next_phase": "Phase 7: Caput V: Einstein, 1905 — the Special Theory"
+ "next_phase": "Phase 8: Caput VI: Minkowski — Space & Time United"
 }
