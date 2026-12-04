@@ -202,3 +202,4 @@ Source: /home/claude/rel. Build: `./build.sh` (two parts). Checks: `python3 chec
   (sources checked, a non-existent Cabrera citation removed; §6 of phase06_draft.md); Phase 6 stays Planned.
   Urbano U16: INTRO's six open items checked (three were scanner false positives, now fixed in
   scan_recertify.py; findings staged in data/staging/raw/U16/), and C2A3 notes 42-43 found missing.
+- 2026-12-03 (gemini/phase-8-build). Phase 8 (Chapter VI, `treatise/ch04.tex`): built by Gemini, awaiting Claude review. Added `Ratio Thomistica` box before closing `notanda` using verified Urbano (`C2A6` seq 13 p. 157, `C2A5` seq 3 p. 151) and St. Thomas (*In IV Phys.* lect. 23 Leonine n. 5 via `C2A4` seq 19 p. 114); logged entries in `treatise/SOURCES.csv`. Omitted Langevin 1911 twin-problem exemplum and unverified St. Thomas / Nys / Maritain passages marked "to check".
