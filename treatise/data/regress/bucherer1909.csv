@@ -1,0 +1,8 @@
+# source: A. H. Bucherer, "Die experimentelle Bestätigung des Relativitätsprinzips", Annalen der Physik (4) 28 (1909), 513-536, § 4 "Die Resultate", table on p. 525 (scan: zenodo.org/records/1424141, PDF page 13). Columns: run number, beta = v/c, field H, displacement x in mm, e/m0 x 10^-7 computed by Lorentz's formula and by Abraham's ("nach Maxwell"). Run 15 (with guard ring, beta 0.5154) has no e/m0 values in the table and is omitted.
+# status: verified
+run,beta,H,x_mm,em_lorentz,em_abraham
+10+11,0.3173,104.55,16.37,1.752,1.726
+8,0.3787,115.78,14.45,1.761,1.733
+7,0.4281,127.37,13.5,1.760,1.723
+13,0.5154,127.55,10.18,1.763,1.706
+3,0.6870,127.55,6.23,1.767,1.642
