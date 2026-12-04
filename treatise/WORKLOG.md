@@ -226,3 +226,15 @@ Source: /home/claude/rel. Build: `./build.sh` (two parts). Checks: `python3 chec
   - New bib (appended, so earlier numbers do not move): poincare1898, bucherer1909, bestelmeyer1909.
   - Build 213 + 76; check.py: HARD FAILURES none; pages 113-118 looked at (figure labels moved clear of the lines).
     The 0.65 in gap on p. 120 is in Chapter V (Phase 7 box), left for Phase 7.
+- 2026-12-03 Phase 7 (Chapter V: Einstein, 1905) done — ch03.tex (Claude review and completion of the Gemini build, #31):
+  - Kept the Gemini Ratio Thomistica (time as the number of motion; Vial; Urbano ch. II), quotations checked against
+    data/book_data.json (C2A2 seq 7, C2A4 seq 19 and 38, C2A5 seq 3).
+  - Meson Exemplum: Rossi and Hall 1941 stated from their published abstract (ranges 196-311 g/cm2 of lead against
+    more; softer group decays about three times faster; proper lifetime (2.4 +/- 0.3) microseconds).
+  - After the E = mc2 Derivatio: Einstein's closing sentence on radium salts and L/9.10^20 g, read from the scan
+    (Ann. Phys. 18, p. 641; zenodo 1424057).
+  - Fast-electron Exemplum cross-referenced to Bucherer's data (Ch. IV, fig:bucherer).
+  - No regression: the printed tables of Ives-Stilwell 1938 and Rossi-Hall 1941 are paywalled (the only free copy
+    found was an unauthorized upload, not used). Owed; noted in data/mensura_phases.json. Done by Daniel's decision.
+  - Build 213 + 76; check.py: HARD FAILURES none. Pages 119-127 looked at. The p. 120 "gap" is the white space
+    between the two panels of fig:train, not a layout fault.

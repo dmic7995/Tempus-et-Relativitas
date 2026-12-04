@@ -150,9 +150,9 @@ Fr.~Luis Urbano, O.P., sets this doctrine alongside Einstein's synchronization r
 
 ## 4. Checklist before `"Done"`
 
-- [ ] Claude review and augmentation pass on this draft (`treatise/PHASE_REVIEW_RULE.md` §2).
-- [ ] Primary Latin verification of St. Thomas (*Quodlibet* II, q. 3, a. 5; *In IV Phys.*, lect. 16–17, 23; *S.Th.* I, q. 10, a. 4) and Maritain (`maritain1924`) / Vial references.
-- [ ] Obtain printed Rossi and Hall (1941) data table and fit with `regfit.py`.
-- [ ] Build the `thomistica` box and verified additions into `treatise/ch03.tex` (adding, never deleting existing work); update `bib.tex` and `SOURCES.csv`.
-- [ ] Run `cd treatise && ./build.sh 3 && python3 check.py` (`HARD FAILURES: none`) and `python3 tools/guard_finished.py` (`GUARD: ok`); inspect every changed page.
-- [ ] Update `treatise/WORKLOG.md` and mark Phase 7 `Done` in `data/mensura_phases.json` only after Claude's final pass.
+- [x] Claude review and augmentation pass on this draft (`treatise/PHASE_REVIEW_RULE.md` §2).
+- [x] Primary Latin verification: *In IV Phys.* lect. 17 and 23 (via Urbano, verbatim) used; *Quodlibet* II q. 3 a. 5, *S.Th.* I q. 10 a. 4 and Maritain left out (not opened).
+- [ ] Obtain printed Rossi and Hall (1941) data table and fit with `regfit.py`. **Owed:** table paywalled; Phase 7 marked Done without it by Daniel's decision (2026-12-03).
+- [x] Build the `thomistica` box and verified additions into `treatise/ch03.tex` (adding, never deleting existing work); update `bib.tex` and `SOURCES.csv`.
+- [x] Run `cd treatise && ./build.sh 3 && python3 check.py` (`HARD FAILURES: none`) and `python3 tools/guard_finished.py` (`GUARD: ok`); inspect every changed page.
+- [x] Update `treatise/WORKLOG.md` and mark Phase 7 `Done` in `data/mensura_phases.json` only after Claude's final pass.

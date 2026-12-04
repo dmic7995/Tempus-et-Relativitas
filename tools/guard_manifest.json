@@ -163,6 +163,28 @@
    ],
    "heading": "\\caput{Lorentz, FitzGerald and Poincaré}"
   },
+  "treatise/ch03.tex": {
+   "words": 3400,
+   "labels": [
+    "box:equivalence-of-mass-and-energy",
+    "box:relativistic-addition-of-velocities",
+    "box:relativistic-doppler-effect",
+    "box:relativistic-energy-momentum-relation",
+    "box:time-dilation",
+    "ch:einstein",
+    "eq:Ep",
+    "eq:dilation",
+    "eq:doppler",
+    "eq:emc2",
+    "eq:pE",
+    "eq:sync",
+    "eq:veladd",
+    "fig:gamma",
+    "fig:lightclock",
+    "fig:train"
+   ],
+   "heading": "\\caput{Einstein, 1905: The Special Theory}"
+  },
   "treatise/chnewton.tex": {
    "words": 8839,
    "labels": [
