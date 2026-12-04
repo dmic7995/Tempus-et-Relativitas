@@ -202,3 +202,4 @@ Source: /home/claude/rel. Build: `./build.sh` (two parts). Checks: `python3 chec
   (sources checked, a non-existent Cabrera citation removed; §6 of phase06_draft.md); Phase 6 stays Planned.
   Urbano U16: INTRO's six open items checked (three were scanner false positives, now fixed in
   scan_recertify.py; findings staged in data/staging/raw/U16/), and C2A3 notes 42-43 found missing.
+- 2026-12-03 (gemini/phase-6-build). Phase 6 (Chapter IV, `treatise/ch02.tex`): built by Gemini, awaiting Claude review. Added `Ratio Thomistica` box on local time (Urbano `C2A3` seq 21 p. 96, `C2A6` seq 11 p. 157, and St. Thomas *S.Th.* I q. 32 a. 1 ad 2 / *In II De caelo* lect. 17 n. 2 via Urbano `INTRO` seq 42 p. xxiii) and logged entries in `treatise/SOURCES.csv`. Omitted Poincaré 1898/1904 (primary texts not opened) and Bucherer 1909 regression (printed table not yet in `treatise/data/regress/`).
