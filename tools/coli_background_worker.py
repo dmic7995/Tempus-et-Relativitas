@@ -194,11 +194,15 @@ def run_config(model, ctl, reply):
 
 
 def server_turn():
-    try:
-        with urllib.request.urlopen(UI + "/web/status", timeout=3) as r:
-            return rate_log.find_last_turn(json.loads(r.read().decode()))
-    except Exception:
-        return None
+    for url in (API + "/profile", UI + "/web/status"):
+        try:
+            with urllib.request.urlopen(url, timeout=3) as r:
+                found = rate_log.find_last_turn(json.loads(r.read().decode()))
+                if found:
+                    return found
+        except Exception:
+            continue
+    return None
 
 
 def backfill_rates(book, state):

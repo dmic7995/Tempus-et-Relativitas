@@ -19,7 +19,7 @@ saying what went missing.
 Usage:
   python3 tools/guard_finished.py              # check (CI runs this)
   python3 tools/guard_finished.py --update     # re-record after a deliberate,
-                                               # reviewed change (humans and Claude only)
+                                               # reviewed change (symmetric for all authors)
 """
 import json, os, re, sys
 
