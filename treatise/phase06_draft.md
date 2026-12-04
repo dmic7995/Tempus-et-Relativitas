@@ -34,10 +34,10 @@ Urbano distinguishes the two readings of local time. Lorentz "admitted it as a m
 By the late nineteenth century first-order optical tests (aberration; Fizeau's moving water, 1851) had not overturned a stationary æther once Fresnel's partial drag was assumed. Michelson and Morley's experiment of 1887 reached the second order, `(v/c)²`, and found less than a twentieth of the expected effect (Chapter III, §III.6; fig. `mmfit`). The question was then which premise to give up. The contraction hypothesis of FitzGerald (1889) and Lorentz (1892) kept the æther and made the null result the effect of a real shortening of moving bodies by `√(1 − v²/c²)`, produced by the molecular forces themselves.
 
 ## 5. Checklist before `"Done"`
-- [ ] Build §2 items into `ch02.tex` with verified sources (bib, `SOURCES.csv`).
-- [ ] Add the §3 Notanda (or a Ratio Thomistica box) to `ch02.tex`.
-- [ ] `./build.sh 3` and `python3 check.py` → `HARD FAILURES: none`; look at every new page.
-- [ ] `WORKLOG.md` entry; Phase 6 `Done` in `data/mensura_phases.json`, `next_phase` → 7.
+- [x] Build §2 items into `ch02.tex` with verified sources (bib, `SOURCES.csv`). Poincaré 1898 and the Bucherer regression built; the St Louis address stays a mention.
+- [x] Add the §3 Notanda (or a Ratio Thomistica box) to `ch02.tex` (Gemini build, #30).
+- [x] `./build.sh 3` and `python3 check.py` → `HARD FAILURES: none`; pages 113–118 looked at.
+- [x] `WORKLOG.md` entry; Phase 6 `Done` in `data/mensura_phases.json`, `next_phase` → 7.
 
 ## 6. Claude augmentation pass (2026-12-03): sources checked, citations corrected
 Per `treatise/PHASE_REVIEW_RULE.md` §2. No `Done` marker: the §5 checklist (building into `ch02.tex`, build, check, look at every page) is still open.

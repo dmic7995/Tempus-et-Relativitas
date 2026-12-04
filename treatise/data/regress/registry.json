@@ -173,5 +173,31 @@
    "eff6": "100*(6.0-1.0**2*slope)/6.0",
    "eff12": "100*(6.0-0.5**2*slope)/6.0"
   }
+ },
+ "bucherer1909_l": {
+  "file": "bucherer1909.csv",
+  "x": "beta",
+  "y": "em_lorentz",
+  "sig": 3,
+  "xrange": [
+   0.28,
+   0.72
+  ],
+  "derived": {
+   "change": "math.fabs(100*slope*(0.6870-0.3173)/(intercept+slope*0.3173))"
+  }
+ },
+ "bucherer1909_a": {
+  "file": "bucherer1909.csv",
+  "x": "beta",
+  "y": "em_abraham",
+  "sig": 3,
+  "xrange": [
+   0.28,
+   0.72
+  ],
+  "derived": {
+   "change": "math.fabs(100*slope*(0.6870-0.3173)/(intercept+slope*0.3173))"
+  }
  }
 }

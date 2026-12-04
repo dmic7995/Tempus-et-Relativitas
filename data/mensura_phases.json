@@ -1,7 +1,7 @@
 {
  "title": "Mensura, Numerus, Pondus — 27-Phase Implementation Plan",
- "overall_complete_pct": 19.4,
- "completed_phases": 6,
+ "overall_complete_pct": 23.9,
+ "completed_phases": 7,
  "total_phases": 27,
  "runs": [
   {
@@ -33,6 +33,12 @@
    "date": "2026-11-30",
    "phases": "5",
    "delivered": "Chapter III (Maxwell & æther): regression on Michelson–Morley's 1887 readings, a.c./transformer/Hertz section with Exp. E6, Ratio Thomistica on light (S.Th. I q.67), Urbano Notanda on the æther; ledger renumbered to the chapter files"
+  },
+  {
+   "run": 6,
+   "date": "2026-12-03",
+   "phases": "6",
+   "delivered": "Chapter IV (Lorentz, FitzGerald, Poincaré): regression on Bucherer's 1909 table of e/m0 (Lorentz against Abraham) with Bestelmeyer's critique; Poincaré 1898 on the measurement of time; Ratio Thomistica on local time (Urbano ch. II; S.Th. I q.32 a.1 ad 2)"
   }
  ],
  "phases": [
@@ -95,10 +101,9 @@
    "work": "Caput IV: Lorentz, FitzGerald & Poincaré",
    "part": "Pars Prima",
    "weight": 16,
-   "status": "Planned",
-   "run": "",
-   "deliverable": "treatise/ch02.tex",
-   "notes": "Gemini draft treatise/phase06_draft.md reviewed by Claude 2026-11-30 and retargeted to treatise/ch02.tex; not yet augmented (Claude check pass pending)."
+   "status": "Done",
+   "run": "6",
+   "deliverable": "treatise/ch02.tex"
   },
   {
    "phase": 7,
@@ -283,5 +288,5 @@
    "deliverable": "docs/index.html"
   }
  ],
- "next_phase": "Phase 6: Caput IV: Lorentz, FitzGerald & Poincaré"
+ "next_phase": "Phase 7: Caput V: Einstein, 1905 — the Special Theory"
 }

@@ -33,7 +33,7 @@
    "heading": "\\caput{Mathematical Theorems Employed}"
   },
   "treatise/bib.tex": {
-   "words": 5766,
+   "words": 5846,
    "labels": [],
    "heading": null
   },
@@ -145,6 +145,23 @@
     "sec:ac"
    ],
    "heading": "\\caput{The Æther and the Equations of Maxwell}"
+  },
+  "treatise/ch02.tex": {
+   "words": 3001,
+   "labels": [
+    "box:fitzgerald-lorentz-contraction",
+    "box:lorentz-force-law",
+    "box:the-lorentz-transformation",
+    "ch:lorentz",
+    "eq:LT",
+    "eq:contraction",
+    "eq:lorentzforce",
+    "eq:quadform",
+    "fig:bucherer",
+    "fig:heaviside",
+    "sec:boxinv"
+   ],
+   "heading": "\\caput{Lorentz, FitzGerald and Poincaré}"
   },
   "treatise/chnewton.tex": {
    "words": 8839,
@@ -271,7 +288,7 @@
    "heading": null
   },
   "treatise/preamble.tex": {
-   "words": 1218,
+   "words": 1418,
    "labels": [],
    "heading": null
   },
