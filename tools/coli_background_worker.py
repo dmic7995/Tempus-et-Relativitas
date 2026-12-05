@@ -21,6 +21,9 @@ Which segments: the worker builds its queue from the repository's own records ea
   Re-check: "recheck": ["LONG", "FLAG"] with a "recheck_tag" (any new string) sends every item whose
   verdict is in the list back through the model once, before the rest of the queue; the earlier
   verdict is kept under "previous". A LONG item is re-asked if it now fits under max_prompt_tokens.
+  A re-check is a run ("run_title" names it): it keeps data/recertification/runs/<recheck_tag>/run.json (its items in
+  order, counts, start and finish) and writes its chunks to runs/<recheck_tag>/chunks/.
+  tools/worker_runs.py archives a finished run (state, progress, rate-log slice, summary).
 
 Files (under data/recertification/ unless stated):
   worker_control.json   {"paused": false, "emit_every_n": 25, "max_prompt_tokens": 1800, "model": "",
@@ -57,6 +60,7 @@ PLAN = RECERT / "worker_plan.json"
 SCAN = RECERT / "scan_report.json"
 LEDGER = REPO / "data" / "urbano_phases.json"
 RAW = REPO / "data" / "staging" / "raw" / "TRIAGE"
+RUNS = RECERT / "runs"          # one folder per run: run.json, chunks/, summary.json when archived
 API = os.environ.get("COLI_API", "http://127.0.0.1:8000")
 UI = os.environ.get("COLI_UI", "http://127.0.0.1:8790")
 COLI_SETUP = Path.home() / "Library" / "Application Support" / "colibri" / "setup.json"
@@ -240,22 +244,41 @@ def verdict(reply):
     return "UNPARSED", line[:160]
 
 
-def emit(pending, model):
-    """Write a staging chunk in parallel_handoff.py's format (no git: Claude/Gemini commit it)."""
-    RAW.mkdir(parents=True, exist_ok=True)
-    nums = [int(m.group(1)) for p in RAW.glob("chunk-*.json") for m in [re.match(r"chunk-(\d+)", p.stem)] if m]
-    chunk = RAW / f"chunk-{(max(nums) if nums else 0) + 1:03d}.json"
-    envelope = {"batch_id": "TRIAGE", "chunk": chunk.stem, "source": f"{pending[0]['key']}..{pending[-1]['key']}",
+def emit(pending, model, run_id=""):
+    """Write a staging chunk (no git: Claude/Gemini commit it); a run's chunks go in its own folder."""
+    out = RUNS / run_id / "chunks" if run_id else RAW
+    out.mkdir(parents=True, exist_ok=True)
+    nums = [int(m.group(1)) for p in out.glob("chunk-*.json") for m in [re.match(r"chunk-(\d+)", p.stem)] if m]
+    chunk = out / f"chunk-{(max(nums) if nums else 0) + 1:03d}.json"
+    envelope = {"batch_id": run_id or "TRIAGE", "chunk": chunk.stem, "source": f"{pending[0]['key']}..{pending[-1]['key']}",
                 "collected_by": f"coli:{model}", "collected_at": now(),
                 "data": {"kind": "triage", "writes_book_data": False, "items": pending}}
     chunk.write_text(json.dumps(envelope, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return chunk
 
 
+LOCK = RECERT / "worker.lock"
+
+
+def single_instance():
+    """Hold an exclusive lock for the life of the process: a second worker would ask the model the
+    same questions at the same time (on 4 December 2026 three ran at once for 19 hours)."""
+    import fcntl
+    f = open(LOCK, "a+")
+    try:
+        fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        f.seek(0)
+        sys.exit(f"Another worker is already running (pid {f.read().strip() or '?'}); stop it first: pkill -f coli_background_worker")
+    f.seek(0); f.truncate(); f.write(str(os.getpid())); f.flush()
+    return f
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--once", action="store_true", help="triage one item and stop")
     args = ap.parse_args()
+    _lock = single_instance()
     if not CONTROL.exists():
         save(CONTROL, DEFAULT_CONTROL)
     state = load(STATE, {})
@@ -264,7 +287,7 @@ def main():
         ctl = {**DEFAULT_CONTROL, **load(CONTROL, {})}
         if ctl.get("paused"):
             if pending:
-                emit(pending, pending[-1]["model"]); pending = []
+                emit(pending, pending[-1]["model"], pending[-1].get("run", "")); pending = []
             save(PROGRESS, {**load(PROGRESS, {}), "status": "paused", "updated_at": now()})
             if args.once:
                 return 0
@@ -282,6 +305,7 @@ def main():
         total = sum(len(v) for v in by_sec.values())
         todo, counts, queue, qdone = None, {}, [], 0
         re_set, re_tag, re_todo, re_left = set(ctl.get("recheck") or []), ctl.get("recheck_tag") or "", None, 0
+        run_keys, run_counts = [], {}
         for g in elig:
             g["items"] = g["triaged"] = 0
             for idx, key, sid, i, it in by_sec.get(g["section"], []):
@@ -290,7 +314,11 @@ def main():
                 g["items"] += 1
                 queue.append(key)
                 rec = state.get(key)
+                if rec and re_tag and rec.get("recheck_tag") == re_tag:
+                    run_keys.append(key)
+                    run_counts[rec["verdict"]] = run_counts.get(rec["verdict"], 0) + 1
                 if rec and re_tag and rec.get("verdict") in re_set and rec.get("recheck_tag") != re_tag:
+                    run_keys.append(key)
                     re_left += 1
                     if re_todo is None:
                         re_todo = (idx, key, sid, i, it)
@@ -302,14 +330,28 @@ def main():
                     todo = (idx, key, sid, i, it)
         if re_todo is not None:
             todo = re_todo
+        run_id = re_tag if run_keys else ""
+        if run_id:
+            rf = RUNS / run_id / "run.json"
+            run = load(rf, {}) or {"id": run_id, "kind": "recheck", "recheck": sorted(re_set),
+                                   "started_at": now(), "control": ctl}
+            if ctl.get("run_title"):
+                run["title"] = ctl["run_title"]
+            run.update({"keys": run_keys, "total": len(run_keys), "done": len(run_keys) - re_left,
+                        "counts": run_counts, "updated_at": now()})
+            if re_left == 0 and not run.get("finished_at"):
+                run["finished_at"] = now()
+            rf.parent.mkdir(parents=True, exist_ok=True)
+            save(rf, run)
         save(PLAN, {"updated_at": now(), "segments": elig, "held_back": held, "queue": queue})
         base = {"total_items": total, "queue_total": len(queue), "queue_done": qdone,
                 "triaged": sum(counts.values()), "counts": counts,
                 "segments": [g["section"] for g in elig], "writes_book_data": False, "updated_at": now(),
-                "recheck_left": re_left, "recheck_tag": re_tag}
+                "recheck_left": re_left, "recheck_tag": re_tag,
+                "run_id": run_id, "run_total": len(run_keys), "run_done": len(run_keys) - re_left}
         if todo is None:
             if pending:
-                emit(pending, pending[-1]["model"]); pending = []
+                emit(pending, pending[-1]["model"], pending[-1].get("run", "")); pending = []
             save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "complete", "local_cursor_index": total, "queue_position": len(queue)})
             if args.once:
                 return 0
@@ -345,7 +387,7 @@ def main():
             v, reason = verdict(reply)
             text, tags = rate_log.features(es, en, est_tokens)
             cfg = run_config(model, ctl, ctl.get("reply") or "word")
-            rate_log.append({"source": "worker", "task": "triage", "config": cfg, "config_id": rate_log.config_id(cfg),
+            rate_log.append({"source": "worker", "task": "recheck" if run_id else "triage", "run": run_id, "config": cfg, "config_id": rate_log.config_id(cfg),
                              "item": {"key": key, "section": sid, "seq": i, "kind": it.get("k"), "pg": it.get("pg")},
                              "text": text, "tags": tags, "result": {"verdict": v, "reply_chars": len(reply)},
                              "timing": {"wall_s": el, "s_per_est_token": round(el / max(1.0, est_tokens), 4)},
@@ -357,6 +399,7 @@ def main():
         old = state.get(key)
         if old and re_tag and old.get("verdict") in re_set and old.get("recheck_tag") != re_tag:
             rec["recheck_tag"] = re_tag
+            rec["run"] = re_tag
             rec["previous"] = {k: old.get(k) for k in ("verdict", "reason", "reply", "model", "at")}
         state[key] = rec
         save(STATE, state)
@@ -369,11 +412,11 @@ def main():
                         "est_paras_per_hour": round(3600 / avg, 1) if avg else None})
         print(f"[{now()}] {key} (#{idx}/{total}) {v} {reason} [{el}s]", flush=True)
         pending.append(rec)
-        if len(pending) >= int(ctl.get("emit_every_n") or 25):
-            emit(pending, model); pending = []
+        if len(pending) >= int(ctl.get("emit_every_n") or 25) or (pending and pending[-1].get("run", "") != (pending[0].get("run", ""))):
+            emit(pending, model, pending[0].get("run", "")); pending = []
         if args.once:
             if pending:
-                emit(pending, model)
+                emit(pending, model, pending[0].get("run", ""))
             return 0
 
 
