@@ -49,6 +49,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import rate_log  # noqa: E402  (one JSON line per model call: data/recertification/rate_log.jsonl)
+import translation_checks  # noqa: E402  (checks that need no model: note calls, numbers, length)
 
 REPO = Path(__file__).resolve().parent.parent
 BOOK = REPO / "data" / "book_data.json"
@@ -198,7 +199,29 @@ def run_config(model, ctl, reply):
     return {"model": model, "weights": ((setup.get("model") or {}).get("id") if isinstance(setup.get("model"), dict) else setup.get("model")),
             "backend": setup.get("backend"), "engine": os.path.basename(str(setup.get("engine") or "")),
             "reply": reply, "max_tokens": 24 if reply == "reason" else 3, "max_prompt_tokens": ctl.get("max_prompt_tokens"),
-            "temperature": 0, "host": os.uname().nodename if hasattr(os, "uname") else "", "cpus": os.cpu_count()}
+            "temperature": 0, "host": os.uname().nodename if hasattr(os, "uname") else "", "cpus": os.cpu_count(),
+            "prefix_block": int((setup.get("env") or {}).get("COLI_PREFIX_STORE_BLOCK") or 256),
+            "code_checks": bool(ctl.get("code_checks", True))}
+
+
+SERVE_LOG = COLI_SETUP.parent / "logs" / "serve.log"
+_PREFIX = re.compile(r"\[PREFIX\] (\d+) of (\d+) prompt tokens from the store")
+
+
+def prefix_hit(usage):
+    """How many of this call's prompt tokens the server took from its prompt store (COLI_PREFIX_LOG=1)."""
+    try:
+        with open(SERVE_LOG, "rb") as f:
+            f.seek(0, 2); f.seek(max(0, f.tell() - 8192))
+            hits = _PREFIX.findall(f.read().decode("utf-8", "replace"))
+    except Exception:
+        return None
+    if not hits:
+        return None
+    got, of = map(int, hits[-1])
+    if (usage or {}).get("prompt_tokens") not in (None, of):
+        return None                       # the last line was for another call
+    return {"from_store": got, "prompt_tokens": of}
 
 
 def server_turn():
@@ -375,7 +398,15 @@ def main():
         # say what we are on before the (slow) model call, so a watcher can tell working from stopped
         save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "asking", "asking_id": key, "asking_index": idx,
                         "asking_since": now(), "active_model": model, "pid": os.getpid()})
-        if est_tokens > ctl["max_prompt_tokens"]:
+        by = "model"
+        checks = ctl.get("code_checks", True)
+        cf = translation_checks.code_flags(it.get("es"), it.get("en")) if checks else ""
+        in_run = bool(run_id) and key in run_keys
+        if cf:
+            v, reason, reply, el, by = "FLAG", "code: " + cf, "", 0.0, "code"
+        elif checks and not in_run and translation_checks.code_only(it, ctl):
+            v, reason, reply, el, by = "OK", "code checks (no model needed)", "", 0.0, "code"
+        elif est_tokens > ctl["max_prompt_tokens"]:
             v, reason, reply, el = "LONG", f"~{int(est_tokens)} tokens, over the local limit: cloud review", "", 0.0
         else:
             try:
@@ -394,11 +425,11 @@ def main():
                              "item": {"key": key, "section": sid, "seq": i, "kind": it.get("k"), "pg": it.get("pg")},
                              "text": text, "tags": tags, "result": {"verdict": v, "reply_chars": len(reply)},
                              "timing": {"wall_s": el, "s_per_est_token": round(el / max(1.0, est_tokens), 4)},
-                             "usage": usage, "server": server_turn(),
+                             "usage": usage, "server": server_turn(), "prefix": prefix_hit(usage),
                              "load": round(os.getloadavg()[0], 2) if hasattr(os, "getloadavg") else None})
             durations = (durations + [el])[-20:]
         rec = {"key": key, "section": sid, "seq": i, "pg": it.get("pg"), "verdict": v, "reason": reason, "hash": text_hash(it),
-               "reply": reply[:200], "sec": el, "model": model, "at": now()}
+               "reply": reply[:200], "sec": el, "model": model, "at": now(), "by": by}
         old = state.get(key)
         if old and re_tag and old.get("verdict") in re_set and old.get("recheck_tag") != re_tag:
             rec["recheck_tag"] = re_tag

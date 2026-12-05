@@ -65,7 +65,10 @@ def sections(book):
     for cap in book.get("caps") or []:
         for art in cap.get("arts") or []:
             out[art["id"]] = art
-    for art in (book.get("apendice") or {}).get("arts") or []:
+    ap = book.get("apendice") or {}
+    if ap.get("id") and ap.get("seq"):
+        out[ap["id"]] = ap                 # the appendix's own paragraphs (APENDICE)
+    for art in ap.get("arts") or []:
         out[art["id"]] = art
     return out
 
