@@ -6,8 +6,8 @@ completely and faithfully? -- and records the answer (OK / FLAG: reason / LONG /
 Answers are a handful of tokens, so even a slow CPU model gets through many items a day.
 
 What it never does: write data/book_data.json, run git, or start or kill a model server.
-Rewriting the flagged items is done afterwards, with scan_recertify.py and Claude's check
-(PARALLEL_HANDOFF.md, L3/L4), before anything enters book_data.json.
+Corrections to flagged items go through the translation sandbox (tools/sandbox.py,
+data/sandbox/README.md): proposed, checked by Claude, then applied in a pull request.
 
 Which segments: the worker builds its queue from the repository's own records each loop
 (worker_plan.json shows it):
@@ -18,6 +18,9 @@ Which segments: the worker builds its queue from the repository's own records ea
     claimed_by), and not an item marked claimed_by "claude-cloud";
   - an item is triaged again if its Spanish or English has changed since its verdict.
   worker_control.json may set "sections": [...] to override the order, or "skip_sections".
+  Re-check: "recheck": ["LONG", "FLAG"] with a "recheck_tag" (any new string) sends every item whose
+  verdict is in the list back through the model once, before the rest of the queue; the earlier
+  verdict is kept under "previous". A LONG item is re-asked if it now fits under max_prompt_tokens.
 
 Files (under data/recertification/ unless stated):
   worker_control.json   {"paused": false, "emit_every_n": 25, "max_prompt_tokens": 1800, "model": "",
@@ -170,7 +173,7 @@ def server_model(wanted):
     return ids[0]
 
 
-def ask(model, es, en, reply="word"):
+def ask(model, es, en, reply="word", est_tokens=0):
     body = json.dumps({
         "model": model,
         "messages": [{"role": "system", "content": SYSTEM if reply == "reason" else SYSTEM_WORD},
@@ -179,7 +182,8 @@ def ask(model, es, en, reply="word"):
         "temperature": 0,
     }).encode()
     req = urllib.request.Request(API + "/v1/chat/completions", data=body, headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=1800) as r:
+    # about 0.6 s per prompt token on the CPU model; allow double that, never less than 30 minutes
+    with urllib.request.urlopen(req, timeout=max(1800, int(est_tokens * 1.2))) as r:
         body = json.loads(r.read().decode())
     return body["choices"][0]["message"]["content"].strip(), body.get("usage") or {}
 
@@ -277,6 +281,7 @@ def main():
             by_sec.setdefault(sid, []).append((idx, key, sid, i, it))
         total = sum(len(v) for v in by_sec.values())
         todo, counts, queue, qdone = None, {}, [], 0
+        re_set, re_tag, re_todo, re_left = set(ctl.get("recheck") or []), ctl.get("recheck_tag") or "", None, 0
         for g in elig:
             g["items"] = g["triaged"] = 0
             for idx, key, sid, i, it in by_sec.get(g["section"], []):
@@ -285,16 +290,23 @@ def main():
                 g["items"] += 1
                 queue.append(key)
                 rec = state.get(key)
+                if rec and re_tag and rec.get("verdict") in re_set and rec.get("recheck_tag") != re_tag:
+                    re_left += 1
+                    if re_todo is None:
+                        re_todo = (idx, key, sid, i, it)
                 if rec and rec.get("hash") in (None, text_hash(it)):
                     g["triaged"] += 1
                     qdone += 1
                     counts[rec["verdict"]] = counts.get(rec["verdict"], 0) + 1
                 elif todo is None:
                     todo = (idx, key, sid, i, it)
+        if re_todo is not None:
+            todo = re_todo
         save(PLAN, {"updated_at": now(), "segments": elig, "held_back": held, "queue": queue})
         base = {"total_items": total, "queue_total": len(queue), "queue_done": qdone,
                 "triaged": sum(counts.values()), "counts": counts,
-                "segments": [g["section"] for g in elig], "writes_book_data": False, "updated_at": now()}
+                "segments": [g["section"] for g in elig], "writes_book_data": False, "updated_at": now(),
+                "recheck_left": re_left, "recheck_tag": re_tag}
         if todo is None:
             if pending:
                 emit(pending, pending[-1]["model"]); pending = []
@@ -322,7 +334,7 @@ def main():
             v, reason, reply, el = "LONG", f"~{int(est_tokens)} tokens, over the local limit: cloud review", "", 0.0
         else:
             try:
-                reply, usage = ask(model, es, en, ctl.get("reply") or "word")
+                reply, usage = ask(model, es, en, ctl.get("reply") or "word", est_tokens)
             except Exception as e:
                 save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "error", "error": str(e)[:200]})
                 if args.once:
@@ -342,6 +354,10 @@ def main():
             durations = (durations + [el])[-20:]
         rec = {"key": key, "section": sid, "seq": i, "pg": it.get("pg"), "verdict": v, "reason": reason, "hash": text_hash(it),
                "reply": reply[:200], "sec": el, "model": model, "at": now()}
+        old = state.get(key)
+        if old and re_tag and old.get("verdict") in re_set and old.get("recheck_tag") != re_tag:
+            rec["recheck_tag"] = re_tag
+            rec["previous"] = {k: old.get(k) for k in ("verdict", "reason", "reply", "model", "at")}
         state[key] = rec
         save(STATE, state)
         counts[v] = counts.get(v, 0) + 1
