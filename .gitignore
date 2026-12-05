@@ -14,3 +14,5 @@ data/recertification/worker.lock
 data/recertification/runs/**
 !data/recertification/runs/*/
 !data/recertification/runs/*/summary.json
+# source scans (large): kept on the Mac; their text layers and page maps are in data/sources/
+/sources/
