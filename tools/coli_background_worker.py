@@ -328,9 +328,12 @@ def main():
                     counts[rec["verdict"]] = counts.get(rec["verdict"], 0) + 1
                 elif todo is None:
                     todo = (idx, key, sid, i, it)
+        main_todo = todo
         if re_todo is not None:
             todo = re_todo
         run_id = re_tag if run_keys else ""
+        if run_id and (RECERT / "archive" / "runs" / run_id).exists():
+            run_id, re_todo, re_left, todo = "", None, 0, main_todo   # archived: finished, do not reopen
         if run_id:
             rf = RUNS / run_id / "run.json"
             run = load(rf, {}) or {"id": run_id, "kind": "recheck", "recheck": sorted(re_set),
