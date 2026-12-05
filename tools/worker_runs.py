@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Archive the triage worker's runs, one folder each, under data/recertification/runs/.
+"""Archive the triage worker's runs: a finished run moves from data/recertification/runs/ (live)
+to data/recertification/archive/runs/ (finished), one folder each.
 
   python3 tools/worker_runs.py list
   python3 tools/worker_runs.py archive ID [--legacy] [--title "..."]
@@ -13,6 +14,10 @@ A run folder holds:
   control.json    worker_control.json at archive time
   rate_log.jsonl  the rate-log lines the run produced
   summary.json    counts, timing and the flagged items, for the status board and for the record
+  code/           the worker code that produced the run (copied at archive time; --code-from to choose)
+
+The archive (data/recertification/archive/) has two categories, described in its README.md:
+  runs/  finished runs, as above        code/  retired code, each with a README on what it did
 
 --legacy archives the first, pre-run triage pass (the 584-item queue of 3-5 December 2026):
 its state is the whole of triage_state.json, its chunks are the loose ones in
@@ -30,6 +35,8 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 RECERT = REPO / "data" / "recertification"
 RUNS = RECERT / "runs"
+ARCHIVE = RECERT / "archive"
+ARUNS = ARCHIVE / "runs"
 RAW = REPO / "data" / "staging" / "raw" / "TRIAGE"
 
 
@@ -99,7 +106,7 @@ def read_log():
 
 
 def cmd_archive(a):
-    d = RUNS / a.id
+    d = ARUNS / a.id if (ARUNS / a.id).exists() else RUNS / a.id
     d.mkdir(parents=True, exist_ok=True)
     state = load(RECERT / "triage_state.json", {})
     state = state.get("items", state)
@@ -136,12 +143,25 @@ def cmd_archive(a):
     run["archived_at"] = now()
     save(d / "run.json", run)
     summary = summarize(a.id, a.title or run.get("title") or a.id, items, lines, kind)
+    code = Path(a.code_from) if a.code_from else REPO / "tools" / "coli_background_worker.py"
+    if code.exists() and not (d / "code").exists():
+        (d / "code").mkdir()
+        shutil.copy2(code, d / "code" / "coli_background_worker.py")
+        summary["code"] = f"code/coli_background_worker.py (copied from {code.name} at archive time)"
     save(d / "summary.json", summary)
+    if d.parent != ARUNS:
+        ARUNS.mkdir(parents=True, exist_ok=True)
+        dest = ARUNS / a.id
+        shutil.move(str(d), str(dest))
+        d = dest
     print(f"archived {a.id}: {summary['items']} items {summary['counts']}, {summary['model_hours']} model hours -> {d.relative_to(REPO)}")
+    if kind == "recheck":
+        print("The worker will not reopen this run. Clear \"recheck\" and \"recheck_tag\" in worker_control.json before the next task.")
 
 
 def cmd_list(a):
-    for d in sorted(RUNS.glob("*/")) if RUNS.exists() else []:
+    dirs = (sorted(RUNS.glob("*/")) if RUNS.exists() else []) + (sorted(ARUNS.glob("*/")) if ARUNS.exists() else [])
+    for d in dirs:
         s = load(d / "summary.json") or {}
         r = load(d / "run.json") or {}
         state = "archived" if s else ("finished" if r.get("finished_at") else "running")
@@ -153,6 +173,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("archive")
     p.add_argument("id"); p.add_argument("--legacy", action="store_true"); p.add_argument("--title")
+    p.add_argument("--code-from", help="worker file that produced the run (default: tools/coli_background_worker.py)")
     sub.add_parser("list")
     a = ap.parse_args()
     {"archive": cmd_archive, "list": cmd_list}[a.cmd](a)

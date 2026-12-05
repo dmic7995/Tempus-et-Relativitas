@@ -14,5 +14,9 @@ data/recertification/worker.lock
 data/recertification/runs/**
 !data/recertification/runs/*/
 !data/recertification/runs/*/summary.json
+# archived runs: likewise only the summary; archive/code/ and the READMEs are committed
+data/recertification/archive/runs/**
+!data/recertification/archive/runs/*/
+!data/recertification/archive/runs/*/summary.json
 # source scans (large): kept on the Mac; their text layers and page maps are in data/sources/
 /sources/
