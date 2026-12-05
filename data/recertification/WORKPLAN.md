@@ -25,6 +25,11 @@ python3 tools/urbano_ledger.py --check       # what CI runs
 
 Follow `skills/search-identify-translate.md`, Stages 2–5, on the sections in the phase's `scope`:
 
+0. **Work from the 1926 scan** (`data/sources/urbano1926/README.md`). `python3 tools/urbano_scan.py check <ID>` lists
+   every item whose page is wrong; `find "<words>"` gives the printed page of a passage and `render <page>` the page
+   image. The paragraphing, the notes and every `pg` follow the printed page. In the restructure sections every `pg`
+   is currently wrong (shifted 19–43 pages).
+
 1. **Repair the Spanish first** (Stage 2):
    - merge the orphan fragments and split sentences across page breaks;
    - rejoin split words;
