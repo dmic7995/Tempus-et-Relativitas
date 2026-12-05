@@ -9,3 +9,8 @@ data/recertification/triage_state.json
 data/recertification/*.json.tmp
 data/recertification/worker_plan.json
 data/recertification/rate_log.jsonl
+data/recertification/worker.lock
+# worker runs: kept on the Mac; only each run's summary goes to GitHub
+data/recertification/runs/**
+!data/recertification/runs/*/
+!data/recertification/runs/*/summary.json

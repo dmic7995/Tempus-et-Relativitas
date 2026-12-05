@@ -1,0 +1,428 @@
+{
+ "id": "2026-12-03-triage-584",
+ "title": "First triage pass: 584 paragraphs",
+ "kind": "triage",
+ "archived_at": "2026-12-05T20:41:57Z",
+ "items": 584,
+ "counts": {
+  "OK": 539,
+  "LONG": 26,
+  "FLAG": 19
+ },
+ "started_at": "2026-12-03T16:26:19Z",
+ "finished_at": "2026-12-05T18:04:18Z",
+ "model_calls": 755,
+ "model_hours": 65.08,
+ "repeat_calls": 197,
+ "repeat_hours": 23.29,
+ "note": "repeat calls: an item asked again (a second worker running at once, or its text changed)",
+ "median_s_per_item": 268.3,
+ "median_s_per_token": 0.675,
+ "models": [
+  "inkling-2-mini-colibri"
+ ],
+ "by_section": {
+  "INTRO": {
+   "OK": 50,
+   "LONG": 7,
+   "FLAG": 3
+  },
+  "C1P": {
+   "OK": 10,
+   "FLAG": 3
+  },
+  "C1A3": {
+   "OK": 89,
+   "LONG": 1,
+   "FLAG": 1
+  },
+  "C1A4": {
+   "OK": 97,
+   "LONG": 4,
+   "FLAG": 1
+  },
+  "C1A6": {
+   "OK": 31,
+   "LONG": 1
+  },
+  "C3A5b": {
+   "OK": 13,
+   "LONG": 3
+  },
+  "C1A1": {
+   "OK": 5,
+   "FLAG": 2
+  },
+  "C1A2": {
+   "OK": 27,
+   "LONG": 3,
+   "FLAG": 1
+  },
+  "C1A5": {
+   "OK": 25,
+   "FLAG": 1
+  },
+  "C3A5": {
+   "OK": 44,
+   "FLAG": 1,
+   "LONG": 2
+  },
+  "C3A6": {
+   "OK": 58,
+   "FLAG": 4,
+   "LONG": 2
+  },
+  "APENDICE": {
+   "OK": 4
+  },
+  "AP1": {
+   "OK": 4,
+   "FLAG": 1
+  },
+  "AP2": {
+   "OK": 9
+  },
+  "AP3": {
+   "OK": 6,
+   "LONG": 1
+  },
+  "AP4": {
+   "OK": 9,
+   "LONG": 1
+  },
+  "AP5": {
+   "OK": 6
+  },
+  "AP6": {
+   "OK": 5,
+   "LONG": 1
+  },
+  "AP7": {
+   "OK": 6
+  },
+  "AP8": {
+   "OK": 37
+  },
+  "AP9": {
+   "OK": 4,
+   "FLAG": 1
+  }
+ },
+ "set_aside": [
+  {
+   "key": "INTRO:10",
+   "pg": "xii",
+   "verdict": "LONG",
+   "reason": "~2087 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "INTRO:13",
+   "pg": "xiii",
+   "verdict": "LONG",
+   "reason": "~2447 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "INTRO:17",
+   "pg": "xv",
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "INTRO:21",
+   "pg": "xv",
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "INTRO:23",
+   "pg": "xvi",
+   "verdict": "LONG",
+   "reason": "~1817 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "INTRO:31",
+   "pg": "xxi",
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "INTRO:33",
+   "pg": "xix",
+   "verdict": "LONG",
+   "reason": "~2938 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "INTRO:41",
+   "pg": "xxiii",
+   "verdict": "LONG",
+   "reason": "~4306 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "INTRO:45",
+   "pg": "xxv",
+   "verdict": "LONG",
+   "reason": "~2457 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "INTRO:57",
+   "pg": "xxix",
+   "verdict": "LONG",
+   "reason": "~2404 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "C1P:3",
+   "pg": "2",
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "C1P:7",
+   "pg": "3",
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "C1P:8",
+   "pg": "3",
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "C1A3:17",
+   "pg": "15",
+   "verdict": "LONG",
+   "reason": "~2170 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "C1A3:54",
+   "pg": "21",
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "C1A4:11",
+   "pg": "27",
+   "verdict": "LONG",
+   "reason": "~2023 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "C1A4:40",
+   "pg": "33",
+   "verdict": "LONG",
+   "reason": "~3580 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "C1A4:66",
+   "pg": "37",
+   "verdict": "LONG",
+   "reason": "~2400 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "C1A4:74",
+   "pg": "39",
+   "verdict": "LONG",
+   "reason": "~2007 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "C1A4:90",
+   "pg": "43",
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "C1A6:22",
+   "pg": "51",
+   "verdict": "LONG",
+   "reason": "~2004 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "C3A5b:7",
+   "pg": "199",
+   "verdict": "LONG",
+   "reason": "~3539 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "C3A5b:12",
+   "pg": "203",
+   "verdict": "LONG",
+   "reason": "~1872 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "C3A5b:15",
+   "pg": "204",
+   "verdict": "LONG",
+   "reason": "~3422 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "C1A1:3",
+   "pg": "4",
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "C1A1:4",
+   "pg": "4",
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "C1A2:10",
+   "pg": "7",
+   "verdict": "LONG",
+   "reason": "~2452 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "C1A2:15",
+   "pg": "8",
+   "verdict": "LONG",
+   "reason": "~2476 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "C1A2:22",
+   "pg": "10",
+   "verdict": "LONG",
+   "reason": "~2381 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "C1A2:29",
+   "pg": "11",
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "C1A5:25",
+   "pg": "47",
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "C3A5:9",
+   "pg": 191,
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "C3A5:19",
+   "pg": 192,
+   "verdict": "LONG",
+   "reason": "~3170 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "C3A5:33",
+   "pg": 195,
+   "verdict": "LONG",
+   "reason": "~2385 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "C3A6:3",
+   "pg": 208,
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "C3A6:11",
+   "pg": 209,
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "C3A6:16",
+   "pg": 211,
+   "verdict": "LONG",
+   "reason": "~1939 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "C3A6:24",
+   "pg": 212,
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "C3A6:30",
+   "pg": 213,
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "C3A6:34",
+   "pg": 213,
+   "verdict": "LONG",
+   "reason": "~2857 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "AP1:2",
+   "pg": "220",
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  },
+  {
+   "key": "AP3:5",
+   "pg": "222",
+   "verdict": "LONG",
+   "reason": "~1894 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "AP4:1",
+   "pg": 224,
+   "verdict": "LONG",
+   "reason": "~2072 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "AP6:2",
+   "pg": "227",
+   "verdict": "LONG",
+   "reason": "~1970 tokens, over the local limit: cloud review",
+   "previous": null
+  },
+  {
+   "key": "AP9:4",
+   "pg": "232",
+   "verdict": "FLAG",
+   "reason": "",
+   "previous": null
+  }
+ ]
+}
