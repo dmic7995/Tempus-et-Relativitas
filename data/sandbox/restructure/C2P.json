@@ -1,13 +1,13 @@
 {
  "section": "C2P",
  "phase": "U15",
- "status": "code_done",
+ "status": "agent_done",
  "built_at": "2026-12-06T02:50:09Z",
  "base_hash": "82e33b0ff58b7555",
  "items_before": 3,
  "items_after": 3,
  "merged": 0,
- "pages_set": 1,
+ "pages_set": 2,
  "items": [
   {
    "id": "d0",
@@ -17,66 +17,46 @@
    "k": "p",
    "pg": "54",
    "pg_was": "73",
-   "es": "tadamente cuando escribió: «Nosotros tenemos la costumbre de concebir el espacio y el tiempo como formas existentes en el mundo real, mientras que la materia la consideramos como la substancia del mundo. Un trozo de materia ocupa, en un instante dado, una posición limitada en el espacio: de ahí nace la noción del movimiento que une íntimamente esas tres representaciones»1 . La ciencia del espacio y de la materia (extracto las ideas del sabio alemán), considerada por la filosofía como un conocimiento a priori absolutamente general y necesario, está ahora completamente en ruinas, merced, principalmente, al trabajo genial de un solo hombre: Einstein. Cualquiera que sea el porvenir que se reserve a estas ideas fundamentales, y teniendo en cuenta que volver atrás es imposible, porque están excluídos para siempre los viejos esquemas esqueléticos, debemos estudiar con atención estos problemas a la luz de la Filosofía, de las Matemáticas y de la Física, porque ofrece a nuestra consideración esos tres aspectos cada una de las cuestiones suscitadas por las modernas teorías. Por el lado físico y matemático las han estudiado con gran atención multitud de sabios; en la dirección filosófica, dice Weyl, no se han obtenido todavía resultados definitivos, sobre todo desde el punto de vista de la teoría del conocimiento. 1Weyl: Temps, Espace, Matière. Leçons sur la théorie de la relativité générale",
-   "en": "aptly when he wrote: ‘We have the habit of conceiving space and time as forms existing in the real world, while we consider matter as the substance of the world. A piece of matter occupies, at a given instant, a limited position in space: from this is born the notion of motion, which intimately unites these three representations’<sup>1</sup>. The science of space and of matter (I extract the ideas of the learned German), considered by philosophy as an <i>a priori</i> knowledge, absolutely general and necessary, is now completely in ruins, thanks principally to the genius work of a single man: Einstein. Whatever may be the future reserved for these fundamental ideas, and taking into account that to go backwards is impossible, because the old skeletal schemes are forever excluded, we must study with attention these problems in the light of Philosophy, of Mathematics and of Physics, because each of the questions raised by the modern theories offers these three aspects for our consideration. On the physical and mathematical side they have been studied with great attention by a multitude of scholars; in the philosophical direction, says Weyl, definitive results have not yet been obtained, above all from the point of view of the theory of knowledge. <sup>1</sup>Weyl: <i>Temps, Espace, Matière. Leçons sur la théorie de la relativité générale</i>",
-   "en_state": "unchanged",
+   "es": "El ilustre físico alemán Weyl planteó una cuestión <i>de hecho</i> muy acertadamente cuando escribió: «Nosotros tenemos la costumbre de concebir el <i>espacio</i> y el <i>tiempo</i> como formas existentes en el mundo real, mientras que la <i>materia</i> la consideramos como la <i>substancia</i> del mundo. Un trozo de materia ocupa, en un <i>instante</i> dado, una posición limitada en el <i>espacio</i>: de ahí nace la noción del movimiento que une íntimamente esas tres representaciones»<sup>1</sup>.",
+   "en": "The illustrious German physicist Weyl posed a question <i>of fact</i> very aptly when he wrote: “We are accustomed to conceive <i>space</i> and <i>time</i> as forms existing in the real world, while we regard <i>matter</i> as the <i>substance</i> of the world. A piece of matter occupies, at a given <i>instant</i>, a limited position in <i>space</i>: from this arises the notion of motion, which intimately unites those three representations”<sup>1</sup>.",
+   "en_state": "retranslated",
    "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
     {
      "op": "restore_from_scan",
      "who": "agent",
      "why": "the section opens mid-sentence: its first line or two under the heading are missing; restore them from the printed page (p. 54)",
-     "scan_before": "capitulo segundo las teorías relativistas acerca del tiempo y las doctrinas del angélico doctor preámbulo el ilustre físico alemán weyl planteó una cuestión de hecho muy acer"
-    },
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
+     "scan_before": "capitulo segundo las teorías relativistas acerca del tiempo y las doctrinas del angélico doctor preámbulo el ilustre físico alemán weyl planteó una cuestión de hecho muy acer",
+     "by": "gemini",
+     "at": "2026-12-06T03:25:00Z",
+     "note": "Restored opening 'El ilustre físico alemán Weyl planteó una cuestión de hecho muy acer' from printed p. 54 image; split the second paragraph into d0b to match the printed paragraph break on p. 54; extracted embedded footnote 1 start into d1; restored italics and <sup>1</sup>; retranslated afresh."
     }
-   ],
-   "done": []
+   ]
   },
   {
    "id": "d1",
    "from": [
+    0,
     1
    ],
    "k": "fn",
-   "pg": "73",
-   "pg_was": null,
-   "es": "(Trad. Juvet y Leroy). París, 1922, Introduction.",
-   "en": "(Trans. Juvet and Leroy). Paris, 1922, Introduction.",
-   "en_state": "unchanged",
+   "pg": "54",
+   "pg_was": "73",
+   "es": "1 Weyl: <i>Temps, Espace, Matière.—Leçons sur la théorie de la relativité générale</i> (Trad. Juvet y Leroy). París, 1922, <i>Introduction</i>.",
+   "en": "1 Weyl: <i>Temps, Espace, Matière.—Leçons sur la théorie de la relativité générale</i> [Time, Space, Matter: Lectures on the Theory of General Relativity] (Trans. Juvet and Leroy). Paris, 1922, <i>Introduction</i>.",
+   "en_state": "retranslated",
    "todo": [
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
-   "done": []
-  },
-  {
-   "id": "d2",
-   "from": [
-    2
-   ],
-   "k": "p",
-   "pg": "74",
-   "pg_was": null,
-   "es": "55",
-   "en": "As regards time, 'human consciousness extends over reality its form, which is time.' Internal activity is united with external phenomena under the concept of succession, and thus the new process of simultaneity is formed, a key concept whose analysis will occupy us at length, for it is upon the notion of simultaneity that Einstein's revolution in the concept of time principally rests.",
-   "en_state": "unchanged",
-   "todo": [
-    {
-     "op": "delete_junk",
-     "who": "agent",
-     "why": "a short fragment, probably a running head or page number: delete it if the scan confirms"
-    },
     {
      "op": "verify",
      "who": "local",
@@ -88,7 +68,50 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "first half of footnote 1 was embedded at the end of d0 while d1 held only the second line",
+     "by": "gemini",
+     "at": "2026-12-06T03:25:00Z",
+     "note": "Joined embedded opening of footnote 1 from d0 with d1, corrected pg to 54 against p. 54 scan image, and added [English translation] after French title."
+    }
+   ]
+  },
+  {
+   "id": "d0b",
+   "from": [
+    0
+   ],
+   "k": "p",
+   "pg": "54",
+   "pg_was": "73",
+   "es": "La ciencia del espacio y de la materia (extracto las ideas del sabio alemán), considerada por la filosofía como un conocimiento <i>a priori</i> absolutamente general y necesario, está ahora completamente en ruinas, merced, principalmente, al trabajo genial de un solo hombre: Einstein. Cualquiera que sea el porvenir que se reserve a estas ideas fundamentales, y teniendo en cuenta que volver atrás es imposible, porque están excluídos para siempre los viejos esquemas esqueléticos, debemos estudiar con atención estos problemas a la luz de la Filosofía, de las Matemáticas y de la Física, porque ofrece a nuestra consideración esos tres aspectos cada una de las cuestiones suscitadas por las modernas teorías. Por el lado físico y matemático las han estudiado con gran atención multitud de sabios; «en la dirección filosófica, dice Weyl, no se han obtenido todavía resultados definitivos», sobre todo desde el punto de vista de la teoría del conocimiento. Por lo que respecta al tiempo, «la conciencia humana extiende sobre la realidad su forma, que es el tiempo». La actividad interna se une con los fenómenos externos bajo el concepto de sucesión, y así se forma el nuevo proceso de la simultaneidad, clave para explicar el problema.",
+   "en": "The science of space and of matter (I summarize the ideas of the German scholar), regarded by philosophy as an <i>a priori</i> knowledge, absolutely general and necessary, now lies completely in ruins, thanks chiefly to the work of genius of a single man: Einstein. Whatever future may be reserved for these fundamental ideas, and bearing in mind that turning back is impossible, because the old skeletal schemes are excluded forever, we must study these problems attentively in the light of Philosophy, Mathematics, and Physics, because each of the questions raised by the modern theories presents these three aspects to our consideration. On the physical and mathematical side a multitude of scholars have studied them with great care; “in the philosophical direction,” says Weyl, “definitive results have not yet been obtained,” above all from the standpoint of the theory of knowledge. As regards time, “human consciousness extends over reality its form, which is time.” Internal activity is united with external phenomena under the concept of succession, and thus is formed the new process of simultaneity, the key to explaining the problem.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "restore_from_scan",
+     "who": "agent",
+     "why": "paragraph 2 began inside d0 on p. 54 and continued across the page break onto p. 55",
+     "by": "gemini",
+     "at": "2026-12-06T03:25:00Z",
+     "note": "Split paragraph 2 from d0 to match p. 54, restored guillemets around Weyl's quote, and appended the missing closing lines from the top of printed p. 55 ('Por lo que respecta al tiempo ... clave para explicar el problema.'); retranslated afresh."
+    }
+   ]
   }
  ],
  "history": [
@@ -96,6 +119,12 @@
    "status": "code_done",
    "by": "restructure_drafts.py",
    "at": "2026-12-06T02:50:09Z"
+  },
+  {
+   "status": "agent_done",
+   "by": "gemini",
+   "at": "2026-12-06T03:25:00Z",
+   "note": "Completed all agent tasks against printed pp. 54-55: restored C2P opening and p. 55 closing lines, separated paragraph 2 (d0b), united footnote 1 (d1) on p. 54 with bracketed English title, deleted d2 (running-head page number '55' whose old English had paraphrased and expanded the p. 55 closing lines), and retranslated all items afresh."
   }
  ]
 }
