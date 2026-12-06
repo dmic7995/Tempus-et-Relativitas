@@ -317,6 +317,8 @@ def sync_branch_drafts(ctl):
     BRANCH_DRAFTS.mkdir(parents=True, exist_ok=True)
     for ref in refs:
         try:
+            if git("merge-base", "--is-ancestor", ref, "origin/main").returncode == 0:
+                continue                     # merged: main has this draft (and any later review of it)
             names = git("ls-tree", "--name-only", ref, "data/sandbox/restructure/").stdout.split()
         except Exception:  # noqa: BLE001
             continue
@@ -351,18 +353,24 @@ def draft_next(ctl):
     """The first item of a finished draft (agent_done) that has a verify task and no verdict for its current text."""
     if ctl.get("branch_drafts", True):
         sync_branch_drafts(ctl)
-    seen = set()
+    # The same section can be in several places (its branch, agy's folder, main). Use the copy whose last
+    # history entry is newest, so a later edit (for example a review merged into main) wins over the branch.
+    best = {}
     for d in draft_dirs(ctl):
         for f in sorted(d.glob("*.json")) if d.exists() else []:
             draft = load(f, {})
             sid = draft.get("section")
-            if not sid or sid in seen or draft.get("status") != "agent_done":
+            if not sid or draft.get("status") != "agent_done":
                 continue
-            seen.add(sid)
-            res = load(VERIFY / f"{sid}.json", {}).get("items", {})
-            for it in draft.get("items") or []:
-                if any(t.get("op") == "verify" for t in it.get("todo") or []) and (res.get(it["id"]) or {}).get("hash") != draft_hash(it):
-                    return {"file": str(f), "section": sid, "item": it}
+            stamp = max([h.get("at") or "" for h in draft.get("history") or []] or [""])
+            if sid not in best or stamp > best[sid][0]:
+                best[sid] = (stamp, f, draft)
+    for sid in sorted(best):
+        _, f, draft = best[sid]
+        res = load(VERIFY / f"{sid}.json", {}).get("items", {})
+        for it in draft.get("items") or []:
+            if any(t.get("op") == "verify" for t in it.get("todo") or []) and (res.get(it["id"]) or {}).get("hash") != draft_hash(it):
+                return {"file": str(f), "section": sid, "item": it}
     return None
 
 
