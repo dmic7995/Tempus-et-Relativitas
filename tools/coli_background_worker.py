@@ -286,9 +286,61 @@ def emit(pending, model, run_id=""):
 VERIFY = REPO / "data" / "sandbox" / "restructure" / "verify"
 
 
+BRANCH_DRAFTS = REPO / "data" / "sandbox" / "restructure" / "from_branches"
+_branch_sync = {"at": 0.0}
+
+
+def sync_branch_drafts(ctl):
+    """Copy each finished draft from the recertify/* branches on GitHub into from_branches/.
+
+    agy starts every section on a fresh branch from main, so a finished draft lives only on its
+    branch: its own folder falls back to the unfinished copy as soon as it moves on. Reading the
+    branches lets the worker verify a draft before anything is merged. Read-only: it fetches and
+    runs git show; it never checks out, merges or pushes. At most once every
+    branch_sync_minutes (default 10); if git or the network fails, the last copies stay."""
+    every = 60 * float(ctl.get("branch_sync_minutes", 10))
+    if time.time() - _branch_sync["at"] < every:
+        return
+    _branch_sync["at"] = time.time()
+    import subprocess
+    env = {**os.environ, "GIT_TERMINAL_PROMPT": "0"}
+
+    def git(*a, timeout=60):
+        return subprocess.run(["git", "-C", str(REPO), *a], capture_output=True, text=True,
+                              timeout=timeout, env=env)
+    try:
+        git("fetch", "-q", "origin", "+refs/heads/recertify/*:refs/remotes/origin/recertify/*", timeout=120)
+        refs = git("for-each-ref", "--sort=committerdate", "--format=%(refname:short)", "refs/remotes/origin/recertify/").stdout.split()
+    except Exception as e:  # noqa: BLE001
+        print(f"[drafts] branch sync skipped: {e}", flush=True)
+        return
+    BRANCH_DRAFTS.mkdir(parents=True, exist_ok=True)
+    for ref in refs:
+        try:
+            names = git("ls-tree", "--name-only", ref, "data/sandbox/restructure/").stdout.split()
+        except Exception:  # noqa: BLE001
+            continue
+        for name in names:
+            if not name.endswith(".json"):
+                continue
+            try:
+                draft = json.loads(git("show", f"{ref}:{name}").stdout)
+            except Exception:  # noqa: BLE001
+                continue
+            if draft.get("status") != "agent_done" or not draft.get("section"):
+                continue
+            draft["_from_branch"] = ref
+            out = BRANCH_DRAFTS / f"{draft['section']}.json"
+            if load(out, {}) != draft:
+                out.write_text(json.dumps(draft, indent=1, ensure_ascii=False))
+                print(f"[drafts] {draft['section']} finished on {ref}", flush=True)
+
+
 def draft_dirs(ctl):
     return [Path(os.path.expanduser(d)) if os.path.isabs(os.path.expanduser(d)) else REPO / d
-            for d in (ctl.get("verify_drafts") or ["~/Tempus-gemini/data/sandbox/restructure", "data/sandbox/restructure"])]
+            for d in (ctl.get("verify_drafts") or ["data/sandbox/restructure/from_branches",
+                                                    "~/Tempus-gemini/data/sandbox/restructure",
+                                                    "data/sandbox/restructure"])]
 
 
 def draft_hash(item):
@@ -297,6 +349,8 @@ def draft_hash(item):
 
 def draft_next(ctl):
     """The first item of a finished draft (agent_done) that has a verify task and no verdict for its current text."""
+    if ctl.get("branch_drafts", True):
+        sync_branch_drafts(ctl)
     seen = set()
     for d in draft_dirs(ctl):
         for f in sorted(d.glob("*.json")) if d.exists() else []:
