@@ -30,7 +30,7 @@ PDF = REPO / "sources" / "urbano1926" / "Einstein_y_Santo_Tomas_1926.pdf"
 BOOK = REPO / "data" / "book_data.json"
 TESS_DIR = REPO / "sources" / "urbano1926" / "tesseract"            # pNNN.txt from run_ocr.sh (local, untracked)
 TESS = REPO / "data" / "sources" / "urbano1926" / "ocr_tesseract.json"  # the same, committed (second reading)
-JUNK = re.compile(r"digitized by|google|original from|university of california|hathitrust|public domain|"
+JUNK = re.compile(r"digitized|g\s?o+\s?g\s?le|original from|university of california|hathitrust|public domain|"
                   r"generated (through|on)|hdl\.handle|babel\.", re.I)
 
 
@@ -56,11 +56,13 @@ def load():
 def body(text):
     """Tesseract page text without the running head (first line), page number and library stamps."""
     lines = [l for l in (text or "").splitlines() if l.strip() and not JUNK.search(l)]
-    if lines:
-        head = lines[0].strip()
+    for k in range(min(2, len(lines))):          # the running head is one of the first two lines
+        head = lines[k].strip()
         letters = [c for c in head if c.isalpha()]
-        if re.search(r"\b([0-9]{1,3}|[IVXLC]{1,7})\b", head) and letters and sum(c.isupper() for c in letters) / len(letters) > .6:
-            lines = lines[1:]
+        if (len(letters) >= 4 and re.search(r"\b([0-9]{1,3}|[IVXLC]{1,7})\b", head)
+                and sum(c.isupper() for c in letters) / len(letters) > .6):
+            del lines[k]
+            break
     return "\n".join(lines)
 
 
@@ -171,16 +173,29 @@ def cmd_import(a):
 
 
 def spans(a, b, minimum):
-    """Runs of at least `minimum` words in a that are not aligned with b, and not found elsewhere in b (moved text)."""
-    sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
-    bj = " " + " ".join(b) + " "
+    """Runs of at least `minimum` words in a that b lacks. A run left over by the first alignment (a footnote
+    placed elsewhere, OCR noise inside it) is aligned again against the whole of b; only what still has no
+    counterpart there is reported."""
     out = []
-    for op, i1, i2, j1, j2 in sm.get_opcodes():
-        if op in ("delete", "replace") and i2 - i1 >= minimum:
-            run = a[i1:i2]
-            probe = " " + " ".join(run[len(run) // 2 - 2: len(run) // 2 + 3]) + " "
-            if probe not in bj:                  # a footnote that only moved is not missing
-                out.append((i1, " ".join(run)))
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        if op not in ("delete", "replace") or i2 - i1 < minimum:
+            continue
+        run = a[i1:i2]
+        hit = [False] * len(run)
+        for m in difflib.SequenceMatcher(None, run, b, autojunk=False).get_matching_blocks():
+            if m.size >= 2:
+                hit[m.a:m.a + m.size] = [True] * m.size
+        k = 0
+        while k < len(run):
+            if hit[k]:
+                k += 1
+                continue
+            e = k
+            while e < len(run) and (not hit[e] or (e + 1 < len(run) and not hit[e + 1])):  # bridge one-word matches
+                e += 1
+            if e - k >= minimum:
+                out.append((i1 + k, " ".join(run[k:e])))
+            k = e
     return out
 
 
