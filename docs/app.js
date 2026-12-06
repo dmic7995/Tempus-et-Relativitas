@@ -746,6 +746,74 @@
       </div>`).join('');
   };
 
+  const renderReaderNav = (docChapters) => {
+    const prevBtn = $('#prev-chapter-btn');
+    const nextBtn = $('#next-chapter-btn');
+    const floatPrev = $('#float-prev-chapter-btn');
+    const floatNext = $('#float-next-chapter-btn');
+    const floatPrevTip = $('#float-prev-tip');
+    const floatNextTip = $('#float-next-tip');
+    const bottomNav = $('#reader-bottom-nav');
+
+    const hasChapters = Array.isArray(docChapters) && docChapters.length > 0;
+    const prevItem = hasChapters && activeDocChapterIdx > 0 ? docChapters[activeDocChapterIdx - 1] : null;
+    const nextItem = hasChapters && activeDocChapterIdx < docChapters.length - 1 ? docChapters[activeDocChapterIdx + 1] : null;
+    const unitWord = (activeDivision === 'mensura1' || activeDivision === 'mensura2') ? 'Chapter' : 'Section';
+    const itemLabel = (item) => !item ? '' : (item.mnp ? (item.title || item.id) : `${item.id} — ${item.title || item.id}`);
+
+    const prevTitle = itemLabel(prevItem);
+    const nextTitle = itemLabel(nextItem);
+
+    if (prevBtn) {
+      prevBtn.disabled = !prevItem;
+      prevBtn.title = prevItem ? `Previous ${unitWord}: ${prevTitle}` : `First ${unitWord.toLowerCase()}`;
+    }
+    if (nextBtn) {
+      nextBtn.disabled = !nextItem;
+      nextBtn.title = nextItem ? `Next ${unitWord}: ${nextTitle}` : `Last ${unitWord.toLowerCase()}`;
+    }
+
+    if (floatPrev) {
+      floatPrev.disabled = !prevItem;
+      floatPrev.setAttribute('aria-label', prevItem ? `Previous ${unitWord}: ${prevTitle}` : `No previous ${unitWord.toLowerCase()}`);
+      floatPrev.title = prevItem ? `Previous ${unitWord}: ${prevTitle}` : `First ${unitWord.toLowerCase()}`;
+    }
+    if (floatPrevTip) floatPrevTip.textContent = prevTitle;
+
+    if (floatNext) {
+      floatNext.disabled = !nextItem;
+      floatNext.setAttribute('aria-label', nextItem ? `Next ${unitWord}: ${nextTitle}` : `No next ${unitWord.toLowerCase()}`);
+      floatNext.title = nextItem ? `Next ${unitWord}: ${nextTitle}` : `Last ${unitWord.toLowerCase()}`;
+    }
+    if (floatNextTip) floatNextTip.textContent = nextTitle;
+
+    if (bottomNav) {
+      if (!hasChapters) {
+        bottomNav.innerHTML = '';
+        return;
+      }
+      bottomNav.innerHTML = `
+        <button type="button" class="reader-nav-btn reader-nav-prev" id="bottom-prev-chapter-btn"${prevItem ? '' : ' disabled'}>
+          <span class="reader-nav-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18"><path d="M14.5 5.5 8 12l6.5 6.5"/><circle cx="15.5" cy="12" r="1.15" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <span class="reader-nav-meta">
+            <span class="reader-nav-kicker">Previous ${esc(unitWord)}</span>
+            <span class="reader-nav-title">${prevItem ? esc(prevTitle) : 'Beginning of volume'}</span>
+          </span>
+        </button>
+        <button type="button" class="reader-nav-btn reader-nav-next" id="bottom-next-chapter-btn"${nextItem ? '' : ' disabled'}>
+          <span class="reader-nav-meta">
+            <span class="reader-nav-kicker">Next ${esc(unitWord)}</span>
+            <span class="reader-nav-title">${nextItem ? esc(nextTitle) : 'End of volume'}</span>
+          </span>
+          <span class="reader-nav-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18"><path d="M9.5 5.5 16 12l-6.5 6.5"/><circle cx="8.5" cy="12" r="1.15" fill="currentColor" stroke="none"/></svg>
+          </span>
+        </button>`;
+    }
+  };
+
   const renderReader = () => {
     clearReaderMath();
     if (divSel) divSel.value = activeDivision;
@@ -760,6 +828,7 @@
       statusBar.innerHTML = '';
       tocBody.innerHTML = '';
       host.innerHTML = `<div class="box"><h3>No Entries in This Document Section</h3><p>Switch division or document section above.</p></div>`;
+      renderReaderNav([]);
       return;
     }
 
@@ -774,10 +843,7 @@
     const st = getArticleState(a, gIdx);
     const mode = langSel.value;
 
-    const prevBtn = $('#prev-chapter-btn');
-    const nextBtn = $('#next-chapter-btn');
-    if (prevBtn) prevBtn.disabled = activeDocChapterIdx <= 0;
-    if (nextBtn) nextBtn.disabled = activeDocChapterIdx >= docChapters.length - 1;
+    renderReaderNav(docChapters);
 
     const trCls = st.translation === 'Completed' ? 'b-done' : st.translation === 'Needs Verification' ? 'b-part' : 'b-plan';
     const rcCls = st.recertification === 'Recertified & Verified' ? 'b-done' : st.recertification === 'Needs Verification' ? 'b-part' : 'b-plan';
@@ -1023,10 +1089,23 @@
   };
   // a new chapter: the old one fades out, the new one fades in
   const crossfadeReader = (fn) => {
-    const els = [$('#reader-host'), $('#reader-status-bar')].filter(Boolean);
+    const els = [$('#reader-host'), $('#reader-status-bar'), $('#reader-bottom-nav')].filter(Boolean);
     if (reduceMotion?.matches) { fn(); return; }
     els.forEach((el) => el.classList.add('mx-leaving'));
     setTimeout(() => { fn(); els.forEach((el) => el.classList.remove('mx-leaving')); }, 180);
+  };
+  const stepChapter = (delta, scrollToTop = false) => {
+    const docChapters = getDocumentChapters(activeDivision, activeOtherSection);
+    const nextIdx = activeDocChapterIdx + delta;
+    if (nextIdx < 0 || nextIdx >= docChapters.length) return;
+    activeDocChapterIdx = nextIdx;
+    setTocOpen(false);
+    crossfadeReader(() => {
+      renderReader();
+      if (scrollToTop) {
+        $('#reader-status-bar')?.scrollIntoView({ behavior: reduceMotion?.matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
   };
   const arriveAt = (el) => {
     if (!el) return;
@@ -1072,20 +1151,23 @@
       return;
     }
 
-    if (target.id === 'prev-chapter-btn') {
-      if (activeDocChapterIdx > 0) {
-        activeDocChapterIdx -= 1;
-        crossfadeReader(renderReader);
-      }
+    if (target.closest?.('#prev-chapter-btn')) {
+      stepChapter(-1, false);
       return;
     }
 
-    if (target.id === 'next-chapter-btn') {
-      const docChapters = getDocumentChapters(activeDivision, activeOtherSection);
-      if (activeDocChapterIdx < docChapters.length - 1) {
-        activeDocChapterIdx += 1;
-        crossfadeReader(renderReader);
-      }
+    if (target.closest?.('#next-chapter-btn')) {
+      stepChapter(1, false);
+      return;
+    }
+
+    if (target.closest?.('#float-prev-chapter-btn') || target.closest?.('#bottom-prev-chapter-btn')) {
+      stepChapter(-1, true);
+      return;
+    }
+
+    if (target.closest?.('#float-next-chapter-btn') || target.closest?.('#bottom-next-chapter-btn')) {
+      stepChapter(1, true);
       return;
     }
 
