@@ -25,6 +25,10 @@ python3 tools/urbano_ledger.py --check       # what CI runs
 
 Follow `skills/search-identify-translate.md`, Stages 2–5, on the sections in the phase's `scope`:
 
+0. **Start from the markers**: `data/recertification/markers/<ID>.json` lists, item by item, what to do and who does it
+   (`code`: set_pg, join_word, merge_next; `agent`: restore_from_scan, extract_note, delete_junk, retranslate, check_by_eye;
+   `local`: verify; `claude`: certify), in that order. Regenerate with `python3 tools/restructure_markers.py` after any change.
+   Every article here has lost its first line or two under the heading; `restore_from_scan` carries the scan's text for them.
 0. **Work from the 1926 scan** (`data/sources/urbano1926/README.md`). `python3 tools/urbano_scan.py check <ID>` lists
    every item whose page is wrong; `find "<words>"` gives the printed page of a passage and `render <page>` the page
    image. The paragraphing, the notes and every `pg` follow the printed page. In the restructure sections every `pg`

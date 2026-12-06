@@ -1,0 +1,2648 @@
+{
+ "section": "C3A1",
+ "phase": "U7",
+ "generated_at": "2026-12-06T02:46:27Z",
+ "items": 75,
+ "items_needing_work": 70,
+ "ops": {
+  "set_pg": 38,
+  "merge_next": 25,
+  "restore_from_scan": 1,
+  "retranslate": 43,
+  "verify": 70,
+  "certify": 75,
+  "check_by_eye": 29,
+  "extract_note": 9,
+  "delete_junk": 1
+ },
+ "markers": [
+  {
+   "index": 0,
+   "key": "C3A1:0",
+   "kind": "p",
+   "pg": "167",
+   "printed": [
+    "125"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "ORPHAN_FRAGMENT"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "125",
+     "was": "167",
+     "why": "the scan has this text on p. 125"
+    },
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 1,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "restore_from_scan",
+     "who": "agent",
+     "why": "the section opens mid-sentence: its first line or two under the heading are missing; restore them from the printed page (p. 125)",
+     "scan_before": "art ideas relativistas referentes al movimiento artículo primero ideas relativistas referentes al movimiento la mecánica que siguiendo la costumbre hemos llamado clásica porque"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "key": "C3A1:1",
+   "kind": "p",
+   "pg": "167",
+   "printed": [
+    "125"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_ES",
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "125",
+     "was": "167",
+     "why": "the scan has this text on p. 125"
+    },
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 2,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "key": "C3A1:2",
+   "kind": "p",
+   "pg": "167",
+   "printed": [
+    "125"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "125",
+     "was": "167",
+     "why": "the scan has this text on p. 125"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "key": "C3A1:3",
+   "kind": "p",
+   "pg": "167",
+   "printed": null,
+   "scanner": [
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "key": "C3A1:4",
+   "kind": "p",
+   "pg": "168",
+   "printed": [
+    "126"
+   ],
+   "scanner": [
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "126",
+     "was": "168",
+     "why": "the scan has this text on p. 126"
+    },
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 5,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "key": "C3A1:5",
+   "kind": "p",
+   "pg": "168",
+   "printed": [
+    "126"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_ES",
+    "LOW_WC_RATIO",
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "126",
+     "was": "168",
+     "why": "the scan has this text on p. 126"
+    },
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 6,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "key": "C3A1:6",
+   "kind": "p",
+   "pg": "168",
+   "printed": null,
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "key": "C3A1:7",
+   "kind": "fn",
+   "pg": "168",
+   "printed": [
+    "126"
+   ],
+   "scanner": [],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "126",
+     "was": "168",
+     "why": "the scan has this text on p. 126"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "key": "C3A1:8",
+   "kind": "p",
+   "pg": "169",
+   "printed": null,
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "key": "C3A1:9",
+   "kind": "fn",
+   "pg": "169",
+   "printed": null,
+   "scanner": [],
+   "markers": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "key": "C3A1:10",
+   "kind": "p",
+   "pg": "169",
+   "printed": null,
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES"
+   ],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "key": "C3A1:11",
+   "kind": "fn",
+   "pg": "169",
+   "printed": null,
+   "scanner": [
+    "HIGH_WC_RATIO"
+   ],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "key": "C3A1:12",
+   "kind": "p",
+   "pg": "170",
+   "printed": null,
+   "scanner": [
+    "LOW_WC_RATIO",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "key": "C3A1:13",
+   "kind": "p",
+   "pg": "170",
+   "printed": null,
+   "scanner": [
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 14,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "key": "C3A1:14",
+   "kind": "p",
+   "pg": "170",
+   "printed": null,
+   "scanner": [
+    "ABRUPT_OPEN_ES",
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 15,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "key": "C3A1:15",
+   "kind": "p",
+   "pg": "170",
+   "printed": null,
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 16,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "key": "C3A1:16",
+   "kind": "p",
+   "pg": "171",
+   "printed": null,
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_EN"
+   ],
+   "markers": [
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 17,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "key": "C3A1:17",
+   "kind": "p",
+   "pg": "171",
+   "printed": [
+    "129"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "129",
+     "was": "171",
+     "why": "the scan has this text on p. 129"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "key": "C3A1:18",
+   "kind": "p",
+   "pg": "171",
+   "printed": [
+    "129"
+   ],
+   "scanner": [
+    "EMBEDDED_FN",
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "129",
+     "was": "171",
+     "why": "the scan has this text on p. 129"
+    },
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 19,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "key": "C3A1:19",
+   "kind": "p",
+   "pg": "171",
+   "printed": [
+    "129"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_ES",
+    "HIGH_WC_RATIO"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "129",
+     "was": "171",
+     "why": "the scan has this text on p. 129"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "key": "C3A1:20",
+   "kind": "p",
+   "pg": "172",
+   "printed": null,
+   "scanner": [
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 21,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "key": "C3A1:21",
+   "kind": "p",
+   "pg": "172",
+   "printed": null,
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "key": "C3A1:22",
+   "kind": "fn",
+   "pg": "172",
+   "printed": [
+    "130"
+   ],
+   "scanner": [],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "130",
+     "was": "172",
+     "why": "the scan has this text on p. 130"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "key": "C3A1:23",
+   "kind": "p",
+   "pg": "172",
+   "printed": [
+    "131"
+   ],
+   "scanner": [],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "131",
+     "was": "172",
+     "why": "the scan has this text on p. 131"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "key": "C3A1:24",
+   "kind": "p",
+   "pg": "173",
+   "printed": [
+    "131"
+   ],
+   "scanner": [],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "131",
+     "was": "173",
+     "why": "the scan has this text on p. 131"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "key": "C3A1:25",
+   "kind": "p",
+   "pg": "173",
+   "printed": null,
+   "scanner": [
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 26,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "key": "C3A1:26",
+   "kind": "p",
+   "pg": "173",
+   "printed": [
+    "131"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "131",
+     "was": "173",
+     "why": "the scan has this text on p. 131"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "key": "C3A1:27",
+   "kind": "p",
+   "pg": "173",
+   "printed": null,
+   "scanner": [
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "key": "C3A1:28",
+   "kind": "p",
+   "pg": "174",
+   "printed": null,
+   "scanner": [],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "key": "C3A1:29",
+   "kind": "p",
+   "pg": "174",
+   "printed": [
+    "132"
+   ],
+   "scanner": [],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "132",
+     "was": "174",
+     "why": "the scan has this text on p. 132"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "key": "C3A1:30",
+   "kind": "p",
+   "pg": "174",
+   "printed": null,
+   "scanner": [
+    "ORPHAN_FRAGMENT",
+    "SHORT_JUNK",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 31,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "delete_junk",
+     "who": "agent",
+     "why": "a short fragment, probably a running head or page number: delete it if the scan confirms"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "key": "C3A1:31",
+   "kind": "p",
+   "pg": "174",
+   "printed": null,
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "LOW_WC_RATIO",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "key": "C3A1:32",
+   "kind": "p",
+   "pg": "175",
+   "printed": null,
+   "scanner": [
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 33,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "key": "C3A1:33",
+   "kind": "p",
+   "pg": "175",
+   "printed": [
+    "133"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "133",
+     "was": "175",
+     "why": "the scan has this text on p. 133"
+    },
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 34,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "key": "C3A1:34",
+   "kind": "p",
+   "pg": "175",
+   "printed": [
+    "132"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "132",
+     "was": "175",
+     "why": "the scan has this text on p. 132"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "key": "C3A1:35",
+   "kind": "fn",
+   "pg": "175",
+   "printed": [
+    "133"
+   ],
+   "scanner": [],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "133",
+     "was": "175",
+     "why": "the scan has this text on p. 133"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "key": "C3A1:36",
+   "kind": "p",
+   "pg": "176",
+   "printed": [
+    "133"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "133",
+     "was": "176",
+     "why": "the scan has this text on p. 133"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "key": "C3A1:37",
+   "kind": "fn",
+   "pg": "176",
+   "printed": null,
+   "scanner": [],
+   "markers": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "key": "C3A1:38",
+   "kind": "p",
+   "pg": "176",
+   "printed": [
+    "133"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "133",
+     "was": "176",
+     "why": "the scan has this text on p. 133"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "key": "C3A1:39",
+   "kind": "p",
+   "pg": "176",
+   "printed": [
+    "133"
+   ],
+   "scanner": [
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "133",
+     "was": "176",
+     "why": "the scan has this text on p. 133"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 40,
+   "key": "C3A1:40",
+   "kind": "fn",
+   "pg": "177",
+   "printed": [
+    "134"
+   ],
+   "scanner": [],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "134",
+     "was": "177",
+     "why": "the scan has this text on p. 134"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 41,
+   "key": "C3A1:41",
+   "kind": "p",
+   "pg": "177",
+   "printed": null,
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 42,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 42,
+   "key": "C3A1:42",
+   "kind": "p",
+   "pg": "177",
+   "printed": null,
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "EMBEDDED_FN",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 43,
+   "key": "C3A1:43",
+   "kind": "p",
+   "pg": "177",
+   "printed": null,
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 44,
+   "key": "C3A1:44",
+   "kind": "p",
+   "pg": "178",
+   "printed": [
+    "72",
+    "135"
+   ],
+   "scanner": [
+    "ORPHAN_FRAGMENT"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "72",
+     "was": "178",
+     "why": "the scan has this text on p. 72, 135"
+    },
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 45,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 45,
+   "key": "C3A1:45",
+   "kind": "p",
+   "pg": "178",
+   "printed": [
+    "135"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "135",
+     "was": "178",
+     "why": "the scan has this text on p. 135"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 46,
+   "key": "C3A1:46",
+   "kind": "fn",
+   "pg": "178",
+   "printed": null,
+   "scanner": [],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 47,
+   "key": "C3A1:47",
+   "kind": "p",
+   "pg": "178",
+   "printed": [
+    "136"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "136",
+     "was": "178",
+     "why": "the scan has this text on p. 136"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 48,
+   "key": "C3A1:48",
+   "kind": "p",
+   "pg": "179",
+   "printed": [
+    "137"
+   ],
+   "scanner": [
+    "EMBEDDED_FN",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "137",
+     "was": "179",
+     "why": "the scan has this text on p. 137"
+    },
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 49,
+   "key": "C3A1:49",
+   "kind": "fn",
+   "pg": "179",
+   "printed": null,
+   "scanner": [],
+   "markers": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 50,
+   "key": "C3A1:50",
+   "kind": "p",
+   "pg": "179",
+   "printed": [
+    "137"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "137",
+     "was": "179",
+     "why": "the scan has this text on p. 137"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 51,
+   "key": "C3A1:51",
+   "kind": "fn",
+   "pg": "179",
+   "printed": [
+    "138"
+   ],
+   "scanner": [],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "138",
+     "was": "179",
+     "why": "the scan has this text on p. 138"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 52,
+   "key": "C3A1:52",
+   "kind": "fn",
+   "pg": "180",
+   "printed": null,
+   "scanner": [],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 53,
+   "key": "C3A1:53",
+   "kind": "p",
+   "pg": "180",
+   "printed": [
+    "138"
+   ],
+   "scanner": [
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "138",
+     "was": "180",
+     "why": "the scan has this text on p. 138"
+    },
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 54,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 54,
+   "key": "C3A1:54",
+   "kind": "p",
+   "pg": "180",
+   "printed": [
+    "138"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "138",
+     "was": "180",
+     "why": "the scan has this text on p. 138"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 55,
+   "key": "C3A1:55",
+   "kind": "p",
+   "pg": "180",
+   "printed": null,
+   "scanner": [
+    "EMBEDDED_FN",
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 56,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 56,
+   "key": "C3A1:56",
+   "kind": "p",
+   "pg": "181",
+   "printed": null,
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "ORPHAN_FRAGMENT"
+   ],
+   "markers": [
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 57,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 57,
+   "key": "C3A1:57",
+   "kind": "p",
+   "pg": "181",
+   "printed": [
+    "139"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "EMBEDDED_FN",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "139",
+     "was": "181",
+     "why": "the scan has this text on p. 139"
+    },
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 58,
+   "key": "C3A1:58",
+   "kind": "fn",
+   "pg": "181",
+   "printed": null,
+   "scanner": [],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 59,
+   "key": "C3A1:59",
+   "kind": "p",
+   "pg": "181",
+   "printed": [
+    "140"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "140",
+     "was": "181",
+     "why": "the scan has this text on p. 140"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 60,
+   "key": "C3A1:60",
+   "kind": "p",
+   "pg": "182",
+   "printed": [
+    "141"
+   ],
+   "scanner": [
+    "EMBEDDED_FN",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "141",
+     "was": "182",
+     "why": "the scan has this text on p. 141"
+    },
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 61,
+   "key": "C3A1:61",
+   "kind": "p",
+   "pg": "182",
+   "printed": [
+    "11",
+    "23",
+    "24",
+    "63",
+    "72",
+    "75",
+    "135",
+    "209"
+   ],
+   "scanner": [
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "11",
+     "was": "182",
+     "why": "the scan has this text on p. 11, 23, 24, 63, 72, 75, 135, 209"
+    },
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 62,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 62,
+   "key": "C3A1:62",
+   "kind": "p",
+   "pg": "182",
+   "printed": [
+    "141"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "141",
+     "was": "182",
+     "why": "the scan has this text on p. 141"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 63,
+   "key": "C3A1:63",
+   "kind": "fn",
+   "pg": "182",
+   "printed": null,
+   "scanner": [],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 64,
+   "key": "C3A1:64",
+   "kind": "p",
+   "pg": "183",
+   "printed": null,
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 65,
+   "key": "C3A1:65",
+   "kind": "fn",
+   "pg": "183",
+   "printed": null,
+   "scanner": [],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 66,
+   "key": "C3A1:66",
+   "kind": "p",
+   "pg": "183",
+   "printed": [
+    "142"
+   ],
+   "scanner": [
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "142",
+     "was": "183",
+     "why": "the scan has this text on p. 142"
+    },
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 67,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 67,
+   "key": "C3A1:67",
+   "kind": "p",
+   "pg": "184",
+   "printed": [
+    "143"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "ORPHAN_FRAGMENT"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "143",
+     "was": "184",
+     "why": "the scan has this text on p. 143"
+    },
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 68,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 68,
+   "key": "C3A1:68",
+   "kind": "p",
+   "pg": "184",
+   "printed": null,
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 69,
+   "key": "C3A1:69",
+   "kind": "p",
+   "pg": "184",
+   "printed": [
+    "143"
+   ],
+   "scanner": [
+    "EMBEDDED_FN",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "143",
+     "was": "184",
+     "why": "the scan has this text on p. 143"
+    },
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 70,
+   "key": "C3A1:70",
+   "kind": "p",
+   "pg": "184",
+   "printed": null,
+   "scanner": [
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 71,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 71,
+   "key": "C3A1:71",
+   "kind": "p",
+   "pg": "185",
+   "printed": null,
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES"
+   ],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 72,
+   "key": "C3A1:72",
+   "kind": "p",
+   "pg": "185",
+   "printed": [
+    "143"
+   ],
+   "scanner": [
+    "EMBEDDED_FN",
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "143",
+     "was": "185",
+     "why": "the scan has this text on p. 143"
+    },
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 73,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 73,
+   "key": "C3A1:73",
+   "kind": "p",
+   "pg": "185",
+   "printed": null,
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "EMBEDDED_FN",
+    "ORPHAN_FRAGMENT",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "merge_next",
+     "who": "code",
+     "with": 74,
+     "why": "the sentence runs on into the next item (ends without punctuation; the next opens in lowercase)"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 74,
+   "key": "C3A1:74",
+   "kind": "p",
+   "pg": "186",
+   "printed": null,
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES"
+   ],
+   "markers": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  }
+ ]
+}
