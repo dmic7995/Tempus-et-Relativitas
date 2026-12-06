@@ -12,7 +12,7 @@ This folder holds what is small enough to share:
   (unedited OCR; use it to find a passage, then read the page image).
 - `ocr_tesseract.json`: a second, independent reading of every page by Tesseract 5.5.5 with the
   `tessdata_best` Spanish model at 300 dpi (`text`, and `body` without the running head and library
-  stamps). Made on the Mac by `sources/urbano1926/run_ocr.sh` (conda env `ocr`), collected with
+  stamps). Made on the Mac by `tools/run_ocr.sh` (conda env `ocr`), collected with
   `python3 tools/urbano_scan.py import`. It also reads the pages whose text layer is blank (e.g. p. 122).
 
 **Page map.** Front matter has no page numbers (PDF 1–12). Introduction: printed IX–XXXI are PDF 13–35
@@ -32,3 +32,11 @@ against the scan (`check C2A5`). With the second reading it also:
 wrong `pg` in `data/book_data.json`, shifted by 19 to 43 pages (Cap. II's prologue is on p. 54, not 73;
 Cap. III, Art. 4 starts on p. 164, not 204). The minor and clean sections are almost all right
 (a few items in INTRO, C1A3, AP4 and AP8 to check). Restructure work sets `pg` from the scan.
+
+**What the second reading showed on 6 December 2026.** `audit all` (in `audit.json`) found printed text
+missing from the edition in most sections. Some of it is OCR noise or the neighbouring section's text on a
+shared first or last page, but much is real: a lost footnote in INTRO (Wien, p. XV), the opening of the
+*Studiorum Ducem* note (p. XVIII), most of a paragraph on p. XIX, a subheading and its lead-in on p. XXIII,
+the Latin notes from *In De Caelo* and *ST* I q. 32 (pp. XXIII-XXIV), and a long passage on Maritain's
+*Réflexions sur l'intelligence* in Cap. II, Art. 3 (pp. 63-83). Each lead is to be confirmed on the page
+image and restored as part of that section's restructure or sandbox work.

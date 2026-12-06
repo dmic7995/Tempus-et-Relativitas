@@ -1,0 +1,856 @@
+{
+ "at": "2026-12-06T17:35:26Z",
+ "min_words": 5,
+ "note": "Leads, not verdicts: OCR noise in notes also shows up. Confirm each on the page image.",
+ "sections": {
+  "INTRO": {
+   "pages": [
+    "IX",
+    "XXXI"
+   ],
+   "missing_runs": 25,
+   "missing_words": 422,
+   "extra_runs": 8,
+   "missing": [
+    "restreínte el géneralisée trad rouviere paris prim",
+    "aparecieron estos artículos primeramente en e so de madrid gaunillot m érher ou relativité",
+    "p wien aus der welt der wissenscha t leipzig p cit por meverson",
+    "gén cuarer ether electricité relativisme paris",
+    "tomis gaston raneau le congrés",
+    "science phil el theol juillet ps y siguientes contrástese esta reseña con la que dió scientia quemadmodum igitur olim aegiptiis in summa annonae caritate dictum est lfe ad",
+    "la solución de estos gravísimos problemas movidos",
+    "son capaces de esclarecer con luz vivísima los más graves problemas que hoy se plantea la filosofía está plenamente justificada la recomendación hecha por el sumo pontífice a los hombres de ciencia que tienen sed de verdad te",
+    "eristentia dei in rebus sum theol p q de gubernatione",
+    "ser satisfactorias a cuyo propósito debemos oir embelesados los consejos amorosos de nuestro angélico doctor quien hablando de las suposiciones que hicieron los astrónomos antiguos anteriores a aristóteles",
+    "cielos dice que no es preciso fuesen verdaderas para que bastasen a satisfacer las apariencias sensibles aunque hechas tales hipótesis suppositionibus queden a salvo las apariencias",
+    "probandum sufficienter aliquam radicem sicut in scientia naturali inducitur ratio sufficiens ad probandum quod motus coeli semper sit uniformis velocitatis alio modo inducitur ratio non quae sufficienter probet radicem sed quae radice jam posita ostendat congruere consequentes effectus sicut in astrologia ponitur ratio excentricorum et epicyclorum ex",
+    "hac positione facta possunt salvari apparentia sensibilia circa motus coelestes non tamen ratio hxc est sufficienter probans",
+    "sum heol p q xxxii a ad m marttain refiexions sur pintelligence el",
+    "dice en otro lugar no enúncia nada acerca",
+    "cg p simbólicamente podemos decir",
+    "cg p solamente la que está sometida al contróle",
+    "experiencia esta doctrina que volveremos a mencionar más adelante",
+    "por qué buscar antagonismos donde pueden reinar cordiales armonías",
+    "le géometrie el p e xperience trad salovine",
+    "quaestionem a longe idest de corporibus caelestibus longe a nobis existentibus cum tamen de his quae sunt elongata a nobis non possimus habere certum judicium corpora autem caelestia",
+    "sunt longe a nobis tanto idest secundum quantitatem localis distantine sed multo magis eo quod pauca accidentium eorum cadant sub sensum nostrum cum tamen connaturale sit nobis quod ex accidentibus idest sensibilibus deveniamus ad cosnoscendam naturam alicujus rei de caelo lect n xxvi introducción genbral calando",
+    "un audaz demoledor del tomismo",
+    "aunque es largo el texto su belleza me disculpa copiarlo íntegro dice así hoc",
+    "hoc genere dicta eorum et scita quae recentes magistri probent et cum veritate congruere fateantur praeterea hac ipsa aetate plures iique insignes"
+   ],
+   "extra": [
+    "restreinte et généralisée trad rouvière parís prem",
+    "laue die relativit tstheorie brunswick",
+    "gen chapel éther électricité relativisme parís",
+    "p p duhem le système",
+    "proban maritain réflexions sur l intelligence et",
+    "géométrie et l expérience trad solovine",
+    "contra gentes l i c iii",
+    "ejusmodi rebus ab eis dicta et tradita quae hodierni"
+   ]
+  },
+  "C1P": {
+   "pages": [
+    "1",
+    "3"
+   ],
+   "missing_runs": 5,
+   "missing_words": 114,
+   "extra_runs": 0,
+   "missing": [
+    "capitulo primero el concepto relativista",
+    "cuestión planteada como decía nuestro balmes es el espacio",
+    "misterios profundos que en el orden natural se ofrecen al flaco entendimiento del hombre ese misterio es base de muchas columnas que sostienen el palacio",
+    "idea de espacio se apoya la de extensión capacidad y volumen la de longitud y distancia la de velocidad aceleración y movimiento con las que de este fecundísimo fenómeno se derivan la idea de lo continuo y de las acciones a distancia del vacío y aun de la nada si cabe tener idea de la nada la concepción gigantesca del universo estelar semejante al universo ultramicroscópico",
+    "balwmes filosofía fundamental t ui lib vi c vii"
+   ],
+   "extra": []
+  },
+  "C1A1": {
+   "pages": [
+    "3",
+    "4"
+   ],
+   "missing_runs": 6,
+   "missing_words": 279,
+   "extra_runs": 0,
+   "missing": [
+    "biblioteca de tomistas españoles on son retretes amb una penetració iuna forga extraordinaries les semblances harmoníes entre la teoría einsteniana els conceptes del sant d aquino sil adjectíu no fos massa profá dirrem que es tracta de una fesi sensacional servida pero per una austera argumentació impecable también la revista eclesiástica dirigida por los padres benedictinos nos honró grandemente con estas palabras hay en miscel lania un artículo muy extenso y sapientísimo del p urbano o p sobre santo tomás y las teorías de einstein trabajo magistral donde se estudian las semejanzas y las grandes y profundas armonías entre las conclusiones de santo tomás y las teorías del famoso profesor alemán aunque bastantes tomistas hayan levantado el grito declarándolas adversas a la doctrina del angélico doctor en otros lectores produjo diferente impresión y por de pronto en an padre benemérito citado en las objeciones quien escribió un artículo muy nervioso",
+    "américa sin aducir nuevas razones fundamentales que pudieran dar mayor luz al problema por esto reproducimos la objeción y su respuesta sin modificación alguna esperando recoger y contestar diferentes alusiones que pertenecen a otros capítulos de la obra aunque olvidando por completo las molestias personales que constituyen el grueso del ejército beligerante movilizado siempre por el p de medio también recogeremos las prudentes reflexiones de gredt y de warrain presentadas al congreso tomista de roma",
+    "presente año y les daremos una respuesta saludable y respetuosa artículo primero importancia de la cuestión planteada",
+    "miscel lania tomista el seu contingut art",
+    "veu de catalunya mayo pevista eclesiástica junio de p de mavro p un nuevo paladín",
+    "américa ju io págs y siguientes balwmes filosofía fundamental t ui lib vi c vii"
+   ],
+   "extra": []
+  },
+  "C1A2": {
+   "pages": [
+    "5",
+    "12"
+   ],
+   "missing_runs": 9,
+   "missing_words": 212,
+   "extra_runs": 0,
+   "missing": [
+    "artículo tercero exposición de las doctrinas relativistas acerca del espacio cuando se dice que el objeto",
+    "es estudiar los cambios de posición",
+    "espacio en función del tiempo se cometen dice einstein unos caantos pecados mortales contra el santo espíritu de claridad veamos cambia un cuerpo de lugar",
+    "espacio dejemos lo vago de esta palabra espacio examinemos",
+    "del cuerpo cómo cambia según quien lo ve y pone einstein el ejemplo eje de todos los ejemplos desde la ventanilla del tren dejo caer una piedra sin darle fuerza alguna para mí los cambios de posición forman una línea recta para un hombre que esté",
+    "vía forman una línea parabólica",
+    "definimos los lugares con relación a diferentes ejes de coordenadas yo que voy en el tren pongo el centro de origen en el vagón que se mueve este ejemplo demuestra que no se puede hablar de trayectoria en sí misma sino en relación al sistema de referencia que se adopte págs y el espacio trayectoria",
+    "relatividad restringida aquí aparece el primer aspecto de la idea de espacio bajo la razón formal de trayectoria que a su vez supone el movimiento de un punto o de un cuerpo durante cierto tiempo por eso no queda bien resuelto el emnstein",
+    "restreínte el generalisée trad rouviere parís pág"
+   ],
+   "extra": []
+  },
+  "C1A3": {
+   "pages": [
+    "12",
+    "25"
+   ],
+   "missing_runs": 15,
+   "missing_words": 185,
+   "extra_runs": 15,
+   "missing": [
+    "na reconoce el padre angel que einstein parece no hacerse solidario de tantos infinitos porque habla",
+    "no limitado el p angel califica esta posibilidad de imposible y",
+    "la idea por lo extravagante no podría ocurrírsele a un cualquiera pág poco después acoge con absoluta conformidad la idea de einstein acerca",
+    "su mundo ha de ser necesariamente finito proposición plenamente demostrada no por argumentos de experiencia que aquí no caben sino por principios de sana filosofía p x aquí haremos punto creyendo que",
+    "quejarán los opositores de haberles dado poca importancia pues realmente se merecen mucha artículo tercero exposición de las doctrinas relativistas",
+    "restreínte el generalisée trad rouviere",
+    "mater l inutilité de espace temps art",
+    "revue gener des sciences marzo pág",
+    "x será i x xx",
+    "posibililé cun univers ini el",
+    "no estaría de más que recordásemos al comenzar este artículo",
+    "ideológica de santo tomás de aquino bautizada",
+    "nombre de realismo templado por desconocerla se habla frecuentemente con inexactitud psicológica",
+    "ciencia contemporánea que caben muy holgadamente dentro",
+    "manera más racional que cabe concebir ni es nominalista ni positivista en toda idea nuestra por ser algo espiritual"
+   ],
+   "extra": [
+    "restreinte et généralisée trad rouvière",
+    "k será l x x",
+    "dt dr r r d",
+    "g ik dx i dx k",
+    "g ik en una palabra",
+    "condicionados por el contenido mismo",
+    "y forman lo que llama einstein coeficientes de gravitación becquerel",
+    "por eso dice con razón el mismo einstein",
+    "es finito supuesto que la densidad media",
+    "materia ponderable es diferente de cero el volumen del espacio del universo es tanto mayor cuanto la densidad media",
+    "materia es más pequeña la teoría prosigue sus investigaciones y deduce por las fórmulas que este espacio de curvatura constante positiva tiene dos formas o",
+    "esférico de riemann o el espacio elíptico de newcomb como vemos ha supuesto einstein que la curvatura del espacio total se halla determinada por la materia mundial y como ésta se halla repartida casi uniformemente",
+    "se infiere que el espacio debe ser cuasi esférico aún nos suministra",
+    "una sencilla fórmula para calcular su radio r siendo la densidad media",
+    "possibilité d un univers fini et"
+   ]
+  },
+  "C1A4": {
+   "pages": [
+    "25",
+    "43"
+   ],
+   "missing_runs": 16,
+   "missing_words": 307,
+   "extra_runs": 14,
+   "missing": [
+    "identificación entre materia y energía o",
+    "energía o finalmente de inercia y peso de la misma energía esta concepción de la materia cósmica hija por igual de einstein y de la teoría de los quanta de max planck nos ofrece un espacio lleno porque ningún punto de él carece de energía ésta materializada tiene dos manifestaciones una la materia propiamente tal que forma los núcleos y otra la irradiación que es energía materia en movimiento no aparece ésta como propagándose en ondas continuas",
+    "durmiente sino bajo formas de unidades discretas por impulsos a través del espacio inmenso",
+    "luz estas irradiaciones tienen su inercia y su peso entrelazadas de mil maneras distintas saliendo",
+    "núcleos y obrando sobre ellos constituyen esos espacios inmensos que terminan donde ellas se acaban con",
+    "creemos dejar completa la explicación sintética que nos da el relativismo",
+    "considerado como trayectoria longitud volumen distancia y universo quienes deseen más amplias referencias pueden verlas en los libros citados de eddington freundlich born weyl mie cabrera plans etc juntamente",
+    "obras de einstein donde comprobarán la legitimidad de nuestras apreciaciones articulo cuarto las doctrinas",
+    "es pot també anomenar principi d identificació entre",
+    "energía o també de materialització de l energía o finalment d inercia í pes d aquella",
+    "autor levi civita hace una espléndida",
+    "ese principio cuestiones de mecánica clásica i relativista publ institut d estudis cataláns cf rovcrer la matiere et l energic selon la theorie de la relativité et la théoric des quanta parís ch v y vii",
+    "v cap lxy etc en sa",
+    "awezat dp tb pev annocobpevoy odx avdranc petaballov xatd totov oubé tó pvópsvov aúzavopzvov xa to oivov",
+    "el qaze to tod tepéyovtoc tépac axivitov temtov todt iazev totos v phpsic e v",
+    "qor ódte viv ela mheínuc obpavo adts iyivavto out evdryetar yevecdar thetovc ahnerc xal povos zar tenetog nútos nupayos estiv aristóteles"
+   ],
+   "extra": [
+    "iv cap lxv etc i",
+    "idea cuando nos toque hablar",
+    "espacio dentro de muy poco por ahora deduzcamos",
+    "dos las medidas de los cuerpos la una intrínseca que es su dimensión sea línea superficie o volumen y la otra extrínseca que",
+    "ii c xxxvi ad rationem",
+    "infinito en su magnitud sino que tiene fin impossibile",
+    "matemática y físicamente se demuestra",
+    "esta tesis la demuestra aristóteles con distinta clase de argumentos",
+    "de aspecto físico según puede verse en su libro del cielo y",
+    "caps vi y vii que son los que",
+    "momento nos interesan el doctor angélico expone maravillosamente las razones aristotélicas cuyo primer grupo se funda en el movimiento de rotación que tiene el universo esto es la esfera del cielo cuyo movimiento hace imposible su infinitud tal argumentación se expone allí de diferentes formas me voy a fijar en la razón que hace el número cinco la cual aristóteles da en cuatro líneas oscuras y santo tomás desarrolla en cuarenta llenísimas de luz y de actualidad veamos la prueba ab absurdum supongamos",
+    "que tiene movimiento circular es infinito llamemos g a su centro tracemos por este centro una recta que sea",
+    "punto e de esta recta fuera del centro tracemos a ella una perpendicular que sea también",
+    "a b e z d g"
+   ]
+  },
+  "C1A5": {
+   "pages": [
+    "44",
+    "47"
+   ],
+   "missing_runs": 7,
+   "missing_words": 184,
+   "extra_runs": 0,
+   "missing": [
+    "objeciones y para terminar digamos unas palabras en contestación a los argumentos contrarios cuya solución virtual e implícita yace en el seno",
+    "doctrinas anteriores como varios opositores repetían los mismos argumentos nos parece conveniente agruparlos seleccionar ordenadamente las pruebas e indicar la manera de soltarlas primera objeción en síntesis el relativismo tratando del espacio padece confusiones entre lo subjetivo y lo objetivo es una forma de idealismo y conduce al modernismo por el puente del matematicismo respuesta claramente se ha visto que las teorías de einstein acerca del espacio han sido exigidas",
+    "realidad precisamente para acomodar la investigación científica",
+    "que se estudia introdujo el relativismo sus variaciones en las fórmulas tradicionales el lenguaje",
+    "puede extrañar tal vez si no se penetra el sentido",
+    "frases pongamos el ejemplo de poincaré yo mismo crefa que era un idealista peligroso pero es difícil que un sabio investigador cuyo laboratorio le pone en contacto perenne con la naturaleza se lance a soñar en las mansiones aéreas del idealismo he aquí sin embargo un párrafo engañador que parece traspirar véase el boletín de cosmología",
+    "ciencia tomista marzo de p"
+   ],
+   "extra": []
+  },
+  "C1A6": {
+   "pages": [
+    "47",
+    "53"
+   ],
+   "missing_runs": 6,
+   "missing_words": 150,
+   "extra_runs": 2,
+   "missing": [
+    "novena es ley natural de todos los cuerpos ser contenidos",
+    "superficie extrema del universo todos los cuerpos llenan el cielo",
+    "él no hay nada ni el vacío el cual hace imposible el movimiento aunque los partidarios del vacío lo admiten precisamente para explicar el movimiento es su absoluta negación para el movimiento no hace nada la resistencia externa del ambiente lo que importa es la energía del móvil lo intrínseco del movimiento décima el universo finito tiene en esa ley de gravitación metafísica si se admite la expresión la explicación profunda de su naturaleza en cuanto es continente de todos los seres corpóreos y como nada puede limitar el universo debe decirse",
+    "está en lugar ninguno que se limita a sí mismo y por lo tanto",
+    "está limitado compárense las dos series de conclusiones y se verá que hay entre ellas grandes semejanzas",
+    "profundas sorprendentes armonías artículo sexto se responde"
+   ],
+   "extra": [
+    "mais l immensité n est pas",
+    "essai sur l entend humain l"
+   ]
+  },
+  "C2P": {
+   "pages": [
+    "54",
+    "54"
+   ],
+   "missing_runs": 2,
+   "missing_words": 35,
+   "extra_runs": 0,
+   "missing": [
+    "capitulo segundo las teorías relativistas acerca del tiempo y las doctrinas del angélico doctor preámbulo el ilustre físico alemán weyl planteó una cuestión de hecho muy acertadamente",
+    "por lo que respecta al tiempo la wevr"
+   ],
+   "extra": []
+  },
+  "C2A1": {
+   "pages": [
+    "55",
+    "59"
+   ],
+   "missing_runs": 6,
+   "missing_words": 256,
+   "extra_runs": 0,
+   "missing": [
+    "conciencia humana extiende sobre la realidad su forma",
+    "la actividad interna se une con los fenómenos externos bajo el concepto de sucesión y así se forma el nuevo proceso",
+    "simultaneidad clave para explicar el problema artículo primero planteo y",
+    "en esa dirección filosófica que weyl escapa oyendo los consejos de",
+    "primero actitud de recelo los físicos y los metafísicos en francia primeramente y en ltalia después se alzaron algunos sabios contra las teorías relativistas rechazándolas como contrarias alos conceptos tradicionales de la mecánica clásica basta leer la encuesta de scientia la gran revista boloniense y políglota para convencerse del núcleo",
+    "que forman ahora los sabios italianos militantes bajo la bandera del dr la rosa mientras discutan en el plano de las ciencias experimentales poco debe importarnos porque no llega el fuego a las doctrinas metafísicas pero como también en metafísica se habla de tiempo duración simultaneidad etc cabe tomar en serio las doctrinas de einstein acerca de los mismos conceptos no sea que se agriete la metafísica por filtraciones de teorías físicas esta es la causa de la actitud adoptada por el dr rossi por ejemplo quien anda temeroso por si con las nuevas teorías puede focarse el lado filosófico de la cuestión del movimiento absoluto o pueden arañarse los conceptos tradicionales del espacio tiempo y simultaneidad por eso también el propio dr rossi quiere ante todo poner en claro que la nueva definición de la simultaneidad con todas las consecuencias más o menos paradójicas que se derivan de tal definición no está ligada necesariamente con"
+   ],
+   "extra": []
+  },
+  "C2A2": {
+   "pages": [
+    "59",
+    "66"
+   ],
+   "missing_runs": 14,
+   "missing_words": 492,
+   "extra_runs": 1,
+   "missing": [
+    "inmenso panorama de sus obras antes haremos",
+    "procurando la mayor claridad en el lenguaje aun en los puntos donde las fórmulas matemáticas forman selva que ocultan la luz para la generalidad de los lectores el plan de este capítulo será como el del capítulo anterior antes del cuerpo de doctrina irán los argumentos",
+    "oposición por lo menos aquellos que encierran los principales matices de la oposición filosófica siguiendo así el ejemplo didáctico del angel de las escuelas que todos alaban por su precisión y claridad expondremos después las dos corrientes doctrinales la relativista del siglo xx y la tomista del siglo xi las miraremos desde la altura metafísica y veremos las sentencias en que se resume cada una de las doctrinas y las compararemos entre sí para ver su concordismo y semejanza finalmente iremos contestando a los argumentos en contrario por orden de oposición ad primum ad secundum etc estrechando la mano de nuestros contradictores al despedirnos de ellos como verdaderos amigos y colaboradores artículo seglindo se exponen los argumentos en contrario",
+    "fundamentum est quando t sr aristot categ b s thomas n phys lect datur independenter a consideratione mentis creatae in rebus ipsis motis et mobilibus quando absolutumi e universaliter valens et consequenter danturrelationes mensurae temporis quae generaliter absolute valent etiam si nulla mens creata eas codjitat fundamendaliter radicaliter continentur in fundamento suo et si a nulla mente creata cogitarentur saltem a mente absoluta cognoscuntur pf grevr o s b teoría relativitatis einstciniana philosoplice excussa secundum principia aristotelico thomistica com cong thom romae p sentan",
+    "acerca del tiempo el día de abril de celebraba la sociedad francesa de filosofía una solemne sesión con asistencia",
+    "cien fífica francesa langevin hadamard painlevé perrin le roy becquerel bergson etc tenía por fin discutir según los principios",
+    "daba una importancia enorme a la sesión la presencia del dr einstein que debía intervenir en las discusiones su palabra un poco perezosa pero firme contestaba a las preguntas que le hacían y resolvía las dudas que le presentaban hemos de tener en cuenta este importantísimo documento para completar las referencias de los libros y artículos impresos por de pronto la voz autorizada de langevin hizo notar cómo las teorías relativistas son experimentales por su origen y por su método enemigas de todo absoluto arbitrario y por tanto derrocadoras de la concepción científica de a comte por consiguiente afirmó delante de todos el edificio construído por",
+    "hoy el único que descansa de una manera segura sobre la experiencia la única teoría que da cuenta",
+    "permite prever otros nuevos esto ya era mucho pero cuando brrunschvicg apoyándose",
+    "mundo kantiano le dió una conferencia",
+    "filosofía de kant como para hacerle notar la concordancia con sus teorías einstein respondió esta frase lapidaria que copio en francés como la pronunció a propos",
+    "philosophie de kant je crois que chaque philosophe a publicó el extracto",
+    "sesión con sus discursos el bulletin",
+    "société francaise de philosophie comptes rendus des séances t xviii p bulletin"
+   ],
+   "extra": [
+    "gauthier villars parís vial ibidem pág"
+   ]
+  },
+  "C2A3": {
+   "pages": [
+    "63",
+    "83"
+   ],
+   "missing_runs": 15,
+   "missing_words": 1389,
+   "extra_runs": 11,
+   "missing": [
+    "refleja el sentir de ja propia conciencia que distingue perfectamente el tiempo y el espacio no son dos multiplicidades distintas e independientes sino una sola multiplicidad de cuatro dimensiones siendo así que es imposible la homogeneización verdad del tiempo y del espacio debemos rechazar como falsa la afirmación de minkowski elas nociones de espacio y de tiempo se desvanecen como sombras sólo la unión de los dos conceptos puede tender a la individualidad tendiendo a la individualidad dicha unión el tiempo se ahoga bajo las dimensiones espaciales convertido en una de ellas y formando con ellas un universo ilusorio tetradimensioónal dónde se pone esa cuarta dimensión con qué metro puedo medir los tiempos francamente por muy fecunda que sea",
+    "analistas la teoría del universo de cuatro dimensiones es difícil es imposible dejar de oir la voz",
+    "conciencia que protesta y dice en el fondo de tu inteligencia bien sabes que una cuarta dimensión es un desatino sexto la contradicción de los relojes es fruto de la relatividad uno de los axiomas de la teoría de la relatividad acerca del tiempo es que los relojes en movimiento señalan con más lentitud las horas y los minutos en general el tiempo si el sistema xk se mueve con movimiento rectilíneo y uniforme con respecto al x los relojes que puede haber en el primero marchan más lentamente que los relojes del segundo sistema relativamente inmóvil ahora bien un observador del sistema xk puede considerar con igual derecho su sistema inmóvil y moviéndose el sistema xk con referencia a él que éste inmóvil y moviéndose el xk consideración para la cual se siente autorizado por la teoría de la relatividad luego resultará que los relojes del sistema x marcharán más lentamente que los del sistema x si k se considera moviéndose y marcharán más de prisa que los del propio sistema x si k se considera inmóvil de donde viene a inferirse que los relojes de un sistema se atrasarán o adelantarán según el capricho del observador variable cada momento más todavía es posible que en el sistema x haya más de un observador por ejemplo en un vagón de tren que se mueve entonces puede un observador considerar como inmóvil el sistema xk y móvil el xk y p reas o s a",
+    "pelatividad de einstein madrid págs ya veremos que no es así la frase de minkowski pero así la cita el p ibeas ob cif ibidem esta última frase es de endinaton en su libro precioso espacio tiempo y gravitación trad plans y freire p calpe aduce estas palabras encerrando una dificultad que después resuelve nosotros las ponemos como contera a propósito del razonamiento oposicionista otro viceversa móvil el xk e inmóvil el k en cuyo caso los relojes de k el del observador o y el del observador os adelantarían y atrasarían al mismo tiempo lo cual implica verdadera contradicción luego no puede admitirse un principio relativista que da una contradicción lógica por fruto séptimo la contradicción de dos observadores que dicen los dos verdad hace rechazar la teoría pero no sólo son los relojes los que se contradicen señalando las horas minutos y segundos son también los hombres en efecto si se admite la teoría relativista resultaría el absurdo de que dos observadores podrán decir cosas contradictorias respecto de un mismo fenómeno y tener ambos razón para verlo supongamos a un observador en reposo y a otro en movimiento el que está en reposo me dice que los fenómenos a y son simultáneos porque los ve realizar en el mismo instante de tiempo o porque se ha persuadido mediante el cálculo teniendo en cuenta el tiempo empleado por la luz en recorrer el espacio que los separa de que efectivamente se han verificado en el mismo día",
+    "misma hora y minuto y segundo pero el observador en movimiento deduce por sus cálculos o por su inspección que tales fenómenos no son simultáneos sino que hay tal diferencia entre los tiempos en que se verificaron los dos éste no se equivoca ni el primero tampoco porque afirma",
+    "dos acontecimientos simultáneos para un observador en movimiento no lo son para un observador en reposo luego el sistema relativista es revolucionario una mezcla absurda de talmud y de escolasticismo octavo la oposición a fondo del profesor santiago maritain posteriormente a la publicación de este capítulo",
+    "áureas páginas del divus thomas de piacenza italia llegó a mis manos el célebre libro del profesor maritain titulado reflexiones sobre la inteligencia en cuyas páginas caldeadas vi reflejada vivamente la orientación antirrelativista del sabio doctor que anteriormente dejo retratada el insigne filósofo tomista cuando habla de einstein le tira a matar como vulgarmente se dice fundándose en una frase ingenua y clara dentro del sistema tomista del profesor einstein también cree que su manera de pensar está dominada enteramente sino por el sistema kantiano al menos por los principios espirituales y las grandes concepciones del idealismo trascendental menciona en globo estas dos dificultades thirrrina h en su obra lidee de la théorie de la relativité trad solovine paris p ch vii marita refle ions sur intelligence et sur sa vie propre deux édit paris sin año ch vii p no quiere maritain detenerse a discutir la teoría físico matemática de einstein dejando a los especialistas la tarea de ponderarla lo que desea es destruir la maravillosa presunción con que los sabios einstein en especial se arrogan el derecho de revisar las nociones comunes de espacio tiempo simultaneidad cuya elucidación pertenece a una ciencia superior que traspasa por completo su competencia cual es la filosofía pág einstein exige ana definición de la simultaneidad que le dé la posibilidad de decidir experimentalmente si dos fenómenos son o no son simultáneos esto es en realidad una definición de la simultaneidad que no sea otra cosa que un método de medida para comprobar la simultaneidad apela para ello al ejemplo de los relámpagos o ala observación simultánea de los puntos a y ben el famoso tren pero si bien se mira replica maritain se verá que sólo pretende einstein definir la relatividad a distancia la simultaneidad de dos sucesos que se verifican en lugares distintos dando por conocida la simultaneidad en el mismo lugar y así demuestra que ya tiene en el espíritu la dea de simultaneidad qu il a dans l esprit un concept de simultaneité p y solamente desea un método de medida un criterio experimental de la simultaneidad pero una vez que se halló este método se declara que constituye la misma definición de la simultaneidad y se sustituye brutalmente por esta definición hecha intangible la noción del sentido común que ella supone no se puede tolerar semejante audacia y por consiguiente debe rechazarse la simultaneidad del filósofo israelita así habla maritain el rdmo p gredt o s b no es tan categórico en sus afirmaciones ni tan cruel en sus ataques como sila sangre sajona le apagase el fuego de la oposición siguiendo la exposición del tiempo local dada por thirring vindica el fundamento rea de las relaciones de medida del tiempo y señala el cuándo el zi xóxe de aristóteles como fundamento extrínseco y real de dichas mediciones este cuándo tiene un valor absoluto o sea universal y por lo tanto se dan también relaciones de medida temporal que tienen carácter abso uto o sea general ambos absolutos torpedean el relativismo de einstein aplicado al concepto de tiempo x creemos haber expuesto con toda lealtad las objeciones que se pre attamen hae relationes rationis fundamentum habent reale in rebus hoc fundamentum",
+    "sentan por uno y otro lado contra las doctrinas relativistas algunas vienen del campo científico pero con vestido filosófico otras proceden del alcázar",
+    "filosofía y llegan alarmadas como si el alcázar amenazara desplomarse corrofdos los cimientos metafísicos",
+    "de infinito de absoluto y de relativo de efecto y de causa pero es de veras que existe esa perenne tradición de conceptos metafísicos acerca del tiempo",
+    "simultaneidad argtifmos en nombre de principios legítimos tomistas o más bien influenciados por ciertas inyecciones newtonianas",
+    "realidad esa formidable oposición de ideas justo será que despacio lo veamos concediendo primero la palabra al dr einstein artículo tercero teorías relativistas acerca",
+    "el día de abril de celebraba la sociedad francesa de filosofía una solemne sesión con asistencia",
+    "la ho e a e rsu y",
+    "y os e o x"
+   ],
+   "extra": [
+    "los muertos que vos matáis gozan de buena salud",
+    "gravitation parís g v p",
+    "ds c dt a a",
+    "t t t perseo y en la tierra esta afirmación es verdadera en cuanto",
+    "porque si supongo que no sé nada de este valor constante y admito",
+    "sistema tierra perseo un movimiento rectilíneo en la dirección de perseo entonces el rayo de luz me llegará antes y la aparición",
+    "estrella en la tierra será antes de de febrero de si el movimiento se verifica en la dirección de perseo tierra entonces el rayo de luz nos encontrará después porque huímos del rayo luminoso a causa del movimiento y la aparición será más tarde de nosotros no podemos establecer la existencia o inexistencia de ese movimiento de conjunto según la experiencia de michelson y por lo tanto sólo nos queda el recurso de",
+    "constante entonces aunque exista el movimiento rectilíneo de conjunto como será invariable el espacio ab será fija la fecha",
+    "estrella b si el sistema se desplaza hacia b lo mismo que si el movimiento es",
+    "dirección ba los espacios t t o t t siempre son iguales recorridos con velocidad constante por la luz darán el h thirring",
+    "ch vi mismo valor para"
+   ]
+  },
+  "C2A4": {
+   "pages": [
+    "84",
+    "106"
+   ],
+   "missing_runs": 19,
+   "missing_words": 407,
+   "extra_runs": 9,
+   "missing": [
+    "artículo cuarto las doctrinas tomistas",
+    "los sabios que estudian los secretos",
+    "a un profundo examen porque en",
+    "ilotepov u ic due elv zv ypuvac atopysetev av us",
+    "pimin ti he ahf la idea madre del razonamiento dinámico de santo tomás",
+    "primer instante del universo terminemos estas áridas disquisiciones con",
+    "que alguno juzgará baladí pero que señala un matiz importante en",
+    "la inteligencia primera y el universo creado la cuestión la plantea esta pregunta puede dios conocer el primer instante en que pudo crear el mundo a primera vista la omnisciencia divina resuelve la cuestión de plano pero no es así cierto es que dios al crear el universo le encerró dentro de an lugar y le dió la medida de un tiempo no existía el lugar y el tiempo antes de aparecer el universo por lo tanto si preguntamos dónde creó el mando y cuándo lo pudo crear nos enredamos en la sombra de la nada pues el mundo",
+    "lagar nacen al ser juntamente ni",
+    "antes del mundo hubo tiempo hablamos del hecho",
+    "posibilidad ya qne el poder",
+    "desde la eternidad pudo manifestarlo infinitamente an es de que lo creara pudo crearlo sabemos por la fe católica",
+    "es el hecho y porque pudo el supremo hacedor crearlo antes infinitamente antes de este antes",
+    "posible señalar un instante antes del cual dios no pudiera crear",
+    "y por eso no lo puede dios conocer pues en realidad ni existe ni es posible se puede señalar un primer instante del comienzo actual como hay ún supremo ubi en las esferas del universo sigo textualmente la sucesión",
+    "ideas recogeré estas sentencias notables quidam vero non considerantes exitum universia deo coacti sunt circa incoeptionem mundi errare aristoteles vero lib viii phys considerans quod si ponatur causa constituens mundum agere per motum sequeretur quod sit abire in infinitum quia ante quemlibet motum erit motus posuit mundum",
+    "deus autem est causa etiam ipsius temporis nam et ipsum tempus in universitate",
+    "a deo facta sunt continetur unde cum de exitu universi a deo loquimur non est considerandum quod tunc et non prius fecerit praefixio autem mensurae temporis dependet",
+    "sed cum de hoc mundo dicitur non signatur quod sit aliquod tempus ante mundum nec aliquis locus extra ipsum sed significatur quod deus potuit mensuram loci aut temporis mundi facere majorem si hoc quidem referatur ad potentiam facientis manifestum est quod in infinitum ante facere potuit dei enim potentia est aeterna si vero referatur ad ipsum mun"
+   ],
+   "extra": [
+    "c d o b m",
+    "ibidem n et sic patet quod mobile dat unitatem motui quod est ejus continuitas sed verum",
+    "mobile est aliud et aliud secundum rationem",
+    "nunc dividens et continuans tempus est unum et",
+    "respondet mobili quod semper fertur durante motu et propter hoc oportet nunc esse semper alterum et alterum secundum rationem phys lib iv cap xi lect n",
+    "unum et idem quia continua sunt quorum terminus",
+    "nunc respectu temporis quia uno modo potest accipi ut",
+    "secundum potentiam alio modo secundum",
+    "communis duorum temporum uniens et continuans ea"
+   ]
+  },
+  "C2A5": {
+   "pages": [
+    "106",
+    "111"
+   ],
+   "missing_runs": 29,
+   "missing_words": 618,
+   "extra_runs": 0,
+   "missing": [
+    "siendo eterna la materia por carecer de causa prodaoctora podía decirse",
+    "contra esta posición dirigió sus ataques aristóteles pórque admitiendo que la causa interna obra",
+    "movimiento se inicia el eslabón de una cadena infinita de causas que deben explicarse",
+    "otras porque debe justificarse el primer movimiento nosotros secuaces de aristóteles consideramos que el mando comenzó no",
+    "movimiento sino por la voluntad de dios la cual creó el tiempo y el lugar juntamente con el universo porque también fijó dios libremente",
+    "función del movimiento aniversal la suprema inteligencia y el primer instante del universo terminemos estas áridas disquisiciones con",
+    "que alguno juzgará baladí pero que señala un matiz importante en las relaciones entre la inteligencia primera y",
+    "creado la cuestión la plantea esta pregunta puede dios conocer el primer instante en que pudo crear el mundo a primera vista la omnisciencia divina resuelve la cuestión de plano",
+    "así cierto es que dios al crear el universo le encerró dentro de an lugar y le dió la medida",
+    "antes de aparecer el universo",
+    "si preguntamos dónde creó el mando y cuándo lo pudo crear nos enredamos",
+    "y el lagar nacen al ser juntamente ni fuera del mando hay lugar ni antes del mundo hubo tiempo hablamos del hecho porque no cabe duda de la posibilidad ya qne el poder de dios es eterno y desde",
+    "que lo creara pudo crearlo sabemos por la fe católica que el mundo comenzó es el hecho y porque pudo el supremo hacedor crearlo antes infinitamente antes de este antes",
+    "posible señalar un instante antes del cual dios no pudiera crear el mundo y por eso no lo puede dios conocer pues en realidad ni existe ni es posible se puede señalar un primer instante del comienzo actual como hay ún supremo ubi en las esferas del universo sigo textualmente la sucesión",
+    "ideas recogeré estas sentencias notables quidam vero non considerantes exitum universia deo coacti sunt circa incoeptionem mundi errare aristoteles vero lib viii phys considerans quod si ponatur causa constituens mundum agere per motum sequeretur",
+    "quia ante quemlibet motum erit motus posuit mundum semper fuisse deus autem est causa etiam ipsius temporis nam et ipsum tempus in universitate eorum quae a deo facta sunt continetur unde cum de exitu universi a deo loquimur",
+    "considerandum quod tunc et non prius fecerit praefixio autem mensurae temporis dependet ex simplici voluntate dei quaest disp de potentia dei q a c",
+    "mun de todo este cúmalo de textos hechos girar alrededor",
+    "podemos inferir las conclusiones donde se compendien las enseñanzas aristotélicas y tomistas más salientes acerca de",
+    "movimiento en cuya ponderación interviene de",
+    "principal la inteligencia del alma todos los matices doctrinales",
+    "los hemos procurado reflejar en",
+    "condensaremos los puntos de vista más salientes en sentencias",
+    "sumamente claras y las compararemos con las conclusionas derivadas",
+    "doctrinas relativistas de minkowski lorentz einstein para deducir sa semejanza y parecido artículo quinto conclusiones harmónicas guardando fidelidad",
+    "objeciones hora es ya de contestar",
+    "reparos con que nuestros amigos contradictores nos ayudaron a buscar la verdad pues las objeciones siempre son de agradecer porque demuestran el interés que han despertado las cuestiones excitan a la reflexión fomentan el estudio sometiendo a nuevo y detenido análisis",
+    "y finalmente haciendo que la verdad se tamice o se refine solidifican los fundamentos de las doctrinas amadas y defendidas por nuestro espíritu en ocho remansitos fuimos recogiendo las aguas de contradicción resumiremos las objeciones y les daremos a cada una su correspondiente contestación primer argumento en contrario resumen es inútil querer armonizar lo irreductible",
+    "estudiado por einstein y el de los filósofos sólo tienen de común el nombre etita ad sciendum veritatem multum valet videre rationes contrariarum opinionum santo touás de coelo el mundo lib lect núm"
+   ],
+   "extra": []
+  },
+  "C2A6": {
+   "pages": [
+    "111",
+    "121"
+   ],
+   "missing_runs": 7,
+   "missing_words": 184,
+   "extra_runs": 1,
+   "missing": [
+    "no porque la eternidad carezca de principio",
+    "fin que son los límites",
+    "sino porque lo eterno es perpetuamente inmutable tiene en un instante inalterable toda su perfección junta o a simul absolutamente hablando no es imposible tiempo sin principio pero aún así no se confundiría con la eternidad undécima las razones",
+    "dan para probar que el universo o sea el cielo comenzó no tienen fuerza demostrativa tampoco la tienen las que se aducen para demostrar que no comenzó la razón pesa las razones y permanece en equilibrio que el universo comenzó es una verdad positiva que el hombre sabe porque dios se la quiso revelar es de fe no es de ciencia no basta leer superficialmente estas conclusiones resbalando las ideas por el alma para que abracemos convencidos las semejanzas y armonías de ambas doctrinas que vienen de tan lejanos cauces hay conclusión",
+    "palabras cada uno puede juzgar libremente acerca de cuanto llevamos dicho siguiendo su leal saber y entender y fiando",
+    "refrán que ofrece aquí doble sentido para verdades",
+    "objeciones hora es ya de contestar a los reparos con que nuestros amigos contradictores"
+   ],
+   "extra": [
+    "ao t p idem ibid"
+   ]
+  },
+  "C3P": {
+   "pages": [
+    "122",
+    "124"
+   ],
+   "missing_runs": 3,
+   "missing_words": 34,
+   "extra_runs": 0,
+   "missing": [
+    "y las doctrinas del angélico doctor preámbulo cuando se apercibía kant",
+    "marita s re lexions sur pinteligence etc paris pág",
+    "publicados antes en miscel lania tomista barcelona y en divus thomas piacenza italia respectivamente"
+   ],
+   "extra": []
+  },
+  "C3A1": {
+   "pages": [
+    "125",
+    "144"
+   ],
+   "missing_runs": 12,
+   "missing_words": 120,
+   "extra_runs": 12,
+   "missing": [
+    "artículo primero ideas relativistas referentes",
+    "que signiendo la costumbre hemos llamado clásica porque",
+    "dt a dz v dt",
+    "e óro de bs e di",
+    "dt dy dx dr de bs",
+    "dz dr go af v siendo",
+    "f xxx xy b y boz lerenu l equivoque",
+    "m mi p im my mi",
+    "annalen der pharmacie und chimie von líebig und wahler cit por rougier la matiere el l energie parís janetp legons delectricité edición págs bonn",
+    "matebras de eútvos en schiick",
+    "weví h emps space matiere legons sur le théorie du",
+    "artículo seglindo el puente colgante de isaac newton examinemos ahora las orientaciones dadas por newton al problema del movimiento con el cortejo brillantísimo de leyes y exposiciones y scuickr eoría"
+   ],
+   "extra": [
+    "vy v a dt dz vz v dt",
+    "dy vy a dt dz vz dt",
+    "v t t x donde c c",
+    "vvc x dz vz dt vvc x",
+    "v dx v dx dt dt c dt c",
+    "x dt dt d y d y b dt dt",
+    "d z dt dt siendo vc",
+    "chemie von liebig und w hler",
+    "matière et l énergie parís janet p leçons d électricité",
+    "palabras de e tv s en schlick",
+    "l énergie et ses conséquences",
+    "matière et l énergie parís"
+   ]
+  },
+  "C3A2": {
+   "pages": [
+    "144",
+    "157"
+   ],
+   "missing_runs": 20,
+   "missing_words": 395,
+   "extra_runs": 2,
+   "missing": [
+    "concluyamos diciendo con schlick que aquellos",
+    "inercia y gravitación entre los cuales no ponía relación intrínseca la mecánica tradicional y permanecían frente a frente sin enlace ni unidad aquella casualidad newtoniana de entrar el mismo factor masa en ambos fenómenos casualidad inverosímil tienen una explicación en la dentidad entre la masa inerte y la masa gravitatoria dicha entidad ces el fundamento empírico que nos da derecho a afirmar que los efectos",
+    "son atribufbles al inflajo que sufre de otros cuerpos naturalmente este influjo según las concepciones modernas no debe concebirse como mera acción a distancia sino transmitida por un campo concluyamos estableciendo como consecuencia del principio de identidad formaolado por einstein que ya no deberá distinguirse",
+    "fondo el movimiento rectilíneo y uniforme que la mecánica clásica atribuye",
+    "inercia del movimiento que tiene un cuerpo bajo",
+    "masas son tanto mayores cuanto la velocidad",
+    "de la luz para el caso límite en que v c se hace la masa infinitamente grande lo cual quiere decir que",
+    "posible con fuerzas finitas mover a un cuerpo con una velocidad igual o superior ala velocidad de la luz concluyamos reconociendo la flaqueza hipotética del llamado",
+    "clásica se admite dice un ilustre autor elemental branly a quien cito para honrarme escribiendo sa nombre",
+    "un panto material se continuaría indefinidamente sin cambio alguno si el rozamiento sobre el plano y la resistencia del aire fuesen nulos y levantando los ojos al cielo y vislambrando el campo de gravitación con que einstein llena el liniverso en cuyo seno y por cuya virtud se mueven los mundos concluyamos con auna visión de paz porque no",
+    "gravitación un agente activo que lucha contra la resistencia pasiva",
+    "inercia gravitación e inercia son una misma cosa artículo seglindo el puente colgante de isaac newton examinemos ahora las orientaciones dadas por newton al problema",
+    "física actual ed calpe c vi cf bonn",
+    "la relatividad de einstein etc pág braniv tratté élémentaire de phisique xix eopinaton espacio tiempo y gravitación trad plans y freire c ix pág",
+    "mecanique ch v la mecanique newlorienne paris carp gonzárez o p",
+    "a u e s c",
+    "justo será que comencemos esta exploración parcial",
+    "y parcelando mejor las ideas",
+    "ui lib ui regulae phitosophandi ii",
+    "x solem motu perpetuo agitari sed numquam longe recedere a communi gravitatis centro planetarum omnium id theor xii motus planetarum in coelis diutissime conservari posse id theor x"
+   ],
+   "extra": [
+    "mécanique ch iv la mécanique newtonienne parís",
+    "iii lib iii regulae philosophandi iii"
+   ]
+  },
+  "C3A3": {
+   "pages": [
+    "158",
+    "163"
+   ],
+   "missing_runs": 5,
+   "missing_words": 119,
+   "extra_runs": 2,
+   "missing": [
+    "artículo tercero la oposición escolástica enaltecer",
+    "nia pequeñas nia grandes roser",
+    "artículo cuarto las doctrinas del angélico doctor vengamos a nuestro gran maestro para estudiar",
+    "enseñanzas inmortales la verdadera teoría metafísica",
+    "en los comentaristas del angélico doctor por muy penetrantes y agudos que sean es leer con luz artificial de bujía de quinqué o eléctrica pero al fin luz artificial si uno quiere estudiarlas en el propio santo tomás siente que le alumbra el sol se ve envuelto en ana luz diáfana intensísima y acariciadora que viene de todos los puntos del horizonte y se difande por todos los repliegues y penetra en todas las hondonadas y abarca las cambres y los valles y todo lo llena sin herir"
+   ],
+   "extra": [
+    "oportet vim illam sive impulsum communicari per spatia coelestia quae ut newtono placet omni etiam fluido corporeo destituuntur hoc autem esse contra leges physicas nemo negabit nisi neget simul principium illud pervulgatum nullum agens operatur in distans tam substantia quam virtute etc roselli loc cit núm",
+    "heterodoxos españoles t iii lib vi c i n vi todo el capítulo es de gran interés"
+   ]
+  },
+  "C3A4": {
+   "pages": [
+    "163",
+    "188"
+   ],
+   "missing_runs": 25,
+   "missing_words": 404,
+   "extra_runs": 3,
+   "missing": [
+    "como jacquier decía al terminar su introducción",
+    "instituciones phisicae ceteraom me obedire profiteor sanctae romanae eclesiae quae sapientissime omnino prohibuit ne hypothesis copernicana tanquam thesis defenderetar",
+    "palabras de precaución ya podía el profesor romano defender las doctrinas que más convenientes le parecieren para sus fines",
+    "mecánica de newton se iban imponiendo conforme se añanzaba",
+    "heliocéntrica y como ya se admitían con un valor indiscutible en las ciencias físicas y astronómicas se fueron acallando los escolásticos eliminando",
+    "tratados esos capítalos y libros",
+    "filosofía natural que pasaron a formar parte de libros técnicos que nada tenían de filosóficos donde aprendían los que deseaban conocer los secretos",
+    "avenían bien o mal con los principios",
+    "escuela los doctores escolásticos habían escalado las altas combres metafísicas huyendo del diluvio universal de las doctrinas experimentales la ciencia seguía su camino mirando con desdén",
+    "filosofía ésta continuaba el suyo los ojos en alto desdeñándose de tratar con mercaderes y detallistas y así apareció la época lamentable que hemos descrito",
+    "ntroducción de nuestra obra época precursora",
+    "que ahora vemos agonizar con lentitad dolorosa pero vengamos",
+    "fuente del pensamiento tomista donde nos recrearemos con sus aguas cristalinas doctrinas hermosas que prejuicios impidieron admirar nos darán la clave de las fecundas armonías que buscamos y esperamos encontrar con la ayuda de dios artículo cuarto las doctrinas del",
+    "vengamos a nuestro gran maestro para estudiar",
+    "enseñanzas inmortales la verdadera teoría metafísica del movimiento llenísima de luz",
+    "jacquier ob cit auctor lectori p vii",
+    "autores se leen frases muy parecidas a éstas",
+    "ensi eot pev ei xivodv zpo to tatt bé te tó mvolpevov ext ev y yovoc ta tapa tadra e za els d tdsa rap xvi et tos tal el tl",
+    "ctr bid lib lect v",
+    "xtyna d y pev xazó wuaw y pi bianos tása",
+    "re tat cvyudepevar ai duvapers to cuvdetov ex twy pap tu tanv xwicovar pixos tal ev tmp y povw dvaloyov dp",
+    "e e la e k",
+    "avta yáp xata thv dimuerpov peta t toladia",
+    "enim in quantum est calidum fertur sursum sed per violentiam expulsionis fertur deorsum omnia autem talia quorum motus sic compositi sunt feruntur secundum diametrum idest oblique quia talis motus est quasi medius inter ascensum et descensum",
+    "cum enim motum qui est alicui corpori naturalis sicut lapidi est motus naturalis deorsum potentia violenter moveri facit quandoque velociorem et sic talis motus quodammodo est commixtus dum speciem habet a natura additionem autem velocitatis a motore violento"
+   ],
+   "extra": [
+    "cfr ibid lib i lect iv",
+    "ei qui est a b in a",
+    "c s m o m o m s d c ii lect iii n helix"
+   ]
+  },
+  "C3A5": {
+   "pages": [
+    "189",
+    "197"
+   ],
+   "missing_runs": 9,
+   "missing_words": 88,
+   "extra_runs": 0,
+   "missing": [
+    "de ratione autem motus est quod faciat distare",
+    "a disposicione in qua prius erat unde cum tempus",
+    "aunque son bien conocidos recordaré algunos textos",
+    "pavepo dr ort to xatz tórov xwolpevov al t x ogv dia mat ovdev aut esti p taz aristóteles phps",
+    "a esos cuerpos les llama elementos equae sunt partes mundi de coelo lib lect xvii núm",
+    "dinámi via autem motus inchoatur in physica",
+    "perficitur nisi in metaphysica del prapo",
+    "en las dos sumas pone ejemplos de motores movidos",
+    "avia rap muse eyer tl ociov"
+   ],
+   "extra": []
+  },
+  "C3A5b": {
+   "pages": [
+    "198",
+    "204"
+   ],
+   "missing_runs": 1,
+   "missing_words": 6,
+   "extra_runs": 5,
+   "missing": [
+    "artículo quinto florilegio de conclusiones harmónicas"
+   ],
+   "extra": [
+    "mecánica moderna no son absolutamente inertes",
+    "cuerpos intermedios la intensidad de este influjo guarda relación con la distancia pues produce un movimiento rectilíneo acelerado tanto más intenso cuanto está más cerca de su término natural quinta",
+    "éstos no ofrecen resistencia sino el medio ambiente cuya diferente densidad gradúa la intensidad",
+    "movimientos que en ellos se verifican la velocidad está en razón inversa de la densidad si se quitase totalmente el medio ambiente no existiría impedimento alguno y los cuerpos caerían con igual velocidad como dijo newton que sucedía en el vacío es decir en el vacío de su tubo sexta en los movimientos locales influyen tan poderosamente las trayectorias que la naturaleza específica de ellas produce variación específica en los movimientos el movimiento rectilíneo se diferencia por eso específicamente del movimiento circular cada cambio geométrico de la trayectoria supone un cambio dinámico en las fuerzas productoras del movimiento local esta coincidencia de variaciones se hace más palpable desde el momento en que se admite la adecuación íntima entre la fuerza motriz y el cuerpo movido en lenguaje moderno se diría que cada trayectoria tiene su ecuación de tantos grados como sean los de su curvatura y en esa ecuación está la base analítica para deducir todos los elementos característicos de tal movimiento séptima los movimientos que se observan",
+    "naturaleza se reducen a dos clases diametralmente opuestas unos están conformes con la naturaleza de los cuerpos que se mueven y por eso se llaman movimientos naturales y otros que son contrarios a lo que pide y parece exigir la naturaleza de dichos cuerpos y por esto se llaman movimientos locales violentos estos movimientos son rectilíneos y sus trayectorias finitas el primero es uniformemente acelerado cual corresponde a la caída de los cuerpos por la sola acción de la gravedad el segundo es uniformemente retardado el movimiento natural es primero que el movimiento violento octava toda clase de movimiento puede ser uniforme aún el rectilíneo siempre que no sea contrario al natural esto es siempre que se haga subir y más todavía si se hace subir en vertical a lo que naturalmente tiende a bajar en todos los demás casos sean las trayectorias rectas o sean circulares cabe la uniformidad en el movimiento en que a iguales tiempos corresponden espacios iguales en su recorrido novena la diferencia específica de los cuerpos integrantes del universo material que son los elementos radica en una ley dinámica de tal manera que por moverse hacia arriba se diferencian específicamente los cuerpos leves de los graves que se mueven hacia abajo existe una forma de atracción semejante a la que el bien apetecido ejerce sobre la voluntad los lugares de donde parte esa atracción se llaman naturales y hacia ellos tienden los cuerpos como si fueran sus centros de atracción estos centros atractivos son inmóviles principalmente el centro de la tierra punto de referencia para todos los movimientos décima en el movimiento vibratorio sea recto sea circular se observan leyes de reflexión cuando las ondas llegan propagándose hasta las paredes que contienen el líquido o hasta el límite de la recta vibrante en ambas trayectorias recta y circular los movimientos son contrarios y por lo tanto se neutralizan y destruyen mutuamente hay una verdadera influencia dinámica de un movimiento o de una fuerza sobre el otro o sobre la fuerza que lo produce undécima pueden sumarse dos o más fuerzas para producir un movimiento que será tanto más intenso cuanto lo sean las fuerzas en especial se verifica esta suma tratándose de las fuerzas paralelas sensiblemente de la gravedad se forma un solo peso como si se sumaran varios pesos conjunctum ex ponderibus motis duodécima todo cuerpo que se mueve localmente lo hace en movimiento rectilíneo o circular o compuesto de los dos parece que con este axioma se quiso dar una visión anticipada del movimiento helicoidal para que se puedan comparar todos los movimientos se precisa que sean de la misma naturaleza así no se pueden sumar unos grados de temperatura con unos metros de recorrido pero si son locales todos los movimientos se pueden componer llevando el móvil una dirección un sentido y una intensidad que sean resultantes de los movimientos componentes que al menos podemos imaginar distintos y realizados en diferentes y sucesivos tiempos así se explica bien el movimiento compuesto de rotación y traslación como se ve en las ruedas de los carruajes y en el rodar de los cilindros sobre un plano horizontal donde cada punto describe una cicloide decimotercera las leyes que rigen los movimientos de los cuerpos en la naturaleza exigen un primer motor inmóvil que mueve a todos los demás no por contacto físico a la manera de las causas segundas materiales sino como el bien mueve al apetito como el objeto inteligible mueve al entendimiento por atracción suprema de su propia perfección siendo acto puro y causa final de todo el orden cósmico"
+   ]
+  },
+  "C3A6": {
+   "pages": [
+    "208",
+    "218"
+   ],
+   "missing_runs": 7,
+   "missing_words": 66,
+   "extra_runs": 5,
+   "missing": [
+    "zón sin esos prejuicios que polarizan el pensamiento y lo desvían",
+    "acaomularán objeciones pero tampoco dado que pueden resolverse todas más o menos satisfactoriamente como",
+    "ver con algunos ejemplos artículo sexto se plantean y resuelven algunas objeciones",
+    "grepr heoria relativitatis einstciniana philosophice e xcassa",
+    "gaunillor elther ou kelativité parís m dusroca l errcur",
+    "sib articulus fideí p penro pe menro",
+    "p pde mepio aconvenientes del felativismo"
+   ],
+   "extra": [
+    "gredt theoria relativitatis einsteiniana philosophice excussa",
+    "gaudillot ether ou relativité paris m dubroca l erreur",
+    "i q lxi a utrum",
+    "sit articulus fidei p pedro de medio",
+    "supra c ii a iv"
+   ]
+  },
+  "APENDICE": {
+   "pages": [
+    "219",
+    "219"
+   ],
+   "missing_runs": 0,
+   "missing_words": 0,
+   "extra_runs": 0,
+   "missing": [],
+   "extra": []
+  },
+  "AP1": {
+   "pages": [
+    "220",
+    "221"
+   ],
+   "missing_runs": 8,
+   "missing_words": 372,
+   "extra_runs": 0,
+   "missing": [
+    "saponerse observaciones relativas al tiempo",
+    "fiempo hay que decir cosas may importantes respondiendo",
+    "críticas del bulletin thomiste hace el p vial una colección de textos corriendo a salto de mata sobre el estudio del tiempo",
+    "completa y por lo tanto no se puede reflejar en ella",
+    "tiempo medida del movimiento no he logrado convencer al p vial de que la doctrina tomista expuesta en mis artículos sea legítima en este asonto quizá no sea el lenguaje suficientemente claro pero también es posible que no se le interprete bien el p vial en efecto hace una imagen borrosa y equivocada",
+    "doctrina que expongo en el texto además confande en la exposición",
+    "que él tiene por legítima doctrina tomista la parte sabjetiva y la parte objetiva que deben distinguirse en el fenómeno y en su definición y por último se asombra",
+    "en la teoría aristotélicotomista es una perogrullada razonemos las tres afirmaciones primera el p vial hace una imagen borrosa de la doctrina criticada como resumen de su florilegio de textos escribe lo siguiente comme pour espace le r dp lirbano résume dans dix concinsions celles de s thomas la e et la conclusion thomiste résument toutes ces explications pour connattre et déterminer le temps nous devons distinguer clairement ces trois phases fundamentales des choses qui se meuvent ces trois parties spécifiquement diverses du temps avant l aprés et le maintement y añade por su cuenta nuestro crítico el padre vial le temps est donc la mesure de avant et de aprés séparés pour le nunc mais oú est le nunc la est áme lá est observatear le temps est donc relatif a l observateur est ce cela i idée aristotélicothomiste du temps defini mensura motus secundum prius el posterius ruego a mis lectores lean las conclusiones aludidas y las comparen con el resumen francés dicen así mis conclusiones tercera para conocer y determinar el tiempo debemos distinguir claramente un anfes y un después separados por un añora debemos numerar es decir medir aritméticamente esas tres fases fundamentales de las cosas que se mueven cuya numeración acto del entendimiento constituye la esencia del tiempo cuarta entre los movimientos que se ofrecen para el es bulletin thomiste enla revue thomiste julio y agosto de págs"
+   ],
+   "extra": []
+  },
+  "AP2": {
+   "pages": [
+    "221",
+    "222"
+   ],
+   "missing_runs": 6,
+   "missing_words": 274,
+   "extra_runs": 0,
+   "missing": [
+    "petidas veces he demostrado es eliminar",
+    "ciencia el elemento subjetivo y dar invariancia a la expresión de las leyes",
+    "local muchísimas veces dicen el estagirista y santo tomás que el movimiento intuitivo donde pueden conocerse mejor las cualidades del movimiento es",
+    "eso acude a esta clase de movimiento como hicimos también en núestro estudio es el fiempo que se analiza en dinámica en que se sustituye la palabra cantidad por espacio recorrido por el móvil este espacio tiene ya su posición antes de que lo recorra el cuerpo y en esa posición una parte es anferior y otra posterior cuando el móvil recorre ese espacio pasará por la parte anterior y posterior y así tendrá un anfes y un después proporcionalmente a",
+    "espacio recorrido se comprende que",
+    "omne quod movetur movetur ex quodam in quiddam sed inter alios motus primus est motus localis qui est a loco in locum secundum aliquam magnitudinem primum autem motum consequitur tempus et ideo ad investigandum de tempore oportet accipere motum secundum locum y por eso el tiempo es cantidad continua quia magnitudo continua est et motus continuus sit et per consequens etiam tempus continuum est santo tomás com in phys v lect xvii núm tempus est quoddam continuum licet enim non habeat continuitatem ex eo quod est numerus habet tamen continuitatem ex eo cujus est numerus por eso le llama numerus numeratus santo tomás com in phys v lect xix núm et quia in magnitudine est prius et posterius necesse est quod in motu sit prius et posterius proportionaliter his quae sunt ibi scilicet in magnitudine et in loco santo tomás com in phps v lect xvii n"
+   ],
+   "extra": []
+  },
+  "AP3": {
+   "pages": [
+    "222",
+    "223"
+   ],
+   "missing_runs": 9,
+   "missing_words": 223,
+   "extra_runs": 0,
+   "missing": [
+    "tudio de su medida o sea el tiempo sobresale por sa poder intuitivo",
+    "desarrolla a través de la extensión o del volamen puede ser que",
+    "deje en la extensión o en el volamen hue llas de su movimiento indicadoras de la fase príus del antes que no volverá quizá se vea la trayectoria por donde irá después que haya pasado el ahora si la trayectoria es una línea férrea y",
+    "es un tren se ve por dónde va por dónde fué y por dónde ha de ir claro que este ejemplo no pudo ponerlo santo tomás pero en esencia es lo mismo la extensión ayada a numerar distintamente",
+    "tiempo especfficamente diversas o sea el antes el después y el ahora de estas conclusiones no puede deducirse que sea el tiempo la medida del antes y del después separados por el ahora sino que para conocer y determinar el tiempo debemos medir aritméticamente o sea numerar las tres fases o sea",
+    "con relación al añora no al ahora del alma sino al ahora que",
+    "separar y unir el anfes con el después en",
+    "vamos a recordar y ampliar un poco más el contenido de esa conclusión cuarta para ver si logramos explicar nuestro pensamiento estudiemos el movimiento y sa medida de un modo objetivo y real",
+    "numera véase capitulo ii de esta obra p"
+   ],
+   "extra": []
+  },
+  "AP4": {
+   "pages": [
+    "224",
+    "226"
+   ],
+   "missing_runs": 17,
+   "missing_words": 590,
+   "extra_runs": 0,
+   "missing": [
+    "atribuye al capítulo criticado la confusión que él sufre entre lo objetivo y lo subjetivo en el fenómeno del movimiento nuestro ilustre crítico dice mais oi est le nunc la est áme lá est i observateur et",
+    "donc relatif a observateur y continuando esta idea añade más abajo en mettant",
+    "entre avant et apres c est observateur que le r p suppose au milieu",
+    "trajectoire la zone de avant désigne alors ses positions futures la zone de i aprés ses positions passées c est observateur qui se meut mais ordre de saccession des",
+    "inverse de cet ordre des positions ce qui est avant dans espace est apres dans le mon",
+    "vement áme dira nunc sur telle position future apres qu elle aura dit nunc sar la position présente prius in intentione posterius in executione le r p nous donne ordre intentionnel da mobile áme mais le temps mesure ordre de exécution c est a dire que l on deéfinit le temps par des éléments coexistants oú simaltanés zones",
+    "trajectoire alors que le temps se doit définir par les parties d une succession en réalité cet observatenr ne peut pas se mouvoir il ne peut méme avoir aucune notion du temps placé entre avant et aprés son nunc ne sera jamais ni prius ni posterius ce sera",
+    "sfans et le prius et le posterius ne seront jamais dits nunc c est éternité entre ses deux négations le passé et le futur para responder a todo esto que se parece a an tobogán de ideas hay que decir que jamás he confundido el movimiento real con el movimiento anímico nihe colocado al observador en medio de la trayectoria entre las zonas pasadas y las futuras basta leer con detención las páginas dedicadas al estudio de ese problema el alma y el tiempo",
+    "art iv del capítulo ii",
+    "ps para convencerse de la desorientación que sufre",
+    "recordando la doctrina de los universales nuestro realismo templado afirmamos que",
+    "humana la idea general de tiempo valiéndose muchas veces de la reciprocidad qne existe entre tiempo y movimiento se trata",
+    "comprende del caso en que el hombre presencia un movimiento o una variación y quiere definir lo que es ese movimiento y deducir de él la idea de su medida que es el iempo por eso digo que",
+    "coincidiendo en ese aspecto de instante bajo un mismo nunc se mueve el objeto y el alma lo advierte sin esta coincidencia no cabe conocimiento quando accipimus sensum dice",
+    "o cognoscimus o percipimus advirtiendo que en ese momento consciente se ve an ahora un ser en un ahora sometido a variación no estático es una mirada compleja la que debe tener el alma no sé si recordar",
+    "la página y la reflexión que suscita para conocer el tiempo necesitamos percibir alguna clase de movimiento sea exterior a nosotros o interior pero aún siendo inferior a nosotros el alma lo ha de ver como exterior a su pensar en virtud de esa sucesión de impresiones o de fenómenos nos damos cuenta del flujo del tiempo estando a obscuras sin oir tampoco ruido alguno en un aislamiento absoluto de lo exterior no percibiríamos el tiempo sino sintiéramos la respiración la circulación de la sangre impresiones de can sancio o de placidez los saltos de la imaginación la lentitud fatigosa del insomnio etc esto es evidente et tunc dicimus esse tempus quando accipimus sensum prioris et posterioris in motu",
+    "com in phys v lect xvii n simul sentimus tempus et motum et si nos non p tiamur aliquam alterationem in cor"
+   ],
+   "extra": []
+  },
+  "AP5": {
+   "pages": [
+    "225",
+    "226"
+   ],
+   "missing_runs": 10,
+   "missing_words": 305,
+   "extra_runs": 1,
+   "missing": [
+    "que ipsum nunc quodammodo semper est idem se entiende idem subjecto considerado en cuanto ipsum",
+    "quoddam ens esto es en cuanto va escrito",
+    "ser que se mueve y pasa del subsuelo del antes al túnel del después siempre el ahora que pasa de lo presente a lo pasado que va quedando afrás el que sea pasado o sea futuro depende de una comparación que implica una medida y es obra",
+    "razón alferum et alterum secundum rationem esta doctrina va repetidisimamente expuesta en mis trabajos y no comprendo cómo se puede desconocer recogeré algunas expresiones al pasar",
+    "digo arriba en la página se podrá engendrar aná logamente a como se engendra la línea por el movimiento de un punto por el flujo constante de ahoras por un añora que flaye de continuo",
+    "pero racionalmente modalmente es diferente en las franjas",
+    "pasado y de lo futuro es el ahora algo dinámico sometido a inquietud y cambio constante que divide lo pasado y lo futuro y a la vez los une y continúa los añoras que van fluyendo sin cesar en curso de las cosas p etcétera etc no sé cómo se me ha podido atribuir otra cosa cuando tantas veces menciono y comento y analizo también en el capítulo del movimiento la idea de",
+    "fluxum ipsius nunc similiter fluxus ipsius nunc etc",
+    "v lect xviii núms fluxum ipsius nunc",
+    "sum theol lp q x a ad véase p con el texto de santo tomás en la nota segunda pág con la nota primera sicut enim causatur in nobis apprehensio temporis eo quod apprehendimus fluxum ipsius nunc ita causatur in nobis apprehensio aeternitatis inquantum apprehendimus nunc stans santo tomás sum theol p q x a ad m similiter fluxus ipsius nunc secundum quod alternatur ratione est tempus sum theol a p q x a ad m vement áme"
+   ],
+   "extra": [
+    "corporibus nostris ab aliquo exteriori agente nullum motum corporis sensibilis sentiemur et tamen si fiat aliquis motus in anima nostra puta secundum successionem cogitationum et imaginationum subito videtur nobis quod fiat aliquod tempus et sic percipiendo quemcumque motum percipimus tempus et similiter e converso cum percipimus tempus simul percipimus motum"
+   ]
+  },
+  "AP6": {
+   "pages": [
+    "227",
+    "228"
+   ],
+   "missing_runs": 6,
+   "missing_words": 297,
+   "extra_runs": 0,
+   "missing": [
+    "poribus nostris ab aliquo exteriori agente nullum motum corporis sensibilis sentiemur et tamen si fiat aliquis motus in anima nostra puta secundum succesionem cogitationum et imaginationum subito videtur nobis quod fiat aliquod tempus et sic percipiendo quemcumque motum percipimus tempus et similiter e converso cum percipimus tempus simul percipimus motum",
+    "phps v lect xvii n ubi sunt multa nunc sibi succedentia ibi de necessitate est tempus cum tempus nihil aliud sit quam numeratio prioris et posterioris in motu santo tomás sum thcol p q liii art c véase la página de esta obra",
+    "el asombro del nuevo crítico tercera proposición lna vez colocado en esta trayectoria equivocada se pregunta lleno de asombro el r dp vial mais oú le r p urbano a t il vu dans s thomas que le temps est la mesure de avant et de i apres séparés par le nunc dans ce passage du commentaire des phys iv c ii lect n edit leon manifestum est enim quod tunc esse tempus deferminamus cum accipimus in motu aliud et aliud et accipimus aliquid medium inter ea cum enim intelligimus extrema diversa alicujus medii ef anima dicat illa esse duo nunc hoc prius illud posterius quasi numerando prias et posterius in motu tunc hoc dicimus esse tempus ce que le r p urbano tradnuit ainsi es evidente por tanto que entonces determinamos el tiempo cuando distinguimos",
+    "movimiento una posición y otra dos cosas separadas por algo intermedio porque cuando conocemos dos extremos separados por un medio y",
+    "como abarcando esos extremos que hay un",
+    "después separados porel ahora indivisibile entonces afirmamos que el tiempo existe véase arriba p y sin copiar la última frase pone sobre mis hombros este sambenito formidable il est permis de ne pas comprendre un texte mais il est dé"
+   ],
+   "extra": []
+  },
+  "AP7": {
+   "pages": [
+    "228",
+    "229"
+   ],
+   "missing_runs": 10,
+   "missing_words": 356,
+   "extra_runs": 0,
+   "missing": [
+    "realización de ese plan o de esa intención el fin se concibe y planea antes que los medios y los medios se ponen en práctica antes que el fin análogamente en el orden intencional prioritas a consilio son antes las cosas más perfectas que las imperfectas en el orden real priorifas generationis las cosas imperfectas son antes que las perfectas porque en la naturaleza existe esa ley de crecimiento y evolución hacia lo más perfecto en el caso presente no cabe aplicar ese adagio sin confundirse",
+    "externo no pende de la visión del alma el alma ve ese fenómeno y deduce su idea completa su cabal definición repito textaalmente lo que escribí la medida de ese movimiento no tendrá realidad fuera del alma sino en lo tocante a ese ser indivisible el nunc la totalidad del tiempo en que numéricamente se distingue el anfes",
+    "cercanos ambos del ahora cuanto queramos sólo existe",
+    "alma capaz de abarcarlos y distinguirlos ampliamente lo hemos expuesto comentando la frase del angélico doctor tempus non habet esse perfectum extra animam sicul nec motus y otras expresiones muy semejantes a esta afirmación rotunda",
+    "dé cfr perujo le ricon philosophicum theologicum ex optimís quae hucusque prodierunt valencia núms véase capítulo ii art iv de esta obra pág",
+    "com in phps v lect xviii núm fendu",
+    "textos comprobatorios y si quiere comparar doctrinas y compalsar expresiones lea el padre vial unos textos en que he visto esa idea no de que el iempo sea medida de",
+    "un ahora sino de que para numerar y distinguir",
+    "y asf numeramos el movimiento o sea hacemos la idea del tiempo copiaré sólo algunos textos tomados espigando enel libro de los físicos en que trata ex profeso del tiempo los dejo en latín para su mejor interpretación y los voy numerando i ceprius et posterius dicitur aliquid per distantiam ad ipsum nunc prius et posterius determinantur per distantiam ad ipsum nunc quia in praeterito dicitur prius quod est remotius ab ipso nunc posterius autem quod est propinquius in futuro autem est e converso elpsum enim nunc inquantum respondet mobili se habenti aliter",
+    "n phys v lect xxii n"
+   ],
+   "extra": []
+  },
+  "AP8": {
+   "pages": [
+    "229",
+    "231"
+   ],
+   "missing_runs": 10,
+   "missing_words": 273,
+   "extra_runs": 9,
+   "missing": [
+    "fendu de le trahir confieso que al leer estas palabras me quedé frío que no comprenda yo un texto de santo tomás es posible pero ser traidor a su doctrina y a sa palabra con qué derecho se escribe esa afrenta tanto más cuanto que es completamente injusta como vamos a ver el lector deducirá dónde está la incomprensión y dónde la deslealtad al pensamiento tomista el r p vial se asombra de lo que tiene ante los ojos del a b c de la teoría del movimiento yo afirmo que percibimos juntamente el movimiento y",
+    "comparamos los movimientos que vemos con el del primer movimiento que es del primer cielo conocemos y distinguimos",
+    "de una serie de mutaciones locales o potenciales en general y entonces nos damos cuenta",
+    "cuando numeramos ese antes y ese después separados por",
+    "que es el punto de apoyo del tiempo quién es capaz de afirmar que esa teoría no es la tomista se asombra el padre vial de que haya entre el presente y el pasado un ahora intermedio cree o parece creer que esta idea fraiciona el anima dicat illa esse duo nunc hoc prius illud posterius cuando las palabras saltan a la vista",
+    "afirman esos tres elementos antes ahora después el nunc separa",
+    "debe el alma verlos como distintos lea bien el p vial tunc esse tempus determinamus cum accipimus",
+    "aliud et aliud ef accipimus aliquid medium inter ea siga leyendo en el mismo texto de la traición cum enim intelligimus extrema diversa alicujus medii",
+    "bulletin thomiste n cit ps n phys v",
+    "in phps v lect xvii n idem ídem n jn phys v"
+   ],
+   "extra": [
+    "nunc dividens et continuans tempus est unum et idem subjecto sed differt ratione ut ex dictis patet idem",
+    "et ideo tempus prius et tempus posterius non est idem et hoc ideo quia prima mutatio praesens cujus primo et principaliter numerus tempus est una est sed hujus mutationis altera pars est quae jam facta est et pertransiit et altera quae futura est in phys l iv",
+    "tempus continuatur et dividitur secundum nunc idem idem n nunc continuat tempus praeteritum futuro inquantum est terminus temporis principium quidem futuri finis autem praeteriti licet hoc non sit manifestum in nunc sicut in puncto in phys iv",
+    "sed tamen nunc dividit tempus inquantum consideratur ut multa in potentia prout scilicet accipitur seorsum ut principium hujus temporis et seorsum ut finis alterius et inquantum sic accipitur accipitur ut alterum et alterum nunc sed secundum quod accipitur ut copulans tempus et continuans accipitur ut idem et hoc manifestat aristóteles per simile in lineis mathematicis in quibus magis est manifestum in phys l iv",
+    "cum enim nunc sit extremum praeteriti et extremum futuri idem l",
+    "idem nunc est extremum praeteriti et futuri idem",
+    "quum ergo inter esse et non esse sit generatio media quia nihil transit de non esse in esse nisi per generationem sequitur quod inter a et b sit generatio media ergo erit aliquod tempus medium inter a et b in quo fiebat album idem",
+    "y para que se vea cómo en la franja del pasado va entrando el presente bordando el entonces con hilos del ahora y para que al verse se distinga con mayor claridad la misión dinámica del ahora reproduciremos un texto del angélico maestro donde se remachan las ideas de los textos anteriores oportet enim quod id quod dicitur tunc includatur ad aliquod nunc vel instans praecedens oportebit enim dicere quod sit aliquod tempus determinatae quantitatis ab hoc tempore praesenti in illud nunc quod erat in praeterito in phys l",
+    "también reproduzco un texto que menciono en la obra pág nota porque se ve con maravillosa claridad la manera de medir el movimiento local por medio de un movimiento que se toma por unidad exigencia metafísica de la medida movimiento que se refleja en el espacio durante un intervalo de tiempo que se toma por unidad mensurat autem tempus motum per hoc quod tempore determinatur aliqua pars motus quae mensurat totum et hoc necesarium est quia unumquodque mensuratur per aliquid sui generis ut dicitur in x metaphys cerrará"
+   ]
+  },
+  "AP9": {
+   "pages": [
+    "232",
+    "232"
+   ],
+   "missing_runs": 0,
+   "missing_words": 0,
+   "extra_runs": 0,
+   "missing": [],
+   "extra": []
+  }
+ }
+}

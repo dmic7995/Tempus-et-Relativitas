@@ -245,7 +245,7 @@ def audit_one(pages, sec, minimum, pages_arg=None):
     if hits:
         clusters, cur = [], [sorted(hits)[0]]
         for n in sorted(hits)[1:]:
-            if n - cur[-1] <= 2:
+            if n - cur[-1] <= 4:
                 cur.append(n)
             else:
                 clusters.append(cur); cur = [n]
