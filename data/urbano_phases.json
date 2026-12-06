@@ -176,8 +176,8 @@
    "complete": 0,
    "status": "Planned",
    "run": "",
-   "claimed_by": "",
-   "branch": "",
+   "claimed_by": "gemini",
+   "branch": "recertify/U5-C2A3",
    "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4); remove the 14 \"[cite: N]\" tags",
    "weight_basis": "words",
    "scope": {
