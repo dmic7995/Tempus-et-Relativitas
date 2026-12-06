@@ -1,0 +1,181 @@
+{
+ "id": "2026-12-05-long-and-flags",
+ "title": "26 long and 19 flagged paragraphs",
+ "kind": "recheck",
+ "archived_at": "2026-12-06T15:25:08Z",
+ "items": 45,
+ "counts": {
+  "OK": 31,
+  "FLAG": 14
+ },
+ "started_at": "2026-12-05T21:29:11Z",
+ "finished_at": "2026-12-06T08:58:35Z",
+ "model_calls": 45,
+ "model_hours": 11.81,
+ "repeat_calls": 0,
+ "repeat_hours": 0.0,
+ "note": "",
+ "median_s_per_item": 1074.4,
+ "median_s_per_token": 0.5506,
+ "models": [
+  "inkling-2-mini-colibri"
+ ],
+ "by_section": {
+  "INTRO": {
+   "OK": 6,
+   "FLAG": 4
+  },
+  "C1P": {
+   "OK": 2,
+   "FLAG": 1
+  },
+  "C1A3": {
+   "OK": 1,
+   "FLAG": 1
+  },
+  "C1A4": {
+   "OK": 4,
+   "FLAG": 1
+  },
+  "C1A6": {
+   "OK": 1
+  },
+  "C3A5b": {
+   "OK": 3
+  },
+  "C1A1": {
+   "OK": 1,
+   "FLAG": 1
+  },
+  "C1A2": {
+   "OK": 4
+  },
+  "C1A5": {
+   "FLAG": 1
+  },
+  "C3A5": {
+   "FLAG": 1,
+   "OK": 2
+  },
+  "C3A6": {
+   "FLAG": 3,
+   "OK": 3
+  },
+  "AP1": {
+   "OK": 1
+  },
+  "AP3": {
+   "OK": 1
+  },
+  "AP4": {
+   "OK": 1
+  },
+  "AP6": {
+   "OK": 1
+  },
+  "AP9": {
+   "FLAG": 1
+  }
+ },
+ "set_aside": [
+  {
+   "key": "INTRO:21",
+   "pg": "xv",
+   "verdict": "FLAG",
+   "reason": "footnote 15 page range \"28 y 29\" not translated to English",
+   "previous": "FLAG"
+  },
+  {
+   "key": "INTRO:31",
+   "pg": "xxi",
+   "verdict": "FLAG",
+   "reason": "footnote number [20] added/changed; \"Rev. des Joseph\" rendered as \"Rev. des",
+   "previous": "FLAG"
+  },
+  {
+   "key": "INTRO:33",
+   "pg": "xix",
+   "verdict": "FLAG",
+   "reason": "Missing footnote number [22] after \"to be illuminated...\"",
+   "previous": "LONG"
+  },
+  {
+   "key": "INTRO:41",
+   "pg": "xxiii",
+   "verdict": "FLAG",
+   "reason": "Footnote 30 is misplaced; it should follow the closing quote, not the first sentence.",
+   "previous": "LONG"
+  },
+  {
+   "key": "C1P:8",
+   "pg": "3",
+   "verdict": "FLAG",
+   "reason": "English leaves \"España y América\" untranslated and \"Chapters\" capitalized oddly.",
+   "previous": "FLAG"
+  },
+  {
+   "key": "C1A3:54",
+   "pg": "21",
+   "verdict": "FLAG",
+   "reason": "omits \"restricted\" vs \"restricted relativity\"? Actually matches; but drops \"en que\"",
+   "previous": "FLAG"
+  },
+  {
+   "key": "C1A4:90",
+   "pg": "43",
+   "verdict": "FLAG",
+   "reason": "English drops the Spanish clause \"de modo que\" / \"so that\" continuation mid-sentence.",
+   "previous": "FLAG"
+  },
+  {
+   "key": "C1A1:4",
+   "pg": "4",
+   "verdict": "FLAG",
+   "reason": "adds bracketed translation of a proper title",
+   "previous": "FLAG"
+  },
+  {
+   "key": "C1A5:25",
+   "pg": "47",
+   "verdict": "FLAG",
+   "reason": "\"at bottom\" renders \"en el fondo\" awkwardly/wrongly; missing \"the\"",
+   "previous": "FLAG"
+  },
+  {
+   "key": "C3A5:9",
+   "pg": 191,
+   "verdict": "FLAG",
+   "reason": "\"nothing but\" should be \"no more than\"; \"movements do not exist\" drops \"as",
+   "previous": "FLAG"
+  },
+  {
+   "key": "C3A6:3",
+   "pg": 208,
+   "verdict": "FLAG",
+   "reason": "\"valor\" should be \"value\"; missing \"one's\" before \"adversary\"?",
+   "previous": "FLAG"
+  },
+  {
+   "key": "C3A6:11",
+   "pg": 209,
+   "verdict": "FLAG",
+   "reason": "English leaves out footnote number [4] and keeps Spanish phrase untranslated.",
+   "previous": "FLAG"
+  },
+  {
+   "key": "C3A6:24",
+   "pg": 212,
+   "verdict": "FLAG",
+   "reason": "English renders \"alta metafísica\" as \"alta metafísica\" instead of translating it, and omit",
+   "previous": "FLAG"
+  },
+  {
+   "key": "AP9:4",
+   "pg": "232",
+   "verdict": "FLAG",
+   "reason": "\"lamentable\" rendered as \"lamentable\" instead of an English equivalent",
+   "previous": "FLAG"
+  }
+ ],
+ "code": "code/coli_background_worker.py (copied from coli_background_worker.py at archive time)"
+}

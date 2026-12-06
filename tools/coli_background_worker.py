@@ -5,7 +5,7 @@ Asks the model one short question per paragraph -- does the English follow the S
 completely and faithfully? -- and records the answer (OK / FLAG: reason / LONG / UNPARSED).
 Answers are a handful of tokens, so even a slow CPU model gets through many items a day.
 
-What it never does: write data/book_data.json, run git, or start or kill a model server.
+What it never does: write data/book_data.json, start or kill a model server, or change git (it only fetches the recertify/* branches to read finished drafts).
 Corrections to flagged items go through the translation sandbox (tools/sandbox.py,
 data/sandbox/README.md): proposed, checked by Claude, then applied in a pull request.
 
