@@ -1,7 +1,7 @@
 {
  "key": "AP9:4",
  "pg": "232",
- "status": "proposed",
+ "status": "applied",
  "verdict": "keep",
  "es": "La falta de comprensión es lamentable e impone silencio; la falta de lealtad es punible y exige castigo. Es necesario borrar esa frase que no debía haberse escrito nunca.",
  "en_current": "The lack of comprehension is lamentable and imposes silence; the lack of loyalty is punishable and demands punishment. It is necessary to erase that phrase which should never have been written.",
@@ -11,5 +11,18 @@
  "checked_against": "Spanish of the item",
  "proposed_by": "claude",
  "proposed_at": "2026-12-06T15:36:17Z",
- "history": []
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-06T19:54:48Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-06T19:54:53Z"
+  }
+ ],
+ "approved_by": "claude",
+ "approved_at": "2026-12-06T19:54:48Z",
+ "approved_note": "Checked against the 1926 scan; approved on Daniel's instruction (6 Dec 2026)",
+ "applied_at": "2026-12-06T19:54:53Z"
 }

@@ -1,7 +1,7 @@
 {
  "key": "C3A6:3",
  "pg": 208,
- "status": "proposed",
+ "status": "applied",
  "verdict": "change",
  "es": "Siquiera el insigne Profesor Maritain, de quien hemos tomado varias objeciones anteriormente, elogia la obra científica de Einstein en aquel brillante párrafo, que comienza: «Sería ridículo rehusar su admiración a la obra científica de Einstein» <sup>3</sup>. Y hasta es mejor y más noble reconocer el valor del adversario antes de luchar con él. Pero así son las cosas; y repetimos que no recogeremos impugnaciones de la teoría, cuyas doctrinas damos por auténticas. Solamente nos haremos cargo de dos clases de objeciones: <span class=\"sc\">primera</span>, aquellas en que se nos demuestre que interpretamos mal una doctrina de Einstein o una enseñanza de Santo Tomás; <span class=\"sc\">segunda</span>, las que nos indiquen que hay oposición entre algunos puntos del relativismo y las doctrinas del Angélico Doctor. Tampoco prometemos recoger y estudiar todas; para muestra bastarán algunas de las más corrientes.",
  "en_current": "At least the distinguished Professor Maritain, from whom we have taken various objections previously, praises the scientific work of Einstein in that brilliant paragraph, which begins: \"It would be ridiculous to refuse one's admiration to the scientific work of Einstein\" <sup>3</sup>. And it is even better and nobler to recognize the valor of one's adversary before engaging him. But such is how things are; and we repeat that we shall not take up attacks on the theory, whose doctrines we accept as authentic. We shall only take charge of two classes of objections: <span class=\"sc\">first</span>, those in which it is shown that we misinterpret a doctrine of Einstein or a teaching of St. Thomas; <span class=\"sc\">second</span>, those that indicate to us that there is opposition between some points of relativism and the doctrines of the Angelic Doctor. Nor do we promise to gather and study all of them; as a sample, some of the most common will suffice.",
@@ -11,5 +11,18 @@
  "checked_against": "Spanish of the item",
  "proposed_by": "claude",
  "proposed_at": "2026-12-06T15:36:17Z",
- "history": []
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-06T19:54:47Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-06T19:54:53Z"
+  }
+ ],
+ "approved_by": "claude",
+ "approved_at": "2026-12-06T19:54:47Z",
+ "approved_note": "Checked against the 1926 scan; approved on Daniel's instruction (6 Dec 2026)",
+ "applied_at": "2026-12-06T19:54:53Z"
 }

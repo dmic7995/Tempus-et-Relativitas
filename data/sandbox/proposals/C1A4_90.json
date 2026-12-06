@@ -1,7 +1,7 @@
 {
  "key": "C1A4:90",
  "pg": "43",
- "status": "proposed",
+ "status": "applied",
  "verdict": "keep",
  "es": "Para que esta condición responda a los cuerpos AB y BD, habremos de añadir al BD una cierta cantidad, tomada de AB: cosa posible por ser ésta infinita. Esta nueva cantidad, M, la añado a BD, de modo que",
  "en_current": "For this condition to correspond to the bodies AB and BD, we shall have to add to BD a certain quantity taken from AB: something possible, since AB is infinite. This new quantity, M, I add to BD, so that",
@@ -11,5 +11,18 @@
  "checked_against": "Spanish of the item",
  "proposed_by": "claude",
  "proposed_at": "2026-12-06T15:36:17Z",
- "history": []
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-06T19:54:48Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-06T19:54:53Z"
+  }
+ ],
+ "approved_by": "claude",
+ "approved_at": "2026-12-06T19:54:48Z",
+ "approved_note": "Checked against the 1926 scan; approved on Daniel's instruction (6 Dec 2026)",
+ "applied_at": "2026-12-06T19:54:53Z"
 }

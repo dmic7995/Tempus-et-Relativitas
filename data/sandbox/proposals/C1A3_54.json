@@ -1,7 +1,7 @@
 {
  "key": "C1A3:54",
  "pg": "21",
- "status": "proposed",
+ "status": "applied",
  "verdict": "keep",
  "es": "Con esta transformación, las leyes de la naturaleza que responden a esta teoría de la relatividad restringida, toman unas formas matemáticas en que la coordenada de tiempo juega exactamente el mismo papel que las tres coordenadas de posición. Estas cuatro coordenadas corresponden en las ecuaciones, a las tres coordenadas de la Geometría Euclidiana<sup>39</sup>.",
  "en_current": "With this transformation, the laws of nature that answer to this theory of restricted relativity take mathematical forms in which the time coordinate plays exactly the same role as the three coordinates of position. These four coordinates correspond in the equations to the three coordinates of Euclidean Geometry<sup>39</sup>.",
@@ -11,5 +11,18 @@
  "checked_against": "Spanish of the item",
  "proposed_by": "claude",
  "proposed_at": "2026-12-06T15:36:17Z",
- "history": []
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-06T19:54:48Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-06T19:54:53Z"
+  }
+ ],
+ "approved_by": "claude",
+ "approved_at": "2026-12-06T19:54:48Z",
+ "approved_note": "Checked against the 1926 scan; approved on Daniel's instruction (6 Dec 2026)",
+ "applied_at": "2026-12-06T19:54:53Z"
 }
