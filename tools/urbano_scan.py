@@ -15,6 +15,7 @@ Page map: Roman pages IX-XXXI are PDF pages 13-35 (PDF = n + 4); Arabic pages 1-
   python3 tools/urbano_scan.py check C2A5                       each item's pg in book_data.json against the scan
 """
 import argparse
+import difflib
 import json
 import re
 import shutil
@@ -27,6 +28,10 @@ REPO = Path(__file__).resolve().parent.parent
 OCR = REPO / "data" / "sources" / "urbano1926" / "ocr.json"
 PDF = REPO / "sources" / "urbano1926" / "Einstein_y_Santo_Tomas_1926.pdf"
 BOOK = REPO / "data" / "book_data.json"
+TESS_DIR = REPO / "sources" / "urbano1926" / "tesseract"            # pNNN.txt from run_ocr.sh (local, untracked)
+TESS = REPO / "data" / "sources" / "urbano1926" / "ocr_tesseract.json"  # the same, committed (second reading)
+JUNK = re.compile(r"digitized by|google|original from|university of california|hathitrust|public domain|"
+                  r"generated (through|on)|hdl\.handle|babel\.", re.I)
 
 
 def norm(t):
@@ -39,9 +44,24 @@ def load():
     if not OCR.exists():
         sys.exit(f"missing {OCR.relative_to(REPO)}")
     pages = json.loads(OCR.read_text(encoding="utf-8"))["pages"]
+    tess = {t["pdf"]: t for t in json.loads(TESS.read_text(encoding="utf-8"))["pages"]} if TESS.exists() else {}
     for p in pages:
         p["norm"] = norm(p["text"])
+        t = tess.get(p["pdf"]) or {}
+        p["tess"] = t.get("body") or ""
+        p["tnorm"] = norm(p["tess"])
     return pages
+
+
+def body(text):
+    """Tesseract page text without the running head (first line), page number and library stamps."""
+    lines = [l for l in (text or "").splitlines() if l.strip() and not JUNK.search(l)]
+    if lines:
+        head = lines[0].strip()
+        letters = [c for c in head if c.isalpha()]
+        if re.search(r"\b([0-9]{1,3}|[IVXLC]{1,7})\b", head) and letters and sum(c.isupper() for c in letters) / len(letters) > .6:
+            lines = lines[1:]
+    return "\n".join(lines)
 
 
 def to_pdf(printed):
@@ -63,17 +83,17 @@ def find(pages, words, n=7):
     if len(w) < 2:
         return []
     probe = " ".join(w[:n])
-    hits = [p for p in pages if probe in p["norm"]]
+    hits = [p for p in pages if probe in p["norm"] or probe in p.get("tnorm", "")]
     if not hits and len(w) > 4:                     # a phrase may run over a page break: try its start alone
         probe = " ".join(w[:4])
-        hits = [p for p in pages if probe in p["norm"]]
+        hits = [p for p in pages if probe in p["norm"] or probe in p.get("tnorm", "")]
     return hits
 
 
 def cmd_find(a):
     hits = find(load(), a.words, 99)
     if not hits:
-        print("not found (the text layer has OCR errors: try fewer or different words)")
+        print("not found in either reading (try fewer or different words)")
     for p in hits:
         print(f"p. {p['printed'] or '(front matter)'}  (PDF page {p['pdf']})")
 
@@ -82,6 +102,8 @@ def cmd_page(a):
     pages = load()
     p = pages[to_pdf(a.page) - 1]
     print(f"--- p. {p['printed']}  (PDF page {p['pdf']}) ---\n{p['text']}")
+    if p.get("tess"):
+        print(f"\n--- Tesseract reading ---\n{p['tess']}")
 
 
 def cmd_render(a):
@@ -135,6 +157,83 @@ def cmd_check(a):
     print(f"{a.section}: {ok} right, {wrong} wrong, {unfound} not found in the text layer (check by eye)")
 
 
+def cmd_import(a):
+    """Collect sources/urbano1926/tesseract/pNNN.txt into data/sources/urbano1926/ocr_tesseract.json."""
+    printed = {p["pdf"]: p["printed"] for p in json.loads(OCR.read_text(encoding="utf-8"))["pages"]}
+    out = []
+    for f in sorted(TESS_DIR.glob("p[0-9][0-9][0-9].txt")):
+        n = int(f.stem[1:])
+        raw = f.read_text(encoding="utf-8", errors="replace")
+        out.append({"pdf": n, "printed": printed.get(n), "text": raw, "body": body(raw)})
+    TESS.write_text(json.dumps({"source": "Tesseract 5.5.5, tessdata_best spa, 300 dpi grey (sources/urbano1926/run_ocr.sh)",
+                                "pages": out}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"{len(out)} pages -> {TESS.relative_to(REPO)}")
+
+
+def spans(a, b, minimum):
+    """Runs of at least `minimum` words in a that are not aligned with b, and not found elsewhere in b (moved text)."""
+    sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
+    bj = " " + " ".join(b) + " "
+    out = []
+    for op, i1, i2, j1, j2 in sm.get_opcodes():
+        if op in ("delete", "replace") and i2 - i1 >= minimum:
+            run = a[i1:i2]
+            probe = " " + " ".join(run[len(run) // 2 - 2: len(run) // 2 + 3]) + " "
+            if probe not in bj:                  # a footnote that only moved is not missing
+                out.append((i1, " ".join(run)))
+    return out
+
+
+def cmd_compare(a):
+    """Where the scan's text layer and the Tesseract reading disagree, page by page."""
+    pages = load()
+    if not TESS.exists():
+        sys.exit(f"missing {TESS.relative_to(REPO)}: run 'import' first")
+    rows = []
+    sel = [pages[to_pdf(a.page) - 1]] if a.page else pages
+    for p in sel:
+        g, t = p["norm"].split(), p["tnorm"].split()
+        if not t:
+            continue
+        ratio = difflib.SequenceMatcher(None, g, t, autojunk=False).ratio() if g else 0.0
+        rows.append((p, ratio, len(g), len(t)))
+        if a.page:
+            print(f"p. {p['printed']} (PDF {p['pdf']}): agreement {ratio:.0%}; text layer {len(g)} words, Tesseract {len(t)}")
+            for _, run in spans(t, g, 3):
+                print("  only Tesseract:", run)
+            for _, run in spans(g, t, 3):
+                print("  only text layer:", run)
+    if not a.page:
+        blank = [r for r in rows if r[2] < 20]
+        low = [r for r in rows if r[2] >= 20 and r[1] < .85]
+        print(f"{len(rows)} pages compared; text layer blank or nearly so on {len(blank)}; agreement under 85% on {len(low)}")
+        for p, ratio, ng, nt in blank + sorted(low, key=lambda r: r[1]):
+            print(f"  p. {p['printed'] or '-'} (PDF {p['pdf']}): agreement {ratio:.0%}, text layer {ng} words, Tesseract {nt}")
+
+
+def cmd_audit(a):
+    """Text in the printed book that the edition's Spanish lacks, and Spanish the print does not have (Tesseract reading)."""
+    pages = load()
+    book = json.loads(BOOK.read_text(encoding="utf-8"))
+    sec = dict(sections(book)).get(a.section)
+    if sec is None:
+        sys.exit(f"no section {a.section}")
+    items = [it for it in sec.get("seq") or [] if norm(it.get("es"))]
+    ed = norm(" ".join(it.get("es") or "" for it in items)).split()
+    first = next((find(pages, " ".join(norm(it["es"]).split()[:8])) for it in items if len(norm(it["es"]).split()) >= 8), [])
+    last = next((find(pages, " ".join(norm(it["es"]).split()[-8:])) for it in reversed(items) if len(norm(it["es"]).split()) >= 8), [])
+    if not first or not last:
+        sys.exit("could not place the section in the scan; give --pages FIRST LAST (printed pages)")
+    lo, hi = (to_pdf(a.pages[0]), to_pdf(a.pages[1])) if a.pages else (first[0]["pdf"], last[-1]["pdf"])
+    pr = [p for p in pages if lo <= p["pdf"] <= hi]
+    sc = " ".join(p["tnorm"] for p in pr).split()
+    print(f"{a.section}: printed pp. {pr[0]['printed']}-{pr[-1]['printed']} (the first and last pages also hold the neighbours' text)")
+    for i, run in spans(sc, ed, a.min):
+        print(f"  in the print, not in the edition: {run}")
+    for i, run in spans(ed, sc, a.min):
+        print(f"  in the edition, not in the print: {run}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -143,7 +242,12 @@ def main():
     r = sub.add_parser("render"); r.add_argument("page"); r.add_argument("--out"); r.add_argument("--dpi", type=int, default=150)
     c = sub.add_parser("check"); c.add_argument("section"); c.add_argument("-v", "--verbose", action="store_true")
     a = ap.parse_args()
-    {"find": cmd_find, "page": cmd_page, "render": cmd_render, "check": cmd_check}[a.cmd](a)
+    sub.add_parser("import")
+    c = sub.add_parser("compare"); c.add_argument("page", nargs="?")
+    c = sub.add_parser("audit"); c.add_argument("section"); c.add_argument("--min", type=int, default=5)
+    c.add_argument("--pages", nargs=2)
+    {"find": cmd_find, "page": cmd_page, "render": cmd_render, "check": cmd_check, "import": cmd_import,
+     "compare": cmd_compare, "audit": cmd_audit}[a.cmd](a)
 
 
 if __name__ == "__main__":
