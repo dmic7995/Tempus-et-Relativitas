@@ -231,12 +231,27 @@ def cmd_compare(a):
 def audit_one(pages, sec, minimum, pages_arg=None):
     items = [it for it in sec.get("seq") or [] if norm(it.get("es"))]
     ed = norm(" ".join(it.get("es") or "" for it in items)).split()
-    long_ = [norm(it["es"]).split() for it in items if len(norm(it["es"]).split()) >= 8]
-    firsts = sorted({p["pdf"] for w in long_[:3] for p in find(pages, " ".join(w[:8]))})
-    lasts = sorted({p["pdf"] for w in long_[-3:] for p in find(pages, " ".join(w[-8:]))})
-    # a common phrase can match a page far away: take the closest pair of start and end pages, start first
-    pairs = sorted(((l - f, f, l) for f in firsts for l in lasts if l >= f))
-    first, last = (pairs[0][1], pairs[0][2]) if pairs else (None, None)
+    # Place the section: find every paragraph's opening and closing words in the scan and keep the largest
+    # cluster of nearby pages (a common phrase can also match a page far away).
+    hits = []
+    for it in items:
+        w = norm(it["es"]).split()
+        if len(w) >= 8:
+            for probe in (w[:8], w[-8:]):
+                found = find(pages, " ".join(probe))
+                if 0 < len(found) <= 3:
+                    hits += [p["pdf"] for p in found]
+    first = last = None
+    if hits:
+        clusters, cur = [], [sorted(hits)[0]]
+        for n in sorted(hits)[1:]:
+            if n - cur[-1] <= 2:
+                cur.append(n)
+            else:
+                clusters.append(cur); cur = [n]
+        clusters.append(cur)
+        best = max(clusters, key=len)
+        first, last = best[0], best[-1]
     if not pages_arg and first is None:
         return None
     lo, hi = (to_pdf(pages_arg[0]), to_pdf(pages_arg[1])) if pages_arg else (first, last)
