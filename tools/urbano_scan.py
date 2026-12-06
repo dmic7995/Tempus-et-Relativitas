@@ -22,6 +22,7 @@ import shutil
 import subprocess
 import sys
 import unicodedata
+from datetime import datetime, timezone
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
@@ -30,6 +31,7 @@ PDF = REPO / "sources" / "urbano1926" / "Einstein_y_Santo_Tomas_1926.pdf"
 BOOK = REPO / "data" / "book_data.json"
 TESS_DIR = REPO / "sources" / "urbano1926" / "tesseract"            # pNNN.txt from run_ocr.sh (local, untracked)
 TESS = REPO / "data" / "sources" / "urbano1926" / "ocr_tesseract.json"  # the same, committed (second reading)
+AUDIT = REPO / "data" / "sources" / "urbano1926" / "audit.json"         # audit all: leads per section
 JUNK = re.compile(r"digitized|g\s?o+\s?g\s?le|original from|university of california|hathitrust|public domain|"
                   r"generated (through|on)|hdl\.handle|babel\.", re.I)
 
@@ -226,26 +228,54 @@ def cmd_compare(a):
             print(f"  p. {p['printed'] or '-'} (PDF {p['pdf']}): agreement {ratio:.0%}, text layer {ng} words, Tesseract {nt}")
 
 
-def cmd_audit(a):
-    """Text in the printed book that the edition's Spanish lacks, and Spanish the print does not have (Tesseract reading)."""
-    pages = load()
-    book = json.loads(BOOK.read_text(encoding="utf-8"))
-    sec = dict(sections(book)).get(a.section)
-    if sec is None:
-        sys.exit(f"no section {a.section}")
+def audit_one(pages, sec, minimum, pages_arg=None):
     items = [it for it in sec.get("seq") or [] if norm(it.get("es"))]
     ed = norm(" ".join(it.get("es") or "" for it in items)).split()
     first = next((find(pages, " ".join(norm(it["es"]).split()[:8])) for it in items if len(norm(it["es"]).split()) >= 8), [])
     last = next((find(pages, " ".join(norm(it["es"]).split()[-8:])) for it in reversed(items) if len(norm(it["es"]).split()) >= 8), [])
-    if not first or not last:
-        sys.exit("could not place the section in the scan; give --pages FIRST LAST (printed pages)")
-    lo, hi = (to_pdf(a.pages[0]), to_pdf(a.pages[1])) if a.pages else (first[0]["pdf"], last[-1]["pdf"])
+    if not pages_arg and (not first or not last):
+        return None
+    lo, hi = (to_pdf(pages_arg[0]), to_pdf(pages_arg[1])) if pages_arg else (first[0]["pdf"], last[-1]["pdf"])
+    if hi < lo:
+        lo, hi = hi, lo
     pr = [p for p in pages if lo <= p["pdf"] <= hi]
     sc = " ".join(p["tnorm"] for p in pr).split()
-    print(f"{a.section}: printed pp. {pr[0]['printed']}-{pr[-1]['printed']} (the first and last pages also hold the neighbours' text)")
-    for i, run in spans(sc, ed, a.min):
+    return {"pages": [pr[0]["printed"], pr[-1]["printed"]],
+            "missing": [run for _, run in spans(sc, ed, minimum)], "extra": [run for _, run in spans(ed, sc, minimum)]}
+
+
+def cmd_audit(a):
+    """Text in the printed book that the edition's Spanish lacks, and Spanish the print does not have (Tesseract reading).
+    'audit all' audits every section and writes data/sources/urbano1926/audit.json (read by the status board)."""
+    pages = load()
+    book = json.loads(BOOK.read_text(encoding="utf-8"))
+    secs = dict(sections(book))
+    if a.section == "all":
+        out = {}
+        for sid, sec in secs.items():
+            r = audit_one(pages, sec, a.min)
+            if r is None:
+                print(f"{sid}: could not place it in the scan")
+                continue
+            out[sid] = {"pages": r["pages"], "missing_runs": len(r["missing"]), "missing_words": sum(len(x.split()) for x in r["missing"]),
+                        "extra_runs": len(r["extra"]), "missing": r["missing"], "extra": r["extra"]}
+            print(f"{sid}: pp. {r['pages'][0]}-{r['pages'][1]}, {len(r['missing'])} runs in the print not in the edition "
+                  f"({out[sid]['missing_words']} words), {len(r['extra'])} the other way")
+        AUDIT.write_text(json.dumps({"at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "min_words": a.min,
+                                     "note": "Leads, not verdicts: OCR noise in notes also shows up. Confirm each on the page image.",
+                                     "sections": out}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(f"-> {AUDIT.relative_to(REPO)}")
+        return
+    sec = secs.get(a.section)
+    if sec is None:
+        sys.exit(f"no section {a.section}")
+    r = audit_one(pages, sec, a.min, a.pages)
+    if r is None:
+        sys.exit("could not place the section in the scan; give --pages FIRST LAST (printed pages)")
+    print(f"{a.section}: printed pp. {r['pages'][0]}-{r['pages'][1]} (the first and last pages also hold the neighbours' text)")
+    for run in r["missing"]:
         print(f"  in the print, not in the edition: {run}")
-    for i, run in spans(ed, sc, a.min):
+    for run in r["extra"]:
         print(f"  in the edition, not in the print: {run}")
 
 
