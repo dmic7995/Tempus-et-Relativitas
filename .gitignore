@@ -20,3 +20,6 @@ data/recertification/archive/runs/**
 !data/recertification/archive/runs/*/summary.json
 # source scans (large): kept on the Mac; their text layers and page maps are in data/sources/
 /sources/
+
+# Worker copies of finished drafts read from the recertify/* branches (rebuilt automatically)
+/data/sandbox/restructure/from_branches/
