@@ -1,0 +1,15 @@
+{
+ "key": "C1A1:4",
+ "pg": "4",
+ "status": "proposed",
+ "verdict": "keep",
+ "es": "5 Citados por Nys, La Notion d’Espace, Bruselas, MCMXXII, p. 12.",
+ "en_current": "5 Cited by Nys, La Notion d’Espace [The Notion of Space], Brussels, MCMXXII, p. 12.",
+ "en_current_hash": "3a8d353973aaba54",
+ "en_proposed": "5 Cited by Nys, La Notion d’Espace [The Notion of Space], Brussels, MCMXXII, p. 12.",
+ "note": "The bracketed English after a foreign title in a note is the edition's convention.",
+ "checked_against": "Spanish of the item",
+ "proposed_by": "claude",
+ "proposed_at": "2026-12-06T15:36:17Z",
+ "history": []
+}

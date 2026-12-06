@@ -1,0 +1,15 @@
+{
+ "key": "C3A5:9",
+ "pg": 191,
+ "status": "proposed",
+ "verdict": "change",
+ "es": "En el mundo exterior, no hay más que cuerpos que se mueven, que cambian de posición según cierta ley, si se trata de movimientos locales; pero no existen movimientos como cosas que tienen existencia aislada e independiente.",
+ "en_current": "In the exterior world, there are nothing but bodies that move, that change position according to a certain law, if it is a matter of local movements; but movements do not exist as things that have isolated and independent existence.",
+ "en_current_hash": "ebe602d6418dc1a4",
+ "en_proposed": "In the exterior world, there are only bodies that move, that change position according to a certain law, if it is a matter of local movements; but movements do not exist as things that have isolated and independent existence.",
+ "note": "'there are nothing but' is ungrammatical; 'no hay más que' = 'there are only'.",
+ "checked_against": "Spanish of the item",
+ "proposed_by": "claude",
+ "proposed_at": "2026-12-06T15:36:17Z",
+ "history": []
+}

@@ -1,0 +1,15 @@
+{
+ "key": "AP9:4",
+ "pg": "232",
+ "status": "proposed",
+ "verdict": "keep",
+ "es": "La falta de comprensión es lamentable e impone silencio; la falta de lealtad es punible y exige castigo. Es necesario borrar esa frase que no debía haberse escrito nunca.",
+ "en_current": "The lack of comprehension is lamentable and imposes silence; the lack of loyalty is punishable and demands punishment. It is necessary to erase that phrase which should never have been written.",
+ "en_current_hash": "477bda71feb68456",
+ "en_proposed": "The lack of comprehension is lamentable and imposes silence; the lack of loyalty is punishable and demands punishment. It is necessary to erase that phrase which should never have been written.",
+ "note": "'lamentable' is the right English word.",
+ "checked_against": "Spanish of the item",
+ "proposed_by": "claude",
+ "proposed_at": "2026-12-06T15:36:17Z",
+ "history": []
+}
