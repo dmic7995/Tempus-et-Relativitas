@@ -1,0 +1,15 @@
+{
+ "key": "C1A5:25",
+ "pg": "47",
+ "status": "proposed",
+ "verdict": "keep",
+ "es": "Compárense las dos series de conclusiones y se verá que hay entre ellas grandes semejanzas en el fondo, y profundas, sorprendentes armonías.",
+ "en_current": "Compare the two series of conclusions and it will be seen that there are great similarities between them at bottom, and profound, surprising harmonies.",
+ "en_current_hash": "f0b45ab7f5ca0884",
+ "en_proposed": "Compare the two series of conclusions and it will be seen that there are great similarities between them at bottom, and profound, surprising harmonies.",
+ "note": "'at bottom' is good English for 'en el fondo' (fundamentally).",
+ "checked_against": "Spanish of the item",
+ "proposed_by": "claude",
+ "proposed_at": "2026-12-06T15:36:17Z",
+ "history": []
+}

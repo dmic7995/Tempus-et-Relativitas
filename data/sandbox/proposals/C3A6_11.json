@@ -1,0 +1,15 @@
+{
+ "key": "C3A6:11",
+ "pg": 209,
+ "status": "proposed",
+ "verdict": "change",
+ "es": "4 Recuérdese lo dicho en el cap. I, art. IV, páginas 29, <i>Definición propia de lugar</i>, y siguientes.",
+ "en_current": "4 Recall what was said in ch. I, art. IV, pp. 29, <i>Definición propia de lugar</i>, and following.",
+ "en_current_hash": "ca92b59290275ba0",
+ "en_proposed": "4 Recall what was said in ch. I, art. IV, pp. 29 ff., <i>Proper Definition of Place</i>.",
+ "note": "Cross-reference to the subheading of Cap. I, Art. IV ('Definición propia del lugar', p. 29), whose English heading in this edition is 'Proper Definition of Place'; 'páginas 29 ... y siguientes' = 'pp. 29 ff.'.",
+ "checked_against": "book_data C1A4 subheading p. 29",
+ "proposed_by": "claude",
+ "proposed_at": "2026-12-06T15:36:17Z",
+ "history": []
+}
