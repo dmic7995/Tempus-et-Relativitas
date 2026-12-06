@@ -241,11 +241,11 @@ def main():
     sub.add_parser("page").add_argument("page")
     r = sub.add_parser("render"); r.add_argument("page"); r.add_argument("--out"); r.add_argument("--dpi", type=int, default=150)
     c = sub.add_parser("check"); c.add_argument("section"); c.add_argument("-v", "--verbose", action="store_true")
-    a = ap.parse_args()
     sub.add_parser("import")
     c = sub.add_parser("compare"); c.add_argument("page", nargs="?")
     c = sub.add_parser("audit"); c.add_argument("section"); c.add_argument("--min", type=int, default=5)
     c.add_argument("--pages", nargs=2)
+    a = ap.parse_args()
     {"find": cmd_find, "page": cmd_page, "render": cmd_render, "check": cmd_check, "import": cmd_import,
      "compare": cmd_compare, "audit": cmd_audit}[a.cmd](a)
 
