@@ -1,7 +1,7 @@
 {
  "section": "C2A1",
  "phase": "U12",
- "status": "agent_done",
+ "status": "applied",
  "built_at": "2026-12-06T02:50:09Z",
  "base_hash": "e86968a99d89a07f",
  "items_before": 16,
@@ -20,18 +20,7 @@
    "es": "En esa <i>dirección filosófica</i> que Weyl escapa oyendo los consejos de la prudencia, podremos nosotros avanzar para ir logrando solidificar los conceptos y afianzar las harmonías que creemos existen entre las doctrinas relativistas de hoy y la perenne filosofía tomista.",
    "en": "In that <i>philosophical direction</i> which Weyl avoids, heeding the counsels of prudence, we shall be able to advance so as gradually to solidify the concepts and strengthen the harmonies that we believe exist between the relativistic doctrines of today and the perennial Thomistic philosophy.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "restore_from_scan",
@@ -41,6 +30,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Restored missing opening 'En esa dirección filosófica que Weyl escapa oyendo los consejos de ' from printed p. 55 image, restored italics, and retranslated afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -55,18 +58,7 @@
    "es": "Nuestra actitud de sincera harmonía",
    "en": "Our Attitude of Sincere Harmony",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -75,6 +67,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Separated subheading into its own sh item matching printed p. 55."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -90,18 +96,7 @@
    "es": "Alguien seguirá extrañando esta actitud de sincera concordancia, pues no van por ahí las corrientes del pensamiento escolástico de nuestros días. Porque sucede una cosa bien rara. Cuando las doctrinas de Galileo, Descartes y Newton invadieron el ambiente de la Escolástica y se filtraron en el espíritu de los sabios, los ilustres tomistas contemporáneos forcejearon valientemente contra ellas, como puede verse en los grandes Doctores Padres Goudin y Roselli, por sólo citar dos. Hicieron esfuerzos de ingenio y erudición sobrehumanos para levantar una muralla contra las falanges avasalladoras de los científicos, <i>juniores philosophi</i>, que querían destrozar los conceptos tradicionales de la Escolástica sobre los fenómenos generales de la Naturaleza. Las leyes del movimiento de Newton, por ejemplo, estudiadas minuciosamente por el eruditísimo Dominico Roselli en sus propias obras, son rechazadas una a una, golpeadas por esta proposición: <i>Newtonianae leges motus non satis constant</i><sup>2</sup>. Y más todavía: la teoría de la gravitación newtoniana cae hecha pedazos, aplastada por las dos tesis que demuestra Roselli con una gallardía soberana. Primera: <i>Fictitia est universalis Atractio</i> [<i>sic</i>; prob. <i>Attractio</i>] <i>Newtoniana sive ad magnas sive ad minimas distantias</i>. Y Segunda: <i>Newtonianae atractionis</i> [<i>sic</i>; prob. <i>attractionis</i>] <i>leges neque verae sunt, neque cohaerent cum principiis Newtonianorum</i><sup>3</sup>. Esto es, que la <i>atracción</i> newtoniana, entre pequeñas distancias como entre grandes, es una mera ficción; y que las leyes de esa ficción, o sea <i>atracción</i>, ni son verdaderas ni conformes con los principios mismos de Newton. Esto hacían los escolásticos de ayer: no queremos ahora precisamente vindicar su memoria; sólo hacemos mencionar un hecho, que contrasta fuertemente con la conducta de hoy. Porque las teorías relativistas van contra Newton principalmente, cuyos conceptos absolutos destruyen o niegan. Pero están ellos tan dentro del alma, forman de tal modo la luz de la inteligencia de quienes aprendieron la ciencia clásica que, si se contradicen, no cae Newton, sino el sentido común, la Filosofía Tradicional, el Tomismo, ¡y hasta el Catolicismo!, porque no ha faltado escritor, como hemos visto, que alzase un puente inclinado entre el Relativismo y el Modernismo, por donde fatalmente se cae del primero al segundo<sup>4</sup>. Si Newton era enemigo de las doctrinas escolásticas, según aquellos acérrimos defensores tomistas de pura sangre quisieron demostrar, no debía parecernos mal el movimiento científico relativista, que socava los fundamentos de Newton. Y para que se vea claramente la posición doctrinal del filósofo inglés, y para servirnos después como punto de comparación, recordaremos sus palabras, que casi nunca se citan con exactitud, y completas.",
    "en": "Someone will continue to find strange this attitude of sincere concordance, for the currents of scholastic thought in our day do not run in that direction. For a very curious thing happens. When the doctrines of Galileo, Descartes, and Newton invaded the atmosphere of Scholasticism and seeped into the minds of scholars, the illustrious contemporary Thomists struggled valiantly against them, as may be seen in the great Doctors Fathers Goudin and Roselli, to cite only two. They made superhuman efforts of ingenuity and erudition to raise a rampart against the overwhelming phalanxes of the scientists, <i>juniores philosophi</i>, who sought to shatter the traditional concepts of Scholasticism regarding the general phenomena of Nature. Newton’s laws of motion, for example, studied minutely by the most erudite Dominican Roselli in his own works, are rejected one by one, struck down by this proposition: <i>Newtonianae leges motus non satis constant</i><sup>2</sup>. And still more: the Newtonian theory of gravitation falls to pieces, crushed by the two theses that Roselli demonstrates with sovereign boldness. First: <i>Fictitia est universalis Atractio</i> [<i>sic</i>; prob. <i>Attractio</i>] <i>Newtoniana sive ad magnas sive ad minimas distantias</i>. And Second: <i>Newtonianae atractionis</i> [<i>sic</i>; prob. <i>attractionis</i>] <i>leges neque verae sunt, neque cohaerent cum principiis Newtonianorum</i><sup>3</sup>. That is, that Newtonian <i>attraction</i>, at small distances as well as at great ones, is a mere fiction; and that the laws of that fiction—namely, <i>attraction</i>—are neither true nor consistent with Newton’s own principles. This is what the scholastics of yesterday did: we do not now precisely intend to vindicate their memory; we merely mention a fact that contrasts sharply with the conduct of today. For the relativistic theories are directed chiefly against Newton, whose absolute concepts they destroy or deny. Yet those concepts are so deeply rooted in the soul, they so form the light of the intellect of those who learned classical science, that if they are contradicted, it is not Newton who falls, but common sense, Traditional Philosophy, Thomism, and even Catholicism!—for there has been no lack of a writer, as we have seen, to erect an inclined bridge between Relativism and Modernism, down which one fatally slips from the first to the second<sup>4</sup>. If Newton was an enemy of scholastic doctrines, as those staunch, pure-blooded Thomist defenders sought to demonstrate, we ought not to look unfavorably upon the relativistic scientific movement that undermines Newton’s foundations. And so that the doctrinal position of the English philosopher may be clearly seen, and may serve us afterward as a point of comparison, we shall recall his words, which are scarcely ever cited accurately and in full.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -122,6 +117,20 @@
      "by": "claude",
      "at": "2026-12-06T03:52:30Z",
      "note": "Printed p. 55 reads 'atractionis'; restored the printed reading in es/en and marked the draft's correction as [sic; prob. attractionis]."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -137,18 +146,7 @@
    "es": "2 Roselli, O. P.: <i>Summa Philos. ad mentem Angelici Doctoris S. Thomae Aquinatis</i>, t. II, qu. XXIV, a. I, núms. 797 y siguientes.",
    "en": "2 Roselli, O. P.: <i>Summa Philos. ad mentem Angelici Doctoris S. Thomae Aquinatis</i>, vol. II, q. XXIV, a. I, nos. 797 ff.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -157,6 +155,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Checked against printed p. 55 bottom note (1): united embedded start from d1 with first half of d2, corrected a. I and pg 55, kept Latin title verbatim, and translated afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -171,18 +183,7 @@
    "es": "3 Roselli: <i>Ibid.</i>, qu. XIV, a. 1 y 2.",
    "en": "3 Roselli: <i>Ibid.</i>, q. XIV, a. 1 and 2.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -191,6 +192,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Split out as its own fn item matching printed p. 55 bottom note (2), corrected pg to 55, and translated afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -206,18 +221,7 @@
    "es": "4 P. Teodoro Rodríguez, O. S. A.: <i>Relatividad, Modernismo y Matematicismo</i>. Madrid, 1924.",
    "en": "4 Fr. Teodoro Rodríguez, O. S. A.: <i>Relatividad, Modernismo y Matematicismo</i> [Relativity, Modernism, and Mathematicism]. Madrid, 1924.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -226,6 +230,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Extracted footnote 4 from d4/d5 into its own fn item after d1 (matching printed p. 56 note 1) and added [English translation] after the Spanish title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -240,18 +258,7 @@
    "es": "El tiempo de Newton",
    "en": "Newton’s Time",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -260,6 +267,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Separated subheading into its own sh item matching printed p. 56."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -274,18 +295,7 @@
    "es": "Newton define dos clases de tiempo: absoluto y relativo. <i>El primero</i>, es absoluto, matemático, en sí mismo y por su propia naturaleza, sin relación con ninguna cosa externa, el cual fluye siempre de una misma manera, y que también se llama <i>duración</i>.",
    "en": "Newton defines two kinds of time: absolute and relative. <i>The first</i> is absolute, mathematical, in itself and by its own nature, without relation to any external thing, flowing always in the same manner, and is also called <i>duration</i>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -294,6 +304,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Separated printed paragraph 1 under 'El tiempo de Newton' on p. 56, restored italics, and retranslated afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -308,18 +332,7 @@
    "es": "<i>El relativo</i>, aparente y vulgar, es una medida sensible y externa de la duración por medio del movimiento (medida ya metodizada, ya desigual), que es la que emplea el vulgo en lugar del verdadero tiempo: tales son la hora, el día, el mes y el año<sup>5</sup>.",
    "en": "<i>The relative</i>, apparent and common, is a sensible and external measure of duration by means of motion (whether methodized or unequal), which is the one employed by common usage in place of true time: such are the hour, the day, the month, and the year<sup>5</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -328,6 +341,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Separated printed paragraph 2 under 'El tiempo de Newton' on p. 56, restored italics and <sup>5</sup>, and retranslated afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -342,18 +369,7 @@
    "es": "5 «I. Tempus absolutum, verum, mathematicum, in se et natura sua sine relatione ad externum quodvis, aequabiliter fluit, alioque nomine dicitur Duratio; Relativum, apparens, et vulgare est sensibilis et externa quovis [<i>sic</i>; prob. quaevis] Durationis per motum mensura (seu accurata seu inaequabilis) qua vulgus vice veri temporis utitur: ut Hora, Dies, Mensis, Annus». Newton (I.), <i>Philosophiae Naturalis principia mathematica</i>, t. I, p. 12 (Genevae, 1739).",
    "en": "5 “I. Tempus absolutum, verum, mathematicum, in se et natura sua sine relatione ad externum quodvis, aequabiliter fluit, alioque nomine dicitur Duratio; Relativum, apparens, et vulgare est sensibilis et externa quovis [<i>sic</i>; prob. quaevis] Durationis per motum mensura (seu accurata seu inaequabilis) qua vulgus vice veri temporis utitur: ut Hora, Dies, Mensis, Annus.” Newton (I.), <i>Philosophiae Naturalis principia mathematica</i>, vol. I, p. 12 (Genevae, 1739).",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -368,6 +384,20 @@
      "by": "claude",
      "at": "2026-12-06T03:52:30Z",
      "note": "Printed p. 56 reads 'quovis'; restored the printed reading in es/en and marked the draft's correction as [sic; prob. quaevis]."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -384,18 +414,7 @@
    "es": "Esta idea del tiempo absoluto, río que fluye sin cesar de la perenne cascada de instantes, de <i>ahoras</i>, de <i>puntos</i> de tiempo, como una línea fluye de la sucesión constante de sus puntos espaciales, la amplía Newton al hablar de la <i>ecuación del tiempo</i>, por estas palabras: «El Tiempo Absoluto se distingue en Astronomía del relativo por la Ecuación del tiempo vulgar. Los días naturales son desiguales, los que el vulgo toma por iguales para medida del tiempo. Los Astrónomos corrigen esta desigualdad, para medir con tiempo más verdadero los movimientos celestes. Es posible que no haya ningún movimiento constante (<i>aequabili</i> [<i>sic</i>; prob. <i>aequabilis</i>]) por el cual se mida el tiempo metódicamente. Todos los movimientos se pueden acelerar o retardar, pero el flujo del tiempo absoluto no puede mudarse. Es la <i>misma duración</i> o perseverancia de la existencia de las cosas, aunque los movimientos sean acelerados o retardados o nulos; y por lo tanto, esa (<i>duración</i>) se distingue fundamentalmente de sus medidas sensibles, y de ellas se deduce mediante la ecuación astronómica.",
    "en": "This idea of absolute time—a river flowing ceaselessly from the perennial cascade of instants, of <i>nows</i>, of <i>points</i> of time, just as a line flows from the constant succession of its spatial points—is amplified by Newton when speaking of the <i>equation of time</i>, in these words: “Absolute Time is distinguished in Astronomy from relative time by the Equation of common time. The natural days, which common usage takes as equal for the measure of time, are unequal. Astronomers correct this inequality in order to measure the celestial motions with a truer time. It is possible that there is no constant (<i>aequabili</i> [<i>sic</i>; prob. <i>aequabilis</i>]) motion by which time may be methodically measured. All motions may be accelerated or retarded, but the flow of absolute time cannot be changed. It is the <i>same duration</i> or perseverance of the existence of things, whether motions be accelerated, retarded, or null; and therefore that (<i>duration</i>) is fundamentally distinguished from its sensible measures, and is deduced from them by means of the astronomical equation.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -418,6 +437,20 @@
      "by": "claude",
      "at": "2026-12-06T03:52:30Z",
      "note": "Printed p. 56 reads 'aequabili'; restored the printed reading in es/en and marked the draft's correction as [sic; prob. aequabilis]."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -432,18 +465,7 @@
    "es": "Como el orden de las partes es inmutable, así lo es también el orden de las partes del Espacio»<sup>6</sup>.",
    "en": "As the order of the parts is immutable, so too is the order of the parts of Space”<sup>6</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -452,6 +474,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Separated as its own paragraph matching printed p. 57 ('Como el orden de las partes es inmutable...', without 'del Tiempo', matching p. 57 and A03) and retranslated afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -467,18 +503,7 @@
    "es": "6 «Tempus absolutum a relativo distinguitur in Astronomia per Aequationem temporis vulgi. Inaequales enim sunt dies naturales, qui vulgo tanquam aequales pro mensura temporis habentur. Hanc inaequalitatem corrigunt Astronomi, ut ex veriore tempore mensurent motus coelestes. Possibile est, ut nullus sit motus aequabilis quo Tempus accurate mensuretur. Acellerari [<i>sic</i>; prob. Accelerari] et retardari possunt motus omnes, sed fluxus temporis absoluti mutari nequit. Eadem est duratio seu perseverantia existentiae rerum; sive motus sint celeres, sive tardi, sive nulli: proinde haec a mensuris suis sensibilibus merito distinguitur, et ex iisdem colligitur per Aequationem Astronomicam.» «Ut ordo partium Temporis est immutabilis, sic etiam ordo partium Spatii». Newton (I.), <i>Philosophiae Naturalis Principia Mathematica</i>, t. I, p. 13–14 (Edición citada).",
    "en": "6 “Tempus absolutum a relativo distinguitur in Astronomia per Aequationem temporis vulgi. Inaequales enim sunt dies naturales, qui vulgo tanquam aequales pro mensura temporis habentur. Hanc inaequalitatem corrigunt Astronomi, ut ex veriore tempore mensurent motus coelestes. Possibile est, ut nullus sit motus aequabilis quo Tempus accurate mensuretur. Acellerari [<i>sic</i>; prob. Accelerari] et retardari possunt motus omnes, sed fluxus temporis absoluti mutari nequit. Eadem est duratio seu perseverantia existentiae rerum; sive motus sint celeres, sive tardi, sive nulli: proinde haec a mensuris suis sensibilibus merito distinguitur, et ex iisdem colligitur per Aequationem Astronomicam.” “Ut ordo partium Temporis est immutabilis, sic etiam ordo partium Spatii.” Newton (I.), <i>Philosophiae Naturalis Principia Mathematica</i>, vol. I, pp. 13–14 (edition cited).",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -493,6 +518,20 @@
      "by": "claude",
      "at": "2026-12-06T03:52:30Z",
      "note": "Printed p. 57 reads 'Acellerari'; restored the printed reading in es/en and marked the draft's correction as [sic; prob. Accelerari]."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -507,18 +546,7 @@
    "es": "En estas palabras de Newton, donde resplandece su pensamiento algo diferente del que le atribuye Nys, haciendo a Newton acólico [<i>sic</i>; prob. acólito] de Clarke<sup>7</sup>, se ve claramente que habla de un tiempo <i>absoluto</i>, como de un espacio <i>absoluto</i>, y un movimiento <i>absoluto</i>, en contraposición a los conceptos vulgares, acientíficos de los tiempos que se adelantan y se atrasan, de los cuales, por la ecuación astronómica, deducimos un tiempo siempre igual, inalterable, <i>absoluto</i>. A la manera con que el <i>espacio</i> longitudinal —la recta— parece engendrarse por un flujo continuo de puntos, así el <i>tiempo absoluto</i> puede imaginarse como el <i>fluir continuo</i> y siempre igual de <i>ahoras</i>, constantemente, íntimamente <i>iguales</i>, sin compararlos con nada exterior (<i>aequabiliter fluit</i>). Esta semejanza, sin duda, nació de que en el movimiento uniforme, a iguales velocidades, hay proporcionalidad entre los tiempos y los espacios:",
    "en": "In these words of Newton—where his thought shines forth somewhat differently from that which Nys attributes to him, making Newton an acolyte of Clarke<sup>7</sup>—it is clearly seen that he speaks of an <i>absolute</i> time, just as of an <i>absolute</i> space and an <i>absolute</i> motion, in contrast to the common, unscientific notions of times that run fast and slow, from which, by means of the astronomical equation, we deduce a time always equal, unalterable, <i>absolute</i>. In the same way that longitudinal <i>space</i>—the straight line—seems to be generated by a continuous flow of points, so <i>absolute time</i> may be imagined as the <i>continuous</i> and ever-equal <i>flow</i> of <i>nows</i>, constantly, intrinsically <i>equal</i>, without comparing them with anything external (<i>aequabiliter fluit</i>). This likeness doubtless arose from the fact that in uniform motion, at equal velocities, there is proportionality between times and spaces:",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "retranslate",
@@ -533,6 +561,20 @@
      "by": "claude",
      "at": "2026-12-06T03:52:30Z",
      "note": "Printed p. 57 reads 'acólico'; restored the printed reading in es and marked the draft's correction as [sic; prob. acólito]."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -548,18 +590,7 @@
    "es": "7 Nys (D.): <i>La Notion de Temps</i>, Louvain-París, 1913, p. 257: donde supone que Newton identifica el tiempo con la eternidad divina, y lo enchufa con Clarke con estas palabras: <i>Tel fut aussi, à peu près, le langage de Newton</i>.",
    "en": "7 Nys (D.): <i>La Notion de Temps</i> [The Notion of Time], Louvain-Paris, 1913, p. 257, where he supposes that Newton identifies time with the divine eternity, and links him with Clarke in these words: <i>Tel fut aussi, à peu près, le langage de Newton</i> [Such was also, more or less, the language of Newton].",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -568,6 +599,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Reunited footnote 7 (printed p. 57 note 2) from the end of d9 and start of d10 into its own fn item after d5c, added [English translation] after the French title and quotation, and retranslated afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -582,18 +627,7 @@
    "es": "<span class=\"eq\">V<sub>1</sub> = E<sub>1</sub> / T<sub>1</sub> ;   V<sub>2</sub> = E<sub>2</sub> / T<sub>2</sub> ;   si V<sub>1</sub> = V<sub>2</sub> ,   E<sub>1</sub> / E<sub>2</sub> = T<sub>1</sub> / T<sub>2</sub></span>",
    "en": "<span class=\"eq\">V<sub>1</sub> = E<sub>1</sub> / T<sub>1</sub> ;   V<sub>2</sub> = E<sub>2</sub> / T<sub>2</sub> ;   if V<sub>1</sub> = V<sub>2</sub> ,   E<sub>1</sub> / E<sub>2</sub> = T<sub>1</sub> / T<sub>2</sub></span>",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -602,6 +636,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Verified display equation against printed p. 57 image (V_1 = E_1/T_1; V_2 = E_2/T_2; si V_1 = V_2, E_1/E_2 = T_1/T_2), formatted with <span class=\"eq\"> and <sub> matching book_data.json conventions, and corrected pg from 76 to 57."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -616,18 +664,7 @@
    "es": "A pesar de esto, y de haberse alzado a mitad del siglo XIX la voz de Balmes, que escribió aquel hermoso y profundo Capítulo V, <i>El tiempo no es nada absoluto</i><sup>8</sup>, se espantan los filósofos escolásticos de hoy, cuando oyen hablar de tiempos <i>locales y relativos</i>, cuando se agrieta el edificio newtoniano y se robustecen las doctrinas relativistas.",
    "en": "In spite of this, and despite the fact that in the middle of the nineteenth century the voice of Balmes was raised—who wrote that beautiful and profound Chapter V, <i>El tiempo no es nada absoluto</i> [Time Is Nothing Absolute]<sup>8</sup>—the scholastic philosophers of today are frightened when they hear talk of <i>local and relative</i> times, when the Newtonian edifice cracks and the relativistic doctrines grow stronger.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -636,6 +673,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Checked against printed p. 57 image: restored italics and <sup>8</sup>, and retranslated afresh restoring the omitted closing clause ('cuando se agrieta el edificio newtoniano y se robustecen las doctrinas relativistas')."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -650,18 +701,7 @@
    "es": "8 Balmes: <i>Filosofía fundamental</i>, lib. VII, <i>El tiempo</i>, c. V.",
    "en": "8 Balmes: <i>Filosofía fundamental</i> [Fundamental Philosophy], bk. VII, <i>El tiempo</i> [Time], ch. V.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -670,6 +710,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Extracted footnote 8 (printed p. 57 note 3) from d10 into its own fn item after d7, corrected pg to 57, and translated with [English translation] after the Spanish titles."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -684,18 +738,7 @@
    "es": "Dificultad de la cuestión",
    "en": "Difficulty of the Question",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -704,6 +747,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Separated subheading into its own sh item matching printed p. 57."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -718,18 +775,7 @@
    "es": "Esto sin duda obedece a las sombras que envuelven la cuestión, desde que avivó las inquietudes del espíritu humano. Esas sombras las encerró San Agustín en su celebérrima sentencia, que casi parece un pecado no recordar, cuando se comienza el estudio <i>enésimo</i> del tiempo. En hecho de verdad, habló el espíritu humano por labios de San Agustín. ¡Qué angustia la suya cuando quería definir y explicar el tiempo! Le pide a Dios con una ternura llorosa que le descifre el <i>implicatissimum aenigma</i>; se lo pide por Cristo, diciéndole que se compadezca y se lo explique... Vuelve a insistir gimiendo, y siempre oye zumbar en su cabeza el aterrador: <i>Tempus et tempus, tempora et tempora</i>. Conmueven de veras las páginas vehementes de San Agustín<sup>9</sup>: conmueven y consuelan, porque si hay sombras en las cumbres, justo es que existan en los valles.",
    "en": "This is doubtless owing to the shadows that envelop the question ever since it stirred the disquiet of the human spirit. Those shadows St. Augustine summed up in his most celebrated saying, which it seems almost a sin not to recall when one begins the <i>umpteenth</i> study of time. In very truth, the human spirit spoke through the lips of St. Augustine. What anguish was his when he sought to define and explain time! He implores God with tearful tenderness to unravel for him the <i>implicatissimum aenigma</i>; he begs it through Christ, asking Him to have pity and explain it to him... He insists once more, groaning, and always hears ringing in his head the terrifying: <i>Tempus et tempus, tempora et tempora</i>. The impassioned pages of St. Augustine<sup>9</sup> are truly moving: they move and console, because if there are shadows on the summits, it is only right that there should be shadows in the valleys.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -738,6 +784,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Checked against printed pp. 57–58 images: separated subheading into d11h and second paragraph into d11b, restored italics and <sup>9</sup>, kept Latin verbatim, and retranslated afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -752,18 +812,7 @@
    "es": "9 S. Agustín: <i>Confesiones</i>, lib. II [<i>sic</i>; prob. XI], capítulos 22, 23, 25.",
    "en": "9 St. Augustine: <i>Confesiones</i> [Confessions], bk. II [<i>sic</i>; prob. XI], chs. 22, 23, 25.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -784,6 +833,20 @@
      "by": "claude",
      "at": "2026-12-06T03:52:30Z",
      "note": "Printed p. 58 reads 'lib. II'; restored the printed reading in en and marked the draft's correction as [sic; prob. bk. XI]."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -798,18 +861,7 @@
    "es": "De que existen, es prueba suficiente el número de sistemas doctrinales que se atribuyen la exclusiva de la solución. Muchas soluciones para un problema, es señal de confusión. El ilustre y benemérito Dr. Nys mencionaba en 1913 más de veinte sistemas distintos para explicar la noción de <i>tiempo</i><sup>10</sup>. No habrán disminuído en estos últimos años, aunque bien es verdad que si los Mandamientos de la Ley de Dios, siendo <i>diez</i>, se reducen a dos, con mayor facilidad se podrán reducir los sistemas hipotéticos humanos, porque los unos van hacia el realismo exagerado y los otros desembocan en el idealismo más rígido.",
    "en": "That they exist is sufficiently proved by the number of doctrinal systems that claim exclusive possession of the solution. Many solutions to a single problem is a sign of confusion. The illustrious and meritorious Dr. Nys mentioned in 1913 more than twenty different systems to explain the notion of <i>time</i><sup>10</sup>. They will not have diminished in recent years, although it is indeed true that if the Commandments of the Law of God, being <i>ten</i>, are reduced to two, all the more easily may hypothetical human systems be reduced, since some tend toward exaggerated realism while others issue in the most rigid idealism.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -818,6 +870,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Separated printed paragraph 2 on p. 58 from d11, corrected pg to 58, restored italics and <sup>10</sup>, and retranslated afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -832,18 +898,7 @@
    "es": "10 Nys (D.): <i>La notion de Temps</i>, edic. cit., pág. 8.",
    "en": "10 Nys (D.): <i>La notion de Temps</i> [The Notion of Time], ed. cit., p. 8.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -852,6 +907,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Extracted footnote 10 (printed p. 58 note 2) from d12 into its own fn item after d11b and translated with [English translation] after the French title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -866,18 +935,7 @@
    "es": "Oposición apasionada y exposición serena",
    "en": "Passionate Opposition and Serene Exposition",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -886,6 +944,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Separated subheading into its own sh item matching printed p. 58."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -900,18 +972,7 @@
    "es": "Por creer que llevan al idealismo desenfrenado, se oponen hoy muchos filósofos a las doctrinas relativistas. A veces, cuando se leen ciertas exposiciones, faltas de verdadero y profundo estudio; cuando por no ponderar bien los puntos de vista científicos y las tesis que sugieren y las razones en que se fundan, escriben algunos autores frases despectivas o ditirámbicas, se viene a la memoria el reproche que Balmes, por ejemplo, hace a Clarke en estas palabras: «Cuando los teólogos han dicho que la existencia de Dios no se medía por el tiempo, que en la eternidad no hay sucesión, que todo estaba reunido en un punto, han dicho una verdad profunda. Clarke, antes de ridiculizarla, debía tratar de entenderla»<sup>11</sup>. Y es que, según advierte con razón Painlevé, «la teoría de la Relatividad es como un vino muy fuerte que achispa las cabezas insuficientemente asentadas en la severa disciplina de la ciencia»<sup>12</sup>.",
    "en": "Believing that they lead to unbridled idealism, many philosophers today oppose the relativistic doctrines. At times, when one reads certain expositions lacking true and profound study—when, through failing to weigh carefully the scientific points of view, the theses they suggest, and the reasons on which they rest, some authors write scornful or dithyrambic phrases—there comes to mind the reproach that Balmes, for example, addresses to Clarke in these words: “When theologians have said that the existence of God is not measured by time, that in eternity there is no succession, that all is gathered in a single point, they have uttered a profound truth. Before ridiculing it, Clarke ought to have tried to understand it”<sup>11</sup>. For, as Painlevé rightly warns, “the theory of Relativity is like a very strong wine that goes to the heads of those insufficiently grounded in the severe discipline of science”<sup>12</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -936,6 +997,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Retranslated afresh from the repaired Spanish."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -950,18 +1025,7 @@
    "es": "11 Balmes: <i>Filosofía fundamental</i>, lib. VII, c. IV, núm. 24.",
    "en": "11 Balmes: <i>Filosofía fundamental</i> [Fundamental Philosophy], bk. VII, ch. IV, no. 24.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -970,6 +1034,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Extracted footnote 11 (printed p. 58 note 3) from d12 into its own fn item after d12a and translated with [English translation] after the Spanish title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -984,18 +1062,7 @@
    "es": "12 Painlevé: <i>Les axiomes de la mécanique. Examen critique</i>, París, 1922, IX.",
    "en": "12 Painlevé: <i>Les axiomes de la mécanique. Examen critique</i> [The Axioms of Mechanics: A Critical Examination], Paris, 1922, IX.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -1004,6 +1071,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Extracted footnote 12 (printed p. 58 note 4) from d12 into its own fn item after d12a and translated with [English translation] after the French title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -1019,18 +1100,7 @@
    "es": "Procedamos, pues, con calma y serenidad, no confundiendo a Newton ni a Descartes con Santo Tomás de Aquino, examinando despacio las palabras y las ideas auténticas del Angélico Doctor, según se ven en el inmenso panorama de sus obras. Antes haremos la exposición sistemática de las doctrinas relativistas acerca del <i>tiempo</i>, procurando la mayor claridad en el lenguaje, aun en los puntos, donde las fórmulas matemáticas forman selva, que ocultan la luz para la generalidad de los lectores.",
    "en": "Let us proceed, then, with calm and serenity, confusing neither Newton nor Descartes with St. Thomas Aquinas, and examining unhurriedly the authentic words and ideas of the Angelic Doctor as they appear in the immense panorama of his works. First we shall present a systematic exposition of the relativistic doctrines concerning <i>time</i>, striving for the greatest clarity of language, even at those points where mathematical formulae form a dense forest that conceals the light from the generality of readers.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "retranslate",
@@ -1039,6 +1109,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:42:00Z",
      "note": "Separated printed paragraph spanning pp. 58–59 after removing embedded footnotes 9–12, corrected pg to 58, restored italics, and retranslated afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -1053,18 +1137,7 @@
    "es": "El plan de este capítulo será como el del capítulo anterior: antes del cuerpo de doctrina irán los argumentos de la oposición, por lo menos aquellos que encierran los principales matices de la oposición filosófica, siguiendo así el ejemplo didáctico del Angel [<i>sic</i>; prob. Ángel] de las Escuelas, que todos alaban por su precisión y claridad; expondremos después las dos corrientes doctrinales, la relativista del siglo XX y la tomista del siglo XIII; las miraremos desde la altura metafísica y veremos las sentencias en que se resume cada una de las doctrinas y las compararemos entre sí para ver su concordismo y semejanza. Finalmente, iremos contestando a los argumentos en contrario, por orden de oposición, <i>ad primum, ad secundum</i>, etc., estrechando la mano de nuestros contradictores al despedirnos de ellos como verdaderos amigos y colaboradores.",
    "en": "The plan of this chapter will be like that of the preceding chapter: before the body of doctrine will come the arguments of the opposition, at least those that embody the principal shades of philosophical opposition, thus following the didactic example of the Angel of the Schools, whom all praise for his precision and clarity; we shall then expound the two doctrinal currents, the relativistic current of the twentieth century and the Thomistic current of the thirteenth century; we shall view them from the metaphysical heights, examine the propositions in which each of the doctrines is summarized, and compare them with one another to see their concord and likeness. Finally, we shall answer the opposing arguments in order, <i>ad primum, ad secundum</i>, etc., shaking the hand of our opponents as we take leave of them as true friends and collaborators.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "retranslate",
@@ -1079,6 +1152,20 @@
      "by": "claude",
      "at": "2026-12-06T03:52:30Z",
      "note": "Printed p. 59 reads 'Angel'; restored the printed reading in es and marked the draft's correction as [sic; prob. Ángel]."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   }
@@ -1100,6 +1187,19 @@
    "by": "claude",
    "at": "2026-12-06T03:52:30Z",
    "note": "Checked against the scan; silent corrections of misprints replaced by the printed reading with [sic; prob. ...] giving the likely reading."
+  },
+  {
+   "status": "certified",
+   "by": "claude",
+   "at": "2026-12-06T20:01:21Z",
+   "checked_against": "1926 scan pp. 55-59 (page images)",
+   "note": "Paragraphs, four subheadings, twelve notes and the V=E/T equation confirmed; eight misprints kept as printed with [sic; prob. ...]."
+  },
+  {
+   "status": "applied",
+   "by": "claude",
+   "at": "2026-12-06T20:01:22Z"
   }
- ]
+ ],
+ "applied_hash": "29e565654e5c719d"
 }
