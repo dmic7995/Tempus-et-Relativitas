@@ -1,7 +1,7 @@
 {
  "section": "C2P",
  "phase": "U15",
- "status": "agent_done",
+ "status": "applied",
  "built_at": "2026-12-06T02:50:09Z",
  "base_hash": "82e33b0ff58b7555",
  "items_before": 3,
@@ -20,18 +20,7 @@
    "es": "El ilustre físico alemán Weyl planteó una cuestión <i>de hecho</i> muy acertadamente cuando escribió: «Nosotros tenemos la costumbre de concebir el <i>espacio</i> y el <i>tiempo</i> como formas existentes en el mundo real, mientras que la <i>materia</i> la consideramos como la <i>substancia</i> del mundo. Un trozo de materia ocupa, en un <i>instante</i> dado, una posición limitada en el <i>espacio</i>: de ahí nace la noción del movimiento que une íntimamente esas tres representaciones»<sup>1</sup>.",
    "en": "The illustrious German physicist Weyl posed a question <i>of fact</i> very aptly when he wrote: “We are accustomed to conceive <i>space</i> and <i>time</i> as forms existing in the real world, while we regard <i>matter</i> as the <i>substance</i> of the world. A piece of matter occupies, at a given <i>instant</i>, a limited position in <i>space</i>: from this arises the notion of motion, which intimately unites those three representations”<sup>1</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "restore_from_scan",
@@ -41,6 +30,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:25:00Z",
      "note": "Restored opening 'El ilustre físico alemán Weyl planteó una cuestión de hecho muy acer' from printed p. 54 image; split the second paragraph into d0b to match the printed paragraph break on p. 54; extracted embedded footnote 1 start into d1; restored italics and <sup>1</sup>; retranslated afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -56,18 +59,7 @@
    "es": "1 Weyl: <i>Temps, Espace, Matière.—Leçons sur la théorie de la relativité générale</i> (Trad. Juvet y Leroy). París, 1922, <i>Introduction</i>.",
    "en": "1 Weyl: <i>Temps, Espace, Matière.—Leçons sur la théorie de la relativité générale</i> [Time, Space, Matter: Lectures on the Theory of General Relativity] (Trans. Juvet and Leroy). Paris, 1922, <i>Introduction</i>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -76,6 +68,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:25:00Z",
      "note": "Joined embedded opening of footnote 1 from d0 with d1, corrected pg to 54 against p. 54 scan image, and added [English translation] after French title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   },
@@ -90,18 +96,7 @@
    "es": "La ciencia del espacio y de la materia (extracto las ideas del sabio alemán), considerada por la filosofía como un conocimiento <i>a priori</i> absolutamente general y necesario, está ahora completamente en ruinas, merced, principalmente, al trabajo genial de un solo hombre: Einstein. Cualquiera que sea el porvenir que se reserve a estas ideas fundamentales, y teniendo en cuenta que volver atrás es imposible, porque están excluídos para siempre los viejos esquemas esqueléticos, debemos estudiar con atención estos problemas a la luz de la Filosofía, de las Matemáticas y de la Física, porque ofrece a nuestra consideración esos tres aspectos cada una de las cuestiones suscitadas por las modernas teorías. Por el lado físico y matemático las han estudiado con gran atención multitud de sabios; «en la dirección filosófica, dice Weyl, no se han obtenido todavía resultados definitivos», sobre todo desde el punto de vista de la teoría del conocimiento. Por lo que respecta al tiempo, «la conciencia humana extiende sobre la realidad su forma, que es el tiempo». La actividad interna se une con los fenómenos externos bajo el concepto de sucesión, y así se forma el nuevo proceso de la simultaneidad, clave para explicar el problema.",
    "en": "The science of space and of matter (I summarize the ideas of the German scholar), regarded by philosophy as an <i>a priori</i> knowledge, absolutely general and necessary, now lies completely in ruins, thanks chiefly to the work of genius of a single man: Einstein. Whatever future may be reserved for these fundamental ideas, and bearing in mind that turning back is impossible, because the old skeletal schemes are excluded forever, we must study these problems attentively in the light of Philosophy, Mathematics, and Physics, because each of the questions raised by the modern theories presents these three aspects to our consideration. On the physical and mathematical side a multitude of scholars have studied them with great care; “in the philosophical direction,” says Weyl, “definitive results have not yet been obtained,” above all from the standpoint of the theory of knowledge. As regards time, “human consciousness extends over reality its form, which is time.” Internal activity is united with external phenomena under the concept of succession, and thus is formed the new process of simultaneity, the key to explaining the problem.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "restore_from_scan",
@@ -110,6 +105,20 @@
      "by": "gemini",
      "at": "2026-12-06T03:25:00Z",
      "note": "Split paragraph 2 from d0 to match p. 54, restored guillemets around Weyl's quote, and appended the missing closing lines from the top of printed p. 55 ('Por lo que respecta al tiempo ... clave para explicar el problema.'); retranslated afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-06T20:01:21Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "claude",
+     "at": "2026-12-06T20:01:21Z"
     }
    ]
   }
@@ -125,6 +134,19 @@
    "by": "gemini",
    "at": "2026-12-06T03:25:00Z",
    "note": "Completed all agent tasks against printed pp. 54-55: restored C2P opening and p. 55 closing lines, separated paragraph 2 (d0b), united footnote 1 (d1) on p. 54 with bracketed English title, deleted d2 (running-head page number '55' whose old English had paraphrased and expanded the p. 55 closing lines), and retranslated all items afresh."
+  },
+  {
+   "status": "certified",
+   "by": "claude",
+   "at": "2026-12-06T20:01:21Z",
+   "checked_against": "1926 scan pp. 54-55 (page images)",
+   "note": "Spanish matches the print word for word; restored opening and closing lines, note 1 and the two paragraphs confirmed; translation faithful."
+  },
+  {
+   "status": "applied",
+   "by": "claude",
+   "at": "2026-12-06T20:01:21Z"
   }
- ]
+ ],
+ "applied_hash": "d41efc3f8223e4ee"
 }

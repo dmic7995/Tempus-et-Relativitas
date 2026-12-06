@@ -1,0 +1,107 @@
+{
+  "section": "C3P",
+  "draft": "/Users/danielmichael/Tempus-et-Relativitas/data/sandbox/restructure/C3P.json",
+  "items": {
+    "d0": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 283.8,
+      "hash": "256ca73d6834c736",
+      "pg": "122",
+      "at": "2026-12-06T17:03:26Z"
+    },
+    "d1": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "cd9a3eb6666c2c4d",
+      "pg": "122",
+      "at": "2026-12-06T17:03:26Z"
+    },
+    "d0b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 80.6,
+      "hash": "3058e509d7492717",
+      "pg": "122",
+      "at": "2026-12-06T17:04:47Z"
+    },
+    "d3a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 554.2,
+      "hash": "b15b5e459260ab5b",
+      "pg": "122",
+      "at": "2026-12-06T17:14:01Z"
+    },
+    "d4": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "73ae0546b2b98c90",
+      "pg": "123",
+      "at": "2026-12-06T17:14:02Z"
+    },
+    "d3b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 117.0,
+      "hash": "9f4b04b1d60c7072",
+      "pg": "123",
+      "at": "2026-12-06T17:15:59Z"
+    },
+    "d3c": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 454.1,
+      "hash": "ef61dfa1e10b026b",
+      "pg": "123",
+      "at": "2026-12-06T17:23:33Z"
+    },
+    "d3d": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 575.3,
+      "hash": "d604707e40a3bbe5",
+      "pg": "123",
+      "at": "2026-12-06T17:33:09Z"
+    },
+    "d5": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 801.3,
+      "hash": "842aac1bb22f3643",
+      "pg": "124",
+      "at": "2026-12-06T17:46:31Z"
+    },
+    "d5fn": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "cb9cc3548bd0cf6b",
+      "pg": "124",
+      "at": "2026-12-06T17:46:32Z"
+    }
+  },
+  "updated_at": "2026-12-06T17:46:32Z"
+}

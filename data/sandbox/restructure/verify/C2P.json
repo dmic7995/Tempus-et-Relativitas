@@ -1,0 +1,37 @@
+{
+  "section": "C2P",
+  "draft": "/Users/danielmichael/Tempus-gemini/data/sandbox/restructure/C2P.json",
+  "items": {
+    "d0": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 209.4,
+      "hash": "6a094ecf14451cdb",
+      "pg": "54",
+      "at": "2026-12-06T16:51:57Z"
+    },
+    "d1": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "f78a5c8e2031d675",
+      "pg": "54",
+      "at": "2026-12-06T16:51:57Z"
+    },
+    "d0b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 404.6,
+      "hash": "577fb03614077ed2",
+      "pg": "54",
+      "at": "2026-12-06T16:58:42Z"
+    }
+  },
+  "updated_at": "2026-12-06T16:58:42Z"
+}

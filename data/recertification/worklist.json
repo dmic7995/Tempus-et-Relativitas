@@ -1,6 +1,6 @@
 {
  "generated_by": "tools/urbano_ledger.py",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-06",
  "how_to_use": "One phase per pull request. Fix the items listed for the phase in data/book_data.json (and data/divus_thomas.json where listed), re-run the tool, commit both files. Procedure: data/recertification/WORKPLAN.md.",
  "phases": [
   {
@@ -18350,320 +18350,11 @@
   {
    "phase": "U12",
    "work": "Cap. II, Art. 1 + Divus Thomas I A02–A04",
-   "status": "Planned",
-   "claimed_by": "",
-   "open": 30,
-   "by_kind": {
-    "ABRUPT_OPEN_ES": 6,
-    "ABRUPT_OPEN_EN": 6,
-    "TRUNCATED_OR_SPLIT_ES": 5,
-    "TRUNCATED_OR_SPLIT_EN": 5,
-    "ORPHAN_FRAGMENT": 3,
-    "EMBEDDED_FN": 3,
-    "MISALIGNED_EN": 2
-   },
-   "items": [
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 0,
-     "pg": "74",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"la prudencia, podremos nosotros avanzar para ir logrando solidificar l...\"",
-     "es": "la prudencia, podremos nosotros avanzar para ir logrando solidificar los conceptos y afianzar las harmonías qu"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 0,
-     "pg": "74",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"prudence, we may advance toward solidifying the concepts and strengthe...\"",
-     "es": "la prudencia, podremos nosotros avanzar para ir logrando solidificar los conceptos y afianzar las harmonías qu"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 1,
-     "pg": "74",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...mma Philos. ad mentem Angelici Doctoris S. Thomae Aquinatis,\"",
-     "es": "Nuestra actitud de sincera harmonía Alguien seguirá extrañando esta actitud de sincera concordancia, pues no v"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 1,
-     "pg": "74",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...mma Philos. ad mentem Angelici Doctoris S. Thomae Aquinatis,\"",
-     "es": "Nuestra actitud de sincera harmonía Alguien seguirá extrañando esta actitud de sincera concordancia, pues no v"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 3,
-     "pg": "75",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"es una mera ficción; y que las leyes de esa ficción, o sea atracción, ...\"",
-     "es": "es una mera ficción; y que las leyes de esa ficción, o sea atracción, ni son verdaderas ni conformes con los p"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 3,
-     "pg": "75",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"is a mere fiction; and that the laws of that fiction, namely attractio...\"",
-     "es": "es una mera ficción; y que las leyes de esa ficción, o sea atracción, ni son verdaderas ni conformes con los p"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 4,
-     "pg": "75",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...ime the celestial movements. It is possible that there be no\"",
-     "es": "El tiempo de Newton Newton define dos clases de tiempo: absoluto y relativo. El primero, es absoluto, matemáti"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 5,
-     "pg": "75",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...tum, verum, mathematicum, in se et natura sua sine relatione\"",
-     "es": "Madrid, 1924. 5«I. Tempus absolutum, verum, mathematicum, in se et natura sua sine relatione"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 5,
-     "pg": "75",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...tum, verum, mathematicum, in se et natura sua sine relatione\"",
-     "es": "Madrid, 1924. 5«I. Tempus absolutum, verum, mathematicum, in se et natura sua sine relatione"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 5,
-     "pg": "75",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[5]->[6] continues lowercase",
-     "es": "Madrid, 1924. 5«I. Tempus absolutum, verum, mathematicum, in se et natura sua sine relatione"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 6,
-     "pg": "76",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"ad externum quodvis, aequabiliter fluit, alioque nomine dicitur Durati...\"",
-     "es": "ad externum quodvis, aequabiliter fluit, alioque nomine dicitur Duratio; Relativum, apparens, et vulgare est s"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 6,
-     "pg": "76",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"ad externum quodvis, aequabiliter fluit, alioque nomine dicitur Durati...\"",
-     "es": "ad externum quodvis, aequabiliter fluit, alioque nomine dicitur Duratio; Relativum, apparens, et vulgare est s"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 6,
-     "pg": "76",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[6]->[7] continues lowercase",
-     "es": "ad externum quodvis, aequabiliter fluit, alioque nomine dicitur Duratio; Relativum, apparens, et vulgare est s"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 7,
-     "pg": "76",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"ningún movimiento constante (aequabilis) por el cual se mida el tiempo...\"",
-     "es": "ningún movimiento constante (aequabilis) por el cual se mida el tiempo metódicamente. Todos los movimientos se"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 7,
-     "pg": "76",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"no constant (aequabilis) motion by which time might be methodically me...\"",
-     "es": "ningún movimiento constante (aequabilis) por el cual se mida el tiempo metódicamente. Todos los movimientos se"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 8,
-     "pg": "76",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...    = T1                T2                           E2   T2\"",
-     "es": "E1 E2 E1 T1 V1 = ; V2 = ; si V1 = V2 , = T1 T2 E2 T2"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 8,
-     "pg": "76",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...    = T1                T2                           E2   T2\"",
-     "es": "E1 E2 E1 T1 V1 = ; V2 = ; si V1 = V2 , = T1 T2 E2 T2"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 11,
-     "pg": "77",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"vulgi. Inaequales enim sunt dies naturales, qui vulgo tanquam aequales...\"",
-     "es": "vulgi. Inaequales enim sunt dies naturales, qui vulgo tanquam aequales pro mensura temporis habentur. Hanc ina"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 11,
-     "pg": "77",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"of the common people. For the natural days are unequal, which common p...\"",
-     "es": "vulgi. Inaequales enim sunt dies naturales, qui vulgo tanquam aequales pro mensura temporis habentur. Hanc ina"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 11,
-     "pg": "77",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...tion de Temps, Louvain-París, 1913, p. 257: donde supone que\"",
-     "es": "vulgi. Inaequales enim sunt dies naturales, qui vulgo tanquam aequales pro mensura temporis habentur. Hanc ina"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 12,
-     "pg": "78",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \".... 8 Balmes: Filosofía fundamental, lib. VII, El tiempo, c. V\"",
-     "es": "Newton identifica el tiempo con la eternidad divina, y lo enchufa con Clarke con estas palabras: Tel fut aussi"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 12,
-     "pg": "78",
-     "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 8 (Balmes:)",
-     "es": "Newton identifica el tiempo con la eternidad divina, y lo enchufa con Clarke con estas palabras: Tel fut aussi"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 14,
-     "pg": "78",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...escartes with St. Thomas Aquinas, examining slowly the words\"",
-     "es": "Oposición apasionada y exposición serena Por creer que llevan al idealismo desenfrenado, se oponen hoy muchos "
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 14,
-     "pg": "78",
-     "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 11 (Balmes:)",
-     "es": "Oposición apasionada y exposición serena Por creer que llevan al idealismo desenfrenado, se oponen hoy muchos "
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 14,
-     "pg": "78",
-     "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 12 (Painlevé:)",
-     "es": "Oposición apasionada y exposición serena Por creer que llevan al idealismo desenfrenado, se oponen hoy muchos "
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 14,
-     "pg": "78",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[14]->[15] continues lowercase",
-     "es": "Oposición apasionada y exposición serena Por creer que llevan al idealismo desenfrenado, se oponen hoy muchos "
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 15,
-     "pg": "79",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"y las ideas auténticas del Angélico Doctor, según se ven en el inmenso...\"",
-     "es": "y las ideas auténticas del Angélico Doctor, según se ven en el inmenso panorama de sus obras. Antes haremos la"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 15,
-     "pg": "79",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"and the authentic ideas of the Angelic Doctor, as they appear in the i...\"",
-     "es": "y las ideas auténticas del Angélico Doctor, según se ven en el inmenso panorama de sus obras. Antes haremos la"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 11,
-     "pg": "77",
-     "k": "p",
-     "kind": "MISALIGNED_EN",
-     "detail": "EN begins: \"of the common people. For the natural days are unequal, which common people take as equal \"",
-     "es": "vulgi. Inaequales enim sunt dies naturales, qui vulgo tanquam aequales pro mensura temporis habentur. Hanc ina"
-    },
-    {
-     "section": "C2A1",
-     "source": "book",
-     "index": 14,
-     "pg": "78",
-     "k": "p",
-     "kind": "MISALIGNED_EN",
-     "detail": "EN begins: \"Passionate opposition and serene exposition. Because they believe that they lead to unbrid\"",
-     "es": "Oposición apasionada y exposición serena Por creer que llevan al idealismo desenfrenado, se oponen hoy muchos "
-    }
-   ]
+   "status": "In progress",
+   "claimed_by": "gemini",
+   "open": 0,
+   "by_kind": {},
+   "items": []
   },
   {
    "phase": "U13",
@@ -19124,193 +18815,31 @@
   {
    "phase": "U14",
    "work": "Cap. III, Prologue",
-   "status": "Planned",
-   "claimed_by": "",
-   "open": 10,
-   "by_kind": {
-    "TRUNCATED_OR_SPLIT_ES": 3,
-    "ABRUPT_OPEN_ES": 2,
-    "TRUNCATED_OR_SPLIT_EN": 2,
-    "EMBEDDED_FN": 1,
-    "ORPHAN_FRAGMENT": 1,
-    "ABRUPT_OPEN_EN": 1
-   },
-   "items": [
-    {
-     "section": "C3P",
-     "source": "book",
-     "index": 0,
-     "pg": "164",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"nar la teoría leibnitziana de las fuerzas vivas, achacaba a los escolá...\"",
-     "es": "nar la teoría leibnitziana de las fuerzas vivas, achacaba a los escolásticos el haberse apartado de Aristótele"
-    },
-    {
-     "section": "C3P",
-     "source": "book",
-     "index": 0,
-     "pg": "164",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...metafísicos de las Ciencias Naturales. (Trad. del alemán por\"",
-     "es": "nar la teoría leibnitziana de las fuerzas vivas, achacaba a los escolásticos el haberse apartado de Aristótele"
-    },
-    {
-     "section": "C3P",
-     "source": "book",
-     "index": 0,
-     "pg": "164",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...the lovers of the newest theories to take them into account,\"",
-     "es": "nar la teoría leibnitziana de las fuerzas vivas, achacaba a los escolásticos el haberse apartado de Aristótele"
-    },
-    {
-     "section": "C3P",
-     "source": "book",
-     "index": 0,
-     "pg": "164",
-     "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 1 (Kant:)",
-     "es": "nar la teoría leibnitziana de las fuerzas vivas, achacaba a los escolásticos el haberse apartado de Aristótele"
-    },
-    {
-     "section": "C3P",
-     "source": "book",
-     "index": 5,
-     "pg": "166",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...París, 1924, pág. 197\"",
-     "es": "París, 1924, pág. 197"
-    },
-    {
-     "section": "C3P",
-     "source": "book",
-     "index": 5,
-     "pg": "166",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...Paris, 1924, p. 197\"",
-     "es": "París, 1924, pág. 197"
-    },
-    {
-     "section": "C3P",
-     "source": "book",
-     "index": 5,
-     "pg": "166",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[5]->[6] continues lowercase",
-     "es": "París, 1924, pág. 197"
-    },
-    {
-     "section": "C3P",
-     "source": "book",
-     "index": 6,
-     "pg": "167",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"piruetas y equilibrios que provocaban la risa de los de enfrente, haci...\"",
-     "es": "piruetas y equilibrios que provocaban la risa de los de enfrente, haciéndoles creer que todo era lo mismo. Y a"
-    },
-    {
-     "section": "C3P",
-     "source": "book",
-     "index": 6,
-     "pg": "167",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"pirouettes and balancing acts that provoked the laughter of those on t...\"",
-     "es": "piruetas y equilibrios que provocaban la risa de los de enfrente, haciéndoles creer que todo era lo mismo. Y a"
-    },
-    {
-     "section": "C3P",
-     "source": "book",
-     "index": 6,
-     "pg": "167",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"... dos Capítulos anteriores, dedicados al Tiempo y al Espacio,\"",
-     "es": "piruetas y equilibrios que provocaban la risa de los de enfrente, haciéndoles creer que todo era lo mismo. Y a"
-    }
-   ]
+   "status": "In progress",
+   "claimed_by": "gemini",
+   "open": 0,
+   "by_kind": {},
+   "items": []
   },
   {
    "phase": "U15",
    "work": "Cap. II, Prologue + Divus Thomas I A01",
-   "status": "Planned",
-   "claimed_by": "",
-   "open": 6,
+   "status": "In progress",
+   "claimed_by": "gemini",
+   "open": 1,
    "by_kind": {
-    "TRUNCATED_OR_SPLIT_ES": 2,
-    "ABRUPT_OPEN_ES": 1,
-    "ABRUPT_OPEN_EN": 1,
-    "TRUNCATED_OR_SPLIT_EN": 1,
-    "SHORT_JUNK": 1
+    "HIGH_WC_RATIO": 1
    },
    "items": [
     {
      "section": "C2P",
      "source": "book",
-     "index": 0,
-     "pg": "73",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"tadamente cuando escribió: «Nosotros tenemos la costumbre de concebir ...\"",
-     "es": "tadamente cuando escribió: «Nosotros tenemos la costumbre de concebir el espacio y el tiempo como formas exist"
-    },
-    {
-     "section": "C2P",
-     "source": "book",
-     "index": 0,
-     "pg": "73",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"aptly when he wrote: ‘We have the habit of conceiving space and time a...\"",
-     "es": "tadamente cuando escribió: «Nosotros tenemos la costumbre de concebir el espacio y el tiempo como formas exist"
-    },
-    {
-     "section": "C2P",
-     "source": "book",
-     "index": 0,
-     "pg": "73",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...ce, Matière. Leçons sur la théorie de la relativité générale\"",
-     "es": "tadamente cuando escribió: «Nosotros tenemos la costumbre de concebir el espacio y el tiempo como formas exist"
-    },
-    {
-     "section": "C2P",
-     "source": "book",
-     "index": 0,
-     "pg": "73",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...ce, Matière. Leçons sur la théorie de la relativité générale\"",
-     "es": "tadamente cuando escribió: «Nosotros tenemos la costumbre de concebir el espacio y el tiempo como formas exist"
-    },
-    {
-     "section": "C2P",
-     "source": "book",
-     "index": 2,
-     "pg": "74",
-     "k": "p",
-     "kind": "SHORT_JUNK",
-     "detail": "Very short ES paragraph (2 chars): \"55\"",
-     "es": "55"
-    },
-    {
-     "section": "C2P",
-     "source": "book",
-     "index": 2,
-     "pg": "74",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...55\"",
-     "es": "55"
+     "index": 1,
+     "pg": "54",
+     "k": "fn",
+     "kind": "HIGH_WC_RATIO",
+     "detail": "EN/ES ratio 1.53 (29/19)",
+     "es": "1 Weyl: Temps, Espace, Matière.—Leçons sur la théorie de la relativité générale (Trad. Juvet y Leroy). París, "
     }
    ]
   },
@@ -20228,23 +19757,13 @@
   {
    "phase": "U18",
    "work": "Bracketed translations of foreign titles",
-   "status": "Planned",
+   "status": "In progress",
    "claimed_by": "",
-   "open": 47,
+   "open": 45,
    "by_kind": {
-    "TITLE_NO_BRACKET": 47
+    "TITLE_NO_BRACKET": 45
    },
    "items": [
-    {
-     "section": "C2P",
-     "source": "book",
-     "index": 0,
-     "pg": "73",
-     "k": "p",
-     "kind": "TITLE_NO_BRACKET",
-     "detail": "<i>Temps, Espace, Matière. Leçons sur la théorie de la relativité générale</i>",
-     "es": "tadamente cuando escribió: «Nosotros tenemos la costumbre de concebir el espacio y el tiempo como formas exist"
-    },
     {
      "section": "C2A2",
      "source": "book",
@@ -20304,16 +19823,6 @@
      "kind": "TITLE_NO_BRACKET",
      "detail": "<i>Zum Relativitäts-Problem</i>",
      "es": "La simultaneidad de dos fenómenos es también relativa De lo que llevamos dicho se deduce claramente que se fun"
-    },
-    {
-     "section": "C3P",
-     "source": "book",
-     "index": 4,
-     "pg": "166",
-     "k": "p",
-     "kind": "TITLE_NO_BRACKET",
-     "detail": "<i>Réflexions sur l'intelligence</i>",
-     "es": "2Lettre à Mersenne, ed. Cousin, cit. por Maritain, Réflexions sur l’intelligence, etc."
     },
     {
      "section": "C3A1",
