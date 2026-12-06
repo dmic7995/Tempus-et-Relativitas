@@ -1,7 +1,7 @@
 {
  "key": "C1P:8",
  "pg": "3",
- "status": "proposed",
+ "status": "applied",
  "verdict": "keep",
  "es": "En otros lectores produjo diferente impresión; y por de pronto, en un Padre benemérito citado en las objeciones, quien escribió un artículo muy nervioso en <i>España y América</i>, sin aducir nuevas razones fundamentales que pudieran dar mayor luz al problema<sup>3</sup>. Por esto reproducimos la objeción y su respuesta sin modificación alguna, esperando recoger y contestar diferentes alusiones que pertenecen a otros Capítulos de la obra, aunque olvidando por completo las molestias personales que constituyen el grueso del ejército beligerante movilizado siempre por el P. de Medio.",
  "en_current": "In other readers it produced a different impression; first of all in a meritorious Father cited among the objections, who wrote a very agitated article in <i>España y América</i> without adducing any new fundamental reasons that might throw more light on the problem<sup>3</sup>. For this reason we reproduce the objection and its reply without any modification, hoping to take up and answer various allusions that belong to other Chapters of the work, while forgetting entirely the personal annoyances that make up the bulk of the belligerent army always mobilized by Fr. de Medio.",
@@ -11,5 +11,18 @@
  "checked_against": "Spanish of the item",
  "proposed_by": "claude",
  "proposed_at": "2026-12-06T15:36:17Z",
- "history": []
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-06T19:54:48Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-06T19:54:53Z"
+  }
+ ],
+ "approved_by": "claude",
+ "approved_at": "2026-12-06T19:54:48Z",
+ "approved_note": "Checked against the 1926 scan; approved on Daniel's instruction (6 Dec 2026)",
+ "applied_at": "2026-12-06T19:54:53Z"
 }

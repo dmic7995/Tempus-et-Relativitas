@@ -1,17 +1,37 @@
 {
  "key": "INTRO:21",
  "pg": "xv",
- "status": "proposed",
+ "status": "applied",
  "verdict": "change",
  "es": "12La théorie de la relativité d’Einstein (trad. Finkelstein y Verdier). París, 1923, Le relativisme, théorie du réel (Art. en la Rev. de Mét. et de Mor., janvier-mars, 1924), p. 45. Artículo reproducido después en La Déduction Relativiste. 14 Premiada por la Real Academia de Ciencias Exactas, Físicas y Naturales en el Concurso Ordinario de 1916. Se publicó en Madrid, 1921. En 4.◦ -VIII-170. 15 Gen. Chapel: Éther-Électricité-Relativisme (París, Gauthier-Villars, 1922), ps. 28 y 29.",
  "en_current": "12 La théorie de la relativité d'Einstein [The Theory of Einstein's Relativity] (trans. Finkelstein and Verdier). Paris, 1923, Le relativisme, théorie du réel [Relativism, Theory of the Real] (Article in Rev. de Mét. et de Mor., January–March 1924), p. 45. Article later reproduced in La Déduction Relativiste [The Relativistic Deduction]. 14 Awarded a prize by the Royal Academy of Exact, Physical, and Natural Sciences in the Ordinary Competition of 1916. Published in Madrid, 1921. In 4°-VIII-170. 15 Gen. Chapel: Éther-Électricité-Relativisme [Ether-Electricity-Relativism] (Paris, Gauthier-Villars, 1922), pp. 28 y 29.",
  "en_current_hash": "586621b97f8ade16",
- "en_proposed": "12 La théorie de la relativité d'Einstein [Einstein's Theory of Relativity] (trans. Finkelstein and Verdier). Paris, 1923, p. 297. 13 Wien: Aus der Welt der Wissenschaft [From the World of Science]. Leipzig, 1921, pp. 264–88. Cited by Meyerson: Le relativisme, théorie du réel [Relativism, Theory of the Real] (Article in Rev. de Mét. et de Mor., January–March 1924), p. 45. Article later reproduced in La Déduction Relativiste [The Relativistic Deduction]. 14 Awarded a prize by the Royal Academy of Exact, Physical, and Natural Sciences in the Ordinary Competition of 1916. Published in Madrid, 1921. In 4°-VIII-170. 15 Gen. Chapel: Éther-Électricité-Relativisme [Ether-Electricity-Relativism] (Paris, Gauthier-Villars, 1922), pp. 28 and 29.",
- "note": "Note 12 (printed note 3) lost its page, and all of note 13 (printed note 4, Wien) was missing, so Meyerson's article was glued onto note 12; restored both from the scan in es and en. 'y' -> 'and' in note 15.",
- "checked_against": "1926 scan p. XV, notes 3-6",
+ "en_proposed": "12 La théorie de la relativité d'Einstein [Einstein's Theory of Relativity] (trans. Finkelstein and Verdier). Paris, 1923, p. 297. 13 Wien: Aus der Welt der Wissenschaft [From the World of Science]. Leipzig, 1921, pp. 264–86. Cited by Meyerson: Le relativisme, théorie du réel [Relativism, Theory of the Real] (Article in Rev. de Mét. et de Mor., January–March 1924), p. 45. Article later reproduced in La Déduction Relativiste [The Relativistic Deduction]. 14 Awarded a prize by the Royal Academy of Exact, Physical, and Natural Sciences in the Ordinary Competition of 1916. Published in Madrid, 1921. In 4°-VIII-170. 15 Gen. Chapel: Éther-Électricité-Relativisme [Ether-Electricity-Relativism] (Paris, Gauthier-Villars, 1922), pp. 28 and 29.",
+ "note": "Note 12 (printed note 3) lost its page, and all of note 13 (printed note 4, Wien) was missing, so Meyerson's article was glued onto note 12; restored both from the scan (Wien: Leipzig, 1921, p. 264-86) in es and en. 'y' -> 'and' in note 15.",
+ "checked_against": "1926 scan p. XV, notes 3-6 (page image at 300 dpi)",
  "proposed_by": "claude",
- "proposed_at": "2026-12-06T15:36:16Z",
- "history": [],
+ "proposed_at": "2026-12-06T19:54:47Z",
+ "history": [
+  {
+   "status": "proposed",
+   "en_proposed": "12 La théorie de la relativité d'Einstein [Einstein's Theory of Relativity] (trans. Finkelstein and Verdier). Paris, 1923, p. 297. 13 Wien: Aus der Welt der Wissenschaft [From the World of Science]. Leipzig, 1921, pp. 264–88. Cited by Meyerson: Le relativisme, théorie du réel [Relativism, Theory of the Real] (Article in Rev. de Mét. et de Mor., January–March 1924), p. 45. Article later reproduced in La Déduction Relativiste [The Relativistic Deduction]. 14 Awarded a prize by the Royal Academy of Exact, Physical, and Natural Sciences in the Ordinary Competition of 1916. Published in Madrid, 1921. In 4°-VIII-170. 15 Gen. Chapel: Éther-Électricité-Relativisme [Ether-Electricity-Relativism] (Paris, Gauthier-Villars, 1922), pp. 28 and 29.",
+   "note": "Note 12 (printed note 3) lost its page, and all of note 13 (printed note 4, Wien) was missing, so Meyerson's article was glued onto note 12; restored both from the scan in es and en. 'y' -> 'and' in note 15.",
+   "proposed_by": "claude",
+   "proposed_at": "2026-12-06T15:36:16Z"
+  },
+  {
+   "status": "proposed",
+   "at": "2026-12-06T19:54:47Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-06T19:54:53Z"
+  }
+ ],
  "es_current_hash": "4b0c8b0976d6c16d",
- "es_proposed": "12 La théorie de la relativité d’Einstein (trad. Finkelstein y Verdier). París, 1923, p. 297. 13 Wien: Aus der Welt der Wissenschaft. Leipzig, 1921, p. 264-88. Cit. por Meyerson: Le relativisme, théorie du réel (Art. en la Rev. de Mét. et de Mor., janvier-mars, 1924), p. 45. Artículo reproducido después en La Déduction Relativiste. 14 Premiada por la Real Academia de Ciencias Exactas, Físicas y Naturales en el Concurso Ordinario de 1916. Se publicó en Madrid, 1921. En 4.◦ -VIII-170. 15 Gen. Chapel: Éther-Électricité-Relativisme (París, Gauthier-Villars, 1922), ps. 28 y 29."
+ "es_proposed": "12 La théorie de la relativité d’Einstein (trad. Finkelstein y Verdier). París, 1923, p. 297. 13 Wien: Aus der Welt der Wissenschaft. Leipzig, 1921, p. 264-86. Cit. por Meyerson: Le relativisme, théorie du réel (Art. en la Rev. de Mét. et de Mor., janvier-mars, 1924), p. 45. Artículo reproducido después en La Déduction Relativiste. 14 Premiada por la Real Academia de Ciencias Exactas, Físicas y Naturales en el Concurso Ordinario de 1916. Se publicó en Madrid, 1921. En 4.◦ -VIII-170. 15 Gen. Chapel: Éther-Électricité-Relativisme (París, Gauthier-Villars, 1922), ps. 28 y 29.",
+ "approved_by": "claude",
+ "approved_at": "2026-12-06T19:54:47Z",
+ "approved_note": "Checked against the 1926 scan; approved on Daniel's instruction (6 Dec 2026)",
+ "applied_at": "2026-12-06T19:54:53Z"
 }

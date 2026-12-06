@@ -17,7 +17,7 @@ Generated from repository files (`data/sandbox/restructure/`, `data/urbano_phase
 
 - **Lane A (Restructure):** 12 sections — 3 `agent_done` (`C2P`, `C2A1`, `C3P`), 9 `queued` (235 `agent` tasks remaining across drafts).
 - **Lane B (Restore):** 19 sound sections with 182 `lead` entries in `audit.json` (plus 2 clean sound sections with 0 missing runs: `APENDICE` p. 219, `AP9` p. 232).
-- **Lane C (Polish):** 14 `proposed` items in `data/sandbox/proposals/` (6 `keep`, 8 `change`), waiting for Daniel's approval — no action taken.
+- **Lane C (Polish):** 14 items (6 `keep`, 8 `change`) approved and applied 6 Dec 2026.
 
 ## Lane A — Restructure (12 sections)
 
@@ -68,21 +68,21 @@ Sound sections with 0 missing runs in `audit.json`: `APENDICE` (p. 219), `AP9` (
 
 ## Lane C — Polish (14 Proposals)
 
-Waiting for Daniel's approval (`data/sandbox/proposals/`); **take no action on them**.
+Checked against the 1926 scan and approved on Daniel's instruction; applied to `data/book_data.json` on 6 Dec 2026 (`claude/sandbox-apply-14`). INTRO:21 corrected before approval: Wien, p. 264-86 (not 88).
 
 | Key | Lane | Page | Verdict | Stage | Proposed By | Next Owner | Branch / PR | Note |
 |---|---|---|---|---|---|---|---|---|
-| `INTRO:21` | C | xv | `change` | `proposed` | claude | daniel | `claude/sandbox-14` (#56) | Note 12 (printed note 3) lost its page, and all of note 13 (printed note 4, Wien) was missin... |
-| `INTRO:31` | C | xxi | `change` | `proposed` | claude | daniel | `claude/sandbox-14` (#56) | The end of note 19 (journal, date, pages, and the comparison with Scientia) and the opening... |
-| `INTRO:33` | C | xix | `change` | `proposed` | claude | daniel | `claude/sandbox-14` (#56) | Note call 22 (printed note 2, Maritain) was missing in the English after 'para que le alumbr... |
-| `INTRO:41` | C | xxiii | `change` | `proposed` | claude | daniel | `claude/sandbox-14` (#56) | The flag is half right: note 30 is in the right place, but the print has two Maritain quotat... |
-| `C1P:8` | C | 3 | `keep` | `proposed` | claude | daniel | `claude/sandbox-14` (#56) | 'España y América' is the name of a review (italic in the print) and stays as is; 'Chapters'... |
-| `C1A1:4` | C | 4 | `keep` | `proposed` | claude | daniel | `claude/sandbox-14` (#56) | The bracketed English after a foreign title in a note is the edition's convention. |
-| `C1A3:54` | C | 21 | `keep` | `proposed` | claude | daniel | `claude/sandbox-14` (#56) | Complete and faithful; 'en que' is rendered by 'in which'. |
-| `C1A4:90` | C | 43 | `keep` | `proposed` | claude | daniel | `claude/sandbox-14` (#56) | The Spanish item itself ends at 'de modo que' (the sentence continues in the formula that fo... |
-| `C1A5:25` | C | 47 | `keep` | `proposed` | claude | daniel | `claude/sandbox-14` (#56) | 'at bottom' is good English for 'en el fondo' (fundamentally). |
-| `C3A5:9` | C | 191 | `change` | `proposed` | claude | daniel | `claude/sandbox-14` (#56) | 'there are nothing but' is ungrammatical; 'no hay más que' = 'there are only'. |
-| `C3A6:3` | C | 208 | `change` | `proposed` | claude | daniel | `claude/sandbox-14` (#56) | 'valor' here is worth or merit, not courage (English 'valor'). |
-| `C3A6:11` | C | 209 | `change` | `proposed` | claude | daniel | `claude/sandbox-14` (#56) | Cross-reference to the subheading of Cap. I, Art. IV ('Definición propia del lugar', p. 29),... |
-| `C3A6:24` | C | 212 | `change` | `proposed` | claude | daniel | `claude/sandbox-14` (#56) | 'alta metafísica' inside Gaudillot's quotation left in Spanish; the reply after it already s... |
-| `AP9:4` | C | 232 | `keep` | `proposed` | claude | daniel | `claude/sandbox-14` (#56) | 'lamentable' is the right English word. |
+| `INTRO:21` | C | xv | `change` | `applied` | claude | — | `claude/sandbox-apply-14` | Note 12 (printed note 3) lost its page, and all of note 13 (printed note 4, Wien) was missin... |
+| `INTRO:31` | C | xxi | `change` | `applied` | claude | — | `claude/sandbox-apply-14` | The end of note 19 (journal, date, pages, and the comparison with Scientia) and the opening... |
+| `INTRO:33` | C | xix | `change` | `applied` | claude | — | `claude/sandbox-apply-14` | Note call 22 (printed note 2, Maritain) was missing in the English after 'para que le alumbr... |
+| `INTRO:41` | C | xxiii | `change` | `applied` | claude | — | `claude/sandbox-apply-14` | The flag is half right: note 30 is in the right place, but the print has two Maritain quotat... |
+| `C1P:8` | C | 3 | `keep` | `applied` | claude | — | `claude/sandbox-apply-14` | 'España y América' is the name of a review (italic in the print) and stays as is; 'Chapters'... |
+| `C1A1:4` | C | 4 | `keep` | `applied` | claude | — | `claude/sandbox-apply-14` | The bracketed English after a foreign title in a note is the edition's convention. |
+| `C1A3:54` | C | 21 | `keep` | `applied` | claude | — | `claude/sandbox-apply-14` | Complete and faithful; 'en que' is rendered by 'in which'. |
+| `C1A4:90` | C | 43 | `keep` | `applied` | claude | — | `claude/sandbox-apply-14` | The Spanish item itself ends at 'de modo que' (the sentence continues in the formula that fo... |
+| `C1A5:25` | C | 47 | `keep` | `applied` | claude | — | `claude/sandbox-apply-14` | 'at bottom' is good English for 'en el fondo' (fundamentally). |
+| `C3A5:9` | C | 191 | `change` | `applied` | claude | — | `claude/sandbox-apply-14` | 'there are nothing but' is ungrammatical; 'no hay más que' = 'there are only'. |
+| `C3A6:3` | C | 208 | `change` | `applied` | claude | — | `claude/sandbox-apply-14` | 'valor' here is worth or merit, not courage (English 'valor'). |
+| `C3A6:11` | C | 209 | `change` | `applied` | claude | — | `claude/sandbox-apply-14` | Cross-reference to the subheading of Cap. I, Art. IV ('Definición propia del lugar', p. 29),... |
+| `C3A6:24` | C | 212 | `change` | `applied` | claude | — | `claude/sandbox-apply-14` | 'alta metafísica' inside Gaudillot's quotation left in Spanish; the reply after it already s... |
+| `AP9:4` | C | 232 | `keep` | `applied` | claude | — | `claude/sandbox-apply-14` | 'lamentable' is the right English word. |
