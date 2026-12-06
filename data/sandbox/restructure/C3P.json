@@ -1,13 +1,13 @@
 {
  "section": "C3P",
  "phase": "U14",
- "status": "code_done",
+ "status": "agent_done",
  "built_at": "2026-12-06T02:50:09Z",
  "base_hash": "7dec5d4949553cfa",
  "items_before": 7,
- "items_after": 6,
+ "items_after": 10,
  "merged": 1,
- "pages_set": 0,
+ "pages_set": 10,
  "items": [
   {
    "id": "d0",
@@ -15,97 +15,63 @@
     0
    ],
    "k": "p",
-   "pg": "164",
-   "pg_was": null,
-   "es": "nar la teoría leibnitziana de las fuerzas vivas, achacaba a los escolásticos el haberse apartado de Aristóteles en su doctrina de la entelequia, o sea fuerza interna del cuerpo, y de no haber comprendido el problema del movimiento, como consecuencia, tal vez, de aquella deserción aristotélica. Y lo más chusco del caso es que el filósofo de Koenigsberg encomia a Leibniz, por haber defendido la existencia de una fuerza dentro de los cuerpos anterior a la extensión misma. Est aliquid praeter extensionem, imo extensione prius; estas son sus palabras, con cuya frase redondea Kant el panegírico de Leibniz, a quien se proponía desbaratar1 . ¿Los escolásticos no admiten dentro de los cuerpos nada más que la extensión? Admitirían un mero accidente sin substancia en que apoyarse: una contradicción. Si un filósofo de la talla de Kant, aunque escribiese esta obra rara siendo muy joven, se expresa en forma tan ambigua y errónea, no debe extrañarnos que se digan atrocidades contra los escolásticos, cada vez que se les menciona de pasada, en los libros de ciencias físicas, donde se analiza el problema del movimiento. Sin embargo, puede afirmarse con plena exactitud que nadie ahondó más que ellos en dicha materia, sentando principios metafísicos de luz perenne, que entonces, ahora y siempre aclararán las tenebrosidades de tan difícil cuestión. Si los tuvieran 1 Kant: Principios metafísicos de las Ciencias Naturales. (Trad. del alemán por",
-   "en": "When refining the Leibnizian theory of living forces, he charged the scholastics with having departed from Aristotle in his doctrine of entelechy, that is, the internal force of a body, and with not having understood the problem of motion, as a consequence, perhaps, of that Aristotelian desertion. And the most comical part of the matter is that the philosopher of Königsberg commends Leibniz for having defended the existence of a force within bodies prior to extension itself. <i>Est aliquid praeter extensionem, imo extensione prius</i>; these are his words, with which phrase Kant rounds off the panegyric of Leibniz, whom he had set out to demolish<sup>1</sup>. Do the scholastics admit nothing within bodies but extension? They would be admitting a mere accident without a substance in which to rest: a contradiction. If a philosopher of Kant's stature, even though he wrote this singular work when very young, expresses himself in so ambiguous and erroneous a fashion, we should not be surprised that atrocities are said against the scholastics every time they are mentioned in passing in books of physical science where the problem of motion is analyzed. Nevertheless, it can be affirmed with full exactitude that no one delved more deeply than they into this subject, establishing metaphysical principles of perennial light which then, now, and always will illuminate the obscurities of so difficult a question. Were the lovers of the newest theories to take them into account,",
-   "en_state": "unchanged",
+   "pg": "122",
+   "pg_was": "164",
+   "es": "Cuando se apercibía Kant al estudio del movimiento local para impugnar la teoría leibnitziana de las <i>fuerzas vivas</i>, achacaba a los escolásticos el haberse apartado de Aristóteles en su doctrina de la <i>entelequia</i>, o sea fuerza interna del cuerpo, y de no haber comprendido el problema del movimiento, como consecuencia, tal vez, de aquella deserción aristotélica. Y lo más chusco del caso es que el filósofo de Koenisberg encomia a Leibnitz, por haber defendido la existencia de una fuerza dentro de los cuerpos anterior a la extensión misma. <i>Est aliquid praeter extensionem, imo extensione prius</i>; estas son sus palabras, con cuya frase redondea Kant el panegírico de Leibnitz, a quien se proponía desbaratar<sup>1</sup>.",
+   "en": "When Kant prepared to undertake the study of local motion in order to impugn the Leibnizian theory of <i>living forces</i>, he charged the scholastics with having departed from Aristotle in his doctrine of <i>entelechy</i>—that is, the internal force of a body—and with not having understood the problem of motion, as a consequence, perhaps, of that Aristotelian desertion. And the most comical part of the matter is that the philosopher of Königsberg commends Leibniz for having defended the existence of a force within bodies prior to extension itself. <i>Est aliquid praeter extensionem, imo extensione prius</i>; these are his words, with which phrase Kant rounds off the panegyric of Leibniz, whom he had set out to demolish<sup>1</sup>.",
+   "en_state": "retranslated",
    "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
     {
      "op": "check_by_eye",
      "who": "agent",
-     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)",
+     "by": "gemini",
+     "at": "2026-12-06T03:32:00Z",
+     "note": "Verified against printed p. 122 image (PDF p. 158, whose OCR text layer was blank); corrected pg from 164 to 122, restored printed italics and spelling ('Koenisberg', 'Leibnitz'), and split following printed paragraphs into d0b and d3a."
     },
     {
      "op": "restore_from_scan",
      "who": "agent",
-     "why": "the section opens mid-sentence: its first line or two under the heading are missing; restore them from the printed page"
+     "why": "the section opens mid-sentence: its first line or two under the heading are missing; restore them from the printed page",
+     "by": "gemini",
+     "at": "2026-12-06T03:32:00Z",
+     "note": "Restored missing opening 'Cuando se apercibía Kant al estudio del movimiento local para impug' from printed p. 122 image and retranslated afresh (replacing the old guess 'When refining')."
     },
     {
      "op": "extract_note",
      "who": "agent",
-     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
-    },
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item",
+     "by": "gemini",
+     "at": "2026-12-06T03:32:00Z",
+     "note": "Moved the embedded opening of footnote 1 ('1 Kant: Principios metafísicos...') out of d0 and joined it to d1."
     }
-   ],
-   "done": []
+   ]
   },
   {
    "id": "d1",
    "from": [
+    0,
     1
    ],
    "k": "fn",
-   "pg": "164",
-   "pg_was": null,
-   "es": "Ovejero), pág. 69.",
-   "en": "Ovejero), p. 69.",
-   "en_state": "unchanged",
+   "pg": "122",
+   "pg_was": "164",
+   "es": "1 Kant: <i>Principios metafísicos de las Ciencias Naturales</i>. (Trad. del alemán por Ovejero), pág. 69.",
+   "en": "1 Kant: <i>Principios metafísicos de las Ciencias Naturales</i> [Metaphysical Foundations of Natural Science]. (Trans. from the German by Ovejero), p. 69.",
+   "en_state": "retranslated",
    "todo": [
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
-   "done": []
-  },
-  {
-   "id": "d2",
-   "from": [
-    2
-   ],
-   "k": "fn",
-   "pg": "165",
-   "pg_was": null,
-   "es": "123",
-   "en": "123",
-   "en_state": "unchanged",
-   "todo": [
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
-   "done": []
-  },
-  {
-   "id": "d3",
-   "from": [
-    3
-   ],
-   "k": "fn",
-   "pg": "165",
-   "pg_was": null,
-   "es": "en cuenta los amadores de las novísimas teorías, solidificarían más sus fundamentos matemáticos e intuitivos, procurarían levantar el velo de las fórmulas cuantitativas, para ver tras ellos símbolos y abstracciones de la realidad física. Convencidos de ello como estamos, queremos aplicar este criterio al estudio del movimiento, recogiendo las particularidades con que nos lo presentan las teorías relativistas y las concepciones geniales de Santo Tomás de Aquino. La sombra de Newton se interpondrá en nuestro paso, ofreciéndonos sus perspectivas clásicas, sus leyes y sus axiomas, que han servido para construir la Dinámica llamada tradicional, aunque la tradición comience en Galileo y se continúe en Descartes, que decía: Toute ma physique n’est que géométrie 2 . Así se explica la oposición tenaz que encontraron esas tentativas físicocuantitativas en el campo escolástico, cuyos mayores ingenios desmenuzaron las leyes dinámicas con su crítica formidable. Basándose en tal oposición, se forjó la leyenda de la enemistad que tenían los escolásticos contra las ciencias naturales, cuyas hipótesis rechazaban violentamente. Y como el movimiento había sido objeto de tan profundas investigaciones en la Escuela, hasta el punto de que era la realización dinámica de la doctrina escolástica más trascendental que es la del acto y la potencia; y como consecuencia de esas explicaciones y conquistas, se creían los doctores escolásticos en la posesión legítima de la verdad, no podían tolerar que unos invasores atrevidos les arrebataran el territorio, donde pacíficamente dominaban, y dieran nuevas leyes al fenómeno predilecto, clave de su doctrina, que era el movimiento, en uno de sus más interesantes aspectos, o sea el movimiento local, tan diáfano y tan intuitivo. No les fue fácil romper las envolturas matemáticas de las fórmulas para demostrar que estaban huecas, es decir, vacías de elementos eficientes y eficaces, y expresivas, por tanto, de variaciones cuantitativas; pero variaciones de cosas ignoradas, de verdaderos fantasmas desconocidos. La construcción newtoniana era pomposa, pero hueca. Fuera del mundo escolástico, iban creciendo con vigor increíble las teorías científicas, robustecidas con las aplicaciones asombrosas que se derivaban de sus leyes e hipótesis. Los progresos de la Física, comenzando por la Mecánica y acabando por la Electricidad y Magnetismo, eran la comprobación externa más brillante de las teorías y el panegírico más excelso de la orientación que tomó la ciencia positiva al sacudir la tutela de la Escolástica. Por otra parte, algunos autores escolásticos exageraron los ataques, llevándolos a un terreno pantanoso, en que se agitaran una porción de consejas y preocupaciones recogidas del alma crédula e infantil de la Edad Media, las cuales tenían muy poco de metafísicas. Esos ataques no iban seguidos de victorias; los genios más potentes se metían en los pantanos, haciendo",
-   "en": "they would solidify their mathematical and intuitive foundations more firmly, they would endeavour to lift the veil of quantitative formulae to see behind them symbols and abstractions of physical reality. Convinced of this as we are, we wish to apply this criterion to the study of motion, gathering the particularities with which the relativistic theories and the genial conceptions of Saint Thomas Aquinas present it to us. The shade of Newton will interpose itself in our path, offering us his classical perspectives, his laws and his axioms, which have served to construct the Dynamics called traditional, although the tradition begins with Galileo and continues in Descartes, who said: <i>Toute ma physique n'est que géométrie</i><sup>2</sup>. Thus is explained the tenacious opposition that those physico-quantitative attempts encountered in the scholastic camp, whose greatest minds dissected the dynamical laws with their formidable critique. Based on that opposition, the legend was forged of the enmity the scholastics held against the natural sciences, whose hypotheses they violently rejected. And since motion had been the object of such profound investigations in the School—to the point that it was the dynamic realization of the most transcendental scholastic doctrine, namely that of act and potency—and as a consequence of those explanations and conquests, the scholastic doctors believed themselves in legitimate possession of the truth, they could not tolerate that bold invaders should snatch from them the territory where they peacefully held dominion, and give new laws to that favourite phenomenon, the key of their doctrine, which was motion in one of its most interesting aspects, namely local motion, so diaphanous and so intuitive. It was not easy for them to break the mathematical wrappings of the formulae to demonstrate that they were hollow, that is, empty of efficient and efficacious elements, and expressive, therefore, of quantitative variations—but variations of unknown things, of veritable unknown phantoms. The Newtonian construction was pompous, but hollow. Outside the scholastic world, scientific theories were growing with incredible vigour, strengthened by the astonishing applications derived from their laws and hypotheses. The progress of Physics, beginning with Mechanics and ending with Electricity and Magnetism, was the most brilliant external confirmation of the theories and the most exalted panegyric of the orientation that positive science took upon shaking off the tutelage of Scholasticism. On the other hand, some scholastic authors exaggerated their attacks, carrying them to swampy terrain where a multitude of fables and prejudices collected from the credulous and childlike soul of the Middle Ages stirred about, which had very little of the metaphysical about them. Those attacks were not followed by victories; the most powerful minds waded into the swamps, performing",
-   "en_state": "unchanged",
-   "todo": [
-    {
-     "op": "check_by_eye",
-     "who": "agent",
-     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
-    },
     {
      "op": "verify",
      "who": "local",
@@ -117,25 +83,99 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "footnote 1 was split between the end of d0 and d1",
+     "by": "gemini",
+     "at": "2026-12-06T03:32:00Z",
+     "note": "United embedded opening of footnote 1 from d0 with d1 against p. 122 image, corrected pg to 122, and translated with [English translation] after the Spanish title."
+    }
+   ]
+  },
+  {
+   "id": "d0b",
+   "from": [
+    0
+   ],
+   "k": "p",
+   "pg": "122",
+   "pg_was": "164",
+   "es": "¿Y los escolásticos no admiten dentro de los cuerpos nada más que la extensión? Admitirían un mero accidente sin substancia en que apoyarse: una contradicción.",
+   "en": "And do the scholastics admit nothing within bodies other than extension? They would be admitting a mere accident without a substance in which to rest: a contradiction.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "printed paragraph 2 on p. 122 had been collapsed into d0 and lost its opening 'Y'",
+     "by": "gemini",
+     "at": "2026-12-06T03:32:00Z",
+     "note": "Split out as its own paragraph matching printed p. 122, restored opening '¿Y los escolásticos...', corrected pg to 122, and retranslated afresh."
+    }
+   ]
+  },
+  {
+   "id": "d3a",
+   "from": [
+    0,
+    3
+   ],
+   "k": "p",
+   "pg": "122",
+   "pg_was": "165",
+   "es": "Si un filósofo de la talla de Kant, aunque escribiese esta obra rara siendo muy joven, se expresa en forma tan ambigua y errónea, no debe extrañarnos que se digan atrocidades contra los escolásticos, cada vez que se les menciona de pasada, en los libros de ciencias físicas, donde se analiza el problema del movimiento. Sin embargo, puede afirmarse con plena exactitud que nadie ahondó más que ellos en dicha materia, sentando principios metafísicos de luz perenne, que entonces, ahora y siempre aclararán las tenebrosidades de tan difícil cuestión. Si los tuvieran en cuenta los amadores de las novísimas teorías, solidificarían más sus fundamentos matemáticos e intuitivos, procurarían levantar el velo de las fórmulas cuantitativas, para ver tras ellos símbolos y abstracciones de la realidad física. Convencidos de ello como estamos, queremos aplicar este criterio al estudio del <i>movimiento</i>, recogiendo las particularidades con que nos lo presentan las teorías relativistas y las concepciones geniales de Santo Tomás de Aquino. La sombra de Newton se interpondrá en nuestro paso, ofreciéndonos sus perspectivas clásicas, sus leyes y sus axiomas, que han servido para construir la Dinámica llamada tradicional, aunque la tradición comience en Galileo y se continúe en Descartes, que decía: <i>Toute ma physique n’est que géométrie</i><sup>2</sup>.",
+   "en": "If a philosopher of Kant’s stature, even though he wrote this singular work when very young, expresses himself in so ambiguous and erroneous a fashion, it should not surprise us that atrocities are uttered against the scholastics every time they are mentioned in passing in books of physical science where the problem of motion is analyzed. Nevertheless, it can be affirmed with complete exactitude that no one delved more deeply than they into this subject, establishing metaphysical principles of perennial light which then, now, and always will illuminate the obscurities of so difficult a question. Were the lovers of the newest theories to take them into account, they would solidify their mathematical and intuitive foundations more firmly, and would endeavor to lift the veil of quantitative formulae so as to see behind them symbols and abstractions of physical reality. Convinced of this as we are, we wish to apply this criterion to the study of <i>motion</i>, gathering the distinctive features with which the relativistic theories and the inspired conceptions of Saint Thomas Aquinas present it to us. The shadow of Newton will cross our path, offering us his classical perspectives, his laws, and his axioms, which have served to construct what is called traditional Dynamics—although that tradition begins with Galileo and continues in Descartes, who said: <i>Toute ma physique n’est que géométrie</i><sup>2</sup>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)",
+     "by": "gemini",
+     "at": "2026-12-06T03:32:00Z",
+     "note": "Checked against printed pp. 122–123 images: rejoined the sentence split across the p. 122/123 page break ('Si los tuvieran' + 'en cuenta...'), changed mistyped k from 'fn' to 'p', corrected pg to 122, and retranslated afresh."
+    }
+   ]
   },
   {
    "id": "d4",
    "from": [
-    4
+    4,
+    5
    ],
-   "k": "p",
-   "pg": "166",
-   "pg_was": null,
-   "es": "2Lettre à Mersenne, ed. Cousin, cit. por Maritain, Réflexions sur l’intelligence, etc.",
-   "en": "<sup>2</sup> <i>Lettre à Mersenne</i>, ed. Cousin, cited by Maritain, <i>Réflexions sur l'intelligence</i>, etc.",
-   "en_state": "unchanged",
+   "k": "fn",
+   "pg": "123",
+   "pg_was": "166",
+   "es": "2 <i>Lettre à Mersenne</i>, ed. Cousin, cit. por Maritain, <i>Réflexions sur l’intelligence</i>, etc. París, 1924, pág. 197.",
+   "en": "2 <i>Lettre à Mersenne</i> [Letter to Mersenne], ed. Cousin, cited by Maritain, <i>Réflexions sur l’intelligence</i> [Reflections on Intelligence], etc. Paris, 1924, p. 197.",
+   "en_state": "retranslated",
    "todo": [
-    {
-     "op": "check_by_eye",
-     "who": "agent",
-     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
-    },
     {
      "op": "verify",
      "who": "local",
@@ -147,7 +187,119 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)",
+     "by": "gemini",
+     "at": "2026-12-06T03:32:00Z",
+     "note": "Verified against printed p. 123 bottom note: changed mistyped k from 'p' to 'fn', corrected pg from 166 to 123, rejoined trailing 'París, 1924, pág. 197.' from start of d5, and translated with [English translation] after both French titles."
+    }
+   ]
+  },
+  {
+   "id": "d3b",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "123",
+   "pg_was": "165",
+   "es": "Así se explica la oposición tenaz que encontraron esas tentativas físicocuantitativas en el campo escolástico, cuyos mayores ingenios desmenuzaron las leyes dinámicas con su crítica formidable.",
+   "en": "Thus is explained the tenacious opposition that those physico-quantitative attempts encountered in the scholastic camp, whose greatest minds dissected the dynamical laws with their formidable critique.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "distinct printed paragraph on p. 123 collapsed inside mistyped fn item d3",
+     "by": "gemini",
+     "at": "2026-12-06T03:32:00Z",
+     "note": "Separated as its own paragraph (k='p', pg='123') matching printed p. 123 and retranslated afresh."
+    }
+   ]
+  },
+  {
+   "id": "d3c",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "123",
+   "pg_was": "165",
+   "es": "Basándose en tal oposición, se forjó la leyenda de la enemistad que tenían los escolásticos contra las ciencias naturales, cuyas hipótesis rechazaban violentamente. Y como el movimiento había sido objeto de tan profundas investigaciones en la <i>Escuela</i>, hasta el punto de que era la realización dinámica de la doctrina escolástica más trascendental que es la del <i>acto</i> y la <i>potencia</i>; y como consecuencia de esas explicaciones y conquistas, se creían los doctores escolásticos en la posesión legítima de la verdad, no podían tolerar que unos invasores atrevidos les arrebataran el territorio, donde pacíficamente dominaban, y dieran <i>nuevas leyes</i> al fenómeno predilecto, clave de su doctrina, que era el movimiento, en uno de sus más interesantes aspectos, o sea el movimiento local, tan diáfano y tan intuitivo. No les fué difícil romper las envolturas matemáticas de las fórmulas para demostrar que estaban <i>huecas</i>, es decir, vacías de elementos eficientes y eficaces, y expresivas, por tanto, de variaciones cuantitativas; pero variaciones de cosas ignoradas, de verdaderos fantasmas desconocidos.",
+   "en": "On the basis of that opposition, the legend was forged of the enmity that the scholastics bore toward the natural sciences, whose hypotheses they violently rejected. And because motion had been the object of such profound investigations in the <i>School</i>—to the point that it was the dynamic realization of the most transcendent scholastic doctrine, namely that of <i>act</i> and <i>potency</i>—and because, as a consequence of those explanations and achievements, the scholastic doctors believed themselves in legitimate possession of the truth, they could not tolerate bold invaders snatching from them the territory over which they peacefully held dominion and imposing <i>new laws</i> upon their favorite phenomenon, the key to their doctrine, namely motion in one of its most interesting aspects, local motion, so diaphanous and so intuitive. It was not difficult for them to break through the mathematical wrappings of the formulae to show that they were <i>hollow</i>—that is, empty of efficient and efficacious elements, and expressive, therefore, of quantitative variations, yet variations of unknown things, of veritable unrecognized phantoms.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "distinct printed paragraph on p. 123 collapsed inside mistyped fn item d3",
+     "by": "gemini",
+     "at": "2026-12-06T03:32:00Z",
+     "note": "Separated as its own paragraph (k='p', pg='123') matching printed p. 123, restored italics and 'fué', and retranslated afresh."
+    }
+   ]
+  },
+  {
+   "id": "d3d",
+   "from": [
+    3,
+    5
+   ],
+   "k": "p",
+   "pg": "123",
+   "pg_was": "165",
+   "es": "La construcción newtoniana era pomposa, pero hueca. Fuera del mundo escolástico, iban creciendo con vigor increíble las teorías científicas, robustecidas con las aplicaciones asombrosas que se derivaban de sus leyes e hipótesis. Los progresos de la Física, comenzando por la Mecánica y acabando por la Electricidad y Magnetismo, eran la comprobación externa más brillante de las teorías y el panegírico más excelso de la orientación que tomó la ciencia positiva al sacudir la tutela de la Escolástica. Por otra parte, algunos autores escolásticos exageraron los ataques, llevándolos a un terreno pantanoso, en que se agitaban una porción de consejas y preocupaciones recogidas del alma crédula e infantil de la Edad Media, las cuales tenían muy poco de metafísicas. Esos ataques no iban seguidos de victorias; los genios más potentes se metían en los pantanos, haciendo piruetas y equilibrios que provocaban la risa de los de enfrente, haciéndoles creer que todo era lo mismo. Y así han llegado los tiempos nuevos, en que los sabios se han visto precisados a reaccionar, porque al pretender agrandar un poco las fórmulas dinámicas tradicionales, para que cupiesen fenómenos imprevistos y sorprendentes de carácter electromagnético, vieron también que se les agrietaban y rompían y que estaban huecas; y las quisieron reforzar y llenar, completando la física cuantitativa con la cualitativa: física esta última de rancio abolengo aristotélico y tomista.",
+   "en": "The Newtonian construction was pompous, yet hollow. Outside the scholastic world, scientific theories were growing with incredible vigor, fortified by the astonishing applications that derived from their laws and hypotheses. The advances of Physics, beginning with Mechanics and ending with Electricity and Magnetism, were the most brilliant external confirmation of those theories and the most exalted panegyric of the direction that positive science took upon shaking off the tutelage of Scholasticism. On the other hand, some scholastic authors exaggerated their attacks, carrying them onto marshy ground where a host of fables and prejudices gathered from the credulous and childlike spirit of the Middle Ages were stirring—things that had very little of the metaphysical about them. Those attacks were not followed by victories; the most powerful minds waded into the marshes, performing pirouettes and balancing acts that provoked the laughter of their opponents, leading them to believe that it was all the same thing. And thus the new times have arrived, in which men of science have found themselves compelled to react, because upon attempting to enlarge the traditional dynamical formulae somewhat so that unforeseen and surprising phenomena of an electromagnetic character might fit within them, they saw too that those formulae cracked and broke and were hollow; and they sought to reinforce and fill them, completing quantitative physics with qualitative physics—this latter of ancient Aristotelian and Thomistic lineage.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "paragraph began on p. 123 (inside mistyped fn d3) and continued onto p. 124 (inside d5 after leaked footnote text)",
+     "by": "gemini",
+     "at": "2026-12-06T03:32:00Z",
+     "note": "Reunited sentence across the p. 123/124 page break ('haciendo' + 'piruetas y equilibrios...'), corrected OCR error 'se agitaran' -> 'se agitaban' from p. 123 image, removed leaked 'París, 1924, pág. 197' into d4, set k='p' and pg='123', and retranslated afresh."
+    }
+   ]
   },
   {
    "id": "d5",
@@ -156,22 +308,12 @@
     6
    ],
    "k": "p",
-   "pg": "166",
-   "pg_was": null,
-   "es": "París, 1924, pág. 197 piruetas y equilibrios que provocaban la risa de los de enfrente, haciéndoles creer que todo era lo mismo. Y así han llegado los tiempos nuevos, en que los sabios se han visto precisados a reaccionar, porque al pretender agrandar un poco las fórmulas dinámicas tradicionales, para que cupiesen fenómenos imprevistos y sorprendentes de carácter electromagnético, vieron también que se les agrietaban y rompían y que estaban huecas; y las quisieron reforzar y llenar, completando la física cuantitativa con la cualitativa: física esta última de rancio abolengo aristotélico y tomista. Creerán mis lectores que este movimiento ha sido recibido con palmas en la región escolástica. . . Pues que no lo crean, si quieren estar en paz con la verdad. Por recelos injustificados; por sospechar sin duda que son los mismos perros con distintos collares; por no estudiar a fondo las cuestiones científicas y las doctrinas escolásticas, fiándose nada más que de la impresión superficial de un libro vulgarizador. . . ; sea por lo que sea, lo cierto es que muchos escolásticos defienden hoy como ideas propias y tradicionales las mismas que presentó Newton, y contra las cuales lucharon antaño los escolásticos contemporáneos. Algún que otro sabio, como Duhem, enamorado de la majestad y gallardía de la escolástica (y eso que no la había dominado por completo), dieron en sus obras frecuentísimos toques de atención; pues ni por esas. . . Si tratándose de cuestiones secundarias hemos seguido el criterio armónico3 , en esta fundamental del movimiento había de imponerse con mayor fuerza una concordia leal entre las concepciones relativistas y las doctrinas escolásticas acerca del movimiento. El plan de este Capítulo es muy sencillo. Primeramente exponer con claridad las teorías de Einstein, que se relacionan íntimamente con el fenómeno universal del movimiento. Como para servir de puente, expondremos después unas vistas generales de las ideas newtonianas respecto del movimiento y cuestiones anexas, recordando con tristeza cuántas generaciones han pasado por ese puente obscuro para separarse de la Escolástica, cuyas doctrinas profundas las expondremos con la mayor diafanidad posible, aunque es difícil alumbrar abismos profundos como no sea con la luz del sol. ¡Gracias que tenemos en nuestra compañía al Sol de Aquino! Puestos los principios frente a frente, se darán mutuamente claridad, como dos luces que se miran en un espejo y se funden en mayor luz. . . Al fin pondremos las objeciones y las respuestas, sin pretender abarcar todas las primeras ni satisfacer con las segundas las pocas de las primeras que recojamos. Es decir, a las dificultades puede ser que contestemos; pero a los objetantes, seguramente que no los llegaremos a convencer. Y como de ello estamos convencidos, llegaremos hasta donde nos parezca razonable, y allí descansaremos. 3 Me refiero a los dos Capítulos anteriores, dedicados al Tiempo y al Espacio,",
-   "en": "Paris, 1924, p. 197 pirouettes and balancing acts that provoked the laughter of those on the other side, leading them to believe that it was all the same thing. And thus have the new times arrived, in which the learned have found themselves compelled to react, because in attempting to enlarge somewhat the traditional dynamical formulae so that unforeseen and surprising phenomena of electromagnetic character might fit within them, they also saw that these formulae cracked and broke and were hollow; and they wished to reinforce and fill them, completing quantitative physics with qualitative physics—this latter of ancient Aristotelian and Thomistic lineage. My readers will suppose that this movement has been received with palms in the scholastic camp… Well, let them not suppose so, if they wish to be at peace with the truth. Through unjustified suspicions; through doubting, no doubt, that they are the same dogs with different collars; through not studying in depth the scientific questions and the scholastic doctrines, trusting only the superficial impression of a popularizing book…; be it for whatever reason, the certain thing is that many scholastics defend today as their own traditional ideas the very ones that Newton presented, and against which the contemporary scholastics of old fought. The occasional learned man, such as Duhem, enamoured of the majesty and elegance of scholasticism (even though he had not mastered it entirely), gave in his works most frequent calls to attention; but not even so… If in treating secondary questions we have followed the harmonizing criterion<sup>3</sup>, in this fundamental question of motion a loyal concord between the relativistic conceptions and the scholastic doctrines concerning motion was all the more imperative. The plan of this Chapter is very simple. First, to set forth with clarity Einstein's theories that are intimately related to the universal phenomenon of motion. As though to serve as a bridge, we shall then set forth some general views of the Newtonian ideas regarding motion and related questions, recalling with sadness how many generations have crossed that dark bridge to separate themselves from Scholasticism, whose profound doctrines we shall set forth with the greatest possible clarity, although it is difficult to illuminate deep abysses with anything other than sunlight. Thanks be that we have in our company the Sun of Aquinas! With the principles placed face to face, they will give each other clarity, like two lights that look at each other in a mirror and merge into greater light… Finally, we shall set forth the objections and the responses, without pretending to encompass all of the former or to satisfy with the latter the few of the former that we gather. That is to say, we may perhaps answer the difficulties; but as for the objectors, we shall surely never manage to convince them. And since we are convinced of this, we shall go as far as seems reasonable to us, and there we shall rest.",
-   "en_state": "pieces joined: retranslate",
+   "pg": "124",
+   "pg_was": "166",
+   "es": "Creerán mis lectores que este movimiento ha sido recibido con palmas en la región escolástica... Pues que no lo crean, si quieren estar en paz con la verdad. Por recelos injustificados; por sospechar sin duda que son los mismos perros con distintos collares; por no estudiar a fondo las cuestiones científicas y las doctrinas escolásticas, fiándose nada más que de la impresión superficial de un libro vulgarizador...; sea por lo que sea, lo cierto es que muchos escolásticos defienden hoy como ideas propias y tradicionales las mismas que presentó Newton, y contra las cuales lucharon antaño los escolásticos contemporáneos. Algún que otro sabio, como Duhem, enamorado de la majestad y gallardía de la escolástica (y eso que no la había dominado por completo), dieron en sus obras frecuentísimos toques de atención; pues ni por esas... Si tratándose de cuestiones secundarias hemos seguido el criterio armónico<sup>3</sup>, en esta fundamental del <i>movimiento</i> había de imponerse con mayor fuerza una concordia leal entre las concepciones relativistas y las doctrinas escolásticas acerca del movimiento. El plan de este Capítulo es muy sencillo. Primeramente exponer con claridad las teorías de Einstein, que se relacionan íntimamente con el fenómeno universal del movimiento. Como para servir de puente, expondremos después unas vistas generales de las ideas newtonianas respecto del movimiento y cuestiones anexas, recordando con tristeza cuántas generaciones han pasado por ese puente obscuro para separarse de la Escolástica, cuyas doctrinas profundas las expondremos con la mayor diafanidad posible, aunque es difícil alumbrar abismos profundos como no sea con la luz del sol. ¡Gracias que tenemos en nuestra compañía al Sol de Aquino! Puestos los principios frente a frente, se darán mutuamente claridad, como dos luces que se miran en un espejo y se funden en mayor luz... Al fin pondremos las objeciones y las respuestas, sin pretender abarcar todas las primeras ni satisfacer con las segundas las pocas de las primeras que recojamos. Es decir, a las dificultades puede ser que contestemos; pero a los objetantes, seguramente que no los <i>llegaremos a convencer</i>. Y como de ello estamos <i>convencidos</i>, <i>llegaremos</i> hasta donde nos parezca razonable, y allí descansaremos.",
+   "en": "My readers will suppose that this movement has been received with palms in the scholastic realm... Well, let them not suppose so, if they wish to remain at peace with the truth. Out of unjustified misgivings; out of suspecting, no doubt, that these are the same dogs with different collars; out of failing to study the scientific questions and the scholastic doctrines in depth, relying solely on the superficial impression of a popularizing book...; whatever the reason may be, the fact is that many scholastics today defend as their own traditional ideas the very ones that Newton presented, and against which the scholastics of his own day fought. An occasional scholar, such as Duhem, enamored of the majesty and elegance of scholasticism (even though he had not mastered it completely), sounded most frequent warnings in his works; yet not even that availed... If in treating secondary questions we have followed the harmonizing criterion<sup>3</sup>, in this fundamental question of <i>motion</i> a loyal concord between the relativistic conceptions and the scholastic doctrines concerning motion had to assert itself with even greater force. The plan of this Chapter is very simple. First, to set forth with clarity the theories of Einstein that are intimately bound up with the universal phenomenon of motion. As if to serve as a bridge, we shall then present some general views of the Newtonian ideas concerning motion and related questions, recalling with sadness how many generations have crossed that dark bridge to separate themselves from Scholasticism, whose profound doctrines we shall expound with the greatest possible lucidity, even though it is difficult to illuminate deep abysses save with the light of the sun. Thank heaven we have in our company the Sun of Aquinas! When the principles are placed face to face, they will illuminate one another, like two lights facing each other in a mirror and merging into greater light... Finally, we shall set forth the objections and the replies, without claiming to encompass all of the former or to satisfy with the latter even the few of the former that we take up. That is to say, we may perhaps answer the difficulties; as for the objectors, however, we shall surely never <i>succeed in convincing</i> them. And since we are <i>convinced</i> of this, we shall <i>go</i> as far as seems reasonable to us, and there we shall rest.",
+   "en_state": "retranslated",
    "todo": [
-    {
-     "op": "retranslate",
-     "who": "agent",
-     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
-    },
-    {
-     "op": "check_by_eye",
-     "who": "agent",
-     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
-    },
     {
      "op": "verify",
      "who": "local",
@@ -183,7 +325,58 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)",
+     "by": "gemini",
+     "at": "2026-12-06T03:32:00Z",
+     "note": "Checked against printed p. 124 image: separated p. 123/124 continuation into d3d, moved leaked footnote 2 ending into d4, extracted embedded footnote 3 into d5fn, corrected pg from 166 to 124, and restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish",
+     "by": "gemini",
+     "at": "2026-12-06T03:32:00Z",
+     "note": "Retranslated afresh from the repaired Spanish (fixing 'por sospechar' -> 'out of suspecting', preserving 'frecuentísimos' superlative and printed emphasis)."
+    }
+   ]
+  },
+  {
+   "id": "d5fn",
+   "from": [
+    6
+   ],
+   "k": "fn",
+   "pg": "124",
+   "pg_was": "166",
+   "es": "3 Me refiero a los dos Capítulos anteriores, dedicados al <i>Tiempo</i> y al <i>Espacio</i>, publicados antes en <i>Miscel-lania Tomista</i> (Barcelona) y en <i>Divus Thomas</i> (Piacenza, Italia), respectivamente.",
+   "en": "3 I refer to the two preceding Chapters, devoted to <i>Time</i> and to <i>Space</i>, published previously in <i>Miscel-lania Tomista</i> [Thomistic Miscellany] (Barcelona) and in <i>Divus Thomas</i> (Piacenza, Italy), respectively.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "truncated footnote 3 was embedded at the end of d5 without English translation",
+     "by": "gemini",
+     "at": "2026-12-06T03:32:00Z",
+     "note": "Extracted footnote 3 into its own fn item on p. 124, restored its missing closing clause ('publicados antes en Miscel-lania Tomista (Barcelona) y en Divus Thomas (Piacenza, Italia), respectivamente.') from printed p. 124 image, and translated afresh."
+    }
+   ]
   }
  ],
  "history": [
@@ -191,6 +384,12 @@
    "status": "code_done",
    "by": "restructure_drafts.py",
    "at": "2026-12-06T02:50:09Z"
+  },
+  {
+   "status": "agent_done",
+   "by": "gemini",
+   "at": "2026-12-06T03:32:00Z",
+   "note": "Completed all agent tasks against printed pp. 122–124 images: restored p. 122 opening ('Cuando se apercibía Kant... para impug-'), corrected all pages from 164–166 to 122–124, separated the 7 printed paragraphs and rejoined both page-break splits (122/123 and 123/124), fixed swapped k fields on d3/d4, deleted d2 (p. 123 page number '123'), extracted and completed all 3 footnotes (including missing closing half of fn 3 on p. 124) with bracketed foreign title translations, fixed OCR typo 'se agitaran' -> 'se agitaban', and retranslated all items afresh."
   }
  ]
 }
