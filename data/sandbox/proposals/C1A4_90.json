@@ -1,0 +1,15 @@
+{
+ "key": "C1A4:90",
+ "pg": "43",
+ "status": "proposed",
+ "verdict": "keep",
+ "es": "Para que esta condición responda a los cuerpos AB y BD, habremos de añadir al BD una cierta cantidad, tomada de AB: cosa posible por ser ésta infinita. Esta nueva cantidad, M, la añado a BD, de modo que",
+ "en_current": "For this condition to correspond to the bodies AB and BD, we shall have to add to BD a certain quantity taken from AB: something possible, since AB is infinite. This new quantity, M, I add to BD, so that",
+ "en_current_hash": "0f19f63482659366",
+ "en_proposed": "For this condition to correspond to the bodies AB and BD, we shall have to add to BD a certain quantity taken from AB: something possible, since AB is infinite. This new quantity, M, I add to BD, so that",
+ "note": "The Spanish item itself ends at 'de modo que' (the sentence continues in the formula that follows); the English matches it.",
+ "checked_against": "Spanish of the item",
+ "proposed_by": "claude",
+ "proposed_at": "2026-12-06T15:36:17Z",
+ "history": []
+}

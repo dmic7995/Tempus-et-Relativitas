@@ -144,6 +144,9 @@ def cmd_propose(a):
             "es": it.get("es"), "en_current": it.get("en"), "en_current_hash": h(it.get("en")),
             "en_proposed": new, "note": a.note, "checked_against": a.checked or "",
             "proposed_by": a.by, "proposed_at": now(), "history": []}
+    if getattr(a, "es_file", None):        # the Spanish itself is damaged: a corrected transcription from the scan
+        prop.update({"es_current_hash": h(it.get("es")),
+                     "es_proposed": Path(a.es_file).read_text(encoding="utf-8").strip()})
     if ppath(a.key).exists():
         old = read_prop(a.key)
         prop["history"] = old.get("history", []) + [{k: old.get(k) for k in ("status", "en_proposed", "note", "proposed_by", "proposed_at")}]
@@ -156,7 +159,13 @@ def cmd_show(a):
     print(f"{prop['key']}  p.{prop.get('pg')}  {prop['status']}  by {prop['proposed_by']}  ({prop['verdict']})")
     print(f"note: {prop['note']}\nchecked against: {prop.get('checked_against')}\n")
     print("ES:", plain(prop["es"]), "\n")
-    old, new = plain(prop["en_current"]).split(), plain(prop["en_proposed"]).split()
+    if prop.get("es_proposed"):
+        print("ES (proposed):", diff_words(prop["es"], prop["es_proposed"]), "\n")
+    print("EN:", diff_words(prop["en_current"], prop["en_proposed"]))
+
+
+def diff_words(a, b):
+    old, new = plain(a).split(), plain(b).split()
     out = []
     for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, old, new).get_opcodes():
         if op == "equal":
@@ -166,7 +175,7 @@ def cmd_show(a):
                 out.append("[-" + " ".join(old[i1:i2]) + "-]")
             if j2 > j1:
                 out.append("{+" + " ".join(new[j1:j2]) + "+}")
-    print("EN:", " ".join(out))
+    return " ".join(out)
 
 
 def set_status(a, status):
@@ -198,6 +207,11 @@ def cmd_apply(a):
         if h(it.get("en")) != prop["en_current_hash"]:
             skipped.append(f"{prop['key']}: English changed since the proposal; propose again")
             continue
+        if prop.get("es_proposed") and h(it.get("es")) != prop.get("es_current_hash"):
+            skipped.append(f"{prop['key']}: Spanish changed since the proposal; propose again")
+            continue
+        if prop.get("es_proposed"):
+            it["es"] = prop["es_proposed"]
         if prop["verdict"] != "keep":
             it["en"] = prop["en_proposed"]
         done.append(prop)
@@ -224,7 +238,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("queue")
     p = sub.add_parser("propose")
-    p.add_argument("key"); p.add_argument("--en-file"); p.add_argument("--note", required=True)
+    p.add_argument("key"); p.add_argument("--en-file"); p.add_argument("--es-file"); p.add_argument("--note", required=True)
     p.add_argument("--by", required=True); p.add_argument("--checked")
     p.add_argument("--verdict", choices=["change", "keep"], default="change")
     for name in ("show",):

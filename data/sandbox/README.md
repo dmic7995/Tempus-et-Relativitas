@@ -26,6 +26,7 @@ approved proposals, in a pull request that Daniel merges.
 ```
 python3 tools/sandbox.py queue
 python3 tools/sandbox.py propose INTRO:21 --en-file new.txt --note "note 13 restored from the scan" --by claude --checked "1926 scan p. xvi"
+python3 tools/sandbox.py propose INTRO:31 --en-file en.txt --es-file es.txt ...   # when the Spanish itself is damaged (from the scan)
 python3 tools/sandbox.py show INTRO:21
 python3 tools/sandbox.py approve INTRO:21 --by claude
 python3 tools/sandbox.py list
