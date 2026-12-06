@@ -137,8 +137,8 @@
    "k": "p",
    "pg": "122",
    "pg_was": "165",
-   "es": "Si un filósofo de la talla de Kant, aunque escribiese esta obra rara siendo muy joven, se expresa en forma tan ambigua y errónea, no debe extrañarnos que se digan atrocidades contra los escolásticos, cada vez que se les menciona de pasada, en los libros de ciencias físicas, donde se analiza el problema del movimiento. Sin embargo, puede afirmarse con plena exactitud que nadie ahondó más que ellos en dicha materia, sentando principios metafísicos de luz perenne, que entonces, ahora y siempre aclararán las tenebrosidades de tan difícil cuestión. Si los tuvieran en cuenta los amadores de las novísimas teorías, solidificarían más sus fundamentos matemáticos e intuitivos, procurarían levantar el velo de las fórmulas cuantitativas, para ver tras ellos símbolos y abstracciones de la realidad física. Convencidos de ello como estamos, queremos aplicar este criterio al estudio del <i>movimiento</i>, recogiendo las particularidades con que nos lo presentan las teorías relativistas y las concepciones geniales de Santo Tomás de Aquino. La sombra de Newton se interpondrá en nuestro paso, ofreciéndonos sus perspectivas clásicas, sus leyes y sus axiomas, que han servido para construir la Dinámica llamada tradicional, aunque la tradición comience en Galileo y se continúe en Descartes, que decía: <i>Toute ma physique n’est que géométrie</i><sup>2</sup>.",
-   "en": "If a philosopher of Kant’s stature, even though he wrote this singular work when very young, expresses himself in so ambiguous and erroneous a fashion, it should not surprise us that atrocities are uttered against the scholastics every time they are mentioned in passing in books of physical science where the problem of motion is analyzed. Nevertheless, it can be affirmed with complete exactitude that no one delved more deeply than they into this subject, establishing metaphysical principles of perennial light which then, now, and always will illuminate the obscurities of so difficult a question. Were the lovers of the newest theories to take them into account, they would solidify their mathematical and intuitive foundations more firmly, and would endeavor to lift the veil of quantitative formulae so as to see behind them symbols and abstractions of physical reality. Convinced of this as we are, we wish to apply this criterion to the study of <i>motion</i>, gathering the distinctive features with which the relativistic theories and the inspired conceptions of Saint Thomas Aquinas present it to us. The shadow of Newton will cross our path, offering us his classical perspectives, his laws, and his axioms, which have served to construct what is called traditional Dynamics—although that tradition begins with Galileo and continues in Descartes, who said: <i>Toute ma physique n’est que géométrie</i><sup>2</sup>.",
+   "es": "Si un filósofo de la talla de Kant, aunque escribiese esta obra rara siendo muy joven, se expresa en forma tan ambigua y errónea, no debe extrañarnos que se digan atrocidades contra los escolásticos, cada vez que se les menciona de pasada, en los libros de ciencias físicas, donde se analiza el problema del movimiento. Sin embargo, puede afirmarse con plena exactitud que nadie ahondó más que ellos en dicha materia, sentando principios metafísicos de luz perenne, que entonces, ahora y siempre aclararán las tenebrosidades de tan difícil cuestión. Si los tuvieran en cuenta los amadores de las novísimas teorías, solidificarían más sus fundamentos matemáticos e intuitivos, procurarían levantar el velo de las fórmulas cuantitativas, para ver tras ellos símbolos y abstracciones de la realidad física. Convencidos de ello como estamos, queremos aplicar este criterio al estudio del <i>movimiento</i>, recogiendo las particularidades con que nos lo presentan las teorías relativistas y las concepciones geniales de Santo Tomás de Aquino. La sombra de Newton se interpondrá en nuestro paso, ofreciéndonos sus perspectivas clásicas, sus leyes y sus axiomas, que han servido para construir la Dinámica llamada tradicional, aunque la tradición comience en Galileo y se continúe en Descartes, que decía: <i>Toute ma physique n’est que géometrie</i> [<i>sic</i>; prob. <i>géométrie</i>]<sup>2</sup>.",
+   "en": "If a philosopher of Kant’s stature, even though he wrote this singular work when very young, expresses himself in so ambiguous and erroneous a fashion, it should not surprise us that atrocities are uttered against the scholastics every time they are mentioned in passing in books of physical science where the problem of motion is analyzed. Nevertheless, it can be affirmed with complete exactitude that no one delved more deeply than they into this subject, establishing metaphysical principles of perennial light which then, now, and always will illuminate the obscurities of so difficult a question. Were the lovers of the newest theories to take them into account, they would solidify their mathematical and intuitive foundations more firmly, and would endeavor to lift the veil of quantitative formulae so as to see behind them symbols and abstractions of physical reality. Convinced of this as we are, we wish to apply this criterion to the study of <i>motion</i>, gathering the distinctive features with which the relativistic theories and the inspired conceptions of Saint Thomas Aquinas present it to us. The shadow of Newton will cross our path, offering us his classical perspectives, his laws, and his axioms, which have served to construct what is called traditional Dynamics—although that tradition begins with Galileo and continues in Descartes, who said: <i>Toute ma physique n’est que géometrie</i> [<i>sic</i>; prob. <i>géométrie</i>]<sup>2</sup>.",
    "en_state": "retranslated",
    "todo": [
     {
@@ -160,6 +160,12 @@
      "by": "gemini",
      "at": "2026-12-06T03:32:00Z",
      "note": "Checked against printed pp. 122–123 images: rejoined the sentence split across the p. 122/123 page break ('Si los tuvieran' + 'en cuenta...'), changed mistyped k from 'fn' to 'p', corrected pg to 122, and retranslated afresh."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "claude",
+     "at": "2026-12-06T03:52:30Z",
+     "note": "Printed p. 123 reads 'géometrie'; restored the printed reading in es/en and marked the draft's correction as [sic; prob. géométrie]."
     }
    ]
   },
@@ -390,6 +396,12 @@
    "by": "gemini",
    "at": "2026-12-06T03:32:00Z",
    "note": "Completed all agent tasks against printed pp. 122–124 images: restored p. 122 opening ('Cuando se apercibía Kant... para impug-'), corrected all pages from 164–166 to 122–124, separated the 7 printed paragraphs and rejoined both page-break splits (122/123 and 123/124), fixed swapped k fields on d3/d4, deleted d2 (p. 123 page number '123'), extracted and completed all 3 footnotes (including missing closing half of fn 3 on p. 124) with bracketed foreign title translations, fixed OCR typo 'se agitaran' -> 'se agitaban', and retranslated all items afresh."
+  },
+  {
+   "status": "agent_done",
+   "by": "claude",
+   "at": "2026-12-06T03:52:30Z",
+   "note": "Checked against the scan; silent corrections of misprints replaced by the printed reading with [sic; prob. ...] giving the likely reading."
   }
  ]
 }

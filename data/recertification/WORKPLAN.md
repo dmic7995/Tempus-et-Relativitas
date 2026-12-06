@@ -33,6 +33,11 @@ Follow `skills/search-identify-translate.md`, Stages 2–5, on the sections in t
    every item whose page is wrong; `find "<words>"` gives the printed page of a passage and `render <page>` the page
    image. The paragraphing, the notes and every `pg` follow the printed page. In the restructure sections every `pg`
    is currently wrong (shifted 19–43 pages).
+   **Misprints are kept, not silently corrected.** The Spanish (and any Latin, French or Greek quoted verbatim in
+   the English) gives the printed reading, followed by the likely reading in brackets: `Acellerari [<i>sic</i>; prob.
+   Accelerari]`, `lib. II [<i>sic</i>; prob. XI]`. The English translates the likely sense. Record each one in the
+   item's `done` list (op `mark_emendation`, with the page and the printed reading). OCR errors that the page image
+   shows are not in the print (e.g. `agitaran` where the page reads `agitaban`) are simply fixed.
 
 1. **Repair the Spanish first** (Stage 2):
    - merge the orphan fragments and split sentences across page breaks;
