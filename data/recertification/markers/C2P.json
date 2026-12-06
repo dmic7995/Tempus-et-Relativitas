@@ -1,0 +1,99 @@
+{
+ "section": "C2P",
+ "phase": "U15",
+ "generated_at": "2026-12-06T02:46:26Z",
+ "items": 3,
+ "items_needing_work": 2,
+ "ops": {
+  "set_pg": 1,
+  "restore_from_scan": 1,
+  "verify": 2,
+  "certify": 3,
+  "delete_junk": 1
+ },
+ "markers": [
+  {
+   "index": 0,
+   "key": "C2P:0",
+   "kind": "p",
+   "pg": "73",
+   "printed": [
+    "54"
+   ],
+   "scanner": [
+    "ABRUPT_OPEN_EN",
+    "ABRUPT_OPEN_ES",
+    "TRUNCATED_OR_SPLIT_EN",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "set_pg",
+     "who": "code",
+     "value": "54",
+     "was": "73",
+     "why": "the scan has this text on p. 54"
+    },
+    {
+     "op": "restore_from_scan",
+     "who": "agent",
+     "why": "the section opens mid-sentence: its first line or two under the heading are missing; restore them from the printed page (p. 54)",
+     "scan_before": "capitulo segundo las teorías relativistas acerca del tiempo y las doctrinas del angélico doctor preámbulo el ilustre físico alemán weyl planteó una cuestión de hecho muy acer"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "key": "C2P:1",
+   "kind": "fn",
+   "pg": "73",
+   "printed": null,
+   "scanner": [],
+   "markers": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "key": "C2P:2",
+   "kind": "p",
+   "pg": "74",
+   "printed": null,
+   "scanner": [
+    "SHORT_JUNK",
+    "TRUNCATED_OR_SPLIT_ES"
+   ],
+   "markers": [
+    {
+     "op": "delete_junk",
+     "who": "agent",
+     "why": "a short fragment, probably a running head or page number: delete it if the scan confirms"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ]
+  }
+ ]
+}

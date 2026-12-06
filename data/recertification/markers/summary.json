@@ -1,0 +1,209 @@
+{
+ "generated_at": "2026-12-06T02:46:27Z",
+ "sections": [
+  {
+   "section": "C2P",
+   "phase": "U15",
+   "items": 3,
+   "items_needing_work": 2,
+   "ops": {
+    "set_pg": 1,
+    "restore_from_scan": 1,
+    "verify": 2,
+    "certify": 3,
+    "delete_junk": 1
+   }
+  },
+  {
+   "section": "C2A1",
+   "phase": "U12",
+   "items": 16,
+   "items_needing_work": 16,
+   "ops": {
+    "set_pg": 12,
+    "restore_from_scan": 1,
+    "verify": 16,
+    "certify": 16,
+    "check_by_eye": 4,
+    "merge_next": 3,
+    "retranslate": 5,
+    "extract_note": 2
+   }
+  },
+  {
+   "section": "C2A2",
+   "phase": "U11",
+   "items": 28,
+   "items_needing_work": 26,
+   "ops": {
+    "set_pg": 19,
+    "verify": 26,
+    "certify": 28,
+    "join_word": 2,
+    "check_by_eye": 7,
+    "merge_next": 3,
+    "retranslate": 5
+   }
+  },
+  {
+   "section": "C2A3",
+   "phase": "U5",
+   "items": 77,
+   "items_needing_work": 65,
+   "ops": {
+    "set_pg": 33,
+    "merge_next": 19,
+    "restore_from_scan": 1,
+    "retranslate": 36,
+    "verify": 65,
+    "certify": 77,
+    "check_by_eye": 22,
+    "extract_note": 10,
+    "delete_junk": 2,
+    "join_word": 2
+   }
+  },
+  {
+   "section": "C2A4",
+   "phase": "U4",
+   "items": 104,
+   "items_needing_work": 98,
+   "ops": {
+    "set_pg": 80,
+    "restore_from_scan": 1,
+    "verify": 98,
+    "certify": 104,
+    "join_word": 10,
+    "merge_next": 70,
+    "retranslate": 90,
+    "check_by_eye": 12,
+    "delete_junk": 3
+   }
+  },
+  {
+   "section": "C2A5",
+   "phase": "U13",
+   "items": 10,
+   "items_needing_work": 9,
+   "ops": {
+    "set_pg": 8,
+    "merge_next": 4,
+    "restore_from_scan": 1,
+    "retranslate": 6,
+    "verify": 9,
+    "certify": 10,
+    "check_by_eye": 1
+   }
+  },
+  {
+   "section": "C2A6",
+   "phase": "U9",
+   "items": 27,
+   "items_needing_work": 20,
+   "ops": {
+    "set_pg": 17,
+    "restore_from_scan": 1,
+    "verify": 20,
+    "certify": 27,
+    "join_word": 1,
+    "merge_next": 2,
+    "retranslate": 4,
+    "check_by_eye": 3
+   }
+  },
+  {
+   "section": "C3P",
+   "phase": "U14",
+   "items": 7,
+   "items_needing_work": 5,
+   "ops": {
+    "check_by_eye": 4,
+    "restore_from_scan": 1,
+    "extract_note": 1,
+    "verify": 5,
+    "certify": 7,
+    "merge_next": 1,
+    "retranslate": 2
+   }
+  },
+  {
+   "section": "C3A1",
+   "phase": "U7",
+   "items": 75,
+   "items_needing_work": 70,
+   "ops": {
+    "set_pg": 38,
+    "merge_next": 25,
+    "restore_from_scan": 1,
+    "retranslate": 43,
+    "verify": 70,
+    "certify": 75,
+    "check_by_eye": 29,
+    "extract_note": 9,
+    "delete_junk": 1
+   }
+  },
+  {
+   "section": "C3A2",
+   "phase": "U8",
+   "items": 53,
+   "items_needing_work": 51,
+   "ops": {
+    "check_by_eye": 13,
+    "restore_from_scan": 1,
+    "verify": 51,
+    "certify": 53,
+    "set_pg": 37,
+    "delete_junk": 1,
+    "merge_next": 32,
+    "retranslate": 41,
+    "join_word": 2
+   }
+  },
+  {
+   "section": "C3A3",
+   "phase": "U10",
+   "items": 21,
+   "items_needing_work": 20,
+   "ops": {
+    "set_pg": 10,
+    "merge_next": 12,
+    "restore_from_scan": 1,
+    "retranslate": 19,
+    "verify": 20,
+    "certify": 21,
+    "check_by_eye": 9,
+    "join_word": 1
+   }
+  },
+  {
+   "section": "C3A4",
+   "phase": "U6",
+   "items": 114,
+   "items_needing_work": 111,
+   "ops": {
+    "check_by_eye": 29,
+    "restore_from_scan": 1,
+    "verify": 111,
+    "certify": 114,
+    "set_pg": 78,
+    "merge_next": 77,
+    "retranslate": 98,
+    "join_word": 5,
+    "delete_junk": 1
+   }
+  }
+ ],
+ "ops": {
+  "set_pg": 333,
+  "restore_from_scan": 11,
+  "verify": 493,
+  "certify": 535,
+  "delete_junk": 9,
+  "check_by_eye": 133,
+  "merge_next": 248,
+  "retranslate": 349,
+  "extract_note": 22,
+  "join_word": 23
+ }
+}
