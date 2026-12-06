@@ -1,0 +1,1096 @@
+{
+ "section": "C2A4",
+ "phase": "U4",
+ "status": "code_done",
+ "built_at": "2026-12-06T02:50:09Z",
+ "base_hash": "9576482f516e6ece",
+ "items_before": 104,
+ "items_after": 34,
+ "merged": 19,
+ "pages_set": 23,
+ "items": [
+  {
+   "id": "d0",
+   "from": [
+    0
+   ],
+   "k": "p",
+   "pg": "84",
+   "pg_was": "115",
+   "es": "remansan las cualidades físicas de los cuerpos, buscando una explicación racional. Ahora bien; el movimiento que nos entra por los ojos o que, para hablar con mayor amplitud, percibimos por medio de la sensación, tiene sus medidas de espacio y duración, que extrínsecamente lo limitan y lo definen. Por eso es lógico que los sabios amantes de la filosofía natural estudien profundamente el tiempo65 . Largas disquisiciones consagra Aristóteles para llegar a definir ese elemento extrínseco (no olvidemos el calificativo) del movimiento extrínseco, al principio de las cuales usa la palabra ἐπελθεῖν, para indicar que acomete una empresa arriesgada y difícil, como se acomete la subida de un monte peñascoso. Santo Tomás le sigue en su Comentario, atalayando el horizonte y llenándolo de luz propia con el proyector de su ciencia personal.",
+   "en": "the physical qualities of bodies settle, seeking a rational explanation. Now then; the movement that enters through our eyes or which, to speak more broadly, we perceive by means of sensation, has its measures of space and duration, which extrinsically limit and define it. For this reason it is logical that the wise lovers of natural philosophy should study time profoundly. Aristotle devotes long disquisitions to defining this extrinsic element (let us not forget the qualifier) of extrinsic movement, at the beginning of which he uses the word ἐπελθεῖν, to indicate that he undertakes a risky and difficult enterprise, as one undertakes the ascent of a rocky mountain. St. Thomas follows him in his Commentary, surveying the horizon and filling it with his own light through the projector of his personal science.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "restore_from_scan",
+     "who": "agent",
+     "why": "the section opens mid-sentence: its first line or two under the heading are missing; restore them from the printed page (p. 84)",
+     "scan_before": "cap ii las teorías relativistas acerca del tiempo artículo cuarto las doctrinas tomistas es propio de los sabios que estudian los secretos de la naturaleza someter el movimiento a un profundo examen porque en el movimiento se"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d1",
+   "from": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "k": "p",
+   "pg": "84",
+   "pg_was": "115",
+   "es": "Resumen panorámico de los puntos de vista tomistas Deteniéndonos unos instantes en este libro admirable de los Físicos, haremos un resumen de sus enseñanzas que más tarde iremos ampliando, cuando examinemos particularmente las de mayor interés. Comienzan los dos (Aristóteles y el Angélico) rechazando doctrinas opuestas muy radicales: una niega la existencia del tiempo; la otra lo confunde con la esfera celeste. Se prueba que no existe, dicen los primeros, porque se compone de lo que no existe: por un lado lo futuro, que aún no existe; por otro lado lo pasado, el pretérito, que tampoco existe: Tempus igitur non est aliquid. Pensad un poco—añaden los segundos—, y veréis que fuera de la esfera celeste, como fuera del tiempo, no hay nada; todo está dentro de la esfera celeste o simplemente del Cielo, y también dentro del tiempo. Otros confundían el tiempo con el movimiento, y todos vinieron a confesar que se trataba de una cuestión erizada de sombras. Que el tiempo 65«Quaedam autem consequuntur motum extrinsece, sicut exteriores quaedam mensurae ut locus et vacuum et tempus. Nam tempus est mensura ipsius motus. . . ». Santo Tomás: Com. in Phys., lib. III, lect. I, núm. 5 (Edit. Leon.). es algo lo dicen todas las cosas; que no es el cielo o la esfera celeste, lo conoce quien no quiere confundir la medida con lo medido; finalmente, identificar el movimiento y el tiempo, es destruir las diferencias entre las mutaciones y movimientos que se verifican en el mismo tiempo; es hacer que un tiempo sea a la vez tardío y rápido, porque así son los movimientos de dos cuerpos que se mueven a la par. . . Pero si el tiempo no es el movimiento, es algo del movimiento, porque cuando falta éste, se pierde la noción del tiempo. Cuando desaparece totalmente la percepción del movimiento por un ataque, un sueño profundo, por un letargo (sea extrínseco, sea intrínseco, como la sucesión de imágenes en un ensueño), desaparece para nosotros el tiempo. De modo que cuando los hombres no experimentan ninguna mutación, o si la experimentan, no lo saben, no advierten que pasa el tiempo; en cambio, cuando nos damos cuenta de alguna mutación, la llegamos a sentir y la numeramos, o sea la diferenciamos numéricamente de las demás, entonces nos convencemos de que se hace el tiempo66 . Fijémonos bien en la excepcional importancia que tiene el coeficiente psicológico en el planteo del problema del tiempo, importancia que se revela en estas tres fases: en que se verifiquen mutaciones en el hombre (quando homines non mutantur); en que, además de verificarse, sean conscientes (tamen latet eos); y en que pueda el sujeto, el hombre, diferenciar numéricamente estas mutaciones (id est, numeramus). Llegamos por este camino de consideraciones a cercar el concepto de tiempo entre estas dos ideas eliminatorias: quod tempus non sit motus, neque sit sine motu. Sigamos razonando. Recordemos que nosotros sentimos a la vez el movimiento y el tiempo. Cuando las sombras y el silencio nos privan de la percepción de algún movimiento extrínseco, notamos el fluir del tiempo, porque se suceden interiormente las impresiones, los latidos del corazón, los murmullos de la respiración, el golpear del pulso, el cinematógrafo de la imaginación cuando soñamos67 , etc. Pero al oir el ruido de estas palabras, salta aquí una dificultad inquietante, y es la que sigue: si el tiempo es consecuencia del movimiento sensible que se realiza fuera del alma, quien no perciba dicho 66«. . . quando homines non mutantur secundum suam apprehensionem, aut si mutantur tamen latet eos, tunc non videtur eis quod pertranseat aliquod tempus. . . Tunc autem percipimus fieri tempus quando sentimus et determinamus, id est numeramus, motum aut mutationem; manifeste sequitur quod tempus non sit sine motu, neque sine mutatione». Phys., lib. IV, lect. 16, núm. 6 (Edit. Leon.). 67«Et quod tempus sit aliquid motus, per hoc manifestum est quod simul sentimus motum et tempus. Contingit enim quandoque quod percipimus fluxum temporis quamvis nullum motum particularem sensibilem sentiamus. . . Et si nos non patiamur aliquam alterationem in corporibus nostris ab aliquo exteriori agente, nullum motum corporis sensibilis sentiemus; et tamen si fiat aliquis motus in anima nostra, puta secundum successionem cogitationum et imaginationum, subito videtur nobis quod fiat aliquod tempus. Et sic percipiendo quemcumque motum, percipimus tempus, et similiter e converso, cum percipimus tempus, simul percipimus motum». Phys., lib. IV, lect. 17, núm. 2 (Edit. Leon.) movimiento no percibirá el tiempo. Y si éste es una mera consecuencia de los movimientos del alma, entonces la composición de los movimientos en las cosas habrá de verificarse a través del alma; y por lo tanto no será el tiempo algo propio de las cosas, sino algo intencional, íntimo, del alma, como son los conceptos de género y especie. Y si es consecuencia de toda clase de movimientos, habrá tantos tiempos como existan movimientos, contra lo demostrado de que no puede haber dos tiempos; y menos, más. Para ver con claridad las ideas que la dificultad embrolla, comienza el Angélico Doctor recordando que movimiento primero no puede haber más que uno, causa de todos los demás, y es el movimiento del primer móvil. Todo movimiento se deriva, en una forma u otra, de este movimiento del primer móvil. Y por eso, bien se verifique el movimiento en las cosas de fuera, bien en el alma, al percibirlo, se percibe también en consecuencia el movimiento del primer móvil, por medio del cual se producen y se miden todos los otros movimientos. Hay, pues, uno supremo que los produce y los mueve a todos, pero no los destruye con su medida, cuando precisamente le deben el ser dinámicos. Algún lector podrá encontrar obscura esta frase fundamental que en términos del Angélico Doctor diría: Quicumque percipit quemcumque motum, percipit tempus; licet tempus non consequatur nisi unum primum motum, a quo omnes alii causantur et mensurantur 68 . Examinemos el movimiento local que es el más a propósito para investigar la naturaleza del tiempo. Al fin, un movimiento local, el del primer cielo, es la medida de todos los tiempos, el último eslabón de la cadena dinámica de motores y movidos: porque un movimiento cualquiera no basta para medir el tiempo; ha de ser uniforme, no acelerado ni retardado, sino con la uniformidad sublime del primer cielo69 . El movimiento local continuo hace que el tiempo sea continuo, un continuo desfilar de antes y después (prius et posterius), que van dejando su huella en la extensión, o sea en lo continuo, ocupando diferentes posiciones en los distintos instantes. Comparadas estas posiciones con la que actualmente ocupa el cuerpo que se mueve, se dividen en dos zonas, la del antes y la del después. En la denominación de las zonas, aparece la fusión de los conceptos; pero secundum rationem se diferencian muy bien el prius y el posterius del tiempo y de la trayectoria del móvil. Los conocemos a la par; no podemos concebir el uno sin el otro; pero del movimiento destacamos la noción del tiempo cuando distinguimos numé- 68 Es interesantísimo todo el texto, cuya extensión me impide su copia. Véase Phys., lib. IV, c. XI, lect. XVII, núms. 2, 3, 4 (Edit. Leon.). 69«Sed inter alios motus primus est motus localis, qui est a loco in locum secundum aliquam magnitudinem. Primum autem motum consequitur tempus; et ideo ad investigandum de tempore oportet accipere motum secundum locum. . . Non autem tempus mensuratur secundum quantitatem cujuscumque motus, quia tardum movetur secundum paucum spatium in multo tempore; velox autem e converso; sed solum quantitatem primi motus sequitur tempus». Phys., lib. IV, c. XI, lect. 17, núm. 6 (Idem). ricamente el prius y el posterius 70 . En esa distinción numérica está la razón de la medida; y a la distinción numérica llegamos por comparación con el tiempo actual, con el nunc indivisible y fugitivo. En lo cual se ve la inmensa participación que el alma tiene en la génesis y desarrollo de la noción métrica del tiempo. Percibimos juntamente el movimiento y el tiempo; comparamos los movimientos que vemos con el del primer movimiento que es del primer cielo; conocemos y distinguimos el antes y el después de una serie de mutaciones locales o potenciales en general, y entonces nos damos cuenta del tiempo cuando numeramos ese antes y ese después separados por el presente, que es el punto de apoyo del tiempo. «Es evidente, por tanto, que entonces determinamos el tiempo cuando distinguimos en el movimiento una posición y otra, dos cosas separadas por algo intermedio. Porque cuando conocemos dos extremos separados por un medio y el alma dice, como abarcando esos extremos, que hay un antes y un después separados por el ahora, indivisible, entonces afirmamos que el tiempo existe. Si falta alguna de ambas percepciones, se desvanece la idea de tiempo». Quien lea con atención estas expresiones, comprenderá que el factor psicológico es indispensable, y que el entendimiento, realizando verdaderas operaciones métricas y comparativas, a través de largos razonamientos más o menos turbios, llega a la definición del tiempo, que tiene para Santo Tomás un carácter métrico, derivado de relaciones aritméticas conscientes y claras71 .",
+   "en": "Panoramic summary of the Thomistic viewpoints. Pausing a few moments over this admirable book of the Physics, we shall make a summary of its teachings that we shall later expand, when we examine in particular those of greatest interest. The two (Aristotle and the Angelic Doctor) begin by rejecting radically opposed doctrines: one denies the existence of time; the other confuses it with the celestial sphere. It is proved that time does not exist, say the first, because it is composed of what does not exist: on one side the future, which does not yet exist; on the other side the past, the bygone, which also does not exist: Tempus igitur non est aliquid. Think a little—add the second—, and you will see that outside the celestial sphere, as outside time, there is nothing; everything is within the celestial sphere or simply within Heaven, and also within time. Others confused time with movement, and all came to confess that it was a question bristling with shadows. That time surae ut locus et vacuum et tempus. Nam tempus est mensura ipsius motus. . . '. St. Thomas: Com. in Phys., lib. III, lect. I, n. 5 (Leon. Ed.). is something, all things declare; that it is not the heaven or the celestial sphere, is known by anyone who does not wish to confuse the measure with the measured; finally, to identify movement and time is to destroy the differences between the mutations and movements that occur in the same time; it is to make one time be at once slow and fast, because such are the movements of two bodies that move in parallel. . . But if time is not movement, it is something of movement, because when the latter is lacking, the notion of time is lost. When the perception of movement totally disappears through an attack, a deep sleep, through a lethargy (whether extrinsic or intrinsic, such as the succession of images in a dream), time disappears for us. So that when men experience no mutation, or if they experience it but do not know it, they do not notice that time passes; on the other hand, when we become aware of some mutation, we come to feel it and number it, that is, we differentiate it numerically from the rest, then we convince ourselves that time is being made. Let us carefully note the exceptional importance that the psychological coefficient has in the posing of the problem of time, importance revealed in these three phases: that mutations occur in man (quando homines non mutantur); that, besides occurring, they be conscious (tamen latet eos); and that the subject, the man, can numerically differentiate these mutations (id est, numeramus). We arrive by this path of considerations to encircle the concept of time between these two eliminative ideas: quod tempus non sit motus, neque sit sine motu. Let us continue reasoning. Let us recall that we sense movement and time together. When shadows and silence deprive us of the perception of some extrinsic movement, we notice the flow of time, because impressions succeed one another internally: the heartbeats, the murmurs of breathing, the beating of the pulse, the cinematograph of the imagination when we dream, etc. But upon hearing the sound of these words, a disturbing difficulty leaps up here, which is the following: if time is a consequence of the sensible movement that takes place outside the soul, whoever does not perceive said tur tamen latet eos, tunc non videtur eis quod pertranseat aliquod tempus. . . Tunc autem percipimus fieri tempus quando sentimus et determinamus, id est numeramus, motum aut mutationem; manifeste sequitur quod tempus non sit sine motu, neque sine mutatione'. Phys., lib. IV, lect. 16, n. 6 (Leon. Ed.). 67'Et quod tempus sit aliquid motus, per hoc manifestum est quod simul sentimus motum et tempus. Contingit enim quandoque quod percipimus fluxum temporis quamvis nullum motum particularem sensibilem sentiamus. . . Et si nos non patiamur aliquam alterationem in corporibus nostris ab aliquo exteriori agente, nullum motum corporis sensibilis sentiemus; et tamen si fiat aliquis motus in anima nostra, puta secundum successionem cogitationum et imaginationum, subito videtur nobis quod fiat aliquod tempus. Et sic percipiendo quemcumque motum, percipimus tempus, et similiter e converso, cum percipimus tempus, simul percipimus motum'. Phys., lib. IV, lect. 17, n. 2 (Leon. Ed.). movement will not perceive time. And if time is a mere consequence of the movements of the soul, then the composition of movements in things must be verified through the soul; and therefore time will not be something proper to things, but something intentional, intimate, of the soul, like the concepts of genus and species. And if it is a consequence of all kinds of movements, there will be as many times as there are movements, against what has been demonstrated—that there cannot be two times; and even less, more. To see clearly the ideas that the difficulty entangles, the Angelic Doctor begins by recalling that there can be only one first movement, cause of all the rest, and it is the movement of the first mobile. Every movement derives, in one form or another, from this movement of the first mobile. And therefore, whether the movement occurs in things outside, or in the soul, upon perceiving it, one also perceives in consequence the movement of the first mobile, by means of which all other movements are produced and measured. There is, then, one supreme movement that produces and moves them all, but does not destroy them with its measure, when precisely they owe their dynamic being to it. Some reader may find obscure this fundamental phrase which in the terms of the Angelic Doctor would say: Quicumque percipit quemcumque motum, percipit tempus; licet tempus non consequatur nisi unum primum motum, a quo omnes alii causantur et mensurantur. Let us examine the local movement, which is the most appropriate for investigating the nature of time. After all, a local movement, that of the first heaven, is the measure of all times, the last link in the dynamic chain of movers and moved: because any movement whatever is not sufficient to measure time; it must be uniform, neither accelerated nor retarded, but with the sublime uniformity of the first heaven. Continuous local movement makes time continuous, a continuous parade of before and after (prius et posterius), which leave their trace in extension, that is, in the continuous, occupying different positions at different instants. Compared with the position currently occupied by the moving body, these are divided into two zones, that of before and that of after. In the naming of the zones, the fusion of concepts appears; but secundum rationem the prius and posterius of time and of the trajectory of the mobile are very well differentiated. We know them together; we cannot conceive one without the other; but from movement we extract the notion of time when we distinguish numerilib. IV, c. XI, lect. XVII, nn. 2, 3, 4 (Leon. Ed.). 69'Sed inter alios motus primus est motus localis, qui est a loco in locum secundum aliquam magnitudinem. Primum autem motum consequitur tempus; et ideo ad investigandum de tempore oportet accipere motum secundum locum. . . Non autem tempus mensuratur secundum quantitatem cujuscumque motus, quia tardum movetur secundum paucum spatium in multo tempore; velox autem e converso; sed solum quantitatem primi motus sequitur tempus'. Phys., lib. IV, c. XI, lect. 17, n. 6 (Idem). cally the prius and the posterius. In that numerical distinction lies the reason of the measure; and we arrive at the numerical distinction by comparison with the present time, with the indivisible and fugitive nunc. In which one sees the immense participation that the soul has in the genesis and development of the metric notion of time. We perceive movement and time together; we compare the movements we see with that of the first movement which is of the first heaven; we know and distinguish the before and after of a series of local or potential mutations in general, and then we become aware of time when we number that before and that after separated by the present, which is the fulcrum of time. 'It is evident, therefore, that then we determine time when we distinguish in movement one position and another, two things separated by something intermediate. Because when we know two extremes separated by a middle and the soul says, as if embracing those extremes, that there is a before and an after separated by the now, indivisible, then we affirm that time exists. If either of these perceptions is lacking, the idea of time vanishes.' Whoever reads these expressions attentively will understand that the psychological factor is indispensable, and that the intellect, performing true metric and comparative operations, through long reasonings more or less turbid, arrives at the definition of time, which for St. Thomas has a metric character, derived from conscious and clear arithmetical relations.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d2",
+   "from": [
+    10,
+    11
+   ],
+   "k": "p",
+   "pg": "87",
+   "pg_was": "115",
+   "es": "El alma y el tiempo Estas ideas, de máxima importancia para el debate que sostenemos, las repite el Angélico Doctor con frecuencia; pero las robustece con su razonar incontrovertible, al darle ocasión Aristóteles, varias páginas adelante, cuando después de recordar que todas las cosas son movibles aunque estén quietas72 , y que entre el movimiento y el tiempo está la palabra simul (por 70«Et quia in magnitudine est prius et posterius, necesse est quod in motu sit prius et posterius, proportionaliter his, quae sunt ibi, scilicet in magnitudine et in loco. Et per consequens etiam in tempore est prius et posterius; quia motus et tempus ita se habent, quod semper alterum eorum sequitur ad alterum». Phys., lib. IV, c. XI, lect. 17, núm. 7 (Idem). 71«Sic igitur prius et posterius sunt idem subjecto cum motu, sed differunt ratione. . .",
+   "en": "The soul and time. These ideas, of maximum importance for the debate we sustain, the Angelic Doctor repeats frequently; but he strengthens them with his incontrovertible reasoning, when Aristotle gives him occasion, several pages further on, after recalling that all things are movable even though they be at rest, and that between movement and time stands the word simul (for et posterius, proportionaliter his, quae sunt ibi, scilicet in magnitudine et in loco. Et per consequens etiam in tempore est prius et posterius; quia motus et tempus ita se habent, quod semper alterum eorum sequitur ad alterum'. Phys., lib. IV, c. XI, lect. 17, n. 7 (Idem). 71'Sic igitur prius et posterius sunt idem subjecto cum motu, sed differunt ratione. . .",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d3",
+   "from": [
+    12,
+    13,
+    14
+   ],
+   "k": "p",
+   "pg": "87",
+   "pg_was": "115",
+   "es": "Propter hoc enim ostensum est quod tempus sequitur motum, quia simul cognoscimus tempus et motum. . . Manifestum est enim quod tunc esse tempus determinamus, cum accipimus in motu aliud et aliud, et accipimus aliquid medium inter ea. Cum enim intelligimus extrema diversa alicujus medii, et anima dicat illa esse duo nunc, hoc prius, illud posterius, quasi numerando prius et posterius in motu, tunc hoc dicimus esse tempus. . . ». Santo Tomás: Com. Phys., lib. IV, c. XI, lect. 17, núm. 9 (Ed. Leon.). 72«Non omne quod non movetur quiescit; sed quiescens est privatum motu quod tamen aptum natum est moveri. . . Et sic patet quod esse quiescentis est esse rei mobilis». Phys., lib. IV, c. XII, lect. 20, núm. 9 la razón que más adelante ampliaremos), la cual los ata como una cadena física y aun metafísica, se plantea francamente la cuestión, despuntada en otras ocasiones, por estas palabras: «alguno seguramente se preguntará como dudando: si no hubiera alma, ¿existiría el tiempo?»73 . Estas vacilaciones del preguntón dudoso las recoge Santo Tomás en su Comentario encauzándolas hacia la Metafísica, cuando quiere establecer las relaciones entre el tiempo y el alma (quomodo tempus se habet ad animam), pues a este problema difícil y complicado viene a desembocar la pregunta: Est ergo dubitatio, utrum non existente anima, esset tempus, aut non. Pero Santo Tomás aclara los conceptos maravillosamente, partiendo de una objeción que deja de ser tal. El tiempo, en resumidas cuentas, es un número que nos sirve de medida del movimiento. El número no se concibe sin alguien que pueda numerar, pues lo que es potencialmente numerable se convierte en numerado actual (si cabe el pleonasmo). Si no hay alguien que numere, nada es numerable, porque hay una relación formal entre numerar y alguien que numere. Quien puede numerar sólo es el alma; y entre sus potencias, el entendimiento: porque numerar una cantidad es compararla con otra que se toma por unidad de medida, y todo lo que sea comparar es propio de la razón. De lo cual se infiere que el tiempo no puede existir sin el alma racional que lo numere. Convengamos en que alguna relación hay entre el alma y el tiempo, y esforcémonos en fijar los límites de esta relación. ¿Hay cosas numeradas? Pues ya existe fundamentalmente el número, porque eso es el número: un conjunto de cosas que se numeran. Sólo hay un entendimiento, y es el divino, de quien depende el ser de las cosas, como el efecto depende de la causa. Del entendimiento humano, de ninguna manera dependen las cosas en cuanto a su ser. Ahora bien: por ser la numeración de que hablamos un acto exclusivo del alma racional, depende totalmente de ella. Por otra parte, el movimiento numerado y medido por el tiempo, no tiene un ser fijo en las cosas, algo esencialmente actual, porque su naturaleza consiste en el tránsito constante de la potencia al acto. Sólo hay un «algo» indivisible del movimiento que es la división del movimiento, el correspondiente al nunc, al ahora de fluir perenne. La medida de ese movimiento no tendrá realidad fuera del alma, sino en lo tocante a ese ser indivisible. La totalidad del tiempo en que numéricamente se distingue el antes y el después, cercanos ambos del ahora cuanto queramos, sólo existe en el alma, capaz de abarcarlos y distinguirlos. Sucede lo mismo con el movimiento, que en su totalidad es fruto de la consideración intelectual. Tiempo y movimiento tienen, fuera del alma, un ser imperfecto; dentro del alma existen con perfección. La realidad externa es el fundamento en que apoya su construcción aritmética el alma racional,",
+   "en": "Propter hoc enim ostensum est quod tempus sequitur motum, quia simul cognoscimus tempus et motum. . . Manifestum est enim quod tunc esse tempus determinamus, cum accipimus in motu aliud et aliud, et accipimus aliquid medium inter ea. Cum enim intelligimus extrema diversa alicujus medii, et anima dicat illa esse duo nunc, hoc prius, illud posterius, quasi numerando prius et posterius in motu, tunc hoc dicimus esse tempus. . . '. St. Thomas: Com. Phys., lib. IV, c. XI, lect. 17, n. 9 (Leon. Ed.). 72'Non omne quod non movetur quiescit; sed quiescens est privatum motu quod tamen aptum natum est moveri. . . Et sic patet quod esse quiescentis est esse rei mobilis'. Phys., lib. IV, c. XII, lect. 20, n. 9. the reason which we shall amplify further on), which binds them like a physical and even metaphysical chain, the question is frankly posed, touched upon on other occasions, in these words: 'someone will surely ask as if doubting: if there were no soul, would time exist?' These hesitations of the doubting questioner are gathered by St. Thomas in his Commentary, channelling them toward Metaphysics, when he wishes to establish the relations between time and the soul (quomodo tempus se habet ad animam), for it is to this difficult and complicated problem that the question leads: Est ergo dubitatio, utrum non existente anima, esset tempus, aut non. But St. Thomas clarifies the concepts marvellously, starting from an objection that ceases to be one. Time, in short, is a number that serves us as the measure of movement. Number cannot be conceived without someone who can number, for what is potentially numerable is converted into actually numbered (if the pleonasm be permitted). If there is no one to number, nothing is numerable, because there is a formal relation between numbering and someone who numbers. Whoever can number is only the soul; and among its powers, the intellect: because to number a quantity is to compare it with another that is taken as the unit of measure, and all that involves comparing is proper to reason. From which it is inferred that time cannot exist without the rational soul that numbers it. Let us agree that there is some relation between the soul and time, and let us strive to fix the limits of this relation. Are there numbered things? Then number already exists fundamentally, because that is what number is: a set of things that are numbered. There is only one intellect, and it is the divine, on which the being of things depends, as the effect depends on the cause. On the human intellect, in no way do things depend as to their being. Now then: since the numbering of which we speak is an act exclusive to the rational soul, it depends totally upon it. On the other hand, the movement numbered and measured by time does not have a fixed being in things, something essentially actual, because its nature consists in the constant transition from potency to act. There is only a certain indivisible 'something' of movement which is the division of movement, corresponding to the nunc, to the now of perpetual flow. The measure of that movement will have no reality outside the soul, except insofar as that indivisible being is concerned. The totality of time in which the before and after are numerically distinguished, both as close to the now as we wish, exists only in the soul, capable of embracing and distinguishing them. The same happens with movement, which in its totality is the fruit of intellectual consideration. Time and movement have, outside the soul, an imperfect being; within the soul they exist with perfection. The external reality is the foundation upon which the rational soul supports its arithmetical construction,",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d4",
+   "from": [
+    15
+   ],
+   "k": "p",
+   "pg": "115",
+   "pg_was": null,
+   "es": "73 Πότερον δὲ μὴ οὔσης τῆς ψυχῆς εἴη ἂν ὁ χρόνος ἢ οὔ, ἀπορήσειεν ἄν τις. Phys.,",
+   "en": "73 Πότερον δὲ μὴ οὔσης τῆς ψυχῆς εἴη ἂν ὁ χρόνος ἢ οὔ, ἀπορήσειεν ἄν τις. Phys.,",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d5",
+   "from": [
+    16
+   ],
+   "k": "fn",
+   "pg": "115",
+   "pg_was": null,
+   "es": "lib. IV, c. XIV, text. 131.",
+   "en": "lib. IV, c. XIV, text. 131.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d6",
+   "from": [
+    17
+   ],
+   "k": "p",
+   "pg": "88",
+   "pg_was": "115",
+   "es": "la que compara lo pasado con lo futuro; la que guarda en su memoria las huellas de aquellos ahoras que van entrando en la franja del antes y barrunta o prevé lo que será después; la que analiza y compara y relaciona y deduce, operaciones todas que exigen una buena medida. . . Nueva y hermosa aplicación de la doctrina metafísica de los universales74 .",
+   "en": "which compares the past with the future; which keeps in its memory the traces of those nows that enter the fringe of before and anticipates or foresees what will be after; which analyses and compares and relates and deduces, all operations that require a good measure. . . A new and beautiful application of the metaphysical doctrine of universals.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d7",
+   "from": [
+    18,
+    19,
+    20,
+    21
+   ],
+   "k": "p",
+   "pg": "89",
+   "pg_was": "114",
+   "es": "El tiempo y el movimiento son conceptos recíprocos Examinemos ahora la realidad fundamental en que nuestro entendimiento se apoya para extraer la idea general de tiempo. Como consecuencia de la definición numerus et mensura motus secundum prius et posterius 75 , nadie habrá que ponga en tela de juicio la reciprocidad que enlaza ambos conceptos: movimiento y tiempo. Por el uno venimos a conocer el otro, sea cualquiera el punto de partida, aunque entre los dos hay la relación de sujeto y accidente76 ; por lo tanto, la reciprocidad de que hablamos es meramente cognoscitiva. Existe, en efecto, perfecta semejanza entre el movimiento y su medida el tiempo, como existe entre un número y las cosas numeradas, la magnitud y su medida. La cantidad de uno se conoce por la cantidad de otro, porque el tiempo es el número y la medida del movimiento; así, por la medida conocemos lo medido, y el tiempo que emplea un móvil en recorrer un espacio, nos basta para conocer el movimiento que lleva. A veces conocemos el tiempo que tarda por el movimiento, si tenemos a la mano una medida cierta y segura del movimiento y lo podemos comparar con ella. Desde luego que para esta comparación de movimientos que nos llevará al conocimiento del tiempo, necesitan ambos tener algo de común: ser, por ejemplo, uniformes; o si son acelerados, que haya proporcionalidad 74«Ad evidentiam hujus solutionis considerandum est quod, positis rebus numeratis, necesse est poni numerum. Unde sicut res numeratae dependent a numerante, ita et numerus earum. Esse autem rerum numeratarum non dependet ab intellectu, nisi sit aliquis intellectus qui sit causa earum, sicut est intellectus divinus: non autem dependet ab intellectu animae. Unde nec numerus rerum ab intellectu animae dependet: sed solum ipsa numeratio, quae est actus animae, ab intellectu animae dependet. . . Si ergo motus haberet esse fixum in rebus, sicut lapis vel equus, posset absolute dici quod sicut etiam anima non existente est numerus lapidum, ita etiam anima non existente esset numerus motus, qui est tempus. Sed motus non habet esse fixum in rebus, nec aliquid actu invenitur in rebus de motu nisi quoddam indivisibile motus, quod est motus divisio: sed totalitas motus accipitur per considerationem animae, comparantis priorem dispositionem mobilis ad posteriorem. Sic igitur et tempus non habet esse extra animam, nisi secundum suum indivisibile: ipsa autem totalitas temporis accipitur per ordinationem animae numerantis prius et posterius in motu. . . ». Com. in Phys., lib. IV, c. XIV, lect. 23, núm. 5. (Cfr. lect. 17, núm. 2 et seqq.). 75 Cfr. Phys., lib. IV, lect. 16 et 17; lib. VIII, lect. 8, núms. 9, 10 et passim. 76«Tempus habet esse per motum, sicut accidens per subjectum». S. Thom.: Opusc. 36, cap. 1.◦ entre los valores de las aceleraciones. La proporción será entonces",
+   "en": "Time and movement are reciprocal concepts. Let us now examine the fundamental reality upon which our understanding relies to extract the general idea of time. As a consequence of the definition numerus et mensura motus secundum prius et posterius, no one will question the reciprocity that links both concepts: movement and time. By one we come to know the other, whatever the starting point, although between the two there is the relation of subject and accident; therefore, the reciprocity of which we speak is merely cognitive. There exists, indeed, a perfect resemblance between movement and its measure, time, as there exists between a number and the things numbered, between magnitude and its measure. The quantity of one is known by the quantity of the other, because time is the number and measure of movement; thus, by the measure we know the measured, and the time a mobile takes to traverse a space suffices for us to know the movement it carries. Sometimes we know the time it takes by the movement, if we have at hand a certain and sure measure of the movement and can compare it therewith. Of course, for this comparison of movements that will lead us to the knowledge of time, both need to have something in common: to be, for example, uniform; or if they are accelerated, that there be proportionality necesse est poni numerum. Unde sicut res numeratae dependent a numerante, ita et numerus earum. Esse autem rerum numeratarum non dependet ab intellectu, nisi sit aliquis intellectus qui sit causa earum, sicut est intellectus divinus: non autem dependet ab intellectu animae. Unde nec numerus rerum ab intellectu animae dependet: sed solum ipsa numeratio, quae est actus animae, ab intellectu animae dependet. . . Si ergo motus haberet esse fixum in rebus, sicut lapis vel equus, posset absolute dici quod sicut etiam anima non existente est numerus lapidum, ita etiam anima non existente esset numerus motus, qui est tempus. Sed motus non habet esse fixum in rebus, nec aliquid actu invenitur in rebus de motu nisi quoddam indivisibile motus, quod est motus divisio: sed totalitas motus accipitur per considerationem animae, comparantis priorem dispositionem mobilis ad posteriorem. Sic igitur et tempus non habet esse extra animam, nisi secundum suum indivisibile: ipsa autem totalitas temporis accipitur per ordinationem animae numerantis prius et posterius in motu. . . '. Com. in Phys., lib. IV, c. XIV, lect. 23, n. 5. (Cf. lect. 17, n. 2 et seqq.). 75 Cf. Phys., lib. IV, lect. 16 et 17; lib. VIII, lect. 8, nn. 9, 10 et passim. 76'Tempus habet esse per motum, sicut accidens per subjectum'. S. Thom.: Opusc. 36, cap. 1. between the values of the accelerations. The proportion will then be",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "delete_junk",
+     "who": "agent",
+     "why": "a short fragment, probably a running head or page number: delete it if the scan confirms"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d8",
+   "from": [
+    22,
+    23
+   ],
+   "k": "p",
+   "pg": "115",
+   "pg_was": null,
+   "es": "M1   m =              (a1 ) T1   t en que hacemos t = 1 y m se convierte en valor de la razón77 . De donde se infiere: M1 T1 =              (a). m Aunque es tan sencillo este razonamiento, lo podemos concretar a un caso, para verlo mejor. Si en el trayecto de Valencia a La Encina veo un tren de mercancías, cuyo movimiento, que supongo uniforme, sin parada en las estaciones intermedias, es de 25 km. por hora (valor de su velocidad), deduzco que tardará en llegar 4 horas y 30 minutos. Si veo un exprés que a simple vista vuela ante mis ojos, deduciré que por correr más tarda menos; si lleva 50 km. por hora, tardará exactamente la mitad de tiempo. En la sencillísima proporción de arriba (a1 ) se ven estos corolarios, que, por otra parte, son intuitivos78 .",
+   "en": "M1   m =              (a1 ) T1   t in which we set t = 1 and m becomes the value of the ratio. Whence it is inferred: M1 T1 = (a). m Although this reasoning is so simple, we can apply it to a case, to see it better. If on the route from Valencia to La Encina I see a freight train, whose movement, which I suppose uniform, without stopping at intermediate stations, is 25 km. per hour (the value of its velocity), I deduce that it will take 4 hours and 30 minutes. If I see an express which to the naked eye flies before my eyes, I shall deduce that by running faster it takes less; if it goes 50 km. per hour, it will take exactly half the time. In the simplest proportion above (a1) these corollaries are seen, which, moreover, are intuitive.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d9",
+   "from": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+   ],
+   "k": "p",
+   "pg": "90",
+   "pg_was": "116",
+   "es": "El tiempo mide la existencia de las cosas Además de este movimiento local, que viene a ser el más intuitivo para conocer el tiempo, como dejamos indicado, hay la serie de mutaciones íntimas y extrínsecas que constituyen la vida, la duración de las cosas mudables. Bajo este aspecto, es el tiempo la medida de la existencia de un ser entre el momento de su aparición, que es el prius-límite, hasta el instante de su desaparición, que es el límite posterior79 . Por cierto que no se atribuye el principio de las cosas al tiempo, como se le atribuye su destrucción. El tiempo acaba con las cosas y las convierte en polvo. Maneras poéticas de hablar que sólo indican la ignorancia que tenemos de 77 Cfr. Comm. in Phys., lib. VI, c. II, lect. 3; lib. VIII, c. X, lect. 21, núm. 4. 78«Sicut motum cognoscimus tempore ita et tempus motu: et hoc primo ex ratione numeri et numerati; secundo ex similitudine magnitudinis et motus. Oportet enim accipere quantitatem unius secundum quantitatem alterius. Quod enim tempus determinat motum, ex hoc contingit, quia est numerus ipsius; sed e converso motus determinat tempus quoad nos. Percipimus enim interdum quantitatem temporis ex motu, utpote cum dicimus tempus esse multum vel paucum secundum mensuram motus nobis certam: quia et ipsum numerum, aliquando per numerabilia cognoscimus, et e converso. . . Non enim sciremus quot sunt milliaria nisi sciremus quid sit milliare. Et similiter est in tempore et motu. Quia cum est nobis certa quantitas temporis, quantitas autem motus ignota, tunc tempore mensuramus motum; e converso autem, quando motus est notus et tempus ignotum». Phys., lib. IV, c. XII, lect. 20, núm. 6. 79«Dicit ergo (Aristóteles) aeternum saeculum uniuscujusque rei vocatur finis, id est mensura quaedam terminans quae continet tempus vitae cujuslibet rei, ita quod nihil de tempore vitae quae est alicujus rei secundum naturam est extra illum finem vel mensuram». De Coelo et Mundo, lib. I, c. IX, lect. 21, núm. 9. las causas provocadoras del envejecimiento de las cosas, cuyo nacer brilla con la acción de su causa eficiente visible o perceptible, y cuyo desgaste es producido por una causa misteriosa e ignorada, y nosotros lo atribuímos al tiempo80 . Por esto no sólo mide el tiempo el movimiento de las cosas, sino también su ser o duración. En las cosas inmóviles es el tiempo medida de su ser, si de tal forma son inmóviles que no varían de lugar, como el peñasco de una montaña; si tienen mutaciones internas, continuadas y variables, el tiempo las medirá; y si, finalmente, varían de lugar, como en el hombre que se mueve, el tiempo medirá esas mutaciones locales, aunque no se verifiquen con regularidad81 . Y así como la duración de las cosas se desenvuelve dentro de ciertos límites, aunque sean tan dilatados como la duración del átomo de Uranium, que se valúa por 55.000.000.000 de años82 , así también hay un tiempo máximo y mínimo para cada una de las acciones o movimientos de cada ser: fuera de esos límites, la acción es imposible. Si el tiempo es muy pequeño, la acción de tal ser no puede realizarse; si es muy grande, tampoco. En una centésima de segundo el hombre no da un paso, y la luz recorre tres km.; pero por mucho tiempo que necesite un hombre para menearse, aunque ande con pies de plomo, como suele decirse, en media hora dará más de un paso. Por poco que ande un tren, va más de prisa que un caracol que se quiera pasear por el rail brillante83 . De todo lo cual se infiere que, además del tiempo como medida del movimiento, y especialmente del movimiento local, existe el tiempo como duración del ser y el tiempo límite de su acción, derivada de su naturaleza intrínseca. Por lo cual es camino, el movimiento, para llegar a conocer las cosas, dividiéndolas en finitas e infinitas84 , y dentro de cada categoría, 80«In generatione autem semper est generans manifestum, quia nihil a seipso generatur: et ideo generatio non attribuitur tempori, sicut corruptio. Non tamen corruptio sic attribuitur tempori quod tempus faciat ipsam: sed quia fit in tempore, et corrumpens latet». Phys., lib. IV, c. XIV, lect. 23, núm. 3. 81«Motus enim mensuratur tempore et secundum illud quod est, et secundum suam durationem sive secundum esse suum. Res autem aliae, utpote homo aut lapis, mensurantur tempore secundum suum esse sive secundum suam durationem, prout habent esse transmutabile: secundum autem id quod sunt, non mensurantur tempore, sed magis eis respondet nunc temporis». Phys., lib. IV, c. XIV, lect. 22, núm. 3. 82 Curie, Traité de Radio-Activité, t. II, c. XVI, núm. 211. 83«Quilibet enim motus vel actio habet determinatum tempus, quod non transcendit: quamvis enim tempus sit divisibile in infinitum, non tamen est possibile citharizare vel ambulare in quocumque tempore; sed quilibet actus habet determinatum minimum tempus, quod non excedit velocitate, ut scilicet in minore tempore perficiatur. . . Sicut enim est minimum tempus alicujus actionis, ita et maximum in quo peragitur». De Coelo et Mundo, lib. II, c. VII, lect. 9, núm. 6. 84«Demonstratum est autem in VI Phys., quod tempus et motus et mobile consequuntur se invicem in hoc quod est esse finitum et infinitum. Unde si tempus mensurans incessum sive motum, est finitum et habens principium, necesse est quod motus sit finitus et quod habeat principium, et quod etiam magnitudo mota sit finita et habens según la índole específica de sus mutaciones intrínsecas.",
+   "en": "Time measures the existence of things. Besides this local movement, which comes to be the most intuitive for knowing time, as we have indicated, there is the series of intimate and extrinsic mutations that constitute life, the duration of mutable things. Under this aspect, time is the measure of the existence of a being between the moment of its appearance, which is the prius-limit, until the instant of its disappearance, which is the posterior limit. It is certain that the beginning of things is not attributed to time, as their destruction is. Time finishes things and turns them to dust. Poetic ways of speaking that only indicate the ignorance we have of numeri et numerati; secundo ex similitudine magnitudinis et motus. Oportet enim accipere quantitatem unius secundum quantitatem alterius. Quod enim tempus determinat motum, ex hoc contingit, quia est numerus ipsius; sed e converso motus determinat tempus quoad nos. Percipimus enim interdum quantitatem temporis ex motu, utpote cum dicimus tempus esse multum vel paucum secundum mensuram motus nobis certam: quia et ipsum numerum, aliquando per numerabilia cognoscimus, et e converso. . . Non enim sciremus quot sunt milliaria nisi sciremus quid sit milliare. Et similiter est in tempore et motu. Quia cum est nobis certa quantitas temporis, quantitas autem motus ignota, tunc tempore mensuramus motum; e converso autem, quando motus est notus et tempus ignotum'. Phys., lib. IV, c. XII, lect. 20, n. 6. 79'Dicit ergo (Aristóteles) aeternum saeculum uniuscujusque rei vocatur finis, id est mensura quaedam terminans quae continet tempus vitae cujuslibet rei, ita quod nihil de tempore vitae quae est alicujus rei secundum naturam est extra illum finem vel mensuram'. De Coelo et Mundo, lib. I, c. IX, lect. 21, n. 9. the provocative causes of the aging of things, whose birth shines with the action of their visible or perceptible efficient cause, and whose wearing away is produced by a mysterious and unknown cause, and we attribute it to time. For this reason time not only measures the movement of things, but also their being or duration. In immovable things, time is the measure of their being, if they are immovable in such a way that they do not change place, like the boulder of a mountain; if they have internal, continued and variable mutations, time will measure them; and if, finally, they change place, as in a man who moves, time will measure those local mutations, even if they do not occur with regularity. And just as the duration of things unfolds within certain limits, even if they be as vast as the duration of the Uranium atom, which is valued at 55,000,000,000 years, so also there is a maximum and minimum time for each of the actions or movements of each being: outside those limits, the action is impossible. If the time is very small, the action of such a being cannot be carried out; if it is very large, neither. In one hundredth of a second a man does not take a step, and light traverses three km.; but however much time a man needs to stir himself, even if he walks with leaden feet, as the saying goes, in half an hour he will take more than one step. However little a train moves, it goes faster than a snail that might wish to stroll along the shining rail. From all of which it is inferred that, besides time as the measure of movement, and especially of local movement, there exists time as the duration of being and the time-limit of its action, derived from its intrinsic nature. For which reason movement is a path to arriving at knowledge of things, dividing them into finite and infinite, and within each category, et ideo generatio non attribuitur tempori, sicut corruptio. Non tamen corruptio sic attribuitur tempori quod tempus faciat ipsam: sed quia fit in tempore, et corrumpens latet'. Phys., lib. IV, c. XIV, lect. 23, n. 3. 81'Motus enim mensuratur tempore et secundum illud quod est, et secundum suam durationem sive secundum esse suum. Res autem aliae, utpote homo aut lapis, mensurantur tempore secundum suum esse sive secundum suam durationem, prout habent esse transmutabile: secundum autem id quod sunt, non mensurantur tempore, sed magis eis respondet nunc temporis'. Phys., lib. IV, c. XIV, lect. 22, n. 3. 82 Curie, Traité de Radio-Activité, t. II, c. XVI, n. 211. 83'Quilibet enim motus vel actio habet determinatum tempus, quod non transcendit: quamvis enim tempus sit divisibile in infinitum, non tamen est possibile citharizare vel ambulare in quocumque tempore; sed quilibet actus habet determinatum minimum tempus, quod non excedit velocitate, ut scilicet in minore tempore perficiatur. . . Sicut enim est minimum tempus alicujus actionis, ita et maximum in quo peragitur'. De Coelo et Mundo, lib. II, c. VII, lect. 9, n. 6. 84'Demonstratum est autem in VI Phys., quod tempus et motus et mobile consequuntur se invicem in hoc quod est esse finitum et infinitum. Unde si tempus mensurans incessum sive motum, est finitum et habens principium, necesse est quod motus sit finitus et quod habeat principium, et quod etiam magnitudo mota sit finita et habens according to the specific character of their intrinsic mutations.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d10",
+   "from": [
+    33
+   ],
+   "k": "p",
+   "pg": "91",
+   "pg_was": "120",
+   "es": "El tiempo intrínseco de los seres y el tiempo extrínseco Ya se advierte en las consideraciones que acabamos de referir el boceto de una doctrina que desarrolla ampliamente el Angélico Doctor, cuando plantea una cuestión de harmonía entre Orígenes y Dionisio, a propósito de las substancias espirituales. La pregunta en seco es la siguiente: ¿Hay un tiempo, o muchos tiempos? Algunos filósofos—recuerda en su argumentación Santo Tomás—defienden que el tiempo es uno, el que domina en todas las cosas sometidas a él. Estos señores se fundan en que el tiempo es el número del movimiento, según Aristóteles, y el número es uno solo que sirve en cantidades diferentes para numerar todos los seres. Esta razón— dice el Angélico—es insuficiente, porque el tiempo no es número, si se hace abstracción de las cosas numerables o numeradas; y así no tiene existencia sino en los seres numerados, o sea concretos; fuera de ellos no existe. Y como el número que existe en el ser numerado no es el mismo para todos, sino que cada cual tiene el suyo, resulta que lo mismo sucederá con el tiempo. Si quiere buscarse unidad, hay que referirse al primer movimiento que, como abarca todos los movimientos, encierra bajo sí todos los tiempos. Y por eso los tiempos de todos los movimientos pueden referirse a él como a única medida exterior85 , que no es causa de ellos, sino más sencillo que los otros movimientos, y por eso los puede en cierta manera medir (Ibid., ad 4.um ).",
+   "en": "The intrinsic time of beings and the extrinsic time. One already perceives in the considerations we have just referred to the sketch of a doctrine that the Angelic Doctor develops extensively, when he poses a question of harmony between Origen and Dionysius, regarding spiritual substances. The bare question is the following: Is there one time, or many times? Some philosophers—St. Thomas recalls in his argumentation—maintain that time is one, the one that dominates all things subject to it. These gentlemen base themselves on the fact that time is the number of movement, according to Aristotle, and number is one alone that serves in different quantities to number all beings. This reason—says the Angelic Doctor—is insufficient, because time is not number if one abstracts from the numerable or numbered things; and thus it has no existence except in numbered, that is, concrete beings; outside them it does not exist. And since the number that exists in the numbered being is not the same for all, but each has its own, it follows that the same will happen with time. If one wishes to seek unity, one must refer to the first movement which, as it embraces all movements, encloses under itself all times. And therefore the times of all movements can be referred to it as to a single exterior measure, which is not their cause, but simpler than the other movements, and for that reason can in a certain manner measure them (Ibid., ad 4um).",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d11",
+   "from": [
+    34
+   ],
+   "k": "h",
+   "pg": "120",
+   "pg_was": null,
+   "es": "* *       *",
+   "en": "* *       *",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d12",
+   "from": [
+    35,
+    36,
+    37,
+    38
+   ],
+   "k": "p",
+   "pg": "92",
+   "pg_was": "121",
+   "es": "Esta misma cuestión la estudió nuestro Angélico Maestro desde otro punto de vista, no ciertamente desconocido de la Suma86 , pero explorado principium. Et sicut hoc dicimus in motu coeli, similiter oportet se habere in aliis motibus et mobilibus». De Coelo et Mundo, lib. I, lect. X, núm. 1 (Edit. Leon.). 85«Dicunt autem esse unum tempus omnium temporalium propter hoc quod est unus numerus omnium numeratorum; cum tempus sit numerus secundum Philosophum (Phys., lib. IV, tex. 101). Sed hoc non sufficit, quia tempus non est numerus, ut abstractus extra numeratum, sed ut in numerato existens. . . Numerus autem in numerato existens non est idem omnium, sed diversus diversorum. . . Est ergo vera ratio unitatis temporis, unitas primi motus, secundum quem cum sit simplicissimus, omnes alii mensurantur, ut dicitur in Metaph. (lib. X, tex. 15). Sic ergo tempus ad illum motum comparatur non solum ut mensura ad mensuratum sed etiam ut accidens ad subjectum; et sic ab eo recipit unitatem». Summ. Theol., Pars I, q. X, a. 6, c. 86 Cfr. Summ. Theol., I. Pars, qu. X, a. 5, ad 1. Véase también este texto expresivo: «Sed istud tempus (angelicum). . . non est idem cum tempore quod mensurat motum coeli et quo mensurantur et commensurantur omnia corporalia quae habent mutabilitatem ex motu coeli». Summ. Theol., qu. LIII, a. 3. con mayor detenimiento en un rincón de los Quodlibetos. Pregúntase allí si el tiempo que mide los movimientos angélicos y los de las criaturas llamadas por antonomasia temporales, es el mismo tiempo. Motiva la pregunta el hecho de que ni San Agustín ni filósofo alguno se hayan preocupado de distinguirlos; y se funda la respuesta en esta sentencia del Doctor de Hipona que es una maravilla: Tempus non fuisset, nisi creatura fieret quae aliquid aliqua motione mutaret: cujus mutationis cum aliud atque aliud, quae simul esse non possunt cedit atque succedit, sequitur tempus 87 . Por otra parte, debe recordarse el principio del Estagirita en que se establece un paralelismo perfecto entre ambos estudios, el del tiempo y el del movimiento: Oportet loqui de tempore secundum rationem motus; nam tempus est numerus motus secundum prius et posterius 88 . De donde se sigue que todos los movimientos capaces de ser medidos por una sola medida común, tienen un tiempo, el común a todos. Si no pueden ser medidos por una medida, no tendrán el mismo tiempo. Esto sólo es por definición, la cual se cumple cuando se trata de movimientos del mismo género, por ejemplo, movimientos espaciales continuos. Debiéndose notar que, si la cifra indicadora del movimiento parece cantidad discreta, pero como la unidad de esa cantidad es continua, también lo es el número que de ella nace. Por eso llama Santo Tomás al tiempo número concreto (numerus numeratus), debiéndose poner a continuación de la cifra la especie de la unidad de referencia, como cuatro horas, seis minutos, etc.89 . En la naturaleza, todos los movimientos continuos tienen una medida común, que es el movimiento del primer cielo, sencillísimo, regular y velocísimo que abarca todos los movimientos, como el móvil contiene todos los cielos. En los ángeles no hay continuidad de movimientos, ni son espaciales por regla general, ni a la manera común: a través del tiempo se mueve el espíritu—viene a decir el propio San Agustín—, recordando lo que había olvidado, aprendiendo lo que desconocía o queriendo lo que antes no amaba. No hay continuidad; nada tiene que ver el tiempo de los espíritus con el que fluye del continuo moverse las criaturas materiales90 .",
+   "en": "This same question was studied by our Angelic Master from another point of view, certainly not unknown to the Summa, but explored principium. Et sicut hoc dicimus in motu coeli, similiter oportet se habere in aliis motibus et mobilibus». De Coelo et Mundo, lib. I, lect. X, n. 1 (Leon. ed.). unus numerus omnium numeratorum; cum tempus sit numerus secundum Philosophum (Phys., lib. IV, tex. 101). Sed hoc non sufficit, quia tempus non est numerus, ut abstractus extra numeratum, sed ut in numerato existens. . . Numerus autem in numerato existens non est idem omnium, sed diversus diversorum. . . Est ergo vera ratio unitatis temporis, unitas primi motus, secundum quem cum sit simplicissimus, omnes alii mensurantur, ut dicitur in Metaph. (lib. X, tex. 15). Sic ergo tempus ad illum motum comparatur non solum ut mensura ad mensuratum sed etiam ut accidens ad subjectum; et sic ab eo recipit unitatem'. Summ. Theol., Pars I, q. X, a. 6, c. 86 Cf. Summ. Theol., I. Pars, qu. X, a. 5, ad 1. See also this expressive text: 'Sed istud tempus (angelicum). . . non est idem cum tempore quod mensurat motum coeli et quo mensurantur et commensurantur omnia corporalia quae habent mutabilitatem ex motu coeli'. Summ. Theol., qu. LIII, a. 3. with greater care in a corner of the Quodlibets. The question posed there is whether the time that measures angelic movements and those of creatures called par excellence temporal, is the same time. The question is prompted by the fact that neither St. Augustine nor any philosopher has troubled to distinguish them; and the response is grounded in this sentence of the Doctor of Hippo which is a marvel: Tempus non fuisset, nisi creatura fieret quae aliquid aliqua motione mutaret: cujus mutationis cum aliud atque aliud, quae simul esse non possunt cedit atque succedit, sequitur tempus. On the other hand, one must recall the principle of the Stagirite in which a perfect parallelism is established between both studies, that of time and that of movement: Oportet loqui de tempore secundum rationem motus; nam tempus est numerus motus secundum prius et posterius. From which it follows that all movements capable of being measured by a single common measure have one time, common to all. If they cannot be measured by one measure, they will not have the same time. This is only by definition, which is fulfilled when dealing with movements of the same genus, for example, continuous spatial movements. It should be noted that, if the indicating figure of the movement seems a discrete quantity, since the unit of that quantity is continuous, so too is the number that arises from it. For this reason St. Thomas calls time a concrete number (numerus numeratus), and after the figure the species of the reference unit must be placed, such as four hours, six minutes, etc. In nature, all continuous movements have a common measure, which is the movement of the first heaven, simplest, regular and swiftest, which embraces all movements, just as the mobile contains all the heavens. In the angels there is no continuity of movements, nor are they spatial as a general rule, nor in the common manner: through time the spirit moves—St. Augustine himself comes to say—remembering what it had forgotten, learning what it did not know, or willing what it previously did not love. There is no continuity; the time of spirits has nothing to do with that which flows from the continuous movement of material creatures.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d13",
+   "from": [
+    39
+   ],
+   "k": "fn",
+   "pg": "122",
+   "pg_was": null,
+   "es": "87 In lib. XI De Civitate Dei. 88IV Phys., Text. com. 97. 89«Tempus. . . est numerus numeratus, quia ipse numerus prioris et posterioris in",
+   "en": "87 In lib. XI De Civitate Dei. 88 IV Phys., Text. com. 97. 89'Tempus. . . est numerus numeratus, quia ipse numerus prioris et posterioris in",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d14",
+   "from": [
+    40,
+    41
+   ],
+   "k": "p",
+   "pg": "123",
+   "pg_was": null,
+   "es": "motu tempus dicitur». Santo Tomás: Com. in Phys., lib. IV, c. XI, lect. 17, núm. 11. 90 Resumen doctrinal: «Omnia tempora quae possunt mensurari una mensura, habent unum tempus; si qui vero motus sunt qui non possunt una mensura mensurari necesse est quod eorum sit diversum tempus. Cum autem mensura sit homogenea mensurato, ut dicitur in lib. X Metaphys. (tex. comm. 4); manifestum est quod omnia quae sunt unius generis, possunt habere unam mensuram communem non autem quae sunt generum diversorum. Omnes autem motus continui conveniunt in uno genere, in quantum sunt commensurabiles, et ideo possunt habere unam mensuram communem; mensurantur enim omnes simplicissimo motu primi coeli: unde omnium continuorum motuum potest esse unum tempus commune. . . etc.» (Quodlib. II, q. III, art. 5)",
+   "en": "motu tempus dicitur'. St. Thomas: Com. in Phys., lib. IV, c. XI, lect. 17, n. 11. 90 Doctrinal summary: 'Omnia tempora quae possunt mensurari una mensura, habent unum tempus; si qui vero motus sunt qui non possunt una mensura mensurari necesse est quod eorum sit diversum tempus. Cum autem mensura sit homogenea mensurato, ut dicitur in lib. X Metaphys. (tex. comm. 4); manifestum est quod omnia quae sunt unius generis, possunt habere unam mensuram communem non autem quae sunt generum diversorum. Omnes autem motus continui conveniunt in uno genere, in quantum sunt commensurabiles, et ideo possunt habere unam mensuram communem; mensurantur enim omnes simplicissimo motu primi coeli: unde omnium continuorum motuum potest esse unum tempus commune. . . etc.' (Quodlib. II, q. III, art. 5).",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d15",
+   "from": [
+    42
+   ],
+   "k": "h",
+   "pg": "123",
+   "pg_was": null,
+   "es": "* *       *",
+   "en": "* *       *",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d16",
+   "from": [
+    43,
+    44,
+    45,
+    46
+   ],
+   "k": "p",
+   "pg": "93",
+   "pg_was": "124",
+   "es": "Para éstas existe un tiempo común a todas y extrínseco a ellas, que es el tiempo que mide el movimiento regular y uniforme del primer cielo, pues únicamente ese tiempo tiene los caracteres de uniformidad, regularidad absoluta y suma sencillez que se precisan para la medida-tipo91 ; y por otra parte, como fuera del primer cielo no hay lugar ni cosa alguna sometida a movimiento local, y dentro del primer cielo están contenidos los seres que se mueven, se sigue que fuera de la esfera celeste no hay tiempo, porque no hay cosas sometidas al movimiento cuya es la medida; y que el tiempo, medida de la rotación diurna, sirve de pauta para medir todos los demás tiempos que están contenidos bajo él, coincidiendo en los ahoras que van fluyendo sin cesar en el curso de las cosas92 . Hay, pues, el tiempo que mide el movimiento circular y uniforme del primer cielo, extrínseco a todos los seres y reloj universal de todos los hombres, pues con arreglo a sus rítmicas variaciones, fijan la duración de los seres y de sus acciones. Pero esta duración entitativa es tiempo, como lo es la duración dinámica o estática de las operaciones o del reposo. Cuando por su carácter específico pueden recibir tal calificación, llamamos a esas duraciones tiempos intrínsecos. Éstos se desarrollan dentro del movimiento y tiempo universales, con los cuales guardan relaciones métricas extrínsecas; mientras la duración del ser y del obrar, serie de mutaciones intrínsecas o extrínsecas, pero de carácter diferencial y específico, son algo esencial y necesario, tal como es la naturaleza de los seres93 . 91«Et inter alios motus circulares, maxime uniformis et regularis est primus motus, qui revolvit totum firmamentum motu diurno: unde illa circulatio, tamquam prima et simplicior et regularior, est mensura omnium motuum». (Com. in Phys., lib. IV, c. XIV, lect. 23, núm. 11). 92«Necesse est omnia quae sunt in tempore, totaliter mensurari sub tempore et concludi sub ipso, sicut ea quae sunt sub loco concluduntur sub loco». (Com. Phys., lib. IV, c. XII, lect. 20, núm. 4). «Tertio ibi: est autem tempus, etc., probat quod extra coelum non sit tempus. Tempus enim est numerus motus, ut patet in IV Phys.; motus autem non potest esse sine corpore naturali, corpus autem naturale nec est neque potest esse extra coelum, ut probatum est (lec. 20); ergo extra coelum non potest esse nec tempus nec motus». (De Coelo et Mundo, lib. I, c. IX, lec. 21, núm. 5). «Tempus continetur a toto mundo, tum quia tempus non extenditur ultra durationem mundi, tum quia tempus causatur a motu primi corporis mundi, ut in IV Phys. habitum est. Unde tempus continetur a mundo sicut effectus a causa; habet autem tempus quod mensuret motum coeli. . . » (De Coelo et Mundo, lib. II, c. I, lec. 1, núm. 1). 93«Et dicit (A.) manifestum esse quod non est idem esse in tempore et esse quando tempus est; sicut etiam non est idem esse in motu et in loco, et esse quando est motus et locus. . . Est autem inter haec duo differentia; quia quando dicitur aliquid esse quando alterum est, accidit uni quod sit idem cum altero; sed illud in quo aliquid est sicut in mensura, ex necessitate consequitur; sicut tempus ex necessitate consequitur ei quod",
+   "en": "For these there exists a common time, extrinsic to all, which is the time that measures the regular and uniform movement of the first heaven, for only that time has the characters of uniformity, absolute regularity and supreme simplicity that are required for the standard-measure; and on the other hand, since outside the first heaven there is no place nor anything subject to local movement, and within the first heaven are contained the beings that move, it follows that outside the celestial sphere there is no time, because there are no things subject to the movement whose measure it is; and that time, the measure of the diurnal rotation, serves as the standard for measuring all other times that are contained under it, coinciding in the nows that flow ceaselessly in the course of things. There is, then, the time that measures the circular and uniform movement of the first heaven, extrinsic to all beings and universal clock of all men, for according to its rhythmic variations, the duration of beings and their actions is fixed. But this entitative duration is time, as is the dynamic or static duration of operations or of rest. When by their specific character they can receive such a designation, we call these durations intrinsic times. These unfold within the universal movement and time, with which they maintain extrinsic metric relations; while the duration of being and of acting, a series of intrinsic or extrinsic mutations, but of a differential and specific character, are something essential and necessary, such as the nature of beings. qui revolvit totum firmamentum motu diurno: unde illa circulatio, tamquam prima et simplicior et regularior, est mensura omnium motuum'. (Com. in Phys., lib. IV, c. XIV, lect. 23, n. 11). 92'Necesse est omnia quae sunt in tempore, totaliter mensurari sub tempore et concludi sub ipso, sicut ea quae sunt sub loco concluduntur sub loco'. (Com. Phys., lib. IV, c. XII, lect. 20, n. 4). 'Tertio ibi: est autem tempus, etc., probat quod extra coelum non sit tempus. Tempus enim est numerus motus, ut patet in IV Phys.; motus autem non potest esse sine corpore naturali, corpus autem naturale nec est neque potest esse extra coelum, ut probatum est (lec. 20); ergo extra coelum non potest esse nec tempus nec motus'. (De Coelo et Mundo, lib. I, c. IX, lec. 21, n. 5). 'Tempus continetur a toto mundo, tum quia tempus non extenditur ultra durationem mundi, tum quia tempus causatur a motu primi corporis mundi, ut in IV Phys. habitum est. Unde tempus continetur a mundo sicut effectus a causa; habet autem tempus quod mensuret motum coeli. . . ' (De Coelo et Mundo, lib. II, c. I, lec. 1, n. 1). 93'Et dicit (A.) manifestum esse quod non est idem esse in tempore et esse quando tempus est; sicut etiam non est idem esse in motu et in loco, et esse quando est motus et locus. . . Est autem inter haec duo differentia; quia quando dicitur aliquid esse quando alterum est, accidit uni quod sit idem cum altero; sed illud in quo aliquid est sicut in mensura, ex necessitate consequitur; sicut tempus ex necessitate consequitur ei quod",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d17",
+   "from": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    52
+   ],
+   "k": "p",
+   "pg": "94",
+   "pg_was": "126",
+   "es": "Caracteres de las medidas temporales El tiempo es la medida del movimiento, como repetidas veces hemos dicho. En tanto puede ser medida en cuanto nos ofrece una unidad, con la cual se compare la magnitud total, siendo homogénea con ella. El movimiento total se supone dividido en partes iguales entre sí, las cuales se determinan por un lapso de tiempo fijo e igual para cada una de ellas. El movimiento se mide por unidades de movimiento, y éstas se determinan por tiempos iguales. El movimiento de un día se mide por el movimiento de una hora, y el del año por el movimiento de un día94 . Igual podríamos proceder a la inversa, sobre todo en las latitudes en que hay regular sucesión de los días y de las noches por el movimiento aparente del sol, y en que la unidad temporal más visible y fácil de notarse es el día natural. Claro que para mayor perfección métrica apela la Astronomía al día sidéreo, como el Doctor Angélico al movimiento circular del primer cielo: pero siempre resulta que se mide o numera el movimiento, porque se le compara con otro movimiento que se toma por unidad. Esta medida se verifica a través de la extensión y del volumen, tomando por base el movimiento local, como antes hemos insinuado. El concepto métrico descansa en elementos geométricos95 , y por eso la cantidad que mide el movimiento, o sea el tiempo, tiene carácter de cantidad continua, porque el movimiento le da esta condición96 . Por lo mismo, el tiempo, medida del movimiento a través de lo continuo, no puede dividirse en partes indivisibles, sino que todas las fracciones de tiempo, por mínimas que sean, habrán de admitir nuevas subdivisiones97 . est in tempore, et motus ei quod est in motu, ut simul sint». Santo Tom.: Com. Phys., lib. IV, c. XII, lect. 20, núm. 3. 94«Mensurat autem tempus motum per hoc quod tempore determinatur aliqua pars motus quae mensurat totum. Et hoc necessarium est: quia unumquodque mensuratur per aliquid sui generis, ut dicitur in X Metaphysic. Et hoc apparet in mensuris magnitudinum. . . Et similiter per partem motus tempus mensurat totum motum; per motum enim unius horae mensuratur motus unius diei, et per motum diurnum mensuratur motus anni». Com. Phys., lib. IV, c. XII, lec. 20, núm. 2. 95«Tempus mensurat illud quod movetur et quiescit, non inquantum est lapis vel homo, sed in quantum est motum et quiescens. Mensuratio enim proprie debetur quantitati: cujus ergo quantitas tempore mensuratur, illud proprie tempore mensuratur». Comm. Phys., lib. IV, c. XII, lec. 20, núm. 10. 96«Ad continuitatem autem motus, est et tempus continuum; nam tempus secundum se cum sit numerus, non habet continuitatem, sed solum in subjecto. Sicut decem mensurae panni continuae sunt, eo quod pannus quoddam continuum est». Santo Tomás: Comm. in Metaphys., l. XI, lect. 10 (Ed. Coll. Pont. Angelici, Romae), núm. 2354. 97«Necesse est quod tempus sit continuum, idest divisibile in semper divisibilia. . . necesse est quod tempus sit continuum, si magnitudo est continua; quia ad divisionem magnitudinis sequitur divisio temporis, et e converso». Idem, in Comm. in Phys., lib. VI, c. II, lec. 3, núm. 10. «Indivisibile est duplex. Unum quod est terminus continui, ut punctum in permanentibus, et momentum in successivis. Et hujusmodi indivisibile in permanentibus, quia habet determinatum situm non potest esse in pluribus partibus loci vel in pluribus",
+   "en": "Characters of temporal measures. Time is the measure of movement, as we have repeatedly said. Insofar as it can be a measure, it offers us a unit, with which the total magnitude is compared, being homogeneous with it. The total movement is supposed divided into parts equal to each other, which are determined by a fixed and equal lapse of time for each of them. Movement is measured by units of movement, and these are determined by equal times. The movement of a day is measured by the movement of an hour, and that of the year by the movement of a day. We could equally proceed in reverse, especially in latitudes where there is a regular succession of days and nights by the apparent movement of the sun, and where the most visible and easily noticed temporal unit is the natural day. Of course, for greater metric perfection Astronomy appeals to the sidereal day, as the Angelic Doctor to the circular movement of the first heaven: but always the result is that movement is measured or numbered, because it is compared with another movement taken as the unit. This measure is carried out through extension and volume, taking local movement as the base, as we have hinted above. The metric concept rests on geometric elements, and therefore the quantity that measures movement, that is, time, has the character of continuous quantity, because movement gives it this condition. For the same reason, time, the measure of movement through the continuous, cannot be divided into indivisible parts, but all fractions of time, however minimal, must admit new subdivisions. est in tempore, et motus ei quod est in motu, ut simul sint'. St. Thomas: Com. Phys., lib. IV, c. XII, lect. 20, n. 3. 94'Mensurat autem tempus motum per hoc quod tempore determinatur aliqua pars motus quae mensurat totum. Et hoc necessarium est: quia unumquodque mensuratur per aliquid sui generis, ut dicitur in X Metaphysic. Et hoc apparet in mensuris magnitudinum. . . Et similiter per partem motus tempus mensurat totum motum; per motum enim unius horae mensuratur motus unius diei, et per motum diurnum mensuratur motus anni'. Com. Phys., lib. IV, c. XII, lec. 20, n. 2. 95'Tempus mensurat illud quod movetur et quiescit, non inquantum est lapis vel homo, sed in quantum est motum et quiescens. Mensuratio enim proprie debetur quantitati: cujus ergo quantitas tempore mensuratur, illud proprie tempore mensuratur'. Comm. Phys., lib. IV, c. XII, lec. 20, n. 10. 96'Ad continuitatem autem motus, est et tempus continuum; nam tempus secundum se cum sit numerus, non habet continuitatem, sed solum in subjecto. Sicut decem mensurae panni continuae sunt, eo quod pannus quoddam continuum est'. St. Thomas: Comm. in Metaphys., l. XI, lect. 10 (Ed. Coll. Pont. Angelici, Romae), n. 2354. 97'Necesse est quod tempus sit continuum, idest divisibile in semper divisibilia. . . necesse est quod tempus sit continuum, si magnitudo est continua; quia ad divisionem magnitudinis sequitur divisio temporis, et e converso'. Idem, in Comm. in Phys., lib. VI, c. II, lec. 3, n. 10. 'Indivisibile est duplex. Unum quod est terminus continui, ut punctum in permanentibus, et momentum in successivis. Et hujusmodi indivisibile in permanentibus, quia habet determinatum situm non potest esse in pluribus partibus loci vel in pluribus",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d18",
+   "from": [
+    53
+   ],
+   "k": "p",
+   "pg": "95",
+   "pg_was": "128",
+   "es": "Esto lo demuestra la misma definición del tiempo, pues lo que antes no era, es después y pasa por el fieri, supuesto que se hace. Distingamos numéricamente los instantes. El uno, al que llamaremos A, es aquel en que el ser, de cuya mutación se trata, no la experimentó. El que llamamos B, es el instante en que ya tiene experimentada la mutación. Supongamos ahora que A y B son indivisibles; estarán contiguos el uno tras el otro, sin medio entre los dos. Un objeto, D, que ha de volverse blanco, en el instante A no lo es todavía; en el instante B ya blanqueó. Pero entre el ser y el no ser es precisa la acción generadora, la cual no puede verificarse en el instante A, porque siendo indivisible aún no es blanco el objeto D; ni tampoco en el B, porque siendo igualmente indivisible, ya es blanco dicho objeto: luego falta un tiempo intermedio que una A y B, y en que pueda decirse fiebat album. No siendo indivisibles los elementos temporales, formarán una magnitud continua, la cual termina en el instante en que se dice que ya se realizó totalmente la mutación discutida98 . Infiérese de ahí que el tiempo es un número inconmensurable, porque podemos señalar una cantidad mínima, el segundo, por ejemplo, pero siempre podemos suponer otra partecita más pequeña que el segundo, el cual dejará de ser mínimo99 . Hermosa concordancia con el concepto de la ciencia moderna, que mide el tiempo con aproximación suficiente para la vida práctica y para las necesidades astronómicas y de la física matemática, pero siendo siempre un número inconmensurable.",
+   "en": "This is demonstrated by the very definition of time, for what before was not, afterwards is and passes through the fieri, given that it comes into being. Let us distinguish the instants numerically. The one, which we shall call A, is that in which the being, whose mutation is in question, has not yet experienced it. The one we call B is the instant in which it has already experienced the mutation. Let us now suppose that A and B are indivisible; they will be contiguous one after the other, without a middle between the two. An object, D, which is to become white, in instant A is not yet white; in instant B it has already whitened. But between being and not being the generating action is necessary, which cannot occur in instant A, because being indivisible, object D is not yet white; nor in B, because being equally indivisible, said object is already white: therefore an intermediate time is needed to join A and B, in which it can be said fiebat album. Since the temporal elements are not indivisible, they will form a continuous magnitude, which ends in the instant at which it is said that the discussed mutation has been totally realized. From this it is inferred that time is an incommensurable number, because we can indicate a minimum quantity, the second, for example, but we can always suppose another small part smaller than the second, which will cease to be minimum. A beautiful concordance with the concept of modern science, which measures time with sufficient approximation for practical life and for the needs of astronomy and mathematical physics, but it being always an incommensurable number.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d19",
+   "from": [
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64
+   ],
+   "k": "p",
+   "pg": "96",
+   "pg_was": "128",
+   "es": "Análisis del ahora (nunc) elemento real del tiempo El ahora es la piedra angular del tiempo. Su vida efímera constituye un problema, porque mientras lo estoy estudiando, se me deshace, como si quisiera hallar la densidad de un pedazo de hielo trabajando al sol de julio. Un fenómeno que tiene una duración determinada, pasa por una serie de instantes presentes que se van convirtiendo en pasados100 . ¿Cambian de locis. Et similiter indivisibile actionis vel motus, quia habet determinatum ordinem in motu vel actione non potest esse in pluribus partibus temporis». Sum. Theol., I. P., q. 8, a. 2, c. 98«Dividatur enim tempus in indivisibilia: et sit primum tempus indivisibile A; secundum autem, consequenter se habens ad ipsum sit B. D autem quod prius non erat album et postmodum est album. . . Quum ergo inter non esse et esse sit generatio media, quia nihil transit de non esse in esse nisi per generationem, sequitur quod inter A et B sit generatio media: ergo erit aliquod tempus medium inter A et B in quo fiebat album (quia hoc ponitur tempus B, D generationis)». Phys., lib. VIII, c. VIII, lect. 17, núm. 11. 99«Sed minimum secundum magnitudinem non est invenire in tempore: quia cujuslibet temporis dati est accipere partes in quas dividitur». Santo Tomás: Comm. in Phys., lib. IV, c. XII, lect. 19, núm. 2. 100«Ubi sunt multa nunc sibi succedentia, ibi de necessitate est tempus; cum tempus nihil aliud sit quam numeratio prioris et posterioris in motu». Santo Tomás: naturaleza esos instantes para verificar tal cambio? De ninguna manera, porque el ahora es el objeto que se mueve, al pasar por el meridiano del alma o de la conciencia (¿me admite el lector la metáfora? expresiva sí que es). Entitativamente hablando (subjecto) el ahora es siempre el mismo; pero no lo es, si se considera desde el punto de vista de las relaciones lógicas101 . Precisamente en estas relaciones está la cuna del tiempo, porque de la sucesión de instantes, ahoras que se van haciendo pasados, resulta el tiempo. Una semejanza famosa puede aclarar los conceptos. El ahora es un punto de tiempo, como el punto es un instante de línea. Imaginemos con los geómetras que la línea se engendra del movimiento del punto102 . El tiempo se podrá engendrar análogamente por el flujo constante de ahoras: por un ahora que fluye de continuo103 . El punto que se mueve es siempre el mismo: es decir, en el tiempo y en el espacio, es igual a sí mismo entitativamente considerado. En las variaciones de lugar se conoce que se mueve, pues el movimiento no se percibe sino porque el punto móvil cambia de posición: todo lo que corresponde a la disposición precedente del móvil forma el antes; cuanto se refiere a las disposiciones que siguen forma el después. De modo que siendo el mismo, varía de continuo104 . Consideremos un tren expreso que va de Valencia a Madrid. Supongamos que lo hemos encontrado en La Encina. Ha recorrido ya el trayecto Valencia-La Encina: es lo pasado; le falta recorrer la distancia de La Encina-Madrid: es lo futuro; pero el expreso es el mismo, salvo alguna diferencia accidental de temperatura, limpieza, número de viajeros, etc. Es el mismo tren. De modo semejante: al contar la magnitud del movimiento que se hace por medio del tiempo, lo que distingue lo pasado de lo futuro es el presente, en cuya comparación es pretérito lo que se queda atrás, y es futuro el resto de trayectoria hacia adelante. Podemos establecer la proporción, basada en esta analogía: Ahora          Móvil = Tiempo      Movimiento Summ. Theol., I. P., q. LIII, art. 3, c. 101«Quod quidem (nunc) secundum id quod est, idem est: sed ratione est alterum, secundum quod est prius et posterius. . . Inquantum enim semper consideratur ut in alio et alio, secundum successionem temporis et motus, sic est alterum, et non idem. . . Sed inquantum ipsum nunc est quoddam ens, sic est idem subjecto. . . ». Santo Tomás: In Phys., lib. IV, cap. XI, lect. 18, núm. 3 (E. L.). 102«Imaginemur secundum geometras quod punctus motus faciat lineam, similiter oportebit esse aliquid idem in tempore sicut est aliquid idem in motu». Idem: Comm. in Phys., lib. IV, cap. XI, lect. 18, núm. 4. 103«Nunc stans dicitur facere aeternitatem secundum nostram apprehensionem. Sicut enim causatur in nobis apprehensio temporis, eo quod apprehendimus fluxum ipsius nunc, ita causatur in nobis apprehensio aeternitatis, inquantum apprehendimus nunc stans». Idem: Summ. Theol., I. P., q. X, a. II, ad 1.um . 104«Hoc ergo quod movetur quo motum cognoscimus, et discernimus prius et posterius in ipso, sive sit punctum, sive sit lapis, sive quodcumque aliud, ex ea parte quod est quoddam ens, quodcumque sit est idem, scilicet subjecto, sed ratione est alterum». Idem: In Phys., lib. IV, cap. XI, lect. 18, n. 4 e invirtiendo los medios Ahora    Tiempo =            . Móvil   Movimiento De donde se sigue, que el ahora deberá ser como el móvil que siendo idéntico a sí mismo varía relativamente: el ahora es siempre igual, es el mismo cuerpo que se mueve, coincidiendo con la conciencia observadora; pero racionalmente, modalmente es diferente en las franjas de lo pasado y de lo futuro105 . Es el ahora algo dinámico, sometido a inquietud y cambio constante, que divide lo pasado y lo futuro y a la vez los une y continúa106 . Puede representarse en el punto de una línea continua (una circunferencia por ejemplo) trayectoria del móvil M , que en el instante actual ocupa la posición A. Este punto A sirve para límite del arco CDA trayectoria del pasado, y principio del arco ABC trayectoria del futuro:",
+   "en": "Analysis of the now (nunc), real element of time. The now is the cornerstone of time. Its ephemeral life constitutes a problem, because while I am studying it, it melts away, as if I wished to find the density of a piece of ice working under the July sun. A phenomenon that has a determined duration passes through a series of present instants that gradually become past. Do they change in locis. Et similiter indivisibile actionis vel motus, quia habet determinatum ordinem in motu vel actione non potest esse in pluribus partibus temporis'. Sum. Theol., I. P., q. 8, a. 2, c. 98'Dividatur enim tempus in indivisibilia: et sit primum tempus indivisibile A; secundum autem, consequenter se habens ad ipsum sit B. D autem quod prius non erat album et postmodum est album. . . Quum ergo inter non esse et esse sit generatio media, quia nihil transit de non esse in esse nisi per generationem, sequitur quod inter A et B sit generatio media: ergo erit aliquod tempus medium inter A et B in quo fiebat album (quia hoc ponitur tempus B, D generationis)'. Phys., lib. VIII, c. VIII, lect. 17, n. 11. 99'Sed minimum secundum magnitudinem non est invenire in tempore: quia cujuslibet temporis dati est accipere partes in quas dividitur'. St. Thomas: Comm. in Phys., lib. IV, c. XII, lect. 19, n. 2. 100'Ubi sunt multa nunc sibi succedentia, ibi de necessitate est tempus; cum tempus nihil aliud sit quam numeratio prioris et posterioris in motu'. St. Thomas: nature those instants to verify such a change? In no way, because the now is the object that moves, as it passes through the meridian of the soul or of consciousness (will the reader permit me the metaphor? It is expressive indeed). Entitatively speaking (subjecto) the now is always the same; but it is not so, if considered from the point of view of logical relations. Precisely in these relations lies the cradle of time, because from the succession of instants, nows that become past, time results. A famous analogy can clarify the concepts. The now is a point of time, as the point is an instant of a line. Let us imagine with the geometers that the line is generated by the movement of the point. Time can be generated analogously by the constant flux of nows: by a now that flows continuously. The point that moves is always the same: that is, in time and in space, it is equal to itself entitatively considered. In the variations of place one knows that it moves, for movement is not perceived except because the mobile point changes position: all that corresponds to the preceding disposition of the mobile forms the before; whatever refers to the dispositions that follow forms the after. So that being the same, it varies continually. Let us consider an express train going from Valencia to Madrid. Let us suppose we have encountered it at La Encina. It has already covered the route Valencia–La Encina: that is the past; it remains to cover the distance from La Encina–Madrid: that is the future; but the express is the same, save some accidental difference of temperature, cleanliness, number of travellers, etc. It is the same train. In a similar manner: when counting the magnitude of the movement that is made by means of time, what distinguishes the past from the future is the present, in comparison with which what is left behind is past, and the rest of the trajectory ahead is future. We can establish the proportion, based on this analogy: Now / Mobile = Time / Movement secundum quod est prius et posterius. . . Inquantum enim semper consideratur ut in alio et alio, secundum successionem temporis et motus, sic est alterum, et non idem. . . Sed inquantum ipsum nunc est quoddam ens, sic est idem subjecto. . . '. St. Thomas: In Phys., lib. IV, cap. XI, lect. 18, n. 3 (Leon. Ed.). 102'Imaginemur secundum geometras quod punctus motus faciat lineam, similiter oportebit esse aliquid idem in tempore sicut est aliquid idem in motu'. Idem: Comm. in Phys., lib. IV, cap. XI, lect. 18, n. 4. 103'Nunc stans dicitur facere aeternitatem secundum nostram apprehensionem. Sicut enim causatur in nobis apprehensio temporis, eo quod apprehendimus fluxum ipsius nunc, ita causatur in nobis apprehensio aeternitatis, inquantum apprehendimus nunc stans'. Idem: Summ. Theol., I. P., q. X, a. II, ad 1um. 104'Hoc ergo quod movetur quo motum cognoscimus, et discernimus prius et posterius in ipso, sive sit punctum, sive sit lapis, sive quodcumque aliud, ex ea parte quod est quoddam ens, quodcumque sit est idem, scilicet subjecto, sed ratione est alterum'. Idem: In Phys., lib. IV, cap. XI, lect. 18, n. 4. and inverting the means: Now / Time = Mobile / Movement. From which it follows that the now must be like the mobile which, being identical to itself, varies relatively: the now is always equal, it is the same body that moves, coinciding with the observing consciousness; but rationally, modally it is different in the fringes of the past and the future. The now is something dynamic, subject to restlessness and constant change, which divides the past and the future and at the same time unites and continues them. It can be represented at the point of a continuous line (a circumference for example) trajectory of the mobile M, which at the present instant occupies position A. This point A serves as the limit of the arc CDA, trajectory of the past, and the beginning of the arc ABC, trajectory of the future:",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d20",
+   "from": [
+    65
+   ],
+   "k": "h",
+   "pg": "133",
+   "pg_was": null,
+   "es": "C",
+   "en": "D                       O                B",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d21",
+   "from": [
+    66
+   ],
+   "k": "p",
+   "pg": "135",
+   "pg_was": null,
+   "es": "D                       O                B",
+   "en": "but we cannot give the now a static character, which would be equivalent to giving it an indivisible value, having to admit between the stops of the two nows, one as the posterior limit of the past and another as the anterior limit of the future, a new static instant like that which separates the two phases",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d22",
+   "from": [
+    67
+   ],
+   "k": "p",
+   "pg": "135",
+   "pg_was": null,
+   "es": "M",
+   "en": "commutatam proportionem, sicut tempus ad motum ita et nunc ad mobile; unde si mobile in toto motu est idem subjecto sed differt ratione, oportebit ita esse et in nunc, quod sit idem subjecto et aliud ratione'. In Phys., lib. IV, cap. XI, lect. 18, n. 4, fin. 'Relinquitur ergo quod tempus et nunc non sint sine invicem'. Ibidem, n. 6. 106'Et sic patet quod mobile dat unitatem motui quod est ejus continuitas, sed verum",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "delete_junk",
+     "who": "agent",
+     "why": "a short fragment, probably a running head or page number: delete it if the scan confirms"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d23",
+   "from": [
+    68,
+    69,
+    70
+   ],
+   "k": "p",
+   "pg": "136",
+   "pg_was": null,
+   "es": "A pero no podemos dar al ahora un carácter estático107 , lo cual equivaldría a darle un valor indivisible, teniendo que admitir entre los topes de los dos ahoras, uno como límite posterior de lo pasado y otro como límite anterior de lo futuro, un nuevo instante estático como el que separa las dos fases 105«Sic igitur se habet nunc ad tempus, sicut mobile ad motum: ergo secundum commutatam proportionem, sicut tempus ad motum ita et nunc ad mobile; unde si mobile in toto motu est idem subjecto sed differt ratione, oportebit ita esse et in nunc, quod sit idem subjecto et aliud ratione». In Phys., lib. IV, cap. XI, lect. 18, n. 4, fin. «Relinquitur ergo quod tempus et nunc non sint sine invicem». Ibidem, n. 6. 106«Et sic patet quod mobile dat unitatem motui quod est ejus continuitas, sed verum",
+   "en": "est quod mobile est aliud et aliud secundum rationem'. Phys., lib. IV, cap. XI, lect. 18, n. 9. 'Nunc dividens et continuans tempus est unum et idem subjecto, sed differt ratione'. Idem: Phys., lib. IV, cap. XIII, lect. 21, n. 2. 107'Sed ipsum nunc non est stans, propter id quod respondet mobili, quod semper but we cannot give the now a static character, which would be equivalent to giving it an indivisible value, having to admit between the stops of the two nows, one as the posterior limit of the past and another as the anterior limit of the future, a new static instant like that which separates the two phases of reflexive movement. To compare the nunc with point A has only representative value. In that nunc, atom of time, millions of partial movements coincide, governed by the supreme one of the first heaven; but this numerical multitude is not sufficient to impose specific difference between the times. In the parts of one and the same time, in the development of the mutations that properly constitute time, one must seek the basis of temporal difference, because the present mutation, which is measured by the now (nunc), cannot be confused with the mutation already past and the future one. The numerical register of mutations constitutes the number-measure of movement, that is, time. Therefore, as much as the past differs from the future, which is the metaphysical distinction between an accomplished fact and a possible being, so much will the numbers that measure those mutations differ, even though the absolute numerical value be equal, as at the midpoint of a journey in the case of uniform movement. For this reason the radical difference between times must be affirmed, whose order can never be altered: what has passed, has passed forever; what is to come has not yet arrived, does not live in the present. A thing could have begun to exist, being thenceforth incorruptible, immortal; one could not affirm of it that it is in potency to non-being, because there was a time when it was not; for the past cannot be present, nor can the now be before. It is false to say that today we are in the previous year. Things pass with time, where they leave the traces of their activity on the sandy beach of the past. Those traces no one can erase, although the memory of them may wither. Between the past, the present and the future, there is a metaphysical wall, which no one who lives within can leap over. Someone, if God gives him His light, may see as present a fact that will be in the future. Thus spoke the Prophets; but the supernatural value of their",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "delete_junk",
+     "who": "agent",
+     "why": "a short fragment, probably a running head or page number: delete it if the scan confirms"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d24",
+   "from": [
+    71
+   ],
+   "k": "fn",
+   "pg": "98",
+   "pg_was": "137",
+   "es": "est quod mobile est aliud et aliud secundum rationem». Phys., lib. IV, cap. XI, lect. 18, n. 9. «Nunc dividens et continuans tempus est unum et idem subjecto, sed differt ratione». Idem: Phys., lib. IV, cap. XIII, lect. 21, n. 2. 107«Sed ipsum nunc non est stans, propter id quod respondet mobili, quod semper",
+   "en": "est quod mobile est aliud et aliud secundum rationem'. Phys., lib. IV, cap. XI, lect. 18, n. 9. 'Nunc dividens et continuans tempus est unum et idem subjecto, sed differt ratione'. Idem: Phys., lib. IV, cap. XIII, lect. 21, n. 2. 107'Sed ipsum nunc non est stans, propter id quod respondet mobili, quod semper",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d25",
+   "from": [
+    72,
+    73
+   ],
+   "k": "p",
+   "pg": "98",
+   "pg_was": "137",
+   "es": "fertur durante motu; et propter hoc oportet nunc esse semper alterum et alterum secundum rationem. . . ». Phys., lib. IV, cap. XI, lect. 18, n. 10. del movimiento reflejo. Comparar el nunc con el punto A sólo tiene valor representativo108 . En ese nunc, átomo del tiempo, coinciden millones de movimientos parciales regidos por el supremo del primer cielo; pero esta muchedum-bre numérica no basta para imponer diferencia específica entre los tiempos. En las partes de un mismo tiempo, en el desarrollo de las mutaciones que constituyen propiamente el tiempo, hay que buscar la base de la diferencia temporal, porque no puede confundirse la mutación presente, la cual se mide por el ahora (nunc) con la mutación ya pasada y con la futura. El registro numérico de las mutaciones constituye el número-medida del movimiento, o sea el tiempo. Por lo tanto, cuanto se diferencia lo pasado de lo futuro, que es la distinción metafísica entre un hecho consumado y un ser posible, tanto se diferenciarán los números que miden esas mutaciones, aunque el valor numérico absoluto sea igual, como en el punto medio de un recorrido tratándose de un movimiento uniforme109 . Por eso debe afirmarse la diferencia radical entre los tiempos, cuyo orden jamás podrá alterarse: lo que pasó, pasó para siempre; lo que ha de venir, no ha llegado aún, no vive en lo presente. Pudo una cosa comenzar a existir, siendo de allí en adelante incorruptible, inmortal; no podrá afirmarse de ella que está en potencia para el no ser, porque hubo un tiempo en que no fué; pues lo pasado no puede ser presente, ni el ahora puede ser antes. Es falso decir que hoy estamos en el año anterior. Las cosas pasan con el tiempo, donde dejan las huellas de su actividad en la playa arenosa de lo pretérito. Esas huellas nadie puede borrarlas, aunque el recuerdo de ellas se nos marchite. Entre lo pasado, lo presente y lo futuro, hay una muralla metafísica, que nadie puede saltar de los que viven dentro. Puede alguien, si Dios le da su luz, ver como presente un hecho que será en lo porvenir. Así hablaron los Profetas; pero el valor sobrenatural de su",
+   "en": "continua sunt quorum terminus est idem. Et sic est etiam de nunc respectu temporis quia uno modo potest accipi ut divisio temporis secundum potentiam: alio modo secundum quod est terminus communis duorum temporum, uniens et continuans ea. . . '. Comm. in Phys., lib. IV, cap. XIII, lect. 21, n. 2. 'Si tempus hoc modo se habeat, quod componatur ex instantibus, sicut corpus ex superficiebus vel linea ex punctis (quod totum est unius rationis ut probatur in VI Phys.) sequitur quod etiam tempus continget totaliter tolli per resolutionem in sua indivisibilia: quia ipsum nunc est indivisibile temporis, sicut punctum est indivisibile lineae'. De Coelo et Mundo, lib. III, cap. I, lect. 4, n. 5. 109'Dicit ergo (Aristoteles) primo quod tempus simul existens est idem ubique, id est of reflexive movement. To compare the nunc with point A has only representative value. In that nunc, atom of time, millions of partial movements coincide, governed by the supreme one of the first heaven; but this numerical multitude is not sufficient to impose specific difference between the times. In the parts of one and the same time, in the development of the mutations that properly constitute time, one must seek the basis of temporal difference, because the present mutation, which is measured by the now (nunc), cannot be confused with the mutation already past and the future one. The numerical register of mutations constitutes the number-measure of movement, that is, time. Therefore, as much as the past differs from the future, which is the metaphysical distinction between an accomplished fact and a possible being, so much will the numbers that measure those mutations differ, even though the absolute numerical value be equal, as at the midpoint of a journey in the case of uniform movement. For this reason the radical difference between times must be affirmed, whose order can never be altered: what has passed, has passed forever; what is to come has not yet arrived, does not live in the present. A thing could have begun to exist, being thenceforth incorruptible, immortal; one could not affirm of it that it is in potency to non-being, because there was a time when it was not; for the past cannot be present, nor can the now be before. It is false to say that today we are in the previous year. Things pass with time, where they leave the traces of their activity on the sandy beach of the past. Those traces no one can erase, although the memory of them may wither. Between the past, the present and the future, there is a metaphysical wall, which no one who lives within can leap over. Someone, if God gives him His light, may see as present a fact that will be in the future. Thus spoke the Prophets; but the supernatural value of their",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d26",
+   "from": [
+    74,
+    75,
+    76,
+    77
+   ],
+   "k": "p",
+   "pg": "98",
+   "pg_was": "138",
+   "es": "108«Sed secundum quod punctum continuat partes lineae, sic est unum et idem: quia continua sunt quorum terminus est idem. Et sic est etiam de nunc respectu temporis quia uno modo potest accipi ut divisio temporis secundum potentiam: alio modo secundum quod est terminus communis duorum temporum, uniens et continuans ea. . . ». Comm. in Phys., lib. IV, cap. XIII, lect. 21, n. 2. «Si tempus hoc modo se habeat, quod componatur ex instantibus, sicut corpus ex superficiebus vel linea ex punctis (quod totum est unius rationis ut probatur in VI Phys.) sequitur quod etiam tempus continget totaliter tolli per resolutionem in sua indivisibilia: quia ipsum nunc est indivisibile temporis, sicut punctum est indivisibile lineae». De Coelo et Mundo, lib. III, cap. I, lect. 4, n. 5. 109«Dicit ergo (Aristoteles) primo quod tempus simul existens est idem ubique, id est respectu omnium quae moventur ubicumque. Non enim diversificatur secundum diversa mobilia; sed diversificatur secundum diversas partes ejusdem motus. Et ideo tempus prius et tempus posterius non est idem. Et hoc ideo, quia prima mutatio praesens, cujus primo et principaliter numerus tempus est, una est, sed hujus mutationis altera pars est, quae jam facta est et pertransiit et altera, quae futura est. Unde et tempus alterum est quod prius fuit, et alterum quod futurum est». Phys., lib. IV, cap. XII, lect. 19, n. 4 palabra, nace precisamente de esa impermeabilidad entre los tiempos110 .",
+   "en": "108'Sed secundum quod punctum continuat partes lineae, sic est unum et idem: quia Time and eternity. The Angelic Doctor poses the problem of the identity or difference between eternity and time. He did not lack motives for establishing the question, given that many philosophers defended at that time that the heaven moved with eternal movement and, therefore, the time that measured it had to be eternal as well (secundum positionem eorum qui motum coeli ponunt sempiternum). To resolve the question, establishing, of course, the difference between time and eternity, he fixes upon a metaphysical point of view, for he comes to set aside whether time is eternal or ceases to be so, assigning to it a substantive and not an adjectival difference, according to the mind of Boethius. This difference lies in that eternity is tota simul, is integral, perfect in each instant of its duration (if such a manner of speaking be permitted). Or, said more clearly: the being to whom eternity corresponds is an immutable, permanent being, and therefore most full, perfect, invariable, always equal. . . The being subject to time is not perfect, not most full, nor pure act, in a word. Although it may have some perfection, it lacks others; now it has one aspect, later another; each instant of its duration is characterized by a change. Let us recall the movement of the heaven; even if we admit its eternity, we must recognise its constant spherical changes. The essential (per se) character of eternity is not, therefore, to lack beginning and end, but to refer to permanent being, in contradistinction to time, which is the measure of movement, of beings that move. Even admitting that the heaven moved from eternity, time would not measure it in its total duration, but in its partial revolutions, which have their beginning and end in a determined time, and for this very reason it is possible to assign limited times, with their beginning and end, to certain parts of that movement that in its totality is defended as eternal; thus it happens with the duration of the year and the day. Nothing of this happens with eternity; and all is for that fundamental reason: Quod aeternitas est tota simul non autem tempus. in praeterito tempore fuerunt; neque etiam potest dici quod id quod est nunc fuerit in anno praeterito: sic enim aliqua sunt secundum tempus distincta, ut ordo temporis perverti non possit, ut scilicet ea quae sunt praeterita vertantur in praesentia, et ea quae sunt praesentia attribuantur tempori praecedenti'. De Coelo et Mundo, lib. I, cap. XII, lect. 29, n. 10. 111 One of the basic principles of St. Thomas is the well-known: Aeternitas immutabilitatem consequitur, repeated in all his works. For this reason the eternity of God shines: 'Nec solum (Deus) est aeternus, sed est sua aeternitas; cum tamen nulla alia res sit sua duratio, quia non est suum esse. Deus autem est suum esse uniforme. Unde sicut est sua essentia, ita sua aeternitas'. St. Thomas: Summ. Theol., I. P., q. X, art. 2, c. 112'Respondeo dicendum quod manifestum est tempus et aeternitatem non esse idem.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d27",
+   "from": [
+    78,
+    79,
+    80
+   ],
+   "k": "p",
+   "pg": "99",
+   "pg_was": "140",
+   "es": "El tiempo y la eternidad Se plantea el Angélico Doctor el problema de la identidad o diferencia entre la eternidad y el tiempo. Ni le faltaban motivos para establecer la cuestión, supuesto que muchos filósofos defendían a la sazón que el cielo se movía con movimiento eterno y, por tanto el tiempo que lo me-día, tenía que ser eterno también (secundum positionem eorum qui motum coeli ponunt sempiternum). Para resolver la cuestión, estableciendo, desde luego, la diferencia entre tiempo y eternidad, se fija en un punto de vista metafísico, pues llega a prescindir de si el tiempo es eterno o deja de serlo, asignándole una diferencia sustantiva y no adjetiva, según la mente de Boecio. Esta diferencia está en que la eternidad es tota simul, es íntegra, perfecta en cada instante de su duración (si cabe esta manera de hablar). O, dicho más claramente: el ser a quien corresponde la eternidad, es un ser inmutable, permanente, y por tanto plenísimo, perfecto, invariable, siempre igual. . . 111 . El ser, sometido al tiempo, no es perfecto, no plenísimo, ni acto puro, en una palabra. Aunque tenga alguna perfección, le faltan otras; ahora tiene un aspecto, después otro; cada instante de su duración se caracteriza por un cambio. Recordemos el movimiento del cielo; aunque admitamos su eternidad, hemos de reconocer sus cambios esféricos, constantes. Lo esencial (per se) de la eternidad, no es, por lo tanto, carecer de principio y de fin, sino referirse al ser permanente, en contraposición al tiempo, que es medida del movimiento, de los seres que se mueven. Aun admitiendo que el cielo se moviese desde la eternidad, el tiempo no lo mediría en su duración total, sino en sus vueltas parciales, que tienen su principio y su fin en un tiempo determinado, y por esto mismo es posible asignar tiempos limitados, con su principio y su fin, a ciertas partes de ese movimiento que en su totalidad se defiende como eterno; así acontece con la duración del año y del día. Nada de esto sucede con la eternidad; y todo es por esa razón fundamental: Quod aeternitas est tota simul non autem tempus 112 . 110«Non est verum dicere nunc quod modo sit annus prior, vel aliquid eorum quae in praeterito tempore fuerunt; neque etiam potest dici quod id quod est nunc fuerit in anno praeterito: sic enim aliqua sunt secundum tempus distincta, ut ordo temporis perverti non possit, ut scilicet ea quae sunt praeterita vertantur in praesentia, et ea quae sunt praesentia attribuantur tempori praecedenti». De Coelo et Mundo, lib. I, cap. XII, lect. 29, n. 10. 111 Uno de los principios básicos de Santo Tomás, es el conocido: Aeternitas immutabilitatem consequitur, repetido en todas sus obras. Por eso brilla la eternidad de Dios: «Nec solum (Deus) est aeternus, sed est sua aeternitas; cum tamen nulla alia res sit sua duratio, quia non est suum esse. Deus autem est suum esse uniforme. Unde sicut est sua essentia, ita sua aeternitas». Santo Tomás: Summ. Theol., I. P., q. X, art. 2, c. 112«Respondeo dicendum quod manifestum est tempus et aeternitatem non esse idem.",
+   "en": "Time and eternity. The Angelic Doctor poses the problem of the identity or difference between eternity and time. He did not lack motives for establishing the question, given that many philosophers defended at that time that the heaven moved with eternal movement and, therefore, the time that measured it had to be eternal as well (secundum positionem eorum qui motum coeli ponunt sempiternum). To resolve the question, establishing, of course, the difference between time and eternity, he fixes upon a metaphysical point of view, for he comes to set aside whether time is eternal or ceases to be so, assigning to it a substantive and not an adjectival difference, according to the mind of Boethius. This difference lies in that eternity is tota simul, is integral, perfect in each instant of its duration (if such a manner of speaking be permitted). Or, said more clearly: the being to whom eternity corresponds is an immutable, permanent being, and therefore most full, perfect, invariable, always equal. . . The being subject to time is not perfect, not most full, nor pure act, in a word. Although it may have some perfection, it lacks others; now it has one aspect, later another; each instant of its duration is characterized by a change. Let us recall the movement of the heaven; even if we admit its eternity, we must recognise its constant spherical changes. The essential (per se) character of eternity is not, therefore, to lack beginning and end, but to refer to permanent being, in contradistinction to time, which is the measure of movement, of beings that move. Even admitting that the heaven moved from eternity, time would not measure it in its total duration, but in its partial revolutions, which have their beginning and end in a determined time, and for this very reason it is possible to assign limited times, with their beginning and end, to certain parts of that movement that in its totality is defended as eternal; thus it happens with the duration of the year and the day. Nothing of this happens with eternity; and all is for that fundamental reason: Quod aeternitas est tota simul non autem tempus. Neither can it be affirmed with full reason that eternity is a perpetual now, in the sense we give to this temporal adverb. Because the now of time is always the same entitatively, that is, in the subject that moves; but one now differs from another now, because the mobile, intrinsically equal during the journey, during the movement, differs rationally, because it is here or there; and this succession of different positions is what constitutes local movement. It could happen that the subject that moves internally changes, in which case there would be two times: one measuring the alterations or mutations of the being's interior, and another, the variations of place. Let it be, for example, an animal that moves: at the same time that it changes place, internally it performs vital functions, such as circulation, assimilation, oxygenation, the gamut of multiple sensations, etc. By the mere fact of being mutable, its being is already subject to time; and it recedes from the concept and reality of eternity the greater the coefficient of its mutations, actual or possible. Even if in fact it does not move, it suffices that by its nature it be movable, for time to measure it. For this reason time measures rest; for this reason Statics is a part of Mechanics. Secundum quod recedit a permanentia essendi, secundum hoc recedit ab aeternitate. This idea is the basis for the distinction of things into eternal, aeviternal and temporal. Not because a being can have beginning and end is it temporal, nor because it has beginning and no end is it aeviternal, nor because it lacks beginning and end is it eternal. All of this constitutes an accidental difference (sed haec differentia est per accidens): because even granting that by a reasonable supposition a being has no beginning, that alone is not enough to call it eternal or aeviternal. If said being is the subject of mutations or its being consists in constant mutation, then it obeys the empire of time; thus it happens with all kinds of movements and with corporeal beings subject to changes of nature (sicut omnis motus, et etiam esse omnium corruptibilium). litatem consequitur, repeated in all his works. For this reason the eternity of God shines: 'Nec solum (Deus) est aeternus, sed est sua aeternitas; cum tamen nulla alia res sit sua duratio, quia non est suum esse. Deus autem est suum esse uniforme. Unde sicut est sua essentia, ita sua aeternitas'. St. Thomas: Summ. Theol., I. P., q. X, art. 2, c. 112'Respondeo dicendum quod manifestum est tempus et aeternitatem non esse idem.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d28",
+   "from": [
+    81
+   ],
+   "k": "p",
+   "pg": "100",
+   "pg_was": "141",
+   "es": "Et hujus diversitatis rationem quidam assignaverunt ex hoc quod aeternitas caret principio et fine, tempus autem habet principium et finem. Sed haec est differentia per",
+   "en": "mensura motus. Unde secundum quod aliquod esse recedit a permanentia essendi, et subditur transmutationi, secundum hoc recedit ab aeternitate, et subditur tempori. Esse ergo rerum corruptibilium, quia est transmutabile non mensuratur aeternitate, sed tempore. Tempus enim mensurat non solum quae transmutantur in actu sed etiam quae sunt transmutabilia. Unde non solum mensurat motum, sed etiam quietem; quae est ejus quod natum est moveri, et non movetur'. Summ. Theol., q. X, art. 4, ad 3um.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d29",
+   "from": [
+    82,
+    83,
+    84
+   ],
+   "k": "p",
+   "pg": "100",
+   "pg_was": "141",
+   "es": "Tampoco puede afirmarse con plena razón que la eternidad sea un perpetuo ahora, en el sentido que damos a este adverbio temporal. Porque el ahora del tiempo es siempre el mismo entitativamente, esto es, en el sujeto que se mueve; pero se diferencia un ahora de otro ahora, porque el móvil, intrínsecamente igual durante el trayecto, durante el movimiento, se diferencia racionalmente, porque está aquí o allí; y esta sucesión de posiciones diferentes es lo que constituye el movimiento local113 . Pudiera suceder que el sujeto que se mueve, interiormente se mudase, en cuyo caso habría dos tiempos: uno, que mediría las alteraciones o mutaciones del interior del ser, y otro, las variaciones del lugar. Sea, por ejemplo, un animal el que se mueve: al mismo tiempo que cambia de lugar, interiormente realiza funciones vitales, como la circulación, asimilación, oxigenación, la gama de múltiples sensaciones, etc. En el mero hecho de ser mudable, ya está su ser sometido al tiempo; y tanto más se aleja del concepto y de la realización de eternidad, cuanto es mayor el coeficiente de sus mutaciones, actuales o posibles. Aunque de hecho no se mueva, basta que por su naturaleza sea movible, para que el tiempo lo mida. Por eso el tiempo mide el reposo; por eso la Estática es una parte de la Mecánica114 . Secundum quod recedit a permanentia essendi, secundum hoc recedit ab aeternitate. Esta idea es la base para la distinción de las cosas en eternas, eviternas y temporales. No porque un ser pueda tener principio y fin es temporal, ni porque tenga principio y no fin es eviterno, ni por carecer de principio y de fin es eterno. Todo ello constituye una diferencia accidental (sed haec differentia est per accidens): porque aun concediendo que por una suposición razonable un ser no tenga principio, no basta eso para llamarlo eterno o eviterno. Si dicho ser es sujeto de mutaciones o consiste su ser en una constante mutación, entonces obedece al imperio del tiempo; así pasa en toda clase de movimientos y en los seres corpóreos sometidos a cambios de naturaleza (sicut omnis motus, et etiam esse omnium corruptibilium). accidens et non per se. Quia dato quod tempus semper fuerit, et semper futurum sit, secundum positionem eorum qui motum coeli ponunt sempiternum, adhuc remanebit differentia inter aeternitatem et tempus ut dicit Boetius (De Consolatione, lib. V, pros. 6), ex hoc quod aeternitas est tota simul, quod tempori non convenit; et iterum quia aeternitas est mensura esse permanentis, tempus autem est mensura motus. . . ». Summ. Theol., I. P., q. X, art. 4, c. «Tempus non est totum simul sed successivum. . . ». Idem: De Coelo et Mundo, lib. I, cap. XII, lect. 29, n. 3. 113«Nunc temporis est idem subjecto in toto tempore, sed differens ratione; eo quod sicut tempus respondet motui, ita nunc temporis respondet mobili; mobile autem est idem subjecto in toto decursu temporis, sed differens ratione inquantum est hic et ibi; et ista alternatio est motus». Santo Tomás: Summ. Theol., I. P., q. X, art. 4, ad 2. 114«Sicut aeternitas est propria mensura ipsius esse permanentis, ita est tempus propria mensura motus. Unde secundum quod aliquod esse recedit a permanentia essendi, et subditur transmutationi, secundum hoc recedit ab aeternitate, et subditur tempori. Esse ergo rerum corruptibilium, quia est transmutabile non mensuratur aeternitate, sed tempore. Tempus enim mensurat non solum quae transmutantur in actu sed etiam quae sunt transmutabilia. Unde non solum mensurat motum, sed etiam quietem; quae est ejus quod natum est moveri, et non movetur». Summ. Theol., q. X, art. 4, ad 3.um",
+   "en": "Neither can it be affirmed with full reason that eternity is a perpetual now, in the sense we give to this temporal adverb. Because the now of time is always the same entitatively, that is, in the subject that moves; but one now differs from another now, because the mobile, intrinsically equal during the journey, during the movement, differs rationally, because it is here or there; and this succession of different positions is what constitutes local movement. It could happen that the subject that moves internally changes, in which case there would be two times: one measuring the alterations or mutations of the being's interior, and another, the variations of place. Let it be, for example, an animal that moves: at the same time that it changes place, internally it performs vital functions, such as circulation, assimilation, oxygenation, the gamut of multiple sensations, etc. By the mere fact of being mutable, its being is already subject to time; and it recedes from the concept and reality of eternity the greater the coefficient of its mutations, actual or possible. Even if in fact it does not move, it suffices that by its nature it be movable, for time to measure it. For this reason time measures rest; for this reason Statics is a part of Mechanics. Secundum quod recedit a permanentia essendi, secundum hoc recedit ab aeternitate. This idea is the basis for the distinction of things into eternal, aeviternal and temporal. Not because a being can have beginning and end is it temporal, nor because it has beginning and no end is it aeviternal, nor because it lacks beginning and end is it eternal. All of this constitutes an accidental difference (sed haec differentia est per accidens): because even granting that by a reasonable supposition a being has no beginning, that alone is not enough to call it eternal or aeviternal. If said being is the subject of mutations or its being consists in constant mutation, then it obeys the empire of time; thus it happens with all kinds of movements and with corporeal beings subject to changes of nature (sicut omnis motus, et etiam esse omnium corruptibilium). The Universe and time. Having demonstrated the non-identity between eternity and time, it remained to examine that position of many philosophers who defended the eternity of the Universe, that is, the lack of temporal beginning. Even admitting that the Universe were eternal, one should not fear any diminishment for God, who is the true and absolute and sole eternal, because He is immutable. The position of Aristotle was frankly favourable to the eternity of the movement of the heavens, whose measure would have to be eternal; that is, a time without beginning. It is useless to insist on harmonising the doctrine of Aristotle with the faith; because as the Angelic Doctor repeats many times, it is a truth of faith that the Universe had a beginning. dum quod aliquid recedit a permanentia essendi, secundum hoc recedit ab aeternitate. Quaedam autem sic recedunt a permanentia essendi, quod esse eorum est subjectum transmutationis, vel in transmutatione consistit et hujusmodi mensurantur tempore. . . Quaedam vero recedunt minus a permanentia essendi, quia esse eorum nec in transmutatione consistit, nec est subjectum transmutationis, tamen habent transmutationem adjunctam vel in actu, vel in potentia, sicut patet in corporibus coelestibus. . . Et similiter patet in angelis. . . . Summ. Theol., I. P., q. X, art. 5, c. 116'Duratio aevi est infinita, quia non finitur tempore. Sic autem esse aliquod creatum",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d30",
+   "from": [
+    85
+   ],
+   "k": "p",
+   "pg": "101",
+   "pg_was": "143",
+   "es": "Si el ser de que hablamos no está sometido a cambios sustanciales ni puede ser sujeto de mutación, pero tiene adherida, como pegada, una mutación actual o potencial, entonces no se puede decir que obedece al tiempo, el cual mide mutaciones, sino a cierta cualidad intermedia entre la eternidad, medida de lo inmutable en absoluto, y el tiempo, que pide lo mudable por esencia: eso intermedio es el evo. Dos ejemplos se ofrecían a la mirada intelectual del Angélico: uno, los astros, los cuerpos celestes que tenían una substancia incorruptible e inmutable, pero que se movían localmente (ejemplo que en la actualidad resulta improcedente, como se sabe), y otro, los ángeles, substancias incorruptibles e inmutables (de veras), pero que se mueve su inteligencia y su facultad afectiva, y aún ellos se mueven a su manera por el espacio: en su pensar, en su querer y en su moverse localmente hay sucesión y por tanto hay tiempo; a su modo, desde luego, pero tiempo al fin115 . Por eso cabe que un ser eviterno tenga una duración infinita, porque de su naturaleza no pide tiempo, como también es posible un ser creado infinito, que no esté limitado por ningún otro116 .",
+   "en": "If the being of which we speak is not subject to substantial changes nor can be the subject of mutation, but has attached, as if glued, an actual or potential mutation, then it cannot be said that it obeys time, which measures mutations, but rather a certain intermediate quality between eternity, the measure of the absolutely immutable, and time, which demands the essentially mutable: that intermediate is the aevum. Two examples offered themselves to the intellectual gaze of the Angelic Doctor: one, the stars, the celestial bodies that had an incorruptible and immutable substance, but that moved locally (an example that at present turns out to be inappropriate, as is known), and another, the angels, incorruptible and immutable substances (truly so), but whose intelligence and affective faculty move, and even they move in their own way through space: in their thinking, in their willing and in their local movement there is succession and therefore there is time; in their own fashion, of course, but time after all. For this reason it is possible for an aeviternal being to have an infinite duration, because its nature does not demand time, just as a created infinite being is also possible, one that is not limited by any other.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d31",
+   "from": [
+    86,
+    87,
+    88,
+    89,
+    90
+   ],
+   "k": "p",
+   "pg": "102",
+   "pg_was": "143",
+   "es": "El Universo y el tiempo Demostrada la no identidad entre la eternidad y el tiempo, restaba todavía examinar esa posición de muchos filósofos que defendían la eternidad del Universo, esto es, la carencia de principio temporal. Aun admitiendo que el Universo fuera eterno, no debía temerse menoscabo para Dios, que es verdadero y absoluto y único eterno, por ser inmutable117 . La posición de Aristóteles era francamente favorable a la eternidad del movimiento de los cielos, cuya medida debía ser eterna; es decir, un tiempo sin principio. Es inútil empeñarse en armonizar la doctrina de Aristóteles con la fe118 ; porque como repite muchas veces el Angélico Doctor, es una verdad de fe, que el Universo tuvo principio. 115 Est ergo dicendum quod, cum aeternitas sit mensura entis permanentis, secundum quod aliquid recedit a permanentia essendi, secundum hoc recedit ab aeternitate. Quaedam autem sic recedunt a permanentia essendi, quod esse eorum est subjectum transmutationis, vel in transmutatione consistit et hujusmodi mensurantur tempore. . . Quaedam vero recedunt minus a permanentia essendi, quia esse eorum nec in transmutatione consistit, nec est subjectum transmutationis, tamen habent transmutationem adjunctam vel in actu, vel in potentia, sicut patet in corporibus coelestibus. . . Et similiter patet in angelis. . . . Summ. Theol., I. P., q. X, art. 5, c. 116«Duratio aevi est infinita, quia non finitur tempore. Sic autem esse aliquod creatum infinitum, quod non finitur quodam alio, non est inconveniens». Idem: Ibidem, ad 4.um . 117«Vel dicitur (Deus) etiam ultra aeternum regnare; quia si etiam aliquid aliud semper esse, ut motus coeli, secundum quosdam philosophos, tamen Deus ultra regnat, inquantum ejus regnum est totum simul». Santo Tomás: Summ. Theol., I P., q. X, art. 2. 118 Son muy notables las palabras del Angélico: Quidam vero frustra conantes Aristotelem ostendere non contra fidem locutum esse. . . Comm. in Phys., lib. VIII, c. I, lect. 2, n. 6.",
+   "en": "The Universe and time. Having demonstrated the non-identity between eternity and time, it remained to examine that position of many philosophers who defended the eternity of the Universe, that is, the lack of temporal beginning. Even admitting that the Universe were eternal, one should not fear any diminishment for God, who is the true and absolute and sole eternal, because He is immutable. The position of Aristotle was frankly favourable to the eternity of the movement of the heavens, whose measure would have to be eternal; that is, a time without beginning. It is useless to insist on harmonising the doctrine of Aristotle with the faith; because as the Angelic Doctor repeats many times, it is a truth of faith that the Universe had a beginning. dum quod aliquid recedit a permanentia essendi, secundum hoc recedit ab aeternitate. Quaedam autem sic recedunt a permanentia essendi, quod esse eorum est subjectum transmutationis, vel in transmutatione consistit et hujusmodi mensurantur tempore. . . Quaedam vero recedunt minus a permanentia essendi, quia esse eorum nec in transmutatione consistit, nec est subjectum transmutationis, tamen habent transmutationem adjunctam vel in actu, vel in potentia, sicut patet in corporibus coelestibus. . . Et similiter patet in angelis. . . . Summ. Theol., I. P., q. X, art. 5, c. 116'Duratio aevi est infinita, quia non finitur tempore. Sic autem esse aliquod creatum The Stagirite multiplies the reasons in the famous treatise of the Physics, to demonstrate that the movement of the heaven is sempiternal. If those reasons were demonstrative, a grave conflict between reason and faith would originate. For this reason the Angelic Doctor imposes upon himself the task of indicating the relative value of such proofs, demonstrating that they are not apodictic and therefore non cogent, they do not compel the intellect, just as neither do the reasons given to prove that the heaven, that is the Universe, must have had a beginning possess demonstrative force. Thus speaks St. Thomas in all places where the question is posed directly or indirectly, making amplifications or miniatures of the same double fundamental reason, with one face looking at the essence of things, which neither demand nor reject beginning without temporal origin, and with the other face looking at the efficient cause, which does not even produce the Universe by necessity. Let us start from the Summa Theologica, which is the centre of Thomistic thought. It is not of necessity that the world has always existed, because from the theological point of view, it is not of necessity that God will that it has always existed; and therefore it cannot be conclusively demonstrated. The reasons Aristotle gives (Phys., lib. VIII) are not demonstrative in an absolute sense, but only under a certain aspect, that is, to undo the arguments that the ancients put forward to prove that the world had begun, in a manner incompatible with truth. Such happens with Anaxagoras, Empedocles and Plato, whose opinions he rejects; but, in point of truth, Aristotle did not have clear reasons to resolve the problem, belonging to the group of those dialectical problems, for whose solution we lack proofs, among which he himself mentions that of Utrum mundus sit aeternus. That the world is not eternal, and therefore, that the world began, cannot be rationally demonstrated, because the concept of its temporality is not in the definition of the world; nor is that necessity seen when looking at the Creating Cause, which is essentially voluntary and does not will of necessity except what is relative to itself, not what concerns creatures. From all of which it is inferred—says St. Thomas—that it is an object of faith, but not of science, nor demonstration that the world has begun. And he concludes the reasoning with this most important observation: which must be very carefully noted, lest someone presuming to demonstrate what is of faith offer reasons that are not conclusive, thus giving matter for laughter to the infidels, who will think that we believe on the basis of those reasons of wind. utile est ut consideretur ne forte aliquis quod fidei est demonstrare praesumens, rationes non necessarias inducat, quae praebeant materiam irridendi infidelibus existimantibus nos propter hujusmodi rationes credere quae fidei sunt'. Summ. Theol., I. P., q. XLVI, In the Summa Contra Gentes he pauses with true satisfaction recounting the reasons for and against, and releasing them all without leaving one, so that reason may admit with freedom and gratitude the divine revelation. He divides into three groups the reasons in favour of the eternity of the world: some adduced by those who wish to prove it by fixing upon God; others that appear to derive from the side of things; and others, finally, supported by the very manner of coming into being. All of these the Angelic Doctor resolves with great facility and great calm, and immediately untangles with even greater facility, if possible, the reasons by which some strive and insist on demonstrating that the world is not eternal. The same doctrine shines in the precious miniature of Quodlibet XII in which the divine goodness so brightly shines, the end of the Universe, without needing creatures. In Quodlibet III he also studies the same problem, giving it an identical solution, although varying the point of departure, since it serves him to demonstrate that the world is not eternal the comparison between truths of faith and of science: Id quod est fidei demonstrari non potest quia fides est non apparentium. . . And it cannot be demonstrated that the world is not eternal, because that depends on the sole will of God. If God had willed, the world would be eternal, because there is no intrinsic repugnance between world and eternity. It should be noted that the Angelic Doctor also insists here on recommending the strictest precaution in selecting proofs when dealing with truths of faith, because many times the frivolous reasons given make the infidels laugh, laughable and of no value, as if all were equal. . . He precisely mentions a contrary argument that makes him laugh, the one that says: if the world were eternal, we could not know what year we are in, because there would be infinitely many before. . . Derisibile est,",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d32",
+   "from": [
+    91,
+    92
+   ],
+   "k": "p",
+   "pg": "102",
+   "pg_was": "145",
+   "es": "El Estagirita multiplica las razones en el famoso tratado de los Físicos, para demostrar que el movimiento del cielo es sempiterno. Si esas razones fueran demostrativas, se originaría un grave conflicto entre la razón y la fe. Por eso el Angélico Doctor se impone la tarea de indicar el valor relativo de tales pruebas, demostrando que no son apodícticas y por lo tanto non cogent, no obligan al entendimiento, como tampoco tienen fuerza demostrativa las razones que se dan para probar que el cielo, o sea el Universo, debió tener principio. Así habla Santo Tomás en todos los lugares donde se plantea directa o indirectamente la cuestión, haciendo ampliaciones o miniaturas de la misma razón doble fundamental, con una cara mirando a la esencia de las cosas, que ni piden ni rechazan el comenzar sin principio temporal, y con la otra cara mirando a la causa eficiente, que ni siquiera produce por necesidad el Universo. Partamos de la Suma Teológica, que es el centro del pensamiento tomista. No es de necesidad que el mundo haya existido siempre, porque desde el punto de vista teológico, no es de necesidad que Dios quiera que haya existido siempre; y por eso no puede demostrarse de una manera concluyente. Las razones que Aristóteles da (Phys., lib. VIII) no son demostrativas en absoluto, sino bajo cierto aspecto, esto es, para deshacer los argumentos que ponían los antiguos, para probar que el mundo había comenzado, de una manera incompatible con la verdad. Tal sucede con Anaxágoras, Empédocles y Platón, cuyas opiniones rechaza; pero, en hecho de verdad, Aristóteles no tenía razones claras para resolver el problema, perteneciente al grupo de aquellos problemas dialécticos, para cuya solución nos faltan pruebas, entre los cuales menciona él mismo el de Utrum mundus sit aeternus 119 . Que el mundo no es eterno, y por tanto, que el mundo comenzó, no se puede racionalmente demostrar, porque no está en la definición de mundo el concepto de su temporaneidad; y tampoco se ve esa necesidad mirando a la Causa Creadora, que es esencialmente voluntaria y no quiere de necesidad sino lo relativo a sí misma, no lo referente a las criaturas. De todo lo cual se infiere—dice Santo Tomás—que es objeto de fe, pero no de ciencia, ni demostración que el mundo ha comenzado. Y concluye el razonamiento con esta observación importantísima: lo cual debe tenerse muy en cuenta, no sea que presumiendo alguno demostrar lo que es de fe, ofrezca razones que no sean concluyentes, dando así materia de risa a los infieles, quienes se pensarán que nosotros creemos, fundados en esas razones de viento120 . 119 Cf. Santo Tomás: Summ. Theol., I P., q. XLVI, a. 1, traducción literal. 120«Unde mundum incoepisse est credibile non autem demonstrabile, vel scibile. Et hoc utile est ut consideretur ne forte aliquis quod fidei est demonstrare praesumens, rationes non necessarias inducat, quae praebeant materiam irridendi infidelibus existimantibus nos propter hujusmodi rationes credere quae fidei sunt». Summ. Theol., I. P., q. XLVI",
+   "en": "The Stagirite multiplies the reasons in the famous treatise of the Physics, to demonstrate that the movement of the heaven is sempiternal. If those reasons were demonstrative, a grave conflict between reason and faith would originate. For this reason the Angelic Doctor imposes upon himself the task of indicating the relative value of such proofs, demonstrating that they are not apodictic and therefore non cogent, they do not compel the intellect, just as neither do the reasons given to prove that the heaven, that is the Universe, must have had a beginning possess demonstrative force. Thus speaks St. Thomas in all places where the question is posed directly or indirectly, making amplifications or miniatures of the same double fundamental reason, with one face looking at the essence of things, which neither demand nor reject beginning without temporal origin, and with the other face looking at the efficient cause, which does not even produce the Universe by necessity. Let us start from the Summa Theologica, which is the centre of Thomistic thought. It is not of necessity that the world has always existed, because from the theological point of view, it is not of necessity that God will that it has always existed; and therefore it cannot be conclusively demonstrated. The reasons Aristotle gives (Phys., lib. VIII) are not demonstrative in an absolute sense, but only under a certain aspect, that is, to undo the arguments that the ancients put forward to prove that the world had begun, in a manner incompatible with truth. Such happens with Anaxagoras, Empedocles and Plato, whose opinions he rejects; but, in point of truth, Aristotle did not have clear reasons to resolve the problem, belonging to the group of those dialectical problems, for whose solution we lack proofs, among which he himself mentions that of Utrum mundus sit aeternus. That the world is not eternal, and therefore, that the world began, cannot be rationally demonstrated, because the concept of its temporality is not in the definition of the world; nor is that necessity seen when looking at the Creating Cause, which is essentially voluntary and does not will of necessity except what is relative to itself, not what concerns creatures. From all of which it is inferred—says St. Thomas—that it is an object of faith, but not of science, nor demonstration that the world has begun. And he concludes the reasoning with this most important observation: which must be very carefully noted, lest someone presuming to demonstrate what is of faith offer reasons that are not conclusive, thus giving matter for laughter to the infidels, who will think that we believe on the basis of those reasons of wind. utile est ut consideretur ne forte aliquis quod fidei est demonstrare praesumens, rationes non necessarias inducat, quae praebeant materiam irridendi infidelibus existimantibus nos propter hujusmodi rationes credere quae fidei sunt'. Summ. Theol., I. P., q. XLVI,",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d33",
+   "from": [
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103
+   ],
+   "k": "p",
+   "pg": "103",
+   "pg_was": "146",
+   "es": "En la Summa Contra Gentes se detiene con verdadera complacencia relatando las razones en pro y en contra, y soltándolas todas sin dejar una, para que la razón admita con libertad y gratitud la revelación divina. Divide en tres grupos las razones en pro de la eternidad del mundo: unas que aducen los que quieren probarla fijándose en Dios; otras que aparentan derivarse de parte de las cosas, y otras, finalmente, apoyadas en la manera misma de venir al ser. Todas las resuelve el Angélico Doctor con gran facilidad y gran sosiego121 , e inmediatamente desata con mayor facilidad, si cabe, las razones por las cuales algunos se esfuerzan y se empeñan en demostrar que el mundo no es eterno122 . La misma doctrina resplandece en la preciosa miniatura del Quodlibeto XII en que tanto brilla la bondad divina, fin del Universo, sin que necesite de las criaturas123 . En el Quodlibeto III estudia también el mismo problema, dándole idéntica solución, aunque variando de punto de partida, supuesto que le sirve para demostrar que el mundo no es eterno la comparación entre verdades de fe y de ciencia: Id quod est fidei demonstrari non potest quia fides est non apparentium. . . Y no puede demostrarse que el mundo no es eterno, porque eso depende de la sola voluntad de Dios. Si hubiera Dios querido, el mundo sería eterno, porque no hay repugnancia intrínseca entre mundo y eternidad. Debe notarse que el Angélico Doctor insiste también aquí en recomendar la precaución más estricta en seleccionar las pruebas, cuando se trata de las verdades de fe, porque muchas veces hacen reír a los infieles las razones frívolas que se dan, irrisorias y de ningún valor, como si todas fueran iguales. . . 124 . Precisamente menciona un argumento contrario que le hace reír, el que dice: si el mundo fuera eterno, no podríamos saber el año en que estamos, porque habría infinitos antes. . . 125 . Derisibile est, a. 2, c. 121 En gracia a la brevedad se omiten citas de estos capítulos que son los numerados desde el cap. 55 al 57 [sic, 31 al 38], ambos inclusive del lib. II de la Summ. Cont. Gent. El cap. 31 que abre marcha al desfile de argumentos, los hiere en el corazón al decir: quod non est necessarium creaturas semper fuisse, esto es, universitatem creaturarum vel quamcumque unam creaturam. Esto lo demuestra como siempre negando la necesidad ex se vel ex alio. . . Véanse los comentarios del Ferrariense en la ed. Leon. de Roma, MCMXVIII, pág. 342–355. 122 Caput XXXVIII: rationes quibus quidam conantur ostendere mundum non esse aeternum. Ed. Leon. no añade al título más palabras. 123«Utrum coelum vel mundus sit aeternus», Respondeo dicendum quod non; sed incoepisse est de numero eorum quae cadunt sub fide, non sub demonstratione. Nam quae dependent ex simplici voluntate Dei, possunt esse et non esse. Et ad hoc quod non sit, inducit aliqua necessitas ex parte Dei: divina autem bonitas, quae est finis rerum, potest ita esse si non sit mundus sicut si sit mundus. Quodl. XII, q. VI, art. 7. 124«Respondeo dicendum quod ea quae simplici voluntati divinae subsunt, demonstrative probari non possunt, quia ut dicitur I ad Cor. II, 11 quae sunt Dei, nemo novit nisi Spiritus Dei. Creatio autem mundi non dependet ex alia causa nisi ex sola Dei voluntate; unde ea quae ad principium mundi pertinent demonstrative probari non possunt, sed sola fide tenentur. . . ». Quodl. III, q. XIV, a. 31, c. 125«Quod secundo opponitur, derisibile est: non enim excrescentiae annorum lunarium porque estos conceptos datan de algún acontecimiento astronómico o terrestre, a partir del cual se cuentan los años. También se reía Aristóteles de análogos argumentos126 . En su tratado maravilloso acerca del Poder de Dios (De Potentia Dei), consagra Santo Tomás a la cuestión de hecho un largo artículo, el 17 de la cuestión tercera, dejando aparte la cuestión de posibilidad que no admite sombra de duda127 . Adopta un punto de vista apologético digno de mención: Respondeo dicendum quod firmiter tenendum est mundum non semper fuisse, sicut fides catholica docet. Nec hoc potest aliqua physica demonstratione efficaciter impugnari. En dos palabras de esta frase lapidaria debe fijarse nuestra atención antes de pasar adelante: en demonstratione y en efficaciter. Nada puede contra la verdad de fe una prueba del orden natural, aunque se presente con la severa pompa de una demostración. Asustará tal vez, causará zozobras mentales, pero no tendrá eficacia para vencer, en buena lid racional, la enseñanza dogmática de la temporaneidad del Universo. Falta base a las pruebas del orden natural, porque no hay motivo, ni por parte de Dios, ni por parte de las criaturas, para exigir que sea eterno el mundo. Ha hecho el Supremo Hacedor sencillamente lo que ha querido; no hay más razón que su voluntad divina128 . Hizo el Universo lo grande que le pareció; los límites de su extensión, o de su capacidad, o de su volumen (como se prefiera decir), los trazó donde quiso, no porque el dónde sea un hueco en el seno de la nada, sino porque el Universo se limita a sí mismo formando un lugar interno su última esfera terminal129 . Cierto que la magnitud de una cosa es consecuencia de su naturaleza, la cual exige cierta cantidad limitada; pero esto es, dado por supuesto el actual estado de la creación, con sus leyes gravitatorias, las constantes físicas y propiedades químicas de los cuerpos, etc. . . Dios pudo variar las ad solares computantur ab initio mundi, sed ab aliqua determinata radice, puta ab aliqua oppositione solis et lunae, vel ab aliqua conjunctione, vel aliquo hujusmodi, sicut est in omnibus aliis computationibus astronomicis». Quodl. III, q. XIV, a. 31, ad 2.um . 126«Unde Aristoteles dicit (Meteor., lib. I, cap. ult.) quod ridiculum est ex hujusmodi particularibus mutationibus opinionem accipere de novitate mundi totius. . . ». Summ. Theol., I P., q. XLVI, a. 2, ad 5.um . 127«Si autem accipiamus possibile dictum secundum potentiam activam, tunc in Deo non deest potentia ab aeterno essentiam aliam a se producendi. Si vero hoc ad potentiam passivam referatur, sic, supposita catholicae fidei veritate, dici non potest, quod aliquid a Deo procedens in essentia diversum, potuerit semper esse. Supponit enim fides catholica omne id quod est praeter Deum, aliquando non fuisse». Quaest. Disp. De Potentia Dei, q. III, a. 14, c. 128«Cum autem de toto universo loquimur educendo in esse, non possumus ulterius aliquod creatum invenire ex quo possit sumi ratio quare sit tale vel tale; unde, cum nec etiam ex parte divinae potentiae quae est infinita, nec divinae bonitatis quae rebus non indiget, ratio determinatae dispositionis universi sumi possit, oportet quod ejus ratio sumatur ex simplici voluntate producentis, ut si quaeratur, quare quantitas coeli sit tanta et non major, non potest hujusmodi ratio reddi nisi ex voluntate producentis»; Quaest. Disp. De Potentia Dei, q. III, a. 17, c. 129 Véase el Capítulo 1 de esta misma obra, art. IV, pág. 59 y siguientes condiciones del Universo alterando su cantidad, y por lo tanto, no podemos apoyarnos en la naturaleza actual para arguir contra la naturaleza posible. Tratándose del tiempo se robustece esta consideración, porque es el tiempo algo extrínseco a las mismas cosas, y por eso no puede inferirse de la naturaleza del Universo nada referente a la esencia de su duración. Ahora bien: si no se admite que el Universo viene de Dios, hay forzosamente que sufrir equivocaciones graves acerca de su principio, como les sucedió a muchos filósofos griegos, que, prescindiendo de la causa eficiente extrínseca, habían de admitir la eternidad de algo intrínseco al mundo, porque nada pasa del no ser al ser. Esto intrínseco puede ser la materia sometida continuamente y necesariamente a la misma serie de acciones prolongadas, o la materia oscilando en composiciones y disoluciones del Universo, eternamente y casualmente repetidas. La casualidad es un absurdo para la razón, cuando ve ante los ojos un plan tan ordenado como en el Universo se refleja; y por esto algunos filósofos, griegos también, pusieron una Causa sumergida en las cosas materiales, que llamaron entendimiento, amistad y lucha, etc., las cuales obraban sobre la materia, comunicándole movimiento. De modo que, siendo eterna la materia, por carecer de causa productora, podía decirse que el mundo comenzó, porque comenzó el movimiento. Contra esta posición dirigió sus ataques Aristóteles; porque, admitiendo que la causa interna obra por el movimiento, se inicia el eslabón de una cadena infinita de causas que deben explicarse las unas por las otras, porque debe justificarse el primer movimiento. Nosotros, secuaces de Aristóteles, consideramos que el mundo comenzó, no por el movimiento, sino por la voluntad de Dios, la cual creó el tiempo y el lugar juntamente con el Universo, porque también fijó Dios libremente la medida del tiempo, función del movimiento universal130 .",
+   "en": "In the Summa Contra Gentes he pauses with true satisfaction recounting the reasons for and against, and releasing them all without leaving one, so that reason may admit with freedom and gratitude the divine revelation. He divides into three groups the reasons in favour of the eternity of the world: some adduced by those who wish to prove it by fixing upon God; others that appear to derive from the side of things; and others, finally, supported by the very manner of coming into being. All of these the Angelic Doctor resolves with great facility and great calm, and immediately untangles with even greater facility, if possible, the reasons by which some strive and insist on demonstrating that the world is not eternal. The same doctrine shines in the precious miniature of Quodlibet XII in which the divine goodness so brightly shines, the end of the Universe, without needing creatures. In Quodlibet III he also studies the same problem, giving it an identical solution, although varying the point of departure, since it serves him to demonstrate that the world is not eternal the comparison between truths of faith and of science: Id quod est fidei demonstrari non potest quia fides est non apparentium. . . And it cannot be demonstrated that the world is not eternal, because that depends on the sole will of God. If God had willed, the world would be eternal, because there is no intrinsic repugnance between world and eternity. It should be noted that the Angelic Doctor also insists here on recommending the strictest precaution in selecting proofs when dealing with truths of faith, because many times the frivolous reasons given make the infidels laugh, laughable and of no value, as if all were equal. . . He precisely mentions a contrary argument that makes him laugh, the one that says: if the world were eternal, we could not know what year we are in, because there would be infinitely many before. . . Derisibile est, from cap. 55 to 57 [sic, 31 to 38], both inclusive of lib. II of the Summ. Cont. Gent. Cap. 31, which opens the march of arguments, strikes them at the heart by saying: quod non est necessarium creaturas semper fuisse, that is, universitatem creaturarum vel quamcumque unam creaturam. This he demonstrates as always by denying the necessity ex se vel ex alio. . . See the commentaries of the Ferrariense in the Leon. ed. of Rome, MCMXVIII, pp. 342–355. 122 Caput XXXVIII: rationes quibus quidam conantur ostendere mundum non esse because these concepts date from some astronomical or terrestrial event, from which the years are counted. Aristotle also laughed at analogous arguments. In his marvellous treatise on the Power of God (De Potentia Dei), St. Thomas devotes a long article to the question of fact, the 17th of the third question, setting aside the question of possibility which admits no shadow of doubt. He adopts an apologetic point of view worthy of mention: Respondeo dicendum quod firmiter tenendum est mundum non semper fuisse, sicut fides catholica docet. Nec hoc potest aliqua physica demonstratione efficaciter impugnari. Our attention must be fixed on two words of this lapidary phrase before moving on: on demonstratione and on efficaciter. Nothing can prevail against the truth of faith through a proof of the natural order, even if it presents itself with the severe pomp of a demonstration. It may perhaps frighten, cause mental anxieties, but it will not have the efficacy to overcome, in fair rational combat, the dogmatic teaching of the temporality of the Universe. The proofs of the natural order lack a foundation, because there is no motive, neither on the part of God nor on the part of creatures, to demand that the world be eternal. The Supreme Maker has simply done what He has willed; there is no reason other than His divine will. He made the Universe as large as He saw fit; the limits of its extension, or of its capacity, or of its volume (as one may prefer to say), He traced where He wished, not because the 'where' is a hollow in the bosom of nothingness, but because the Universe limits itself, its last terminal sphere forming an internal place. It is true that the magnitude of a thing is a consequence of its nature, which demands a certain limited quantity; but this is the case given the present state of creation, with its gravitational laws, the physical constants and chemical properties of bodies, etc. . . God could have varied the incoepisse est de numero eorum quae cadunt sub fide, non sub demonstratione. Nam quae dependent ex simplici voluntate Dei, possunt esse et non esse. Et ad hoc quod non sit, inducit aliqua necessitas ex parte Dei: divina autem bonitas, quae est finis rerum, potest ita esse si non sit mundus sicut si sit mundus. Quodl. XII, q. VI, art. 7. 124'Respondeo dicendum quod ea quae simplici voluntati divinae subsunt, demonstrative probari non possunt, quia ut dicitur I ad Cor. II, 11 quae sunt Dei, nemo novit nisi Spiritus Dei. Creatio autem mundi non dependet ex alia causa nisi ex sola Dei voluntate; unde ea quae ad principium mundi pertinent demonstrative probari non possunt, sed sola fide tenentur. . . '. Quodl. III, q. XIV, a. 31, c. 125'Quod secundo opponitur, derisibile est: non enim excrescentiae annorum lunarium because these concepts date from some astronomical or terrestrial event, from which the years are counted. Aristotle also laughed at analogous arguments. In his marvellous treatise on the Power of God (De Potentia Dei), St. Thomas devotes a long article to the question of fact, the 17th of the third question, setting aside the question of possibility which admits no shadow of doubt. He adopts an apologetic point of view worthy of mention: Respondeo dicendum quod firmiter tenendum est mundum non semper fuisse, sicut fides catholica docet. Nec hoc potest aliqua physica demonstratione efficaciter impugnari. Our attention must be fixed on two words of this lapidary phrase before moving on: on demonstratione and on efficaciter. Nothing can prevail against the truth of faith through a proof of the natural order, even if it presents itself with the severe pomp of a demonstration. It may perhaps frighten, cause mental anxieties, but it will not have the efficacy to overcome, in fair rational combat, the dogmatic teaching of the temporality of the Universe. The proofs of the natural order lack a foundation, because there is no motive, neither on the part of God nor on the part of creatures, to demand that the world be eternal. The Supreme Maker has simply done what He has willed; there is no reason other than His divine will. He made the Universe as large as He saw fit; the limits of its extension, or of its capacity, or of its volume (as one may prefer to say), He traced where He wished, not because the 'where' is a hollow in the bosom of nothingness, but because the Universe limits itself, its last terminal sphere forming an internal place. It is true that the magnitude of a thing is a consequence of its nature, which demands a certain limited quantity; but this is the case given the present state of creation, with its gravitational laws, the physical constants and chemical properties of bodies, etc. . . God could have varied the aliquod creatum invenire ex quo possit sumi ratio quare sit tale vel tale; unde, cum nec etiam ex parte divinae potentiae quae est infinita, nec divinae bonitatis quae rebus non indiget, ratio determinatae dispositionis universi sumi possit, oportet quod ejus ratio sumatur ex simplici voluntate producentis, ut si quaeratur, quare quantitas coeli sit tanta et non major, non potest hujusmodi ratio reddi nisi ex voluntate producentis'; Quaest. Disp. De Potentia Dei, q. III, a. 17, c. 129 See Chapter 1 of this same work, art. IV, p. 59 ff. conditions of the Universe by altering its quantity, and therefore, we cannot rely on the present nature to argue against the possible nature. When dealing with time this consideration is strengthened, because time is something extrinsic to things themselves, and therefore nothing can be inferred from the nature of the Universe concerning the essence of its duration. Now then: if it is not admitted that the Universe comes from God, one must necessarily suffer grave misunderstandings about its beginning, as happened to many Greek philosophers, who, setting aside the extrinsic efficient cause, had to admit the eternity of something intrinsic to the world, because nothing passes from non-being to being. This intrinsic element could be matter submitted continuously and necessarily to the same series of prolonged actions, or matter oscillating in compositions and dissolutions of the Universe, eternally and casually repeated. Chance is an absurdity for reason, when it sees before its eyes a plan as ordered as is reflected in the Universe; and for this reason some philosophers, Greeks as well, placed a Cause submerged in material things, which they called intellect, friendship and strife, etc., which acted upon matter, communicating movement to it. So that, matter being eternal, for lacking a producing cause, it could be said that the world began, because movement began. Against this position Aristotle directed his attacks; because, admitting that the internal cause acts through movement, the link of an infinite chain of causes is initiated that must be explained one by the other, because the first movement must be justified. We, followers of Aristotle, consider that the world began, not through movement, but through the will of God, which created time and place together with the Universe, because God also freely fixed the measure of time, a function of universal movement. The supreme intelligence and the first instant of the Universe. Let us end these arid disquisitions with a question that some will judge trivial, but which marks an important nuance in the relations between the First Intelligence and the created Universe. The question is posed by this inquiry: can God know the first instant in which He could have created the world? At first sight, the divine omniscience resolves the question straightforwardly; 'Quidam vero non considerantes exitum Universi a Deo, coacti sunt circa incoeptionem mundi errare. . . Aristoteles vero (lib. VIII, Phys.) considerans quod si ponatur causa constituens mundum agere per motum, sequeretur quod sit abire in infinitum, quia ante quemlibet motum erit motus, posuit mundum semper fuisse. . . Deus autem est causa etiam ipsius temporis. Nam et ipsum tempus in universitate eorum quae a Deo facta sunt continetur; unde cum de exitu Universi a Deo loquimur, non est considerandum, quod tunc et non prius fecerit. . . Praefixio autem mensurae temporis dependet ex simplici voluntate Dei. . . '. Quaest. Disp. De Potentia Dei, q. III, a. 17, c. but it is not so. It is true that God, upon creating the Universe, enclosed it within a place and gave it the measure of a time. Place and time did not exist before the appearance of the Universe. Therefore, if we ask where He created the world and when He could have created it, we entangle ourselves in the shadow of nothingness, for the world, time and place are born into being together: neither outside the world is there place, nor before the world was there time. We speak of the fact, because there is no doubt of the possibility, since the power of God is eternal and from eternity He could have manifested it. Infinitely before He created it, He could have created it. We know by Catholic faith that the world began: this is the fact. And because the Supreme Maker could have created it before, infinitely before this before, it is not possible to indicate an instant before which God could not have created the world. And for this reason God cannot know it, for in reality it neither exists nor is possible. One can indicate a first instant of the present beginning, as there is a supreme ubi in the spheres of the Universe. From this whole mass of texts, made to revolve around the principal doctrines concerning time, we can infer the conclusions in which the most salient Aristotelian and Thomistic teachings about the measure of movement are summarised, in whose weighing the intelligence of the soul principally intervenes. We have endeavoured to reflect all the doctrinal nuances of the Angelic Doctor in the preceding pages. We shall condense the most salient viewpoints into brief and supremely clear sentences; and we shall compare them with the conclusions derived from the relativistic doctrines of Minkowski, Lorentz, Einstein, to deduce their resemblance and likeness.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  }
+ ],
+ "history": [
+  {
+   "status": "code_done",
+   "by": "restructure_drafts.py",
+   "at": "2026-12-06T02:50:09Z"
+  }
+ ]
+}

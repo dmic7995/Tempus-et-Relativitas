@@ -1,0 +1,394 @@
+{
+ "section": "C2A1",
+ "phase": "U12",
+ "status": "code_done",
+ "built_at": "2026-12-06T02:50:09Z",
+ "base_hash": "e86968a99d89a07f",
+ "items_before": 16,
+ "items_after": 13,
+ "merged": 2,
+ "pages_set": 10,
+ "items": [
+  {
+   "id": "d0",
+   "from": [
+    0
+   ],
+   "k": "p",
+   "pg": "55",
+   "pg_was": "74",
+   "es": "la prudencia, podremos nosotros avanzar para ir logrando solidificar los conceptos y afianzar las harmonías que creemos existen entre las doctrinas relativistas de hoy y la perenne filosofía tomista.",
+   "en": "prudence, we may advance toward solidifying the concepts and strengthening the harmonies that we believe exist between the relativistic doctrines of today and the perennial Thomistic philosophy.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "restore_from_scan",
+     "who": "agent",
+     "why": "the section opens mid-sentence: its first line or two under the heading are missing; restore them from the printed page (p. 55)",
+     "scan_before": "ternos bajo el concepto de sucesión y así se forma el nuevo proceso de la simultaneidad clave para explicar el problema artículo primero planteo y dificultad de la cuestión en esa dirección filosófica que weyl escapa oyendo los consejos de"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d1",
+   "from": [
+    1
+   ],
+   "k": "p",
+   "pg": "55",
+   "pg_was": "74",
+   "es": "Nuestra actitud de sincera harmonía Alguien seguirá extrañando esta actitud de sincera concordancia, pues no van por ahí las corrientes del pensamiento escolástico de nuestros días. Porque sucede una cosa bien rara. Cuando las doctrinas de Galileo, Descartes y Newton invadieron el ambiente de la Escolástica y se filtraron en el espíritu de los sabios, los ilustres tomistas contemporáneos forcejearon valientemente contra ellas, como puede verse en los grandes Doctores Padres Goudin y Roselli, por sólo citar dos. Hicieron esfuerzos de ingenio y erudición sobrehumanos para levantar una muralla contra las falanges avasalladoras de los científicos, juniores philosophi, que querían destrozar los conceptos tradicionales de la Escolástica sobre los fenómenos generales de la Naturaleza. Las leyes del movimiento de Newton, por ejemplo, estudiadas minuciosamente por el eruditísimo Dominico Roselli en sus propias obras, son rechazadas una a una, golpeadas por esta proposición: Newtonianae leges motus non satis constant 2 . Y más todavía: la teoría de la gravitación newtoniana cae hecha pedazos, aplastada por las dos tesis que demuestra Roselli con una gallardía soberana. Primera: Fictitia est universalis Attractio Newtoniana sive ad magnas sive ad minimas distantias. Y Segunda: Newtonianae attractionis leges neque verae sunt, neque cohaerent cum principiis Newtonianorum 3 . Esto es, que la atracción newtoniana, entre pequeñas distancias como entre grandes, 2 Roselli, O. P.: Summa Philos. ad mentem Angelici Doctoris S. Thomae Aquinatis,",
+   "en": "Our attitude of sincere harmony. Someone will continue to find strange this attitude of sincere concordance, for the currents of Scholastic thought in our day do not flow in that direction. For a very curious thing happens. When the doctrines of Galileo, Descartes and Newton invaded the environment of Scholasticism and filtered into the spirit of scholars, the illustrious contemporary Thomists struggled valiantly against them, as may be seen in the great Doctors Fathers Goudin and Roselli, to cite only two. They made efforts of superhuman ingenuity and erudition to raise a wall against the overwhelming phalanxes of the scientists, <i>juniores philosophi</i>, who sought to destroy the traditional concepts of Scholasticism concerning the general phenomena of Nature. Newton’s laws of motion, for example, studied minutely by the most erudite Dominican Roselli in his own works, are rejected one by one, struck down by this proposition: <i>Newtonianae leges motus non satis constant</i><sup>2</sup>. And still more: the Newtonian theory of gravitation falls to pieces, crushed by the two theses that Roselli demonstrates with a sovereign gallantry. First: <i>Fictitia est universalis Attractio Newtoniana sive ad magnas sive ad minimas distantias.</i> And Second: <i>Newtonianae attractionis leges neque verae sunt, neque cohaerent cum principiis Newtonianorum</i><sup>3</sup>. That is, that Newtonian attraction, between small distances as between great ones, <sup>2</sup> Roselli, O. P.: <i>Summa Philos. ad mentem Angelici Doctoris S. Thomae Aquinatis</i>,",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d2",
+   "from": [
+    2
+   ],
+   "k": "fn",
+   "pg": "74",
+   "pg_was": null,
+   "es": "t. II, qu. XXIV, a. 1, núms. 797 y siguientes. 3 Roselli: Ibid., qu. XIV, a. 1 y 2",
+   "en": "t. II, qu. XXIV, a. 1, nn. 797 ff. 3 Roselli: Ibid., qu. XIV, a. 1 and 2.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d3",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "55",
+   "pg_was": "75",
+   "es": "es una mera ficción; y que las leyes de esa ficción, o sea atracción, ni son verdaderas ni conformes con los principios mismos de Newton. Esto hacían los escolásticos de ayer: no queremos ahora precisamente vindicar su memoria; sólo hacemos mencionar un hecho, que contrasta fuertemente con la conducta de hoy. Porque las teorías relativistas van contra Newton principalmente, cuyos conceptos absolutos destruyen o niegan. Pero están ellos tan dentro del alma, forman de tal modo la luz de la inteligencia de quienes aprendieron la ciencia clásica que, si se contradicen, no cae Newton, sino el sentido común, la Filosofía Tradicional, el Tomismo, ¡y hasta el Catolicismo!, porque no ha faltado escritor, como hemos visto, que alzase un puente inclinado entre el Relativismo y el Modernismo, por donde fatalmente se cae del primero al segundo4 . Si Newton era enemigo de las doctrinas escolásticas, según aquellos acérrimos defensores tomistas de pura sangre quisieron demostrar, no debía parecernos mal el movimiento científico relativista, que socava los fundamentos de Newton. Y para que se vea claramente la posición doctrinal del filósofo inglés, y para servirnos después como punto de comparación, recordaremos sus palabras, que casi nunca se citan con exactitud, y completas.",
+   "en": "is a mere fiction; and that the laws of that fiction, namely attraction, are neither true nor conformable with Newton’s own principles. This is what the scholastics of yesterday did: we do not wish now precisely to vindicate their memory; we only mention a fact, which contrasts strongly with today’s conduct. Because the relativist theories go against Newton principally, whose absolute concepts they destroy or deny. But they are so deep within the soul, they so form the light of the intelligence of those who learned classical science that, if they contradict themselves, it is not Newton who falls, but common sense, Traditional Philosophy, Thomism, and even Catholicism!—because there has been no lack of a writer, as we have seen, who would raise an inclined bridge between Relativism and Modernism, along which one fatally falls from the first to the second<sup class=\"fn\">4</sup>. If Newton was an enemy of the scholastic doctrines, as those fierce Thomist defenders of pure blood wished to demonstrate, the relativist scientific movement, which undermines Newton’s foundations, should not seem bad to us. And so that the doctrinal position of the English philosopher may be clearly seen, and to serve us afterward as a point of comparison, we shall recall his words, which are almost never cited exactly, and in full.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d4",
+   "from": [
+    4
+   ],
+   "k": "p",
+   "pg": "56",
+   "pg_was": "75",
+   "es": "El tiempo de Newton Newton define dos clases de tiempo: absoluto y relativo. El primero, es absoluto, matemático, en sí mismo y por su propia naturaleza, sin relación con ninguna cosa externa, el cual fluye siempre de una misma manera, y que también se llama duración. El relativo, aparente y vulgar, es una medida sensible y externa de la duración por medio del movimiento (medida ya metodizada, ya desigual), que es la que emplea el vulgo en lugar del verdadero tiempo: tales son la hora, el día, el mes y el año5 . Esta idea del tiempo absoluto, río que fluye sin cesar de la perenne cascada de instantes, de «ahoras», de puntos de tiempo, como una línea fluye de la sucesión constante de sus puntos espaciales, la amplía Newton al hablar de la ecuación del tiempo, por estas palabras: «El Tiempo Absoluto se distingue en Astronomía del relativo por la Ecuación del tiempo vulgar. Los días naturales son desiguales, los que el vulgo toma por iguales para medida del tiempo. Los Astrónomos corrigen esta desigualdad, para medir con tiempo más verdadero los movimientos celestes. Es posible que no haya 4 P. Teodoro Rodríguez, O. S. A.: Relatividad, Modernismo y Matematicismo.",
+   "en": "Newton's time. Newton defines two classes of time: absolute and relative. The first is absolute, mathematical, in itself and by its own nature, without relation to any external thing, which always flows in the same manner, and which is also called duration. The relative, apparent and common, is a sensible and external measure of duration by means of motion (whether methodised or unequal), which the common people employ in place of true time: such are the hour, the day, the month and the year<sup>5</sup>. This idea of absolute time, a river that flows ceaselessly from the perennial cascade of instants, of 'nows,' of points of time, as a line flows from the constant succession of its spatial points, Newton amplifies when speaking of the equation of time, in these words: 'Absolute Time is distinguished in Astronomy from relative time by the Equation of common time. The natural days are unequal, which the common people take as equal for the measure of time. The Astronomers correct this inequality, to measure with truer time the celestial movements. It is possible that there be no",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d5",
+   "from": [
+    5,
+    6,
+    7
+   ],
+   "k": "p",
+   "pg": "56",
+   "pg_was": "75",
+   "es": "Madrid, 1924. 5«I. Tempus absolutum, verum, mathematicum, in se et natura sua sine relatione ad externum quodvis, aequabiliter fluit, alioque nomine dicitur Duratio; Relativum, apparens, et vulgare est sensibilis et externa quaevis Durationis per motum mensura (seu accurata seu inaequabilis) qua vulgus vice veri temporis utitur: ut Hora, Dies, Mensis, Annus». Newton (I.), Philosophiae Naturalis principia mathematica, t. I, p. 12 (Genevae, 1739). ningún movimiento constante (aequabilis) por el cual se mida el tiempo metódicamente. Todos los movimientos se pueden acelerar o retardar, pero el flujo del tiempo absoluto no puede mudarse. Es la misma duración o perseverancia de la existencia de las cosas, aunque los movimientos sean acelerados o retardados o nu-los; y por lo tanto, esa (duración) se distingue fundamentalmente de sus medidas sensibles, y de ellas se deduce mediante la ecuación astronómica. Como el orden de las partes del Tiempo es inmutable, así lo es también el orden de las partes del Espacio»6 . En estas palabras de Newton, donde resplandece su pensamiento algo diferente del que le atribuye Nys, haciendo a Newton acólito de Clarke7 , se ve claramente que habla de un tiempo absoluto, como de un espacio absoluto, y un movimiento absoluto, en contraposición a los conceptos vulgares, acientíficos de los tiempos que se adelantan y se atrasan, de los cuales, por la ecuación astronómica, deducimos un tiempo siempre igual, inalterable, absoluto. A la manera con que el espacio longitudinal—la recta—parece engendrarse por un flujo continuo de puntos, así el tiempo absoluto puede imaginarse como el fluir continuo y siempre igual de «ahoras», constantemente, íntimamente iguales, sin compararlos con nada exterior (aequabiliter fluit). Esta semejanza, sin duda, nació de que en el movimiento uniforme, a iguales velocidades, hay proporcionalidad entre los tiempos y los espacios:",
+   "en": "Madrid, 1924. <sup>5</sup> 'I. Tempus absolutum, verum, mathematicum, in se et natura sua sine relatione ad externum quodvis, aequabiliter fluit, alioque nomine dicitur Duratio; Relativum, apparens, et vulgare est sensibilis et externa quaevis Durationis per motum mensura (seu accurata seu inaequabilis) qua vulgus vice veri temporis utitur: ut Hora, Dies, Mensis, Annus'. Newton (I.), <i>Philosophiae Naturalis principia mathematica</i>, vol. I, p. 12 (Geneva, 1739). no constant (<i>aequabilis</i>) motion by which time might be methodically measured. All motions can be accelerated or retarded, but the flow of absolute time cannot be changed. It is the very duration or perseverance of the existence of things, even though the motions be accelerated or retarded or null; and therefore that (duration) is fundamentally distinguished from its sensible measures, and from them it is deduced by means of the astronomical equation. As the order of the parts of Time is immutable, so also is the order of the parts of Space'<sup class=\"fn\">6</sup>. In these words of Newton, where his thought shines forth somewhat differently from that which Nys attributes to him, making Newton an acolyte of Clarke<sup class=\"fn\">7</sup>, one clearly sees that he speaks of an absolute time, as of an absolute space, and an absolute motion, in contradistinction to the common, unscientific concepts of times that run fast and slow, from which, by the astronomical equation, we deduce a time always equal, unalterable, absolute. Just as longitudinal space—the straight line—seems to be generated by a continuous flux of points, so absolute time can be imagined as the continuous and ever-equal flow of ‘nows,’ constantly, intimately equal, without comparing them with anything exterior (<i>aequabiliter fluit</i>). This resemblance, doubtless, arose from the fact that in uniform motion, at equal velocities, there is proportionality between times and spaces:",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d6",
+   "from": [
+    8
+   ],
+   "k": "p",
+   "pg": "76",
+   "pg_was": null,
+   "es": "E1                E2                           E1   T1 V1 =          ;   V2 =          ;   si V1 = V2 ,         = T1                T2                           E2   T2",
+   "en": "E1                E2                           E1   T1 V1 =          ;   V2 =          ;   if V1 = V2 ,         = T1                T2                           E2   T2",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d7",
+   "from": [
+    9
+   ],
+   "k": "p",
+   "pg": "57",
+   "pg_was": "77",
+   "es": "A pesar de esto, y de haberse alzado a mitad del siglo xix la voz de Balmes, que escribió aquel hermoso y profundo Capítulo V, El tiempo no es nada absoluto8 , se espantan los filósofos escolásticos de hoy, cuando oyen hablar de tiempos locales y relativos, cuando se agrieta el edificio newtoniano y se robustecen las doctrinas relativistas.",
+   "en": "In spite of this, and despite the fact that in the middle of the nineteenth century the voice of Balmes was raised, who wrote that beautiful and profound Chapter V, 'Time is nothing absolute,' the Scholastic philosophers of today are frightened when they hear of local times and relative times.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d8",
+   "from": [
+    10
+   ],
+   "k": "fn",
+   "pg": "57",
+   "pg_was": "77",
+   "es": "6«Tempus absolutum a relativo distinguitur in Astronomia per Aequationem temporis",
+   "en": "6 'Absolute time is distinguished from relative time in Astronomy by the Equation of time",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d9",
+   "from": [
+    11
+   ],
+   "k": "p",
+   "pg": "57",
+   "pg_was": "77",
+   "es": "vulgi. Inaequales enim sunt dies naturales, qui vulgo tanquam aequales pro mensura temporis habentur. Hanc inaequalitatem corrigunt Astronomi, ut ex veriore tempore mensurent motus coelestes. Possibile est, ut nullus sit motus aequabilis quo Tempus accurate mensuretur. Accelerari et retardari possunt motus omnes, sed fluxus temporis absoluti mutari nequit. Eadem est duratio seu perseverantia existentiae rerum; sive motus sint celeres, sive tardi, sive nulli: proinde haec a mensuris suis sensibilibus merito distinguitur, et ex iisdem colligitur per Aequationem Astronomicam. Ut ordo partium Temporis est immutabilis, sic etiam ordo partium Spatii». Newton (I.), Philosophiae Naturalis Principia Mathematica, t. I, p. 13–14 (Edición citada). 7 Nys (D.): La Notion de Temps, Louvain-París, 1913, p. 257: donde supone que",
+   "en": "of the common people. For the natural days are unequal, which common people take as equal for a measure of time. This inequality the Astronomers correct, so as to measure the celestial motions by a truer time. It is possible that there is no equable motion by which time may be accurately measured.' Newton, Scholium. But St. Thomas had already observed, centuries before Newton, that the measure of time is derived from motion, and specifically from the most regular motion available—that of the heavens. The difference is that for Newton, behind all relative measures there lies an absolute time; for St. Thomas, there is no such absolute: time is the number of motion according to before and after, and nothing more.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d10",
+   "from": [
+    12
+   ],
+   "k": "p",
+   "pg": "57",
+   "pg_was": "78",
+   "es": "Newton identifica el tiempo con la eternidad divina, y lo enchufa con Clarke con estas palabras: Tel fut aussi, à peu près, le langage de Newton. 8 Balmes: Filosofía fundamental, lib. VII, El tiempo, c. V",
+   "en": "Newton identifies time with the divine eternity, and plugs it in with Clarke in these words: 'Such was also, more or less, the language of Newton.' 8 Balmes: Fundamental Philosophy, bk. VII, Time, ch. V.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d11",
+   "from": [
+    13
+   ],
+   "k": "p",
+   "pg": "57",
+   "pg_was": "78",
+   "es": "Dificultad de la cuestión Esto sin duda obedece a las sombras que envuelven la cuestión, desde que avivó las inquietudes del espíritu humano. Esas sombras las encerró San Agustín en su celebérrima sentencia, que casi parece un pecado no recordar, cuando se comienza el estudio enésimo del tiempo. En hecho de verdad, habló el espíritu humano por labios de San Agustín. ¡Qué angustia la suya cuando quería definir y explicar el tiempo! Le pide a Dios con una ternura llorosa que le descifre el implicatissimum aenigma; se lo pide por Cristo, diciéndole que se compadezca y se lo explique. . . Vuelve a insistir gimiendo, y siempre oye zumbar en su cabeza el aterrador: Tempus et tempus, tempora et tempora. Conmueven de veras las páginas vehementes de San Agustín9 : conmueven y consuelan, porque si hay sombras en las cumbres, justo es que existan en los valles. De que existen, es prueba suficiente el número de sistemas doctrinales que se atribuyen la exclusiva de la solución. Muchas soluciones para un problema, es señal de confusión. El ilustre y benemérito Dr. Nys mencionaba en 1913 más de veinte sistemas distintos para explicar la noción de tiempo10 . No habrán disminuído en estos últimos años, aunque bien es verdad que si los Mandamientos de la Ley de Dios, siendo diez, se reducen a dos, con mayor facilidad se podrán reducir los sistemas hipotéticos humanos, porque los unos van hacia el realismo exagerado y los otros desembocan en el idealismo más rígido.",
+   "en": "Difficulty of the question. This undoubtedly is due to the shadows that envelop the question, ever since it stirred the anxieties of the human spirit. Those shadows were enclosed by St. Augustine in his most celebrated sentence, which it seems almost a sin not to recall when one begins the nth study of time. In truth, the human spirit spoke through the lips of St. Augustine. What anguish was his when he wished to define and explain time! He asks God with a tearful tenderness to decipher for him the <i>implicatissimum aenigma</i>; he asks it through Christ, telling Him to have compassion and explain it to him… He insists again, groaning, and always hears buzzing in his head the terrifying: <i>Tempus et tempus, tempora et tempora</i>. The vehement pages of St. Augustine<sup class=\"fn\">9</sup> are truly moving: they move and console, because if there are shadows on the summits, it is only just that they exist in the valleys. That they exist is sufficiently proved by the number of doctrinal systems that claim the exclusive right to the solution. Many solutions for one problem is a sign of confusion. The illustrious and meritorious Dr. Nys mentioned in 1913 more than twenty different systems for explaining the notion of time<sup class=\"fn\">10</sup>. They will not have diminished in these last years, although it is true that if the Commandments of the Law of God, being ten, reduce to two, with greater facility can the hypothetical human systems be reduced, because some tend toward exaggerated realism and others debouch into the most rigid idealism.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d12",
+   "from": [
+    14,
+    15
+   ],
+   "k": "p",
+   "pg": "78",
+   "pg_was": null,
+   "es": "Oposición apasionada y exposición serena Por creer que llevan al idealismo desenfrenado, se oponen hoy muchos filósofos a las doctrinas relativistas. A veces, cuando se leen ciertas exposiciones, faltas de verdadero y profundo estudio; cuando por no ponderar bien los puntos de vista científicos y las tesis que sugieren y las razones en que se fundan, escriben algunos autores frases despectivas o ditirámbicas, se viene a la memoria el reproche que Balmes, por ejemplo, hace a Clarke en estas palabras: «Cuando los teólogos han dicho que la existencia de Dios no se medía por el tiempo, que en la eternidad no hay sucesión, que todo estaba reunido en un punto, han dicho una verdad profunda. Clarke, antes de ridiculizarla, debía tratar de entenderla»11 . Y es que, según advierte con razón Painlevé, «la teoría de la Relatividad es como un vino muy fuerte que achispa las cabezas insuficientemente asentadas en la severa disciplina de la ciencia»12 . Procedamos, pues, con calma y serenidad, no confundiendo a Newton ni a Descartes con Santo Tomás de Aquino, examinando despacio las palabras 9 S. Agustín: Confesiones, lib. XI, capítulos 22, 23, 25. 10 Nys (D.): La notion de Temps, edic. cit., pág. 8. 11 Balmes: Filosofía fundamental, lib. VII, c. IV, núm. 24. 12 Painlevé: Les axiomes de la mécanique. Examen critique, París, 1922, IX. y las ideas auténticas del Angélico Doctor, según se ven en el inmenso panorama de sus obras. Antes haremos la exposición sistemática de las doctrinas relativistas acerca del tiempo, procurando la mayor claridad en el lenguaje, aun en los puntos, donde las fórmulas matemáticas forman selva, que ocultan la luz para la generalidad de los lectores. El plan de este capítulo será como el del capítulo anterior: antes del cuerpo de doctrina irán los argumentos de la oposición, por lo menos aquellos que encierran los principales matices de la oposición filosófica, siguiendo así el ejemplo didáctico del Angel de las Escuelas, que todos alaban por su precisión y claridad; expondremos después las dos corrientes doctrinales, la relativista del siglo xx y la tomista del siglo xiii; las miraremos desde la altura metafísica y veremos las sentencias en que se resume cada una de las doctrinas y las compararemos entre sí para ver su concordismo y semejanza. Finalmente, iremos contestando a los argumentos en contrario, por orden de oposición, ad primum, ad secundum, etc., estrechando la mano de nuestros contradictores al despedirnos de ellos como verdaderos amigos y colaboradores.",
+   "en": "Passionate opposition and serene exposition. Because they believe that they lead to unbridled idealism, many philosophers today oppose the relativist doctrines. At times, when one reads certain expositions, lacking in true and profound study; when, for not weighing well the scientific points of view and the theses they suggest and the reasons on which they are founded, some authors write contemptuous or dithyrambic phrases, there comes to mind the reproach that Balmes, for example, makes to Clarke in these words: ‘When the theologians have said that the existence of God was not measured by time, that in eternity there is no succession, that all was gathered in a point, they have said a profound truth. Clarke, before ridiculing it, should have tried to understand it’<sup class=\"fn\">11</sup>. And it is that, as Painlevé rightly warns, ‘the theory of Relativity is like a very strong wine that makes tipsy heads insufficiently settled in the severe discipline of science’<sup class=\"fn\">12</sup>. Let us proceed, then, with calm and serenity, not confusing Newton or Descartes with St. Thomas Aquinas, examining slowly the words and the authentic ideas of the Angelic Doctor, as they appear in the immense panorama of his works. First we shall make the systematic exposition of the relativist doctrines concerning time, striving for the greatest clarity of language, even on those points where mathematical formulae form a forest that hides the light for the generality of readers. The plan of this chapter will be like that of the preceding chapter: before the body of doctrine will come the arguments of the opposition, at least those which contain the principal shades of philosophical opposition, following thus the didactic example of the Angel of the Schools, whom all praise for his precision and clarity; we shall then expound the two doctrinal currents, the relativist of the twentieth century and the Thomistic of the thirteenth century; we shall look at them from the metaphysical height and shall see the propositions in which each of the doctrines is summarized and shall compare them with one another to see their concordism and resemblance. Finally, we shall answer the opposing arguments in order, <i>ad primum, ad secundum</i>, etc., shaking the hand of our adversaries as we bid them farewell as true friends and collaborators.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  }
+ ],
+ "history": [
+  {
+   "status": "code_done",
+   "by": "restructure_drafts.py",
+   "at": "2026-12-06T02:50:09Z"
+  }
+ ]
+}

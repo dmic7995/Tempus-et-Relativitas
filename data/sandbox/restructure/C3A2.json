@@ -1,0 +1,667 @@
+{
+ "section": "C3A2",
+ "phase": "U8",
+ "status": "code_done",
+ "built_at": "2026-12-06T02:50:09Z",
+ "base_hash": "af3e787303be1a37",
+ "items_before": 53,
+ "items_after": 21,
+ "merged": 9,
+ "pages_set": 13,
+ "items": [
+  {
+   "id": "d0",
+   "from": [
+    0
+   ],
+   "k": "p",
+   "pg": "186",
+   "pg_was": null,
+   "es": "del movimiento, con el cortejo brillantísimo de leyes y exposiciones y experiencias y figuras con que lo presentó a los ojos atónitos de los sabios. Puente llamo al conjunto de sus doctrinas, porque sirvieron de paso para que muchas generaciones de estudiosos cruzasen de la orilla escolástica a la positivista, abandonando los alcázares de la Metafísica por las arboledas de chopos de la experimentación. Añadimos el epíteto colgante para demostrar que el puente se cimbrea cuando se pasa, sin que pueda resistir el constante golpear de los escolásticos contemporáneos, que entre risas y burlas lo querían derrumbar. Vengamos a la descripción del famoso puente, recogiendo antes algunos esbozos, precursores a su erección. Con lo cual, nos convenceremos de que Newton llegó al cenit de la exposición mecánica opuesta al escolasticismo; y deduciremos, por tanto, que tenían razón los escolásticos cuando lo hicieron blanco preferente de sus furibundos ataques.",
+   "en": "of motion, with the most brilliant retinue of laws and expositions and experiments and figures with which he presented it to the astonished eyes of the scholars. I call the ensemble of his doctrines a Bridge, because they served as a passage for many generations of students to cross from the scholastic shore to the positivist one, abandoning the citadels of Metaphysics for the poplar groves of experimentation. We add the epithet ‘swinging’ to demonstrate that the bridge sways when one crosses it, unable to withstand the constant pounding of contemporary scholastics, who between laughter and mockery sought to demolish it. Let us come to the description of the famous bridge, first gathering some sketches that preceded its erection. With this, we shall convince ourselves that Newton reached the zenith of the mechanical exposition opposed to scholasticism; and we shall deduce, therefore, that the scholastics were right when they made him the preferred target of their furious attacks.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "restore_from_scan",
+     "who": "agent",
+     "why": "the section opens mid-sentence: its first line or two under the heading are missing; restore them from the printed page"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d1",
+   "from": [
+    1
+   ],
+   "k": "p",
+   "pg": "145",
+   "pg_was": "186",
+   "es": "Los precursores de Newton Sería cándido quien creyera en la generación espontánea de la Mecánica de Newton. Las doctrinas trascendentales, como los grandes inventos de la ciencia, tienen su evolución más o menos visible, pero siempre eficacísima. La Mecánica de la Edad Media no pudo imprimir el carácter de personalidad a sus leyes y deducciones sobre los fenómenos de la naturaleza, sencillamente porque le faltó la escalera del cálculo matemático para poder subir donde subieron después. Pero las vistas metafísicas no las tomó nadie como ella, y por eso subsisten a través del ajetreo de teorías y fórmulas matemáticas, barajadas con más o menos acierto por hombres de ciencia y experimentación. Limitándonos al aspecto matemático y trazando a grandes pinceladas el panorama científico anterior a Newton y el inmediatamente posterior, veremos que la idea física de la inercia tiene su germen en Kepler y Benedetti; la composición de movimientos para la explicación del parabólico, en",
+   "en": "The precursors of Newton. It would be naïve for anyone to believe in the spontaneous generation of Newton’s Mechanics. Transcendental doctrines, like the great inventions of science, have their evolution, more or less visible, but always most efficacious. The Mechanics of the Middle Ages could not imprint the character of personality upon its laws and deductions concerning the phenomena of nature, simply because it lacked the stairway of mathematical calculation to be able to ascend where others later ascended. But the metaphysical views were taken by no one as it took them, and for that reason they subsist through the bustle of theories and mathematical formulae, shuffled with more or less skill by men of science and experimentation. Limiting ourselves to the mathematical aspect and tracing in broad brushstrokes the scientific panorama before Newton and immediately after, we shall see that the physical idea of inertia has its germ in Kepler and Benedetti; the composition of motions for the explanation of parabolic motion, in",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d2",
+   "from": [
+    2
+   ],
+   "k": "p",
+   "pg": "145",
+   "pg_was": "187",
+   "es": "Galileo, así como el momento de una fuerza (aunque la fuerza no tenga en Galileo un perfil claro), de donde se deriva el concepto de trabajo virtual. La Mecánica de los choques, expuesta con predilección por Descartes, aun después de afianzarla Huygens, cedía su puesto a la Física de las fuerzas centrales, esbozada por Roberval, quien con Huygens deben ser considerados como los verdaderos precursores de Newton, a mi humilde parecer. Porque Huygens, que permanecía en zona neutral contemplando la beligerancia de discípulos y enemigos de Descartes, podía utilizar y utilizaba lo bueno de los unos y de los otros; y así completó la idea de fuerza de Roberval, haciéndola variable en función del tiempo y formulando el famoso teorema de las fuerzas vivas. La sistematización de estas ideas, mediante la aplicación a la Mecánica del cálculo de las funciones primitivas y derivadas, fue obra personal de Newton; la cual, si no le dio tanta fama como las leyes de la atracción universal, le hizo, sin embargo, acreedor a la gratitud fervorosa de las ciencias físicas por las innumerables aplicaciones de sus teorías56 .",
+   "en": "Galileo, as well as the moment of a force (although force does not have in Galileo a clear profile), whence the concept of virtual work is derived. The Mechanics of collisions, expounded with predilection by Descartes, even after Huygens had consolidated it, yielded its place to the Physics of central forces, sketched by Roberval, who together with Huygens should be considered the true precursors of Newton, in my humble opinion. For Huygens, who remained in a neutral zone contemplating the belligerence of disciples and enemies of Descartes, could utilise and did utilise the good from both sides; and thus he completed Roberval’s idea of force, making it variable as a function of time and formulating the famous theorem of vis viva. The systematisation of these ideas, through the application to Mechanics of the calculus of primitive and derivative functions, was Newton’s personal work; which, if it did not give him as much fame as the laws of universal attraction, made him, however, deserving of the fervent gratitude of the physical sciences for the innumerable applications of his theories<sup class=\"fn\">56</sup>.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d3",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "188",
+   "pg_was": null,
+   "es": "Estela luminosa de Newton Boscovich y Laplace no fueron, en efecto, sino amplificadores de las teorías newtonianas, dándoles el primero elegante exposición en su Theoria Philosophiae naturalis, y deduciendo el segundo consecuencias luminosas de la doctrina de Newton, con las cuales fue adornando las páginas de su Mecánica celeste. Los trabajos de Young y Fresnel, que parecían destruir la óptica newtoniana de la emisión, se derivan, por las investigaciones de Poisson y Cauchy, hacia corrientes de armonía, y sobrenada lo fundamental de la doctrina newtoniana sobre las ondulaciones etéreas. Se aplican las teorías de Newton, por Block y Crawford, a la explicación de los fenómenos calorimétricos; por Lavoisier y Berthelot, a la explicación científica de la fusión, de la volatilización, de la disolución, etc.; por el mismo Laplace y Poisson, a la expansión de los gases y fenómenos caloríficos que la acompañan. Poisson demuestra la atracción y repulsión del fluído eléctrico por los axiomas de la Física newtoniana, y Ampère «conquista un nuevo imperio para la física de Newton, sometiendo a sus leyes las fuerzas electrodinámicas y electromagnéticas»57 . Con razón pudo escribir el Cardenal González hablando de Newton este juicio, de gran autoridad, supuesto que hablaba desde su trono filosófico: «Sus Principia Mathematica Philosophiae naturalis marcan una de las épocas y uno de los progresos más trascendentales en la historia de la",
+   "en": "The luminous wake of Newton. Boscovich and Laplace were, in effect, nothing but amplifiers of the Newtonian theories, the former giving them elegant exposition in his Theoria Philosophiae naturalis, and the latter deducing luminous consequences from Newton’s doctrine, with which he went adorning the pages of his Mécanique céleste. The works of Young and Fresnel, which seemed to destroy Newton’s optics of emission, are channelled, through the investigations of Poisson and Cauchy, towards currents of harmony, and the fundamentals of Newton’s doctrine on ethereal undulations float above. Newton’s theories are applied, by Block and Crawford, to the explanation of calorimetric phenomena; by Lavoisier and Berthelot, to the scientific explanation of fusion, volatilisation, dissolution, etc.; by Laplace himself and Poisson, to the expansion of gases and the calorific phenomena that accompany it. Poisson demonstrates the attraction and repulsion of the electric fluid by the axioms of Newtonian Physics, and Ampère ‘conquers a new empire for Newton’s physics, subjecting to its laws the electrodynamic and electromagnetic forces’<sup class=\"fn\">57</sup>. With good reason could Cardinal González write, speaking of Newton, this judgement of great authority, given that he spoke from his philosophical throne: ‘His Principia Mathematica Philosophiae naturalis mark one of the epochs and one of the most transcendental advances in the history of",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d4",
+   "from": [
+    4
+   ],
+   "k": "fn",
+   "pg": "146",
+   "pg_was": "189",
+   "es": "56 Véase, entre otras obras, P. Boutroux: L’Histoire des Principes de la Dynamique avant Newton (Art. en la Revue de Mét. et de Morale, t. XXVIII, 1921, págs. 657-688). 57 Cfr. P. Duhem, L’Évolution de la Mécanique, ch. IV. La Mécanique newtonienne",
+   "en": "<sup>56</sup> See, among other works, P. Boutroux: <i>L'Histoire des Principes de la Dynamique avant Newton</i> (art. in the <i>Revue de Mét. et de Morale</i>, vol. XXVIII, 1921, pp. 657-688). <sup>57</sup> Cf. P. Duhem, <i>L'Évolution de la Mécanique</i>, ch. IV. <i>La Mécanique newtonienne</i>",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d5",
+   "from": [
+    5
+   ],
+   "k": "p",
+   "pg": "191",
+   "pg_was": null,
+   "es": "(París, 1903)",
+   "en": "(Paris, 1903)",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "delete_junk",
+     "who": "agent",
+     "why": "a short fragment, probably a running head or page number: delete it if the scan confirms"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d6",
+   "from": [
+    6
+   ],
+   "k": "p",
+   "pg": "192",
+   "pg_was": null,
+   "es": "Ciencia»58 . Examinemos ahora la maravillosa construcción del físico inglés.",
+   "en": "Science’<sup class=\"fn\">58</sup>. Let us now examine the marvellous construction of the English physicist.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d7",
+   "from": [
+    7,
+    8,
+    9
+   ],
+   "k": "p",
+   "pg": "236",
+   "pg_was": "192",
+   "es": "Emplazamiento del puente en el campo de las ideas Firmaba Isaac Newton su Prefación al Lector el 8 de mayo de 1684 en la ciudad de Cambridge, levantando en sus bellas páginas un pórtico hermoso a la primera edición de sus Principios de Filosofía natural. Sonriendo a los nuevos filósofos que abandonaban las formas substanciales y cualidades ocultas, para sujetar los fenómenos de la Naturaleza al estudio y dirección de las leyes matemáticas, acometía la empresa de levantar el edificio de la Mecánica racional, que siendo la ciencia de los movimientos que se originan de las fuerzas de la Naturaleza, y la ciencia también de esas fuerzas, que producen los movimientos, nos sirve para investigar por medio de los fenómenos las fuerzas de la Naturaleza y para deducir de estas fuerzas otros fenómenos de la Naturaleza. Fijábase Newton de especial manera en todo lo referente a la gravedad y ligereza, a la fuerza elástica y resistencia de los flúidos, con lo peculiar de estas fuerzas atractivas y repulsivas. En los fenómenos celestes veía Newton una manifestación espléndida de sus leyes de atracción, que desde el sol podía aplicar y aplicaba a los planetas (a la tierra en particular), a los cometas, a la luna y al mar. Lamentábase el ilustre matemático inglés de que no se pudieran aplicar los principios matemáticos y la misma manera de argumentar a otra clase de fenómenos; aunque abría su corazón a la esperanza de que esos mismos principios, aplicados al estudio profundo de las fuerzas productoras de otros fenómenos, que por entonces permanecían ocultos, habrían de dar mucha luz para conocerlos, describirlos y legislarlos59 . Parece que vislumbraba la maravillosa fecundidad que habían de tener sus principios matemáticos. Si hoy abriera los ojos, vería infinitamente colmados sus fervientes anhelos: contemplaría a la Mecánica racional en el trono de las ciencias físicas. Y le llamaría poderosamente la atención el hecho de que rindan amoroso 58 Card. González, Historia de la Filosofía, 8.ª edic., t. III, § 75, p. 560. 59 Recogeré las frases principales del Prólogo: «Nos autem non artibus sed philosophiae consulentes, deque potentiis non manualibus sed naturalibus scribentes, ea maxime tractamus quae ad gravitatem, levitatem, vim elasticam, resistentiam fluidorum et ejusmodi vires seu attractivas seu impulsivas expectant. . . Omnis enim philosophiae difficultas in eo versari videtur, ut a phaenomenis motuum investigemus vires naturae, deinde ab his viribus demonstremus phaenomena reliqua. Ex phaenomenis coelestibus per propositiones mathematice demonstratas derivantur vires gravitatis, quibus corpora ad solem et planetas singulos tendunt. Deinde ex his viribus per propositiones etiam mathematicas, deducuntur motus planetarum, cometarum, lunae et maris. Utinam caetera naturae phenomena ex principiis mechanicis eodem argumentandi genere derivare liceret. . . Spero autem quod vel huic philosophandi modo, vel veriori alicui, principia hic posita lucem aliquam praebebunt». Philosophiae Naturalis Principia Mathematica, auctore Isaaco Newton.—Genevae. MDCCXXXIX. Praefatio, p. 12. culto a sus principios, venidos para enterrar las formas substanciales y las cualidades ocultas, algunos descendientes y herederos doctrinales de aquellos filósofos eximios, que impugnaron briosamente los principios mecánicos y defendieron ardorosamente las formas substanciales y las cualidades ocultas.",
+   "en": "Emplacement of the bridge in the field of ideas. Isaac Newton signed his Preface to the Reader on the 8th of May 1684 in the city of Cambridge, raising in its beautiful pages a handsome portico to the first edition of his Principles of Natural Philosophy. Smiling upon the new philosophers who were abandoning substantial forms and occult qualities in order to subject the phenomena of Nature to the study and direction of mathematical laws, he undertook the enterprise of raising the edifice of rational Mechanics, which, being the science of the motions that originate from the forces of Nature, and the science also of those forces that produce the motions, serves us to investigate by means of the phenomena the forces of Nature and to deduce from these forces other phenomena of Nature. Newton fixed his attention especially on everything relating to gravity and levity, to elastic force and resistance of fluids, with what is peculiar to these attractive and repulsive forces. In celestial phenomena Newton saw a splendid manifestation of his laws of attraction, which from the sun he could apply and did apply to the planets (to the earth in particular), to comets, to the moon and to the sea. The illustrious English mathematician lamented that mathematical principles and the same manner of arguing could not be applied to another class of phenomena; though he opened his heart to the hope that those same principles, applied to the profound study of the forces producing other phenomena, which at that time remained hidden, would give much light to know, describe and legislate them<sup class=\"fn\">59</sup>. It seems that he glimpsed the marvellous fecundity that his mathematical principles were to have. If he were to open his eyes today, he would see his fervent hopes infinitely fulfilled: he would contemplate rational Mechanics on the throne of the physical sciences. And he would be powerfully struck by the fact that loving <sup class=\"fn\">58</sup> Card. González, Historia de la Filosofía, 8th ed., vol. III, § 75, p. 560. <sup class=\"fn\">59</sup> I shall gather the principal phrases from the Prologue: ‘Nos autem non artibus sed philosophiae consulentes, deque potentiis non manualibus sed naturalibus scribentes, ea maxime tractamus quae ad gravitatem, levitatem, vim elasticam, resistentiam fluidorum et ejusmodi vires seu attractivas seu impulsivas expectant. . . Omnis enim philosophiae difficultas in eo versari videtur, ut a phaenomenis motuum investigemus vires naturae, deinde ab his viribus demonstremus phaenomena reliqua. Ex phaenomenis coelestibus per propositiones mathematice demonstratas derivantur vires gravitatis, quibus corpora ad solem et planetas singulos tendunt. Deinde ex his viribus per propositiones etiam mathematicas, deducuntur motus planetarum, cometarum, lunae et maris. Utinam caetera naturae phenomena ex principiis mechanicis eodem argumentandi genere derivare liceret. . . Spero autem quod vel huic philosophandi modo, vel veriori alicui, principia hic posita lucem aliquam praebebunt’. Philosophiae Naturalis Principia Mathematica, by Isaac Newton.—Geneva. MDCCXXXIX. Preface, p. 12. homage to his principles, come to bury substantial forms and occult qualities, some descendants and doctrinal heirs of those eminent philosophers, who vigorously challenged the mechanical principles and ardently defended substantial forms and occult qualities.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d8",
+   "from": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "k": "p",
+   "pg": "147",
+   "pg_was": "195",
+   "es": "Definiciones y principios Como para abrir sólidos cimientos en que apoyar las columnas del puente, comienza Newton dando unas definiciones claras, pero no tan claras que no les aplique la luz de un pequeño razonamiento teórico o experimental. Entre las cuales mencionaremos la fuerza de inercia, que es una fuerza (permitidme la repetición) de que se halla dotada la materia capaz de resistir, en cuya virtud un cuerpo cualquiera persevera de por sí en el estado en que se halla, de movimiento o de quietud, de una manera uniforme en línea recta60 . De la propiedad que tiene la materia (inertia) se toma el nombre para expresar la fuerza, la cual puede ser resistencia, en cuanto que el mismo cuerpo consigue variar el estado dinámico del obstáculo que se opone. Mencionaremos también la fuerza centrípeta, en cuya virtud los cuerpos son dirigidos e impelidos hacia un punto como a centro, al cual tienden de todas direcciones61 . A este género de fuerzas pertenece la Gravedad, por la cual tienden los cuerpos al centro de la tierra; la Magnética (vis magnetica), que llama en torno del imán las limaduras de hierro, y esa otra fuerza, sea cual fuere (vis illa quaecumque sit), que obliga a los planetas a abandonar la línea recta y a moverse en trayectorias curvas. Ejemplo de ella lo tenemos en la onda, que sostiene girando a la piedra, y también en el proyectil, que no bajaría a la tierra si se quitase la acción de la gravedad, sino que seguiría moviéndose en línea recta, uniformemente. Otros ejemplos demuestran lo mismo. La fuerza que se ejerce sobre un punto y le hace cambiar su estado de movimiento y de reposo, se llama vis impressa. Esta fuerza es instantánea, pues a partir de su acción, la inercia se encarga de lo demás. La intensidad de la aceleración tiene por medida una cantidad proporcional a la velocidad que imprime al cuerpo en un tiempo dado; así se ve que la gravedad es mayor en los valles que en las altas cumbres, y todavía menor en más grandes distancias del globo terrestre; pero a igual distancia y prescindiendo de la resistencia del aire, es igual la gravedad, porque todos los cuerpos, ligeros y pesados, grandes y pequeños, caen con la misma velocidad62 . También es proporcional al movimiento que 60«Materiae vis insita est potentia resistendi, qua corpus unumquodque, quantum in se est, perseverat in statu suo vel quiescendi vel movendi uniformiter in directum». Newton, Princ. Mathematica, definitio III. 61«Vis centripeta est, quae corpora versus punctum aliquod tanquam ad centrum undique trahuntur, impelluntur, vel utcumque tendunt». Newton, ibid., def. V. 62«Vis centripetae Quantitas Aceleratrix est ipsius mensura Velocitati proportionalis imprime en un tiempo dado. Llamamos a esas fuerzas con los nombres de motrices, aceleratrices y absolutas, y suponemos que las motrices radican en los cuerpos que tienden al centro; las aceleratrices están en el lugar del cuerpo, como si desde el centro a que se dirige brotase una cierta eficacia extendida por doquier, capaz de mover los cuerpos que hay en esos lugares del contorno; y la fuerza absoluta la atribuimos al Centro, como foco de una virtud sin la cual no se propagan las fuerzas motrices en derredor; a veces esta fuerza es un cuerpo central, como el imán o la tierra, otras veces es algo que no aparece. Yo—dice Newton—me coloco en un aspecto matemático; los centros son puntos matemáticos; las fuerzas son también algo matemático, mensurable, sin meterme a investigar su naturaleza física. Unde caveat Lector 63 .",
+   "en": "Definitions and principles. As if to lay solid foundations on which to rest the columns of the bridge, Newton begins by giving clear definitions, though not so clear that he does not apply to them the light of a small theoretical or experimental reasoning. Among which we shall mention the force of inertia, which is a force (permit me the repetition) with which matter is endowed, capable of resisting, by virtue of which any body whatsoever perseveres of itself in the state in which it finds itself, of motion or of rest, in a uniform manner in a straight line<sup class=\"fn\">60</sup>. From the property that matter possesses (inertia) the name is taken to express the force, which may be resistance, insofar as the body itself manages to alter the dynamic state of the obstacle that opposes it. We shall also mention the centripetal force, by virtue of which bodies are directed and impelled towards a point as towards a centre, to which they tend from all directions<sup class=\"fn\">61</sup>. To this genus of forces belongs Gravity, by which bodies tend towards the centre of the earth; the Magnetic force (vis magnetica), which summons about the magnet the iron filings; and that other force, whatever it may be (vis illa quaecumque sit), which obliges the planets to abandon the straight line and to move in curved trajectories. An example of it we have in the sling, which keeps the stone revolving, and also in the projectile, which would not descend to the earth if the action of gravity were removed, but would continue moving in a straight line, uniformly. Other examples demonstrate the same. The force that is exerted upon a point and makes it change its state of motion and of rest is called vis impressa. This force is instantaneous, for from the moment of its action, inertia takes charge of the rest. The intensity of the acceleration has for its measure a quantity proportional to the velocity that it imparts to the body in a given time; thus it is seen that gravity is greater in the valleys than on high summits, and still lesser at greater distances from the terrestrial globe; but at equal distance and disregarding the resistance of the air, gravity is equal, because all bodies, light and heavy, great and small, fall with the same velocity<sup class=\"fn\">62</sup>. It is also proportional to the motion that <sup class=\"fn\">60</sup>«Materiae vis insita est potentia resistendi, qua corpus unumquodque, quantum in se est, perseverat in statu suo vel quiescendi vel movendi uniformiter in directum». Newton, Princ. Mathematica, definitio III. <sup class=\"fn\">61</sup>«Vis centripeta est, quae corpora versus punctum aliquod tanquam ad centrum undique trahuntur, impelluntur, vel utcumque tendunt». Newton, ibid., def. V. <sup class=\"fn\">62</sup>«Vis centripetae Quantitas Aceleratrix est ipsius mensura Velocitati proportionalis it imparts in a given time. We call these forces by the names of motive, accelerating and absolute, and we suppose that the motive forces reside in the bodies that tend towards the centre; the accelerating forces are in the place of the body, as if from the centre to which it is directed there emanated a certain efficacy spread everywhere, capable of moving the bodies that are in those surrounding places; and the absolute force we attribute to the Centre, as the focus of a virtue without which the motive forces would not propagate in the surrounding region; sometimes this force is a central body, such as the magnet or the earth, other times it is something that does not appear. I—says Newton—place myself in a mathematical aspect; the centres are mathematical points; the forces are also something mathematical, measurable, without entering into the investigation of their physical nature. Unde caveat Lector<sup class=\"fn\">63</sup>.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d9",
+   "from": [
+    14,
+    15
+   ],
+   "k": "p",
+   "pg": "149",
+   "pg_was": "199",
+   "es": "El movimiento absoluto Siempre que un cuerpo se traslada de un lugar absoluto a otro lugar también absoluto se mueve con movimiento absoluto. Lo contrario sucede si se trata de espacios relativos. Si la tierra estuviese quieta, una nave que se mueve en el agua y un cuerpo inmóvil dentro de la nave se moverían con movimiento absoluto, verdaderamente tal. Pero moviéndose la tierra como se mueve, en el espacio inmóvil (in spatio inmoto) habría que componer los movimientos de la tierra, de la nave y del hombre que se mueve dentro de la nave. El resultado de esta composición de movimientos señalará el movimiento verdadero y absoluto del navegante, que no está en reposo64 . Así, en lugar de utilizar movimientos absolutos, conocemos y aprovechamos quam dato tempore generat». Newton, ibid., def. VII.—En la Exposición demostrativa, añade: «. . . vel vis Gravitans major in vallibus minor in cacuminibus altorum montium atque adhuc minor (ut posthac patebit) in majoribus distantiis a globo terrae, in aequalibus autem distantiis eadem undique, propterea quod corpora omnia cadentia (gravia an levia, magna an parva) sublata Aeris resistentia, aequaliter accelerat». Ibid. 63 Copiemos algunas expresiones: «Hasce virium quantitates brevitatis gratia nominari licet vires motrices, acceleratrices et absolutas; et distinctionis gratia referre ad Corpora, centrum petentia ad Corporum Loca, et ad Centrum virium: nimirum vim motricem ad Corpus, tanquam conatum totius in centrum ex conatibus omnium partium compositum; et vim acceleratricem ad Locum corporis, tanquam efficatiam quandam, de centro per loca singula in circultu diffusam, ad movenda corpora quae in ipsis sunt: vim autem absolutam ad centrum, tanquam causa aliqua praeditum, sine qua vires motrices non propagantur per regiones in circuitu; sive causa illa sit corpus aliquod centrale (quale est Magnes in centro vis magneticae vel Terra in centro vis gravitatis) sive aliqua alia quae nos apparet. Mathematicus duntaxat est hic conceptus. . . has vires non Physice sed Mathematice tantum considerando. Unde caveat lector, ne per hujusmodi voces cogitet me speciem vel modum actionis causamve aut rationem Physicam alicubi definire vel centris (quae sunt puncta Mathematica) vires vere et Physice tribuere; si forte aut centra trahere aut vires centrorum esse dixero». Newton, Principia Mathematica, definitio VIII. Comentario. 64«Motus Absolutus est translatio corporis de loco absoluto in locum absolutum,",
+   "en": "Absolute motion. Whenever a body is transferred from an absolute place to another place also absolute, it moves with absolute motion. The contrary happens if it is a matter of relative spaces. If the earth were at rest, a ship that moves in the water and a body immobile within the ship would move with absolute motion, truly such. But the earth moving as it does, in immobile space (in spatio inmoto) one would have to compose the motions of the earth, of the ship and of the man who moves within the ship. The result of this composition of motions will indicate the true and absolute motion of the navigator, who is not at rest<sup class=\"fn\">64</sup>. Thus, instead of utilising absolute motions, we know and use <sup class=\"fn\">63</sup> quam dato tempore generat». Newton, ibid., def. VII.—In the demonstrative Exposition, he adds: ‘. . . vel vis Gravitans major in vallibus minor in cacuminibus altorum montium atque adhuc minor (ut posthac patebit) in majoribus distantiis a globo terrae, in aequalibus autem distantiis eadem undique, propterea quod corpora omnia cadentia (gravia an levia, magna an parva) sublata Aeris resistentia, aequaliter accelerat’. Ibid. <sup class=\"fn\">63</sup> Let us copy some expressions: ‘Hasce virium quantitates brevitatis gratia nominari licet vires motrices, acceleratrices et absolutas; et distinctionis gratia referre ad Corpora, centrum petentia ad Corporum Loca, et ad Centrum virium: nimirum vim motricem ad Corpus, tanquam conatum totius in centrum ex conatibus omnium partium compositum; et vim acceleratricem ad Locum corporis, tanquam efficatiam quandam, de centro per loca singula in circultu diffusam, ad movenda corpora quae in ipsis sunt: vim autem absolutam ad centrum, tanquam causa aliqua praeditum, sine qua vires motrices non propagantur per regiones in circuitu; sive causa illa sit corpus aliquod centrale (quale est Magnes in centro vis magneticae vel Terra in centro vis gravitatis) sive aliqua alia quae nos apparet. Mathematicus duntaxat est hic conceptus. . . has vires non Physice sed Mathematice tantum considerando. Unde caveat lector, ne per hujusmodi voces cogitet me speciem vel modum actionis causamve aut rationem Physicam alicubi definire vel centris (quae sunt puncta Mathematica) vires vere et Physice tribuere; si forte aut centra trahere aut vires centrorum esse dixero’. Newton, Principia Mathematica, definitio VIII. Commentary. <sup class=\"fn\">64</sup>«Motus Absolutus est translatio corporis de loco absoluto in locum absolutum,",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d10",
+   "from": [
+    16,
+    17
+   ],
+   "k": "p",
+   "pg": "199",
+   "pg_was": null,
+   "es": "Relativus de relativo in relativum. . . ». Newton, Definitiones. Scholium, n. IV. Después aduce y explica el mismo ejemplo del texto. solamente relativos, muy en armonía con las exigencias de la vida humana, y aun quizá no haya ningún cuerpo que esté en reposo, al cual todos los movimientos pudieran referirse. (Fieri etenim potest ut nullum revera quiescat corpus, ad quod loca motusque referantur). Es una propiedad del movimiento que las partes que guardan entre sí posiciones fijas en un cuerpo, que se mueve, participan ellas del movimiento del todo. Esta propiedad es intuitiva y tiene además una gran aplicación al lugar, porque cuando se mueve un lugar se mueve juntamente lo que contiene; y así, el cuerpo que se mueve de un lugar que también se mueve, participa del movimiento de su lugar, y como todos los lugares se mueven, resulta que todos los movimientos no son sino partes de movimientos integrales y absolutos que requieren lugares inmóviles65 . Ya se dejan entrever las dificultades con que se tropieza para llegar a conocer los verdaderos movimientos de cada uno de los cuerpos de la naturaleza separando el boscaje de los aparentes. Pero no hay que desesperar; intentaremos conocerlos por sus efectos, y para ello formularemos leyes. Sin necesidad de llamarles la atención, se habrán fijado mis queridos lectores en el concepto de campos de fuerza, tan bellamente delineado por Newton al definir las fuerzas motrices, las cuales impregnan de cierta eficiencia o eficacia (tamquam quandam efficatiam) el ambiente en torno del centro de atracción, desde donde actúa una fuerza que se ve o que no aparece, pero que indudablemente es algo. Tras esta pequeña digresión, continuemos exponiendo el movimiento newtoniano.",
+   "en": "Relativus de relativo in relativum. . . ». Newton, Definitiones. Scholium, n. IV. He then adduces and explains the same example as in the text. only relative, very much in harmony with the exigencies of human life, and perhaps there is no body that is at rest, to which all motions could be referred. (Fieri etenim potest ut nullum revera quiescat corpus, ad quod loca motusque referantur). It is a property of motion that the parts which maintain fixed positions among themselves in a body that moves participate in the motion of the whole. This property is intuitive and has moreover a great application to place, because when a place moves, what it contains moves with it; and thus, the body that moves from a place that is also moving participates in the motion of its place, and since all places move, it follows that all motions are merely parts of integral and absolute motions that require immobile places<sup class=\"fn\">65</sup>. Already the difficulties can be glimpsed that one encounters in reaching knowledge of the true motions of each of the bodies of nature, separating the thicket of the apparent ones. But one must not despair; we shall attempt to know them by their effects, and for this purpose we shall formulate laws. Without needing to call their attention, my dear readers will have noticed the concept of fields of force, so beautifully delineated by Newton when defining the motive forces, which impregnate with a certain efficiency or efficacy (tamquam quandam efficatiam) the environment around the centre of attraction, from whence acts a force that is seen or that does not appear, but that undoubtedly is something. After this brief digression, let us continue expounding the Newtonian movement.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d11",
+   "from": [
+    18,
+    19,
+    20
+   ],
+   "k": "p",
+   "pg": "150",
+   "pg_was": "199",
+   "es": "Leyes generales del movimiento Tres son los axiomas o leyes en que apoya Newton toda su Mecánica racional. Tienen carácter de principios generales, y así han sido incorporados a la Mecánica física de siglos posteriores. Con llamarles axiomas, todavía Newton los demuestra por inducción experimental, y si no los demuestra rigurosamente, al menos los aclara. Ley Primera.—Todo cuerpo persevera en su estado de reposo o de movimiento uniforme en línea recta, a no ser que fuerzas impresas le obliguen a cambiar aquel estado. Si recordamos la definición de fuerzas impresas, veremos claramente que esta ley no es más que el principio de inercia de hoy, formulado según el estilo antiguo. También hemos oído de labios de Newton lo que entendía por fuerza de inercia, en cuya definición 65«Motus proprietas est, quod partes, quae datas servant positiones ad tota, participant motus eorundem totorum. . . Praecedenti proprietati affinis est, quod moto Loco movetur una Locatum: ideoque corpus, quod de loco moto movetur, participat etiam loci sui motum. Motus igitur omnes qui de locis motis fiunt, sunt partes solummodo motuum integrorum et absolutorum: et motus omnis integer componitur ex motu de loco suo primo, et motu loci hujus de loco suo, et sui deinceps usque dum perveniatur ad locum immotum. . . ». Newton, ibid., n. IV comenzaba a dibujarse el embrión de este axioma, ley o principio, que es el primero de los tres66 . Ley Segunda.—La mutación que experimenta el movimiento es proporcional a la fuerza motriz impresa, y se verifica según la línea recta que marca la dirección de la fuerza que se imprime.—Axioma de doble tono porque señala una variación de intensidad, según cierta proporcionalidad a la fuerza exterior, causa de la alteración dinámica: esto en su primera parte; y en la segunda, impone un cambio de dirección en la trayectoria del móvil. A primera vista parece que la dirección de la fuerza impresa (usemos el tecnicismo de Newton) señala exclusivamente la nueva trayectoria del móvil. Sea el cuerpo M que viene de A con un cierto movimiento; al llegar al punto B recibe el impulso de una fuerza motriz que obra en la dirección BC. Parece que ha de seguir esta misma dirección marchando por BD. Pero ya se comprende que debe haber aquí una composición de fuerzas o movimientos, y tiene buen cuidado de advertirlo Newton en su comentario a la ley, diciendo que al movimiento del cuerpo se le suma o se le resta o se le añade oblicuamente el de la fuerza, de manera que se compongan los dos y resulte uno67 . Por eso, bajo este axioma, se ve con bastante claridad la ley del paralelogramo. Sin señalar intensidad a ninguno de ambos movimientos, dejando las rectas sin tomar segmentos, podemos asegurar que el cuerpo M seguirá la dirección BF . Ley Tercera.—A la acción siempre corresponde una reacción igual y contraria: o si son dos cuerpos que actúan el uno sobre el otro, sus acciones son contrarias y sus direcciones opuestas. Este es el famoso principio de la acción y reacción, el cual es demostrado por Newton de un modo experimental, tanto refiriéndose a cuerpos en movimiento como en reposo68 .",
+   "en": "General laws of motion. Three are the axioms or laws upon which Newton rests all his rational Mechanics. They have the character of general principles, and thus have been incorporated into the physical Mechanics of subsequent centuries. Though calling them axioms, Newton still demonstrates them by experimental induction, and if he does not demonstrate them rigorously, at least he clarifies them. First Law.—Every body perseveres in its state of rest or of uniform motion in a straight line, unless impressed forces oblige it to change that state. If we recall the definition of impressed forces, we shall see clearly that this law is nothing more than the principle of inertia of today, formulated according to the ancient style. We have also heard from Newton’s lips what he understood by the force of inertia, in whose definition <sup class=\"fn\">65</sup>«Motus proprietas est, quod partes, quae datas servant positiones ad tota, participant motus eorundem totorum. . . Praecedenti proprietati affinis est, quod moto Loco movetur una Locatum: ideoque corpus, quod de loco moto movetur, participat etiam loci sui motum. Motus igitur omnes qui de locis motis fiunt, sunt partes solummodo motuum integrorum et absolutorum: et motus omnis integer componitur ex motu de loco suo primo, et motu loci hujus de loco suo, et sui deinceps usque dum perveniatur ad locum immotum. . . ». Newton, ibid., n. IV the embryo of this axiom, law or principle, which is the first of the three, was beginning to take shape<sup class=\"fn\">66</sup>. Second Law.—The change which motion undergoes is proportional to the motive force impressed, and takes place along the straight line that marks the direction of the force that is impressed.—An axiom of double tone because it marks a variation of intensity, according to a certain proportionality to the external force, the cause of the dynamic alteration: this in its first part; and in the second, it imposes a change of direction in the trajectory of the moving body. At first glance it seems that the direction of the impressed force (let us use Newton’s terminology) exclusively marks the new trajectory of the moving body. Let M be the body that comes from A with a certain motion; on reaching the point B it receives the impulse of a motive force that acts in the direction BC. It seems that it must follow this same direction, moving along BD. But it is readily understood that there must be here a composition of forces or motions, and Newton takes good care to note this in his commentary on the law, saying that to the motion of the body is added, or subtracted, or obliquely adjoined that of the force, so that the two are composed and one results<sup class=\"fn\">67</sup>. For this reason, under this axiom, one can see with sufficient clarity the law of the parallelogram. Without indicating intensity for either of the two motions, leaving the lines without taking segments, we can assert that the body M will follow the direction BF. Third Law.—To every action there always corresponds an equal and opposite reaction: or if two bodies act upon each other, their actions are contrary and their directions opposite. This is the famous principle of action and reaction, which is demonstrated by Newton in an experimental manner, referring both to bodies in motion and at rest<sup class=\"fn\">68</sup>.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d12",
+   "from": [
+    21
+   ],
+   "k": "h",
+   "pg": "199",
+   "pg_was": null,
+   "es": "* *       *",
+   "en": "* *       *",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d13",
+   "from": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "k": "p",
+   "pg": "151",
+   "pg_was": "199",
+   "es": "De las tres leyes axiomáticas deduce Newton varios corolarios, que a su vez pueden considerarse como leyes. En efecto: el primer corolario es el 66«Lex prima. Corpus omne perseverare in statu suo quiescendi vel movendi uniformiter in directum nisi, quatenus a viribus impressis cogitur statum illum inmutare». Newton, Phil. Nat. Principia Mathematica, edit. cit., p. 20. 67«Lex. II. Mutationem motus proportionalem esse vi motrici impressae, et fieri secundum lineam rectam qua vis illa imprimitur». En el comentario añade Newton: «Et hic motus (quoniam in eamdem semper plagam cum vi generatrice determinatur) si corpus antea movebatur, motui ejus vel conspiranti additur, vel contrario subducitur vel obliquo oblique adjicitur, et cum eo secundum utriusque determinationem componitur». Newton, op. cit., p. 21. 68«Lex III. Actioni contrariam semper et aequalem esse reactionem: sive corporum duorum actiones in se mutuo semper esse aequales et in partes contrarias dirigi». Newton, Op. cit., p. 23. principio de paralelogramo a que nos hemos referido hace muy poco, del cual se infiere el teorema de la descomposición del movimiento resultante o de la fuerza resultante en dos oblicuos componentes: Quae quidem compositio et resolutio abunde confirmatur ex Mechanica, advierte Newton cuando acaba de formular el corolario segundo. Por cierto que lo demuestra con gran lujo de figuras y observaciones, así como los otros corolarios, que en su totalidad son seis, coronados por un Escolio: de modo, que más importancia parecen tener las consecuencias que los mismos principios de donde nacen. Recojamos los tres últimos, que son quizá los más interesantes. Dice el señalado con el número IV: «El centro de gravedad común a dos o más cuerpos no muda su estado de movimiento o de reposo a causa de las acciones que dichos cuerpos realicen entre sí y, por tanto, el centro de gravedad de todos los cuerpos, que obran unos sobre otros (excluyendo las acciones e impedimentos externos), o está en reposo, o se mueve con movimiento uniforme en línea recta». Y dice el V corolario: «Los movimientos de dos o más cuerpos encerrados en un espacio dado, son los mismos entre sí, ora el espacio esté en reposo, ora se mueva con movimiento uniforme en línea recta sin movimiento circular». Y añade el VI: «Si varios cuerpos se mueven de cualquier manera entre sí, y sobre ellos actúan fuerzas aceleratrices iguales, según líneas paralelas, seguirán moviéndose entre sí del mismo modo, como si no obrasen dichas fuerzas paralelas». Tales son los principios aceptados por los matemáticos y confirmados por múltiples experiencias69 . Recojamos, finalmente, del cúmulo de lemas en que se desarrolla la teoría de los límites, el décimo que contiene una ley del movimiento que vamos a llamar Ley Cuarta.—Los espacios recorridos por un cuerpo movido por una fuerza finita, bien sea determinada e inmutable, o bien continuamente creciente o decreciente, son como los cuadrados de los tiempos a partir del principio mismo del movimiento70 . Lo cual demuestra por medio de dos 69«Corollarium IV. Commune Gravitatis Centrum corporum duorum vel plurium ab actionibus corporum inter se non mutat statum suum motus vel quietis; et propterea corporum omnium in se mutuo agentium (exclusis actionibus et impedimentis externis) commune Centrum Gravitatis vel quiescit vel movetur uniformiter in directum. . . » «Corolarium V. Corporum dato spatio inclusorum iidem motus inter se, sive spatium illud quiescat sive moveatur idem uniformiter in directum sine motu circulari. . . » «Corolarium VI. Si corpora moveantur quomodocumque inter se, et a viribus acceleratricibus aequalibus secundum lineas parallelas urgeantur; pergent omnia eodem modo moveri inter se, ac si viribus illis non essent incitata». Y comienza el Escolio por estas palabras: «Hactenus principia tradidi a mathematicis recepta et experientia multiplici confirmata», Newton, op. cit., páginas 36, 44 y 45. 70«Lemma X. Spatia quae corpus urgente quacumque vi finita describit, sive vis illa determinata et inmutabilis sit, sive eadem continuo augeatur vel continuo diminuatur ejes de coordenadas rectangulares. Pero pasemos a detallar otro aspecto importantísimo de la Mecánica newtoniana.",
+   "en": "From the three axiomatic laws Newton deduces several corollaries, which in their turn may be considered as laws. Indeed: the first corollary is the <sup class=\"fn\">66</sup>«Lex prima. Corpus omne perseverare in statu suo quiescendi vel movendi uniformiter in directum nisi, quatenus a viribus impressis cogitur statum illum inmutare». Newton, Phil. Nat. Principia Mathematica, ed. cit., p. 20. <sup class=\"fn\">67</sup>«Lex. II. Mutationem motus proportionalem esse vi motrici impressae, et fieri secundum lineam rectam qua vis illa imprimitur». In the commentary Newton adds: «Et hic motus (quoniam in eamdem semper plagam cum vi generatrice determinatur) si corpus antea movebatur, motui ejus vel conspiranti additur, vel contrario subducitur vel obliquo oblique adjicitur, et cum eo secundum utriusque determinationem componitur». Newton, op. cit., p. 21. <sup class=\"fn\">68</sup>«Lex III. Actioni contrariam semper et aequalem esse reactionem: sive corporum duorum actiones in se mutuo semper esse aequales et in partes contrarias dirigi». Newton, Op. cit., p. 23. the principle of the parallelogram to which we have referred very recently, from which is inferred the theorem of the decomposition of the resultant motion or the resultant force into two oblique components: Quae quidem compositio et resolutio abunde confirmatur ex Mechanica, Newton warns when he finishes formulating the second corollary. He certainly demonstrates it with a great profusion of figures and observations, as well as the other corollaries, which in their totality are six, crowned by a Scholium: so that the consequences seem to have more importance than the very principles from which they are born. Let us gather the last three, which are perhaps the most interesting. The one marked with number IV says: ‘The common centre of gravity of two or more bodies does not change its state of motion or of rest on account of the actions which said bodies perform among themselves; and, therefore, the centre of gravity of all the bodies that act upon one another (excluding external actions and impediments), either is at rest, or moves with uniform motion in a straight line.’ And the fifth corollary says: ‘The motions of two or more bodies enclosed in a given space are the same among themselves, whether the space be at rest, or move with uniform motion in a straight line without circular motion.’ And the sixth adds: ‘If several bodies move in any manner among themselves, and upon them act equal accelerating forces along parallel lines, they will continue to move among themselves in the same manner as if those parallel forces did not act.’ Such are the principles accepted by mathematicians and confirmed by multiple experiments<sup class=\"fn\">69</sup>. Let us gather, finally, from the accumulation of lemmas in which the theory of limits is developed, the tenth, which contains a law of motion that we shall call the Fourth Law.—The spaces traversed by a body moved by a finite force, whether determined and unchangeable, or continuously increasing or continuously decreasing, are as the squares of the times from the very beginning of the motion<sup class=\"fn\">70</sup>. Which he demonstrates by means of two <sup class=\"fn\">69</sup>«Corollarium IV. Commune Gravitatis Centrum corporum duorum vel plurium ab actionibus corporum inter se non mutat statum suum motus vel quietis; et propterea corporum omnium in se mutuo agentium (exclusis actionibus et impedimentis externis) commune Centrum Gravitatis vel quiescit vel movetur uniformiter in directum. . . » «Corolarium V. Corporum dato spatio inclusorum iidem motus inter se, sive spatium illud quiescat sive moveatur idem uniformiter in directum sine motu circulari. . . » «Corolarium VI. Si corpora moveantur quomodocumque inter se, et a viribus acceleratricibus aequalibus secundum lineas parallelas urgeantur; pergent omnia eodem modo moveri inter se, ac si viribus illis non essent incitata». And the Scholium begins with these words: «Hactenus principia tradidi a mathematicis recepta et experientia multiplici confirmata», Newton, op. cit., pp. 36, 44 and 45. <sup class=\"fn\">70</sup>«Lemma X. Spatia quae corpus urgente quacumque vi finita describit, sive vis illa determinata et inmutabilis sit, sive eadem continuo augeatur vel continuo diminuatur rectangular coordinate axes. But let us proceed to detail another most important aspect of Newtonian Mechanics.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d14",
+   "from": [
+    30,
+    31,
+    32
+   ],
+   "k": "p",
+   "pg": "236",
+   "pg_was": "199",
+   "es": "De la Geometría a la Física — La atracción y las fuerzas centrales Porque hablando en verdad, fue Kepler quien de una manera muy notable y precisa inició la doctrina de la atracción corpórea, no solamente por señalar el fenómeno, sino por haberlo extendido a todos los cuerpos y porque formuló la ley métrica de la atracción en función de las masas y de las distancias. «Si se colocaran dos piedras iguales—dice Kepler textualmente—, una frente a otra, y ambas fuera de la influencia de otro cuerpo, se atraerían las dos como si fueran dos imanes y se juntarían en el punto medio de la distancia que las separa». Y continúa: «Si la tierra y la luna no se vieran sujetas en sus órbitas por una fuerza animal u otra equivalente, la tierra se acercaría a la luna recorriendo un espacio igual a la quincuagésima cuarta parte del intervalo que las separa, y la luna se acercaría a la tierra en un espacio medido por cincuenta y tres partes de dicho intervalo, y allí se juntarían (siendo igual, por supuesto, la densidad de la tierra y de la luna). Si la tierra cesara de atraer a sí misma las aguas de sus mares, se elevarían todas y llegarían a influir en la luna»71 . Aunque sea un poco desconocida, a nadie se le oculta que tiene una trascendencia singular esta manera kepleriana de contemplar el Universo. Ya tenemos la fuerza de atracción semejante a la magnética, pues la tierra es comparable a un imán enorme, según Kepler, quien menciona a Gilbert72 ; ya tenemos esbozada la doble ley de atracción, que otros contemporáneos vislumbraron (Roberval, Fermat, Hooke. . . ). Newton debía sistematizar la doctrina, enlazar las sospechas y los atisbos científicos por medio de fórmulas demostradas para formar la cadena de oro de las leyes mecánicas. sunt ipso motus initio in duplicata ratione temporum». Newton, op. cit., p. 71. 71 Por su gran importancia me parece oportuno copiar el texto íntegro en su propia lengua: Vera igitur doctrina de gravitate his innititur axiomatibus. . . Si duo lapides in aliquo loco mundi collocarentur, propinqui invicem extra orbem virtutis tertii cognati corporis; illi lapides, ad similitudinem duorum magneticorum corporum, coirent loco intermedio, quilibet accedens tanto intervallo quanta est alterius moles in comparatione. Si luna et Terra non retinerentur vi animali aut alia aequipollenti, quaelibet in suo circuitu. Terra ascenderet ad Lunam quinquagessima quarta parte intervalli, Luna descenderet ad Terram quinquaginta tribus partibus intervalli, ibique jungerentur, posito tamen quod substantia utriusque sit unius et ejusdem densitatis. Si Terra cessaret attraheret ad se aquas suas, aquae marinae omnes elevarentur et in corpus lunae influerent. Kepler, Nova Phys. cael., introd., p. 5. Cit. por La Lande, Astronomie, París, MDCCXCII, t. III, liv. XXII, n. 3521. 72«Parbellum equidem attigi exemplum magnetis, et omnino rei conveniens, ac parum abest quin res ipsa dici possit. Nam quid ergo de magnete tamquam de exemplo? Cum ipsa Tellus, Guglielmo Gilberto, Anglo, demonstrante, magnus quidem sit magnes». Kepler, ibid., c. XXXIV. Alude a la obra de Gilbert, titulada Tractatus de magnete et de magno magnete Tellure, publicada en Londres en el año 1600.",
+   "en": "From Geometry to Physics — Attraction and central forces. Because speaking in truth, it was Kepler who in a very notable and precise manner initiated the doctrine of corporeal attraction, not only by pointing out the phenomenon, but by having extended it to all bodies and because he formulated the metric law of attraction as a function of masses and distances. 'If two equal stones were placed—says Kepler verbatim—one facing the other, and both outside the influence of another body, they would attract each other as if they were two magnets and would join at the midpoint of the distance separating them.' And he continues: 'If the earth and the moon were not held in their orbits by an animal force or another equivalent, the earth would approach the moon traversing a space equal to the fifty-fourth part of the interval separating them, and the moon would approach the earth by a space measured by fifty-three parts of said interval, and there they would join (the density of the earth and the moon being equal, of course). If the earth ceased to attract to itself the waters of its seas, they would all rise and come to influence the moon.' Although it be somewhat unknown, it is hidden from no one that this Keplerian manner of contemplating the Universe has a singular transcendence. We already have the force of attraction similar to the magnetic, for the earth is comparable to an enormous magnet, according to Kepler, who mentions Gilbert; we already have sketched the double law of attraction, which other contemporaries glimpsed (Roberval, Fermat, Hooke. . .). Newton was to systematize the doctrine, to link the suspicions and scientific glimpses by means of demonstrated formulae to form the golden chain of mechanical laws. sunt ipso motus initio in duplicata ratione temporum'. Newton, op. cit., p. 71. 71 For its great importance it seems opportune to me to copy the entire text in its own language: Vera igitur doctrina de gravitate his innititur axiomatibus. . . Si duo lapides in aliquo loco mundi collocarentur, propinqui invicem extra orbem virtutis tertii cognati corporis; illi lapides, ad similitudinem duorum magneticorum corporum, coirent loco intermedio, quilibet accedens tanto intervallo quanta est alterius moles in comparatione. Si luna et Terra non retinerentur vi animali aut alia aequipollenti, quaelibet in suo circuitu. Terra ascenderet ad Lunam quinquagessima quarta parte intervalli, Luna descenderet ad Terram quinquaginta tribus partibus intervalli, ibique jungerentur, posito tamen quod substantia utriusque sit unius et ejusdem densitatis. Si Terra cessaret attraheret ad se aquas suas, aquae marinae omnes elevarentur et in corpus lunae influerent. Kepler, Nova Phys. cael., introd., p. 5. Cited by La Lande, Astronomie, Paris, MDCCXCII, vol. III, bk. XXII, n. 3521. 72'Parbellum equidem attigi exemplum magnetis, et omnino rei conveniens, ac parum abest quin res ipsa dici possit. Nam quid ergo de magnete tamquam de exemplo? Cum ipsa Tellus, Guglielmo Gilberto, Anglo, demonstrante, magnus quidem sit magnes'. Kepler, ibid., c. XXXIV. He alludes to the work of Gilbert, entitled Tractatus de magnete et de magno magnete Tellure, published in London in the year 1600.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d15",
+   "from": [
+    33
+   ],
+   "k": "p",
+   "pg": "153",
+   "pg_was": "199",
+   "es": "Eso hizo Newton: convertir en ciencia la sospecha, y en teoremas concretos las fórmulas vagas e imprecisas.",
+   "en": "That is what Newton did: convert suspicion into science, and vague and imprecise formulae into concrete theorems.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d16",
+   "from": [
+    34,
+    35,
+    36,
+    37,
+    38
+   ],
+   "k": "p",
+   "pg": "200",
+   "pg_was": null,
+   "es": "Labor propia de Newton Efectivamente, apoyándose en la fecunda y reciente teoría de los límites, demuestra Newton las propiedades de las fuerzas centrales para deducir después las leyes de la atracción. Bien sabido es que sin esta clase de fuerzas no puede explicarse el movimiento circular que resulta de la composición de una fuerza central constante y de una fuerza tangencial instantánea. Esta noción dinámica ha sido amplia y triunfalmente incorporada a la ciencia física, como todos saben, dando origen al campo newtoniano, en que rigen las famosas leyes de atracción y repulsión, código abreviado de los átomos y de los mundos. Adviértase también que los teoremas formulados y demostrados por Newton acerca de las fuerzas centrales, se aplican a movimientos circulares en torno de centros que están inmóviles o de centros que se mueven en línea recta con movimiento uniforme, punto de vista que no conviene olvidar73 . En ellos se cumple esta ley universal, que es la clave de la dinámica cualitativa, así como la ley de atracción es la clave de la dinámica cuantitativa en los campos newtonianos. «Todo cuerpo que se mueve trazando una línea curva descrita en un plano y unido por un radio con un punto inmóvil (o dotado de movimiento rectilíneo uniforme) y describe áreas alrededor del centro proporcionales a los tiempos, es atraído por una fuerza centrípeta que le hace tender a dicho centro»74 . Como se ve, esta ley viene a ser el teorema recíproco de la ley de las áreas descritas por los radios vectores y proporcionales a los cuadrados de los tiempos: tercera ley de Kepler, bien demostrada por Newton75 . En los cursos de análisis matemático suele hacerse un ejercicio práctico muy curioso e interesante, que consiste en deducir de las leyes de Kepler las leyes de Newton, mediante procedimientos analíticos de diferenciación e integración. Comparando los movimientos de dos cuerpos en dos trayectorias curvas diferentes, que se mueven en tiempos iguales, demuestra Newton que las 73«Eadem omnia obtinent per legum corol. V, ubi plana, in quibus corpora moventur, una cum centris virium, quae in ipsis sita sunt, non quiescunt, sed moventur uniformiter in directum». Newton, op. cit. Sec. II, theor. II, corol. 6. 74«Corpus omne quod movetur in linea aliqua curva in plano descripta, et radio ducto ad punctum vel immobile, vel motu rectilineo uniformiter progrediens, describit areas circa punctum illud temporibus proportionales, urgetur a vi centripeta tendente ad idem punctum». Newton, ibid. Sect. II, theor. II, p. 92. 75«Areas quas corpora in gyros acta radiis ad immobile centrum virium ductis describunt, et in planis immobilibus consistere et esse temporibus proportionales». Newton, op. cit. De Inventione virium centripetarum, theor. I, p. 910 fuerzas centrípetas actuantes en los puntos de las curvas son proporcionales a las diagonales radiales del paralelogramo de composición, camino derecho para llegar a medirlas76 . El mismo procedimiento sigue al comparar dos cuerpos que se mueven con movimiento igual en idénticos tiempos, pero recorriendo círculos distintos (Propositio IV, theor. IV ), y otros casos análogos donde vienen a desembocar los problemas de los astros (Ibid. Corol. Scholium, etc.). Basado en los mismos principios, estudia las posiciones de los móviles en un tiempo dado, los cuales tienen por trayectorias secciones cónicas, bien sean elípticas, parabólicas o hiperbólicas; todo lo cual es preparar el camino para los problemas astronómicos. Avanzando en el estudio del movimiento circular, supone Newton que las fuerzas de atracción o centrípetas se ejercen en los dos cuerpos, influyendo el uno sobre el otro. Suponer inmóvil el punto en que obra la fuerza centrípeta, es suponer un caso que apenas se da en la naturaleza. Las atracciones de los cuerpos son siempre mutuas. Es preciso buscar el centro de gravedad común al sistema, aunque no debe olvidarse que al investigar estas cuestiones nos movemos en un plano matemático, sin dar a las fuerzas centrípetas más que el carácter de atracciones, cuando físicamente hablando sería mejor llamarlos impulsos. Tampoco se da carácter físico al centro de gravedad de los sistemas, si por físico se entiende algo más de lo relativo a su función mecánica77 .",
+   "en": "Newton's own labour. Indeed, resting upon the fruitful and recent theory of limits, Newton demonstrates the properties of central forces in order to deduce thereafter the laws of attraction. It is well known that without this class of forces the circular movement that results from the composition of a constant central force and an instantaneous tangential force cannot be explained. This dynamical notion has been amply and triumphantly incorporated into physical science, as all know, giving rise to the Newtonian field, in which the famous laws of attraction and repulsion prevail, an abbreviated code of atoms and worlds. Let it be noted also that the theorems formulated and demonstrated by Newton concerning central forces are applied to circular movements around centres that are immobile or around centres that move in a straight line with uniform motion, a point of view that should not be forgotten. In them this universal law is fulfilled, which is the key of qualitative dynamics, just as the law of attraction is the key of quantitative dynamics in Newtonian fields. 'Every body that moves tracing a curved line described in a plane and joined by a radius to an immobile point (or one endowed with uniform rectilinear motion) and describes areas around the centre proportional to the times, is attracted by a centripetal force that makes it tend toward said centre.' As can be seen, this law amounts to the reciprocal theorem of the law of areas described by the radius vectors and proportional to the squares of the times: Kepler's third law, well demonstrated by Newton. In courses of mathematical analysis a very curious and interesting practical exercise is usually done, which consists in deducing Newton's laws from Kepler's laws by means of analytical procedures of differentiation and integration. Comparing the movements of two bodies in two different curved trajectories, which move in equal times, Newton demonstrates that the 73'Eadem omnia obtinent per legum corol. V, ubi plana, in quibus corpora moventur, una cum centris virium, quae in ipsis sita sunt, non quiescunt, sed moventur uniformiter in directum'. Newton, op. cit. Sec. II, theor. II, corol. 6. 74'Corpus omne quod movetur in linea aliqua curva in plano descripta, et radio ducto ad punctum vel immobile, vel motu rectilineo uniformiter progrediens, describit areas circa punctum illud temporibus proportionales, urgetur a vi centripeta tendente ad idem punctum'. Newton, ibid. Sect. II, theor. II, p. 92. 75'Areas quas corpora in gyros acta radiis ad immobile centrum virium ductis describunt, et in planis immobilibus consistere et esse temporibus proportionales'. Newton, op. cit. De Inventione virium centripetarum, theor. I, p. 910 centripetal forces acting at the points of the curves are proportional to the radial diagonals of the parallelogram of composition, a straight road to arriving at their measurement. The same procedure is followed when comparing two bodies that move with equal movement in identical times, but traversing distinct circles (Propositio IV, theor. IV), and other analogous cases where the problems of the heavenly bodies come to converge (Ibid. Corol. Scholium, etc.). Based on the same principles, he studies the positions of the mobiles in a given time, whose trajectories are conic sections, whether elliptical, parabolic or hyperbolic; all of which is preparing the road for astronomical problems. Advancing in the study of circular movement, Newton supposes that the forces of attraction or centripetal forces are exercised in both bodies, one influencing the other. To suppose immobile the point at which the centripetal force acts is to suppose a case that scarcely occurs in nature. The attractions of bodies are always mutual. It is necessary to seek the common centre of gravity of the system, although it should not be forgotten that in investigating these questions we move on a mathematical plane, giving to the centripetal forces no more than the character of attractions, when physically speaking it would be better to call them impulses. Neither is physical character given to the centre of gravity of the systems, if by physical is understood something more than what pertains to its mechanical function.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d17",
+   "from": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ],
+   "k": "p",
+   "pg": "155",
+   "pg_was": "200",
+   "es": "Fórmula newtoniana de las leyes de atracción Después de sentar claramente los fenómenos astronómicos del sistema planetario, fija ya Newton las leyes axiomáticas de atracción, dándoles carácter de proposiciones y de teoremas. El libro tercero de sus Principios matemáticos, consagrado al estudio del sistema cósmico, por centro el Sol, es una aplicación de las doctrinas dinámicas expuestas en las anteriores, porque ya no es un cuerpo en abstracto el que se mueve, sino la tierra o los cuerpos que caen sobre la tierra. Son conocidísimas las leyes de la atracción formuladas por Newton, porque subsisten en los libros de ciencia con la misma lozanía del siglo XVII. Recordemos los precisos términos en que escribió las leyes, y antes guardemos como oro en paño esta regla de filosofar que pone Newton, con el número tres, en un ramillete de 76 Cfr. Newton, Principia Mathematica, etc. Sect. II, theor. I, corol. 3, 4, p. 91. 77«Hactenus exposui motus corporum attractorum ad centrum immobile, quale tamen vix extat in rerum natura. Attractiones enim fieri solent ad corpora; et corporum trahentium et attractorum actiones semper mutua sunt et aequales. . . Qua de causa jam pergo motum exponere corporum se mutuo trahentium, considerando vires centripetas tamquam attractiones, quamvis fortasse, si physice loquamur, verius dicantur impulsus. In mathematicis enim jam versamur; et propterea, missis disputationibus physicis, familiari utimur sermone, quo possimus a lectoribus mathematicis facilius intelligi». Newton, Phil. Nat. Princ. Mathem., Lec. XI. reglas muy hermosas con que abre el libro De Sistemate Mundi. Dice así: «Aquellas modalidades de los cuerpos que no pueden ponerse ni quitarse, y que se advierten en todos los cuerpos que quieran someterse a experimentación, se debe considerar como cualidades generales de los cuerpos»78 . De donde podemos inferir que la física newtoniana también es cualitativa, sin que haya motivo para diatribar tan fuertemente a los defensores de las cualidades ocultas. Enumera Newton la extensión, dureza, movilidad, impenetrabilidad e inercia como cualidades generales de los cuerpos. Formularemos las leyes en el orden conocido, y agrupando bajo una expresión general los diferentes casos particulares: Ley Primera.—Las fuerzas en cuya virtud los planetas, moviéndose en torno del sol, la luna en torno de la tierra y los demás satélites alrededor de sus planetas, son apartados constantemente de la trayectoria recta y obligados a seguir la curva, son inversamente proporcionales a los cuadrados de las distancias de los astros al centro79 . La demostración es empírica y racional; consiste en explicar los fenómenos observados por las leyes generales del movimiento. Más adelante amplía el círculo del teorema para que dentro quepan todos los cuerpos. Sean dos de ellos cualesquiera que mutuamente se atraigan en un ambiente homogéneo: su atracción se verifica en razón inversa del cuadrado de la distancia que une los centros80 . De donde se infiere la densidad de los planetas y la cantidad de materia que hay en ellos, etc. Ley Segunda.—La atracción que se ejerce sobre los cuerpos en la superficie de los planetas es proporcional a la cantidad de materia que hay en dichos cuerpos, siempre que las distancias a los centros de los planetas sean las mismas 81 . Apóyase en un hecho que las Físicas modernas formulan como una ley de la caída de los cuerpos demostrada por el tubo de Newton: la aceleración producida en los cuerpos al caer en virtud de la gravedad es igual para todos, si se exceptúa la pequeña resistencia del aire; pero el 78«Qualitates corporum quae intendi et remitti nequeunt, quaeque corporibus omnibus competunt in quibus experimenta instituere licet, pro qualitatibus corporum universorum habendae sunt». Newton, Princip. Mathem., t. III, lib. III, Regulae Philosophandi, III. 79«Vires quibus planetae circumjoviales perpetuo retrahuntur a motibus rectilineis et in orbibus suis retinentur, respicere centrum Jovis, et esse reciproce ut quadrata distantiarum locorum ab eodem centro». Newton, ibid. Theor. I. Esta misma proposición la aplica a los planetas primarios (Teorema II ) a la luna y la tierra (Teoremas III y IV ), etc., etc. 80«Si globorum duorum in se mutuo gravitantium sit materia undique in regionibus quae a centris aequaliter distant, homogenea: et erit pondus globi alterutrius in alterum reciproce ut quadratum distantiae inter centra». Newton, ibid. Theor. VIII. 81«Corpora omnia in planetas singulos gravitare, et pondera eorum in eumdem quemvis planetam, paribus distantiis a centro planetae proportionalia esse quantitati materiae in singulis». Newton, ibid. Theor. VI peso es diferente, según sea la densidad de materia o sea la cantidad de materia, y en ese peso se revela la atracción82 . Lo mismo que en la tierra debe suceder en todos los planetas, con cuya sentencia verdadera se ensancha el horizonte de la ley hasta llegar a los confines de todo el Universo. Y demuestra dicha ley hermosamente por medio de las oscilaciones sincrónicas del péndulo. La comparación de los efectos que produce la atracción de la tierra y la atracción del imán le llevan a demostrar la diferencia fundamental de ambas fuerzas83 . Si bien es cierto que nada pudo decir Newton acerca de la naturaleza intrínseca de la atracción: sus leyes se salvan, cualquiera que sea la causa a que se atribuya semejante fuerza84 . Uniendo las dos consideraciones, es decir, la atracción de los astros sobre los cuerpos y su universalidad, formula Newton la ley en términos generales, diciendo: «La gravedad se ejerce en todos los cuerpos, y es proporcional a la cantidad de materia en ellos, o está en razón directa de las masas»85 . Ley Tercera.—El centro común de gravedad de la tierra, del sol y de todos los planetas, está quieto. Consecuencia es esta ley de la hipótesis, admitida por todos, según Newton, de que el centro del sistema del mundo está quieto, bien sea la tierra, bien sea el sol86 . Antes había dicho nuestro filósofo que el movimiento de los planetas duraría en los cielos muchísimo (diutissime), y después de este teorema XI, dice en el XII que el sol está perfectamente agitado, aunque sin apartarse del centro de gravedad común a todos los planetas, el cual debe ser considerado como centro del mundo87 . Pero éste no coincide absolutamente con el sol, sino que está muy próximo a él (cum autem sol moveatur, eligendum erit punctum quiescens, a quo centrum solis quam minime discedit. . . ). Ocupa el sol uno de los focos de las elipses planetarias, 82«Descensus gravium omnium in terram (dempta saltem inaequali retardatione quae ex aeris per exigua resistentia oritur) aequalibus temporibus fieri jandudum observarunt alii, et accuratissime quidem notare licet aequalitatem temporis in pendulo. Rem tentavi in auro, argento, plumbo, vitro, arena, sale communi, ligno, aqua, tritico, etc., etc.. . . » Se detiene mucho en la demostración, aduciendo y depurando sus experiencias personales; y llega a esta conclusión interesantísima del corolario II: «Corpora universa, quae circa terram sunt, gravia sunt in terram; et pondera omnium quae aequaliter a centro terrae distant, sunt ut quantitates materiae in iisdem. . . ». Newton, ibid. Theor. VI y corol. II. 83«Vis gravitatis diversi est generis a vi magnetica». Newton, Ibid. corol. V. 84«Hanc vocem Attractionis ita hic accipi velim, ut in universum solummodo vim aliquam significare intelligatur, qua corpora ad se mutuo tendant: cuicumque demum causae attribuendu sit illa vis». Newton, Optica, Cuest. XXIII, cit. por Roselli, Cuestión XIV, art. 1.º, nota. 85«Gravitatem in corpora universa fieri, eamque proportionalem esse quantitati materiae in singulis». Newton, Princip. Mathem., t. III, l. III, theor. VII. 86«Commune centrum gravitatis terrae, solis et planetarum omnium quiescere».",
+   "en": "Newton's formula of the laws of attraction. After establishing clearly the astronomical phenomena of the planetary system, Newton now fixes the axiomatic laws of attraction, giving them the character of propositions and theorems. The third book of his Mathematical Principles, consecrated to the study of the cosmic system centred on the Sun, is an application of the dynamical doctrines expounded in the preceding ones, because it is no longer a body in the abstract that moves, but the earth or bodies that fall upon the earth. The laws of attraction formulated by Newton are most well known, because they subsist in the books of science with the same freshness as in the seventeenth century. Let us recall the precise terms in which he wrote the laws, and first let us guard as gold in cloth this rule of philosophizing that Newton places, with the number three, in a bouquet of 76 Cf. Newton, Principia Mathematica, etc. Sect. II, theor. I, corol. 3, 4, p. 91. 77'Hactenus exposui motus corporum attractorum ad centrum immobile, quale tamen vix extat in rerum natura. Attractiones enim fieri solent ad corpora; et corporum trahentium et attractorum actiones semper mutua sunt et aequales. . . Qua de causa jam pergo motum exponere corporum se mutuo trahentium, considerando vires centripetas tamquam attractiones, quamvis fortasse, si physice loquamur, verius dicantur impulsus. In mathematicis enim jam versamur; et propterea, missis disputationibus physicis, familiari utimur sermone, quo possimus a lectoribus mathematicis facilius intelligi'. Newton, Phil. Nat. Princ. Mathem., Lec. XI. most beautiful rules with which he opens the book De Sistemate Mundi. He says thus: 'Those modalities of bodies which cannot be enhanced or diminished, and which are observed in all bodies that may be subjected to experimentation, must be considered as general qualities of bodies.' From which we can infer that Newtonian physics is also qualitative, without there being motive for inveighing so strongly against the defenders of occult qualities. Newton enumerates extension, hardness, mobility, impenetrability and inertia as general qualities of bodies. We shall formulate the laws in the known order, and grouping under a general expression the different particular cases: First Law.—The forces by virtue of which the planets, moving around the sun, the moon around the earth and the other satellites around their planets, are constantly diverted from the rectilinear trajectory and compelled to follow the curve, are inversely proportional to the squares of the distances of the heavenly bodies from the centre. The demonstration is empirical and rational; it consists in explaining the observed phenomena by the general laws of motion. Further on he broadens the circle of the theorem so that all bodies may fit within it. Let any two of them mutually attract each other in a homogeneous medium: their attraction is verified in the inverse ratio of the square of the distance joining the centres. From which is inferred the density of the planets and the quantity of matter in them, etc. Second Law.—The attraction exercised upon bodies on the surface of the planets is proportional to the quantity of matter in said bodies, provided the distances to the centres of the planets are the same. It rests upon a fact that modern Physics formulates as a law of the fall of bodies demonstrated by Newton's tube: the acceleration produced in bodies upon falling by virtue of gravity is equal for all, excepting the slight resistance of air; but the 78'Qualitates corporum quae intendi et remitti nequeunt, quaeque corporibus omnibus competunt in quibus experimenta instituere licet, pro qualitatibus corporum universorum habendae sunt'. Newton, Princip. Mathem., vol. III, lib. III, Regulae Philosophandi, III. 79'Vires quibus planetae circumjoviales perpetuo retrahuntur a motibus rectilineis et in orbibus suis retinentur, respicere centrum Jovis, et esse reciproce ut quadrata distantiarum locorum ab eodem centro'. Newton, ibid. Theor. I. This same proposition he applies to the primary planets (Theorem II), to the moon and the earth (Theorems III and IV), etc., etc. 80'Si globorum duorum in se mutuo gravitantium sit materia undique in regionibus quae a centris aequaliter distant, homogenea: et erit pondus globi alterutrius in alterum reciproce ut quadratum distantiae inter centra'. Newton, ibid. Theor. VIII. 81'Corpora omnia in planetas singulos gravitare, et pondera eorum in eumdem quemvis planetam, paribus distantiis a centro planetae proportionalia esse quantitati materiae in singulis'. Newton, ibid. Theor. VI weight is different according to the density of matter, that is, the quantity of matter, and in that weight the attraction is revealed. The same that happens on the earth must happen on all the planets, with which true judgement the horizon of the law is broadened until reaching the confines of the entire Universe. And he demonstrates said law beautifully by means of the synchronous oscillations of the pendulum. The comparison of the effects produced by the attraction of the earth and the attraction of the magnet leads him to demonstrate the fundamental difference of both forces. Although it is true that Newton could say nothing about the intrinsic nature of attraction: his laws are maintained whatever the cause to which such force may be attributed. Uniting the two considerations, that is, the attraction of the heavenly bodies upon bodies and its universality, Newton formulates the law in general terms, saying: 'Gravity acts upon all bodies, and is proportional to the quantity of matter in them, or is in direct ratio of the masses.' Third Law.—The common centre of gravity of the earth, the sun, and all the planets, is at rest. This law is a consequence of the hypothesis, admitted by all according to Newton, that the centre of the system of the world is at rest, whether it be the earth or the sun. Before this, our philosopher had said that the movement of the planets would last in the heavens for a very long time (diutissime), and after this theorem XI, he says in theorem XII that the sun is perfectly agitated, though without departing from the common centre of gravity of all the planets, which must be considered as the centre of the world. But this does not coincide absolutely with the sun, but is very close to it (cum autem sol moveatur, eligendum erit punctum quiescens, a quo centrum solis quam minime discedit. . .). The sun occupies one of the foci of the planetary ellipses, 82'Descensus gravium omnium in terram (dempta saltem inaequali retardatione quae ex aeris per exigua resistentia oritur) aequalibus temporibus fieri jandudum observarunt alii, et accuratissime quidem notare licet aequalitatem temporis in pendulo. Rem tentavi in auro, argento, plumbo, vitro, arena, sale communi, ligno, aqua, tritico, etc., etc.. . .' He dwells at length upon the demonstration, adducing and refining his personal experiments; and he arrives at this most interesting conclusion of corollary II: 'Corpora universa, quae circa terram sunt, gravia sunt in terram; et pondera omnium quae aequaliter a centro terrae distant, sunt ut quantitates materiae in iisdem. . .'. Newton, ibid. Theor. VI and corol. II. 83'Vis gravitatis diversi est generis a vi magnetica'. Newton, ibid. corol. V. 84'Hanc vocem Attractionis ita hic accipi velim, ut in universum solummodo vim aliquam significare intelligatur, qua corpora ad se mutuo tendant: cuicumque demum causae attribuendu sit illa vis'. Newton, Optica, Cuest. XXIII, cited by Roselli, Question XIV, art. 1, note. 85'Gravitatem in corpora universa fieri, eamque proportionalem esse quantitati materiae in singulis'. Newton, Princip. Mathem., vol. III, bk. III, theor. VII. 86'Commune centrum gravitatis terrae, solis et planetarum omnium quiescere'.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d18",
+   "from": [
+    50
+   ],
+   "k": "p",
+   "pg": "157",
+   "pg_was": "200",
+   "es": "Newton, Princip. Mathem., ibid., theor. XI. 87«Hinc commune gravitatis centrum terrae, solis et planetarum omnium pro centro",
+   "en": "Newton, Princip. Mathem., ibid., theor. XI. 87'Hinc commune gravitatis centrum terrae, solis et planetarum omnium pro centro",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d19",
+   "from": [
+    51
+   ],
+   "k": "fn",
+   "pg": "157",
+   "pg_was": "200",
+   "es": "mundi habendum est». Newton, Princip. Mathem., ibid., theor. XII, corol.",
+   "en": "mundi habendum est'. Newton, Princip. Mathem., ibid., theor. XII, corol.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d20",
+   "from": [
+    52
+   ],
+   "k": "p",
+   "pg": "200",
+   "pg_was": null,
+   "es": "como Kepler había previsto y demostrado. Con lo cual, queda completo el sistema dinámico de Newton; el Universo es la plena realización de sus leyes del movimiento uniforme y acelerado, de la existencia y actuación de la fuerza centrípeta y, finalmente, de las leyes de atracción.",
+   "en": "as Kepler had foreseen and demonstrated. With which the dynamical system of Newton is completed; the Universe is the full realization of his laws of uniform and accelerated motion, of the existence and operation of centripetal force and, finally, of the laws of attraction.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  }
+ ],
+ "history": [
+  {
+   "status": "code_done",
+   "by": "restructure_drafts.py",
+   "at": "2026-12-06T02:50:09Z"
+  }
+ ]
+}

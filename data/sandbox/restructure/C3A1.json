@@ -1,0 +1,1531 @@
+{
+ "section": "C3A1",
+ "phase": "U7",
+ "status": "code_done",
+ "built_at": "2026-12-06T02:50:09Z",
+ "base_hash": "e068e3ca90226f71",
+ "items_before": 75,
+ "items_after": 50,
+ "merged": 16,
+ "pages_set": 25,
+ "items": [
+  {
+   "id": "d0",
+   "from": [
+    0,
+    1,
+    2
+   ],
+   "k": "p",
+   "pg": "125",
+   "pg_was": "167",
+   "es": "se funda en los principios de Galileo y de Newton, supone que existe proporcionalidad exacta entre el espacio recorrido por un móvil y el tiempo tardado en recorrerlo. Se trata de un movimiento local uniforme, porque al incremento del tiempo corresponde un incremento de espacio recorrido, invariablemente proporcional al primero: de =v dt Ese número indicador constante de la proporcionalidad, es sencillamente la velocidad del móvil. Necesitamos dos medidas: la una, longitudinal para medir los espacios; la otra, para medir los tiempos, un cronómetro. No conocemos con exactitud la ley de un movimiento local, cuando no podemos determinar la posición que ocupa un móvil en un momento dado, a partir, naturalmente, de un punto que se toma por origen de espacios, coincidente con un instante que se toma por origen de medidas temporales. Se advierte desde ahora que ello se obtendrá resolviendo el sistema de ecuaciones, característico de tal movimiento, para tal instante, o sea, averiguando los valores que se deducen para las coordenadas del móvil reducido a un punto, su centro de gravedad, por ejemplo, cuando se da a t valor determinado. Cuanto se ha dicho4 con relación a los sistemas de coordenadas de Galileo y su modificación por Lorentz, debe recordarse aquí. Las modificaciones que introduce en el sistema galileano, la consideración de ser móvil también el sistema de referencias, no deben olvidarse. Y si el tiempo local es evidente, también lo será lo medido por él, o sea el movimiento; y por tanto, cada ser que se mueve espacialmente tendrá unas características propias e individuales, si cabe expresarse de esta manera. Estas características podrán ser diferentes, según los observadores que las contemplen; así, es posible que la trayectoria de un móvil sea curva para un observador y sea recta para otro, según el punto desde el cual se la mire y se la estudie. Recordando el ejemplo tan conocido del tren, con un observador en la 4 Se alude también a los dos Capítulos anteriores acerca del Espacio y del Tiempo vía y otro en un vagón, recordaremos también la trayectoria parabólica o rectilínea de una piedra que se deja caer sin fuerza desde una ventanilla. Siendo el espacio y el tiempo conceptos relativos, debe serlo igualmente la inalterable relación de sus valores y el movimiento definido por ella. Además, el principio de inercia, que se formula «un cuerpo aislado en el espacio e inmóvil o está animado de un movimiento rectilíneo y uniforme», en tanto es verdadero en cuanto que se aplica a un sistema de coordenadas, con respecto al cual las estrellas fijas no están animadas de movimientos circulares, es decir, al sistema de coordenadas de Galileo. En conclusión: Las leyes de la Mecánica de Galileo y Newton sólo son ciertas refiriéndolas a tal sistema de coordenadas, y tienen, por consiguiente, una certeza relativa5 .",
+   "en": "is founded on the principles of Galileo and Newton, and supposes that there exists an exact proportionality between the space traversed by a moving body and the time taken to traverse it. It concerns a uniform local motion, because to the increment of time there corresponds an increment of space traversed, invariably proportional to the first: \\(de = v\\, dt\\) That constant number indicating the proportionality is simply the velocity of the moving body. We need two measures: one, longitudinal, to measure spaces; the other, to measure times, a chronometer. We do not know with exactitude the law of a local motion when we cannot determine the position that a moving body occupies at a given moment, starting, naturally, from a point taken as the origin of spaces, coinciding with an instant taken as the origin of temporal measurements. It will be observed from now on that this will be obtained by solving the system of equations characteristic of such a motion for such an instant, that is, by ascertaining the values that are deduced for the coordinates of the moving body reduced to a point—its centre of gravity, for example—when a determinate value is given to \\(t\\). All that has been said<sup>4</sup> regarding Galileo's coordinate systems and their modification by Lorentz should be recalled here. The modifications that the consideration of the reference system being also mobile introduces into the Galilean system must not be forgotten. And if local time is evident, so too will be what is measured by it, namely motion; and therefore each being that moves spatially will have its own individual characteristics, if one may express it thus. These characteristics may be different according to the observers who contemplate them; thus it is possible that the trajectory of a moving body may be curved for one observer and straight for another, depending on the point from which it is viewed and studied. Recalling the well-known example of the train, with one observer on the track and another in a carriage, we shall also recall the parabolic or rectilinear trajectory of a stone dropped without force from a window. Since space and time are relative concepts, so equally must be the unalterable relation of their values and the motion defined by it. Moreover, the principle of inertia, which is formulated as \"an isolated body in space, either at rest or animated by a rectilinear and uniform motion,\" is true insofar as it is applied to a coordinate system with respect to which the fixed stars are not animated by circular motions, that is, to the coordinate system of Galileo. In conclusion: The laws of the Mechanics of Galileo and Newton are only certain when referred to such a coordinate system, and have, consequently, a relative certainty<sup>5</sup>.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "restore_from_scan",
+     "who": "agent",
+     "why": "the section opens mid-sentence: its first line or two under the heading are missing; restore them from the printed page (p. 125)",
+     "scan_before": "art ideas relativistas referentes al movimiento artículo primero ideas relativistas referentes al movimiento la mecánica que siguiendo la costumbre hemos llamado clásica porque"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d1",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "167",
+   "pg_was": null,
+   "es": "Estudio particular: del movimiento uniforme",
+   "en": "Particular study: of uniform motion",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d2",
+   "from": [
+    4,
+    5,
+    6
+   ],
+   "k": "p",
+   "pg": "126",
+   "pg_was": "168",
+   "es": "Para darnos cuenta más en detalle de las modalidades que impone la teoría relativista, comenzaremos por el estudio del movimiento más sencillo, que es el uniforme, del cual nos ofrece la naturaleza el movimiento tipo, regulador de todos los demás, que es el movimiento de rotación de los cielos, con velocidad angular constante. Para simplificar el razonamiento nos concretaremos, como suele hacerse, al movimiento rectilíneo y uniforme referido a un sistema de ejes cartesiano. Si el sistema es fijo, las expresiones bien conocidas dx Vx = V dt dy Vy = V                                        (a1 ) dt dz Vz = V dt nos dicen que el vector velocidad, característico del movimiento, es el resultante de las tres velocidades con que sus proyecciones sobre los ejes coordenados se mueven sobre los mismos6 . Por donde se ve que hay en el fondo una verdadera composición de movimientos. Si las coordenadas son rectangulares, como seguiremos suponiendo",
+   "en": "In order to give ourselves a more detailed account of the modalities that the relativistic theory imposes, we shall begin with the study of the simplest motion, which is uniform motion, of which nature offers us the typical motion, regulator of all others, which is the rotational motion of the heavens, with constant angular velocity. To simplify the reasoning, we shall confine ourselves, as is customary, to rectilinear and uniform motion referred to a Cartesian coordinate system. If the system is fixed, the well-known expressions \\[V_x = \\frac{dx}{dt},\\quad V_y = \\frac{dy}{dt},\\quad V_z = \\frac{dz}{dt} \\qquad (a_1)\\] tell us that the velocity vector, characteristic of the motion, is the resultant of the three velocities with which its projections upon the coordinate axes move along them<sup>6</sup>. Whereby one sees that at bottom there is a true composition of motions. If the coordinates are rectangular, as we shall continue to suppose",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d3",
+   "from": [
+    7
+   ],
+   "k": "fn",
+   "pg": "126",
+   "pg_was": "168",
+   "es": "5 Einstein: La Théorie de la Relativité. . . , etc. (trad. Rouvière), París, 1921; 1.a",
+   "en": "<sup>5</sup> Einstein: <i>La Théorie de la Relativité…</i>, etc. (trans. Rouvière), Paris, 1921; Part 1,",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d4",
+   "from": [
+    8
+   ],
+   "k": "p",
+   "pg": "169",
+   "pg_was": null,
+   "es": "parte, capítulos III y IV. 6 Véase cualquier Mecánica Racional; por ejemplo, la de mi querido profesor el doctor",
+   "en": "chapters III and IV. <sup>6</sup> See any Rational Mechanics; for example, that of my dear professor Dr.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d5",
+   "from": [
+    9
+   ],
+   "k": "fn",
+   "pg": "169",
+   "pg_was": null,
+   "es": "Ruiz Castizo, t. I, 2.ª parte, cap. IX, a. 1.",
+   "en": "Ruiz Castizo, vol. I, Part 2, ch. IX, sec. 1.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d6",
+   "from": [
+    10
+   ],
+   "k": "p",
+   "pg": "169",
+   "pg_was": null,
+   "es": "para mayor sencillez, se simplifican las expresiones (a1 ) y resultan: dx vx = dt dy vy =                                         (a2 ) dt dz vz = dt de donde             (︃ )︃2 (︃ )︃2 (︃ )︃2 (︃ )︃2 ds         dx         dy         dz =         +          + dt          dt        dt         dt Si ahora se supone que el sistema de referencia es móvil, pero sólo en la dirección del eje de las x, bastará derivar con respecto a las expresiones del grupo de Galileo: x = x′ + vt y = y′ z = z′ para hallar las velocidades respectivas, dx   dx′ =      +v dt    dt dy   dy ′ =                                     (a3 ) dt    dt ′ dz   dz = dt    dt que se sumarán geométricamente según la teoría vectorial, por la regla del paralelogramo. También se ve con claridad que, en la unidad de tiempo, la velocidad se mide por una longitud o espacio recorrido. Ahora bien: sustituyendo el grupo de Galileo por el grupo de transformación de Lorentz, cuya legitimidad está probadísima para los que saben entender la alteza de probanza, como diría un ilustre clásico español, tendremos lo siguiente7 . Recordemos, para comodidad del cálculo, las fórmulas de transformación de Lorentz: 1 x = (x′ + vt′ ) β y = y′ z = z′ √︃ 1 (︂ ′  v )︂                                 v2 t=     t + 2 x′          donde β =         1− β      c                                     c2 7 Cualquier autor relativista puede servir de guía en estos razonamientos analíticos.",
+   "en": "for greater simplicity, the expressions \\((a_1)\\) are simplified and result in: \\[v_x = \\frac{dx}{dt},\\quad v_y = \\frac{dy}{dt},\\quad v_z = \\frac{dz}{dt} \\qquad (a_2)\\] whence \\[\\left(\\frac{ds}{dt}\\right)^2 = \\left(\\frac{dx}{dt}\\right)^2 + \\left(\\frac{dy}{dt}\\right)^2 + \\left(\\frac{dz}{dt}\\right)^2\\] If one now supposes that the reference system is mobile, but only in the direction of the \\(x\\)-axis, it will suffice to differentiate the expressions of the Galilean group: \\[x = x' + vt,\\quad y = y',\\quad z = z'\\] to find the respective velocities, \\[\\frac{dx}{dt} = \\frac{dx'}{dt} + v,\\quad \\frac{dy}{dt} = \\frac{dy'}{dt},\\quad \\frac{dz}{dt} = \\frac{dz'}{dt} \\qquad (a_3)\\] which will be summed geometrically according to the vectorial theory, by the parallelogram rule. One also sees clearly that, in the unit of time, the velocity is measured by a length or space traversed. Now then: substituting the Galilean group with the Lorentz transformation group, whose legitimacy is most thoroughly proven for those who know how to understand the loftiness of proof, as an illustrious Spanish classic would say, we shall have the following<sup>7</sup>. Let us recall, for convenience of calculation, the Lorentz transformation formulae: \\[x = \\frac{1}{\\beta}(x' + vt'),\\quad y = y',\\quad z = z',\\quad t = \\frac{1}{\\beta}\\left(t' + \\frac{v}{c^2}x'\\right)\\] where \\(\\beta = \\sqrt{1 - \\frac{v^2}{c^2}}\\)",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d7",
+   "from": [
+    11
+   ],
+   "k": "fn",
+   "pg": "169",
+   "pg_was": null,
+   "es": "Véase, por ejemplo, Becquerel (J.): Le Principe de Relativité et la Théorie de la Gravitation, París, 1922; 1.a parte, ch. IV, ch. V, etc",
+   "en": "<sup>7</sup> Any relativistic author may serve as a guide in these analytical reasonings. See, for example, Becquerel (J.): <i>Le Principe de Relativité et la Théorie de la Gravitation</i>, Paris, 1922; Part 1, ch. IV, ch. V, etc.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d8",
+   "from": [
+    12
+   ],
+   "k": "p",
+   "pg": "170",
+   "pg_was": null,
+   "es": "Diferenciando y dividiendo, se obtienen: 1 dx =    (dx′ + v dt′ ) β dy = dy ′ dz = dz ′ 1 (︂ ′    v     )︂ dt =      dt + 2 dx′ β        c",
+   "en": "Differentiating and dividing, one obtains: \\[dx = \\frac{1}{\\beta}(dx' + v\\,dt'),\\quad dy = dy',\\quad dz = dz',\\quad dt = \\frac{1}{\\beta}\\left(dt' + \\frac{v}{c^2}dx'\\right)\\]",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d9",
+   "from": [
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "k": "p",
+   "pg": "170",
+   "pg_was": null,
+   "es": "De donde, abreviando la nomenclatura, dx    v + vx′ = dt   1 + vvc2x′ dy        vy ′ =β                                     (a7 ) dt     1 + vvc2x′ dz        vz ′ =β dt     1 + vvc2x′ Y en el caso particular de que la velocidad tenga la dirección del eje de las x: v + v′ v ′′ =        ′ 1 + vv c2 fórmula muy distinta de la de Galileo en igual caso: v ′′ = v + v ′ . La fórmula (a7 ) traduce, en lenguaje de la teoría relativista, el teorema de la composición de las velocidades cuando hay la misma dirección. Ahora la cuestión es saber a cuál de los dos teoremas corresponde la realidad. La experiencia famosa, hace más de medio siglo realizada por Fizeau y repetida desde entonces por excelentes investigadores, no deja ningún temor de duda acerca del asunto. La importantísima experiencia hace fallar en favor de la fórmula lorentziana. El viajero es la luz, la cual se propaga con una velocidad v a través de un flúido inmóvil, y el problema consiste en averiguar con qué velocidad (v ′′ ) se propagará por dentro de un tubo lleno del mismo flúido, pero que no está inmóvil, sino que se mueve con una velocidad v ′ . Fizeau halló: (︃       )︃ 1 v ′′ = v ′ + v 1 − 2 n siendo n = vc , o sea el índice de refracción del flúido, fórmula que da para v ′′ un valor casi igual al dado por (a7 ), y en los casos en que las magnitudes relativas de las velocidades autoricen la igualdad c = ∞, entonces la (a7 ) y la (a8 ) se reducen a la de Galileo8 . Zeeman ha comprobado los 8 A. Einstein: La Théorie de la Relativité. . . , etc., 1.a p., c. XIII. mismos hechos explicados por Lorentz desde un plano puramente teórico, empleando un razonamiento electrodinámico. De donde se infiere que el teorema de la composición de las velocidades virtuales es la piedra de toque en los movimientos de la naturaleza; efecto de la composición de muchos movimientos simples o medio simples, no tiene expresión tan sencilla como la supuesta por la ecuación galileana. ¿Resultados apreciables? En la práctica ordinaria de la vida, muy pocos. «Por ejemplo, la resultante de dos velocidades iguales, cada una a 100 kilómetros por segundo—lo que excede en mucho las velocidades de antaño conseguidas por Galileo y Newton—, es igual, no a 200 kilómetros, sino a 199,99987 kilómetros. ¡La diferencia apenas llega a 22 milímetros en 200 kilómetros!»9 . Reconozcamos la máxima sencillez del caso que hemos escogido y pongámonos a temblar columbrando las transformaciones analíticas que habrían de introducirse en casos generales, tanto de movimientos rectilíneos como curvilíneos; o mejor dicho, en la composición de movimientos de traslación o rotación a que se reducen todos los espaciales del Universo.",
+   "en": "Whence, abbreviating the nomenclature, \\[\\frac{dx}{dt} = \\frac{v + v_x'}{1 + \\frac{v\\,v_x'}{c^2}},\\quad \\frac{dy}{dt} = \\frac{\\beta\\,v_y'}{1 + \\frac{v\\,v_x'}{c^2}},\\quad \\frac{dz}{dt} = \\frac{\\beta\\,v_z'}{1 + \\frac{v\\,v_x'}{c^2}} \\qquad (a_7)\\] And in the particular case where the velocity has the direction of the \\(x\\)-axis: \\[v'' = \\frac{v + v'}{1 + \\frac{vv'}{c^2}}\\] a formula very different from that of Galileo in the same case: \\(v'' = v + v'\\). Formula \\((a_7)\\) translates, in the language of the relativistic theory, the theorem of the composition of velocities when the direction is the same. Now the question is to know which of the two theorems corresponds to reality. The famous experiment, carried out more than half a century ago by Fizeau and repeated since then by excellent investigators, leaves no shadow of doubt about the matter. That most important experiment rules in favour of the Lorentzian formula. The traveller is light, which propagates with velocity \\(v\\) through an immobile fluid, and the problem consists in ascertaining with what velocity \\((v'')\\) it will propagate through a tube filled with the same fluid, but which is not immobile, rather moves with velocity \\(v'\\). Fizeau found: \\[v'' = v' + v\\left(1 - \\frac{1}{n^2}\\right)\\] where \\(n = \\frac{c}{v}\\), that is, the refractive index of the fluid—a formula that gives for \\(v''\\) a value nearly equal to that given by \\((a_7)\\), and in those cases where the relative magnitudes of the velocities authorize the equality \\(c = \\infty\\), then \\((a_7)\\) and \\((a_8)\\) reduce to that of Galileo<sup>8</sup>. Zeeman has confirmed the same facts explained by Lorentz from a purely theoretical plane, employing an electrodynamic reasoning. Whence it follows that the theorem of the composition of virtual velocities is the touchstone in the motions of nature; the effect of the composition of many simple or semi-simple motions has not so simple an expression as that supposed by the Galilean equation. Appreciable results? In the ordinary practice of life, very few. \"For example, the resultant of two equal velocities, each of 100 kilometres per second—which far exceeds the velocities of old achieved by Galileo and Newton—is equal, not to 200 kilometres, but to 199.99987 kilometres. The difference barely reaches 22 millimetres in 200 kilometres!\"<sup>9</sup>. Let us acknowledge the maximum simplicity of the case we have chosen and let us begin to tremble, glimpsing the analytical transformations that would have to be introduced in general cases, whether of rectilinear or curvilinear motions; or better said, in the composition of translational or rotational motions to which all spatial motions of the Universe reduce.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d10",
+   "from": [
+    18,
+    19
+   ],
+   "k": "p",
+   "pg": "129",
+   "pg_was": "171",
+   "es": "Análisis del movimiento acelerado: fórmulas y corolarios El concepto de velocidad en el movimiento uniforme lo hemos derivado de la comparación entre el incremento de espacio y el incremento del tiempo. El espacio que recorre un móvil es una función continua del tiempo, y aunque se conozcan funciones continuas sin derivadas10 , cabe suponer, de acuerdo con los datos experimentales, que la función continua espacio tiene una derivada, y esta es la velocidad. Pero también es la velocidad una función continua del tiempo, y puede suponerse que al incrementarse esta variable se incrementa su función; es decir, cabe admitir que esta función tiene derivada, la cual se llama aceleración, de carácter vectorial como la velocidad. Ya se vislumbra que los problemas en que la aceleración interviene tendrán expresiones analíticas más complicadas, aunque se refieran a ejes cartesianos rectangulares y se limiten al movimiento rectilíneo, con aceleración constante, o sea uniformemente acelerado, como suele llamarse. Las segundas derivadas de las ecuaciones, tipo Galileo, darán expresiones complicadas por poco que lo sean las funciones primitivas, y más complicadas aún las derivadas de las ecuaciones de Lorentz, y eso que en ambos casos se simplifica todo lo posible, tomando para dirección del movimiento la 9 Nordmann: Einstein y el Universo (trad. Aguado), pág. 90. Esta obra es un libro pintoresco de vulgarización, bautizado muy bien por el autor con el nombre de novela científica. 10 Antes se creía haber demostrado que toda función continua tenía una derivada.",
+   "en": "<b>Analysis of accelerated motion: formulae and corollaries</b> The concept of velocity in uniform motion we have derived from the comparison between the increment of space and the increment of time. The space traversed by a moving body is a continuous function of time, and although continuous functions without derivatives are known<sup>10</sup>, it may be supposed, in agreement with the experimental data, that the continuous function space has a derivative, and this is velocity. But velocity too is a continuous function of time, and it may be supposed that when this variable is incremented its function is incremented; that is, it may be admitted that this function has a derivative, which is called acceleration, of a vectorial character like velocity. One already glimpses that problems in which acceleration intervenes will have more complicated analytical expressions, even when referred to rectangular Cartesian axes and limited to rectilinear motion, with constant acceleration, that is, uniformly accelerated, as it is usually called. The second derivatives of the Galilean-type equations will give complicated expressions however little complicated the primitive functions may be, and more complicated still the derivatives of the Lorentz equations, even though in both cases everything is simplified as much as possible, taking as the direction of the motion the <sup>9</sup> Nordmann: <i>Einstein y el Universo</i> (trans. Aguado), p. 90. This work is a picturesque popularization book, very aptly baptized by the author with the name of scientific novel. <sup>10</sup> Previously it was believed to have been demonstrated that every continuous function had a derivative.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d11",
+   "from": [
+    20,
+    21
+   ],
+   "k": "p",
+   "pg": "172",
+   "pg_was": null,
+   "es": "Es un engaño a que ha conducido la intuición geométrica exagerada. Véase Dr. Rey Pastor: Introducción a la Matemática superior (Madrid, 1918). Conferencia segunda del eje de las x. Llevando esta condición al problema, se infiere de la primera ecuación de Lorentz: dx dx′      dt − v = dt′    1 − cv2 dx dt De donde, volviendo a derivar: (︄         )︄ dx d2 x′    d    dt − v              1               d2 x      1 2 =         v dx     1 (︁     v  dx )︁ = β 3 2 (︁           )︁3 dt′     dt 1 − c2 dt     β2    1 − c2 dt dt    1 − v2 dx c   dt ′ Ahora bien: el sistema S se mueve con respecto al S, que permanece inmóvil. Y el cuerpo que comienza a moverse en el sistema S ′ parte del reposo y de la velocidad inicial v en el S; luego en realidad dx dt = v, cuyo valor podemos introducir en el denominador de la última expresión y tenemos11 : v2 β2 = 1 − 2 c Sustituyendo: d2 x′    1 d2 x = dt′ 2   β 3 dt2 Por cierto, que en una obra reciente parece haber confundido el ingeniero francés Leredu las componentes de la aceleración con las de la fuerza, que al actuar produce dicha aceleración; y así critica al doctor Einstein, desde un punto de vista equivocado12 . Las componentes de la aceleración sobre los tres ejes, serán: d2 x′     1 d2 x ′ 2 = β 3 dt2 dt d2 y ′    1 d2 y =                                    (b3 ) dt′ 2    β 2 dt2 2 ′ d z       1 d2 z = dt′ 2    β 2 dt2 2 siendo β 2 = 1 − vc2 . Examinemos ahora la ecuación fundamental de la Mecánica clásica, que en forma finita se escribe: F = aM o sea: F a= M 11 Cfr. Becquerel, Ob. cit., 1.a p., ch. IX, págs. 98-99. Plans (José M.): Nociones",
+   "en": "It is a deception to which exaggerated geometrical intuition has led. See Dr. Rey Pastor: <i>Introducción a la Matemática superior</i> (Madrid, 1918). Second lecture. of the \\(x\\)-axis. Applying this condition to the problem, it follows from the first Lorentz equation: $$\\frac{dx'}{dt'} = \\frac{\\frac{dx}{dt} - v}{1 - \\frac{v}{c^2}\\frac{dx}{dt}}$$ Whence, differentiating again: $$\\frac{d^2x'}{dt'^2} = \\frac{1}{\\beta^3}\\frac{d^2x}{dt^2}$$ Now then: the system \\(S'\\) moves with respect to \\(S\\), which remains immobile. And the body that begins to move in system \\(S'\\) starts from rest and from the initial velocity \\(v\\) in \\(S\\); therefore in reality \\(\\frac{dx}{dt} = v\\), whose value we can introduce into the denominator of the last expression and we have<sup>11</sup>: $$\\beta^2 = 1 - \\frac{v^2}{c^2}$$ Substituting: $$\\frac{d^2x'}{dt'^2} = \\frac{1}{\\beta^3}\\frac{d^2x}{dt^2}$$ To be sure, in a recent work the French engineer Leredu appears to have confused the components of acceleration with those of force, which upon acting produces said acceleration; and thus he criticizes Dr. Einstein from a mistaken point of view<sup>12</sup>. The components of acceleration along the three axes will be: $$\\frac{d^2x'}{dt'^2} = \\frac{1}{\\beta^3}\\frac{d^2x}{dt^2}$$ $$\\frac{d^2y'}{dt'^2} = \\frac{1}{\\beta^2}\\frac{d^2y}{dt^2} \\qquad (\\mathrm{b}_3)$$ $$\\frac{d^2z'}{dt'^2} = \\frac{1}{\\beta^2}\\frac{d^2z}{dt^2}$$ where \\(\\beta^2 = 1 - \\frac{v^2}{c^2}\\). Let us now examine the fundamental equation of classical Mechanics, which in finite form is written: \\(F = aM\\), that is: \\(a = \\frac{F}{M}\\). <sup>11</sup> Cf. Becquerel, <i>Op. cit.</i>, 1st part, ch. IX, pp. 98–99. Plans (José M.): <i>Nociones</i>",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d12",
+   "from": [
+    22
+   ],
+   "k": "fn",
+   "pg": "130",
+   "pg_was": "172",
+   "es": "fundamentales de Mecánica Relativista (Madrid, 1921), cap. IV. 12 Leredu: L’Équivoque d’Einstein (París, 1925), p. III, n. 26.",
+   "en": "<i>fundamentales de Mecánica Relativista</i> (Madrid, 1921), ch. IV. <sup>12</sup> Leredu: <i>L'Équivoque d'Einstein</i> (Paris, 1925), p. III, n. 26.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d13",
+   "from": [
+    23
+   ],
+   "k": "p",
+   "pg": "131",
+   "pg_was": "172",
+   "es": "Como consecuencia de la experimentación que nos da esta serie de razones iguales: F1    F2    F3         Fn =     =     = ··· =     =M a1    a2    a3         an se ha venido a sostener que la masa era una cantidad invariable, principio inconcuso de la Mecánica llamada tradicional.",
+   "en": "As a consequence of experimentation, which gives us this series of equal ratios: $$\\frac{F_1}{a_1} = \\frac{F_2}{a_2} = \\frac{F_3}{a_3} = \\cdots = \\frac{F_n}{a_n} = M$$ it has come to be maintained that mass was an invariable quantity, an unshaken principle of so-called traditional Mechanics.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d14",
+   "from": [
+    24
+   ],
+   "k": "p",
+   "pg": "131",
+   "pg_was": "173",
+   "es": "Consecuencia importantísima: las dos masas Conocemos ya uno de los términos; reflexionemos sobre el otro, sobre la fuerza. Supongamos que en el sistema fijo reina un campo eléctrico (sin campo magnético), cuya partícula tenga una carga e. Llamando X, Y, Z a las componentes del vector fuerza eléctrica, tendremos para los observadores del sistema S ′ :",
+   "en": "A most important consequence: the two masses. We now know one of the terms; let us reflect upon the other, upon force. Let us suppose that in the fixed system there prevails an electric field (without a magnetic field), whose particle has a charge \\(e\\). Calling \\(X\\), \\(Y\\), \\(Z\\) the components of the electric force vector, we shall have for the observers of system \\(S'\\):",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d15",
+   "from": [
+    25,
+    26
+   ],
+   "k": "p",
+   "pg": "173",
+   "pg_was": null,
+   "es": "Fx′ = eX ′       ;     Fy′ = eY ′    ;    Fz′ = eZ ′ y aplicando las ecuaciones de transformación de Einstein sobre las de Maxwell13 , se obtiene para el sistema S:",
+   "en": "\\(F_x' = eX'\\); \\(F_y' = eY'\\); \\(F_z' = eZ'\\) and applying Einstein’s transformation equations upon those of Maxwell<sup>13</sup>, one obtains for system \\(S\\):",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d16",
+   "from": [
+    27
+   ],
+   "k": "p",
+   "pg": "173",
+   "pg_was": null,
+   "es": "Fx = eX      ;       Fy = β eY       ;    Fz = β eZ",
+   "en": "\\(F_x = eX\\); \\(F_y = \\beta\\, eY\\); \\(F_z = \\beta\\, eZ\\)",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d17",
+   "from": [
+    28
+   ],
+   "k": "p",
+   "pg": "174",
+   "pg_was": null,
+   "es": "Llamando M0 a la masa inicial, o sea la masa en reposo, y verificando con (b6 ) y (b3 ) la multiplicación que pide (b4 ), se obtiene:",
+   "en": "Calling \\(M_0\\) the initial mass, that is, the mass at rest, and carrying out with (b\\(_6\\)) and (b\\(_3\\)) the multiplication that (b\\(_4\\)) requires, one obtains:",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d18",
+   "from": [
+    29
+   ],
+   "k": "p",
+   "pg": "132",
+   "pg_was": "174",
+   "es": "M0 d 2 x Fx = β 3 dt2 M0 d 2 y Fy =                                 (b7 ) β dt2 M0 d 2 z Fz = β dt2 Donde se advierten dos coeficientes, que llamaremos: M0                  M0 Ml =               y   Mt = β3                  β el primero para la dirección de la aceleración o del movimiento; el segundo para las direcciones normales a la misma. La primera se llama masa longitudinal; la segunda, masa transversal. Comparándolas por división:",
+   "en": "$$F_x = \\frac{M_0}{\\beta^3}\\frac{d^2x}{dt^2}$$ $$F_y = \\frac{M_0}{\\beta}\\frac{d^2y}{dt^2} \\qquad (\\mathrm{b}_7)$$ $$F_z = \\frac{M_0}{\\beta}\\frac{d^2z}{dt^2}$$ Where two coefficients are noted, which we shall call: $$M_l = \\frac{M_0}{\\beta^3} \\quad \\text{and} \\quad M_t = \\frac{M_0}{\\beta}$$ the first for the direction of the acceleration or of the motion; the second for the directions normal to it. The first is called longitudinal mass; the second, transverse mass. Comparing them by division:",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d19",
+   "from": [
+    30,
+    31
+   ],
+   "k": "p",
+   "pg": "174",
+   "pg_was": null,
+   "es": "Mt = β 2 Ml y como β 2 &lt; 1, Mt &lt; Ml . 13 A. Einstein: Ann. d. Physik., t. XVII, 1905",
+   "en": "$$M_t = \\beta^2 M_l$$ and since \\(\\beta^2 < 1\\), \\(M_t < M_l\\). <sup>13</sup> A. Einstein: <i>Ann. d. Physik.</i>, t. XVII, 1905",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "delete_junk",
+     "who": "agent",
+     "why": "a short fragment, probably a running head or page number: delete it if the scan confirms"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "the English is much longer or shorter than the Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d20",
+   "from": [
+    32,
+    33,
+    34
+   ],
+   "k": "p",
+   "pg": "175",
+   "pg_was": null,
+   "es": "No es, por tanto, la masa una cantidad invariable, sino que varía con el movimiento, siendo la masa longitudinal mayor que la transversal. Tienden a la igualdad cuando la razón vc del término β, tiende a cero, o sea cuando c = ∞. Todos aquellos conceptos en cuyas definiciones entren la masa o la aceleración perderán su carácter de invariantes: tales son la cantidad de movimiento, la impulsión, la fuerza viva, la potencia viva, el trabajo mecánico, el potencial, la energía cinética, etcétera14 . El Dr. Cabrera deduce las mismas conclusiones partiendo de la definición lorentziana de cantidad de movimiento, en vez de la sencilla newtoniana, que sólo es hipotética15 ; y concluye diciendo: «Las expresiones de estas dos masas Ml y Mt en función de vc se han podido confirmar experimentalmente. La primera, mediante ciertas relaciones establecidas por Bohr para la pérdida de energía que una partícula16 de las sustancias radioactivas sufre al penetrar en la materia, y la segunda, por experimentos directos bastante numerosos, realizados con electrones negativos, dotados de un rápido movimiento [ vc comprendido entre 0,2 y 0,8]. La confirmación experimental de este segundo caso es mucho más perfecta que en el primero»17 . El Dr. Eddington menciona los experimentos de Kaufmann, repetidos posteriormente con precisión mayor, y ofrece para fórmula de la masa, variable con la velocidad v de una partícula, y suponiendo c = 1: m          1 √         = m0 + mv 2 1−v 2       2 cuyo primer término es la masa en reposo, y el segundo la potencia viva o energía cinética18 . No faltará, por ventura, quien, a semejanza del ingeniero Leredu, ya nombrado, acuse a Einstein de arbitrario por acudir a las ecuaciones de Maxwell para expresar los componentes del vector fuerza eléctrica, como si esto fuera un caso particular19 ; pero ya había contestado Becquerel al 14 Para alguna de estas aplicaciones puede consultarse al Dr. Plans: Nociones fundamentales. . . , etc., Mecánica, cap. VI. Véase también Lémeray: Le Principe de Relativité, Dynamique ch. IV, n. 30 y sigts. Todos los comentaristas de Einstein convienen en los razonamientos, siguiendo trayectorias más o menos próximas, pero visibles las unas de las otras. 15 Dr. Cabrera: Principio de Relatividad, Madrid, 1923, cap. III, párrafo 98. 16 Estoy dudando si advertir que nada tiene que ver esta β con la indicadora del",
+   "en": "Mass is not, therefore, an invariable quantity, but varies with motion, the longitudinal mass being greater than the transverse. They tend to equality when the ratio \\(\\frac{v}{c}\\) of the term \\(\\beta\\) tends to zero, that is, when \\(c = \\infty\\). All those concepts in whose definitions mass or acceleration enter will lose their character of invariants: such are the quantity of motion, the impulse, the vis viva, the kinetic energy, the mechanical work, the potential, the kinetic energy, etc.<sup>14</sup>. Dr. Cabrera deduces the same conclusions starting from the Lorentzian definition of quantity of motion, instead of the simple Newtonian one, which is only hypothetical<sup>15</sup>; and he concludes by saying: ‘The expressions of these two masses \\(M_l\\) and \\(M_t\\) as a function of \\(\\frac{v}{c}\\) have been confirmed experimentally. The first, by means of certain relations established by Bohr for the energy loss that a particle<sup>16</sup> from radioactive substances suffers upon penetrating into matter, and the second, by quite numerous direct experiments carried out with negative electrons endowed with rapid motion [\\(\\frac{v}{c}\\) comprised between 0.2 and 0.8]. The experimental confirmation of this second case is much more perfect than in the first’<sup>17</sup>. Dr. Eddington mentions the experiments of Kaufmann, subsequently repeated with greater precision, and offers for the formula of mass, variable with the velocity \\(v\\) of a particle, and supposing \\(c = 1\\): $$\\frac{m}{\\sqrt{1 - v^2}} = m_0 + \\tfrac{1}{2}mv^2$$ whose first term is the mass at rest, and the second the vis viva or kinetic energy<sup>18</sup>. There will not be lacking, perchance, someone who, like the engineer Leredu, already named, accuses Einstein of being arbitrary for resorting to Maxwell’s equations to express the components of the electric force vector, as if this were a particular case<sup>19</sup>; but Becquerel had already answered the <sup>14</sup> For some of these applications one may consult Dr. Plans: <i>Nociones</i> <i>fundamentales…</i>, etc., Mechanics, ch. VI. See also Lémeray: <i>Le Principe de Relativité</i>, Dynamique ch. IV, nos. 30 ff. All of Einstein’s commentators agree on the reasoning, following trajectories more or less close together, but visible one from the other. <sup>15</sup> Dr. Cabrera: <i>Principio de Relatividad</i>, Madrid, 1923, ch. III, § 98. <sup>16</sup> I am hesitating whether to point out that this \\(\\beta\\) has nothing to do with the one indicating the",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d21",
+   "from": [
+    35
+   ],
+   "k": "fn",
+   "pg": "133",
+   "pg_was": "175",
+   "es": "famoso binomio de la transformación de Lorentz. 17 Dr. Cabrera: loc. cit., pág. 102. 18 Dr. Eddington: Espacio, Tiempo y Gravitación. (Ed. Calpe), cap. IX, páginas",
+   "en": "the famous binomial of the Lorentz transformation. <sup>17</sup> Dr. Cabrera: loc. cit., p. 102. <sup>18</sup> Dr. Eddington: <i>Espacio, Tiempo y Gravitación</i>. (Ed. Calpe), ch. IX, pp.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d22",
+   "from": [
+    36
+   ],
+   "k": "p",
+   "pg": "133",
+   "pg_was": "176",
+   "es": "204-205. A estas experiencias de Kaufmann pueden añadirse las de Bucherer, Ratnowsky, Hupka, que han comprobado también las consecuencias de la teoría. Weyl añade la indicación bibliográfica precisa de todos esos trabajos. Weyl (H.): Temps, Espace, Matière, etc., cap. III, párrafo 24, página 173. Nota 13 del Apéndice al cap. III. 19 R. Leredu, ingénieur des Arts et de Manufactures: L’Équivoque d’Einstein (París,",
+   "en": "pp. 204–205. To these experiments of Kaufmann may be added those of Bucherer, Ratnowsky, Hupka, who have also verified the consequences of the theory. Weyl adds the precise bibliographical indication of all those works. Weyl (H.): <i>Temps, Espace, Matière</i>, etc., ch. III, § 24, p. 173. Note 13 of the Appendix to ch. III. <sup>19</sup> R. Leredu, <i>ingénieur des Arts et de Manufactures</i>: <i>L’Équivoque d’Einstein</i> (Paris,",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d23",
+   "from": [
+    37
+   ],
+   "k": "fn",
+   "pg": "176",
+   "pg_was": null,
+   "es": "1925), La Mécanique, n. 25.",
+   "en": "1925), <i>La Mécanique</i>, n. 25.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d24",
+   "from": [
+    38
+   ],
+   "k": "p",
+   "pg": "133",
+   "pg_was": "176",
+   "es": "mismo reparo, y tres años antes que lo pusiera Leredu, demostrando que las ecuaciones (b7 ) se aplican a una fuerza cualquiera. «Supongamos, en efecto, que una fuerza mecánica, tal como la tensión de un resorte, equilibra a la acción ejercida por un campo eléctrico, sobre un cuerpo electrizado. Este será un hecho absolutamente independiente de todo observador, un hecho sobre el cual todos los observadores de todos los sistemas deberán estar acordes. Es, pues, necesario que en el paso de un sistema S a otro sistema S ′ , las componentes de la fuerza mecánica se transformen según la misma ley que la fuerza eléctrica»20 .",
+   "en": "same objection, and three years before Leredu raised it, demonstrating that equations (b\\(_7\\)) apply to any force whatsoever. ‘Let us suppose, indeed, that a mechanical force, such as the tension of a spring, balances the action exerted by an electric field upon an electrified body. This will be a fact absolutely independent of every observer, a fact upon which all observers of all systems must agree. It is therefore necessary that in passing from one system \\(S\\) to another system \\(S'\\), the components of the mechanical force transform according to the same law as the electric force’<sup>20</sup>.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d25",
+   "from": [
+    39
+   ],
+   "k": "p",
+   "pg": "133",
+   "pg_was": "176",
+   "es": "Sobre el movimiento absoluto Antes de sacar otras importantísimas consecuencias de ese concepto de masa, que nos entretendrán un poco, vamos a plantear la cuestión del movimiento absoluto, procurando resolverla y deshaciendo, a la vez, algunos equívocos de peligro para la verdad, pero sin apartarnos del punto de vista del Relativismo en que nos hemos colocado; porque esta palabra absoluto, aplicada al movimiento, tiene diferentes sentidos, según la ciencia o la teoría que de ella hace uso. En la Mecánica Racional clásica se habla de movimiento absoluto, que es el que tiene un móvil con relación a un triedro, que se considera inmóvil, así como es movimiento propiamente relativo el que se define con relación a un triedro, que a su vez está animado de un cierto movimiento con referencia a un sistema fijo. Bajo este aspecto existe la que podríamos llamar relatividad newtoniana, que tiene cierto parecido con la de Einstein, en cuanto que las leyes de la Dinámica son completamente iguales para todos los sistemas en traslación uniforme. Excluída la idea de un espacio absoluto acariciada por Newton, la Relatividad general debe reducir las leyes de la Mecánica a cuestiones sobre movimientos relativos de los cuerpos, unos respecto a otros, los cuales son, en efecto, los únicos que podemos observar21 . Por eso dice Eddington, dando un aspecto métrico a la cuestión, que el movimiento debe ser algo puramente relativo. «Sean dos sucesos—escribe— , A y B, en la historia de una partícula. Podemos elegir una dirección para dirección tiempo. Entonces A y B están solamente separadas en tiempo y no en espacio, y así la partícula está en reposo. Si elegimos una dirección tiempo, ligeramente inclinada, el intervalo AB tendrá una componente de espacio; en este caso los dos sucesos no concurrirán en el mismo lugar, es decir, la partícula se ha movido. La negación de movimiento absoluto va así asociada a la posibilidad de elegir dirección tiempo de la manera que nos plazca»22 . Y más adelante añade el sabio físico inglés que le admira, 20 Becquerel (S.): Le Principe de Relativité, etc., ch. IX, párr. 40, p. 100. 21 Freundlich (E.): Los fundamentos de la teoría de la Gravitación de Einstein,",
+   "en": "On absolute motion. Before drawing other most important consequences from this concept of mass, which will occupy us a little, we shall raise the question of absolute motion, endeavouring to resolve it and undoing, at the same time, certain equivocations dangerous for the truth, but without departing from the point of view of Relativism in which we have placed ourselves; because this word ‘absolute,’ applied to motion, has different senses according to the science or theory that makes use of it. In classical Rational Mechanics one speaks of absolute motion, which is that which a mobile body has with relation to a trihedron considered immobile, just as properly relative motion is that defined with relation to a trihedron which is itself animated by a certain motion with reference to a fixed system. Under this aspect there exists what we might call Newtonian relativity, which bears a certain resemblance to Einstein’s, inasmuch as the laws of Dynamics are completely the same for all systems in uniform translation. Once the idea of an absolute space cherished by Newton is excluded, general Relativity must reduce the laws of Mechanics to questions about relative motions of bodies with respect to one another, which are, in effect, the only ones we can observe<sup>21</sup>. For this reason Eddington says, giving a metric aspect to the question, that motion must be something purely relative. ‘Let there be two events—he writes—A and B, in the history of a particle. We can choose a direction for the direction of time. Then A and B are separated only in time and not in space, and so the particle is at rest. If we choose a time-direction slightly inclined, the interval AB will have a component of space; in that case the two events will not concur at the same place, that is, the particle has moved. The negation of absolute motion is thus associated with the possibility of choosing time-direction in whatever manner we please’<sup>22</sup>. And further on the learned English physicist adds, what he finds remarkable, <sup>20</sup> Becquerel (S.): <i>Le Principe de Relativité</i>, etc., ch. IX, § 40, p. 100. <sup>21</sup> Freundlich (E.): <i>Los fundamentos de la teoría de la Gravitación de Einstein</i>,",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d26",
+   "from": [
+    40
+   ],
+   "k": "fn",
+   "pg": "134",
+   "pg_was": "177",
+   "es": "trad. Plans, cap. II. 22 Eddington: Espacio, Tiempo, Gravitación, etc., págs. 61-62",
+   "en": "trans. Plans, ch. II. <sup>22</sup> Eddington: <i>Espacio, Tiempo, Gravitación</i>, etc., pp. 61–62",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d27",
+   "from": [
+    41,
+    42
+   ],
+   "k": "p",
+   "pg": "177",
+   "pg_was": null,
+   "es": "por lo curioso, que «sea aceptada la negación filosófica del movimiento absoluto, mientras la negación de simultaneidad absoluta parece a muchos revolucionaria»; pues así como negar la simultaneidad absoluta es decir que no podemos averiguar si es el mismo instante para dos lugares diferentes, así, negar el movimiento absoluto, es asegurar que no es posible averiguar si es el mismo lugar en dos instantes distintos23 . Hay, sin embargo, ocasiones en que Einstein y sus comentadores hablan de movimientos absolutos, en varios sentidos que nos parece útil exponer, siquiera sea brevemente. Es el primero, cuando se refiere a un movimiento que se puede estudiar analíticamente, sin salirse, para las referencias, del sistema en que nos desenvolvemos: si hay algún fenómeno que puede comprobarse aquí, por medios que llamaré intrínsecos al sistema terrestre, prescindiendo de mirar hacia afuera ni de referirse a ningún fenómeno exterior, de manera que aún siendo el cielo de bronce o estando encapotada la atmósfera por completo, pudiera examinarse, comprobarse y analizarse totalmente. Tal fenómeno es la aceleración de la gravedad, comprobable por experiencia interna del sistema terrestre, sin referirse para nada a otro cuerpo externo al grupo acelerado. Por eso tiene la rotación de la tierra carácter absoluto. «En particular hay una rotación absoluta, como lo prueban los efectos de fuerza centrífuga en estática y de fuerza centrífuga compuesta en dinámica. Aunque nuestro globo (y los astros en general) hubieran estado envueltos perpetua y totalmente en casquetes de nubes, podría, sin embargo, medirse la rotación de la tierra por la experiencia del péndulo de Foucault»24 . La fuerza centrífuga que atribuía Newton al espacio absoluto, tiene para Einstein un carácter gravitatorio que después veremos; pero ya podemos comprobar que algo interno hay en el sistema terrestre capaz de producir tan admirables fenómenos. Ernesto Mach ha hecho una crítica formidable del punto de vista de Newton, aunque después haya caído en otras inexactitudes por conocimientos incompletos de la teoría de la Relatividad generalizada25 . Pero al fin, la tierra se mueve, y aunque tenga carácter absoluto la rotación diurna en el sentido que acabamos de bosquejar, el sistema de ejes coordenados tendría el movimiento de traslación que en pequeños intervalos podemos considerar como rectilíneo y uniforme. No es, por consiguiente, nuestro sistema un sistema cerrado, sino que, por el contrario, el observador debe referirse a algo externo y relacionar con ese algo el movimiento del propio sistema. Si este punto de referencia es inmóvil, tendremos 23 Eddington, loc. cit., págs. 78-79. Véase en el Capítulo II de esta misma obra, la discusión de la simultaneidad. 24 Becquerel: Le Principe de Relativité et la Théorie de la Gravitation, París, 1922,",
+   "en": "for its curiosity, that ‘the philosophical negation of absolute motion should be accepted, while the negation of absolute simultaneity seems revolutionary to many’; for just as negating absolute simultaneity is to say that we cannot ascertain whether it is the same instant for two different places, so negating absolute motion is to assure that it is not possible to ascertain whether it is the same place at two different instants<sup>23</sup>. There are, however, occasions when Einstein and his commentators speak of absolute motions, in several senses that it seems useful to us to expound, even if only briefly. The first is when one refers to a motion that can be studied analytically without going beyond, for references, the system in which we find ourselves: if there is some phenomenon that can be verified here, by means I shall call intrinsic to the terrestrial system, dispensing with looking outward or referring to any external phenomenon, so that even were the sky of bronze or the atmosphere completely overcast, it could be examined, verified and analysed entirely. Such a phenomenon is the acceleration of gravity, verifiable by internal experience of the terrestrial system, without referring at all to any other body external to the accelerated group. For this reason the rotation of the earth has an absolute character. ‘In particular there is an absolute rotation, as the effects of centrifugal force in statics and of compound centrifugal force in dynamics prove. Even if our globe (and the stars in general) had been perpetually and totally wrapped in shells of clouds, the rotation of the earth could nevertheless be measured by the experiment of Foucault’s pendulum’<sup>24</sup>. The centrifugal force that Newton attributed to absolute space has for Einstein a gravitational character that we shall see later; but we can already verify that there is something internal in the terrestrial system capable of producing such admirable phenomena. Ernst Mach made a formidable critique of Newton’s point of view, although he afterwards fell into other inaccuracies due to incomplete knowledge of the theory of generalized Relativity<sup>25</sup>. But in the end, the earth moves, and although the diurnal rotation has an absolute character in the sense we have just sketched, the system of coordinate axes would have the translational motion which in small intervals we can consider as rectilinear and uniform. Our system is not, therefore, a closed system, but, on the contrary, the observer must refer to something external and relate the motion of his own system to that something. If this point of reference is immobile, we shall have <sup>23</sup> Eddington, <i>loc. cit.</i>, pp. 78–79. See in Chapter II of this same work the discussion of simultaneity. <sup>24</sup> Becquerel: <i>Le Principe de Relativité et la Théorie de la Gravitation</i>, Paris, 1922,",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d28",
+   "from": [
+    43
+   ],
+   "k": "p",
+   "pg": "177",
+   "pg_was": null,
+   "es": "10, 11. 25 Mach (E.): Die Mechanik in ihrer Entwickelung. Véase Born: La teoría de la",
+   "en": "pp. 10, 11. <sup>25</sup> Mach (E.): <i>Die Mechanik in ihrer Entwickelung</i>. See Born: <i>La teoría de la</i>",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d29",
+   "from": [
+    44,
+    45
+   ],
+   "k": "p",
+   "pg": "72",
+   "pg_was": "178",
+   "es": "Relatividad de Einstein y sus fundamentos físicos, cap. III, págs. 94-101; así como las obras de Freundlich, Weyl, etc., etc. el camino abierto para fijar las leyes y características del movimiento absoluto, según la nueva acepción en que tomamos esta palabra, es decir, en cuanto que se puede referir el movimiento a un sistema de ejes inmóviles, definiendo analíticamente sus características, sin que intervenga ningún otro movimiento ni en referencia ni en composición, y por eso se llama absoluto. Tal ha sido el papel desempeñado por el éter, que llena espacios e intersticios moleculares, bañándose en él los astros y los átomos. Ahora bien: ¿está fijo el éter, o al moverse la materia en su seno se ve arrastrado, más o menos, por ella? He aquí una cuestión grave. Recuerda Becquerel las experiencias delicadísimas de Fizeau, en que demostró que el éter es arrastrado parcialmente por la materia en movimiento. Lorentz explica la aberración de Fizeau por un arrastre de electrones dentro de la materia, los cuales modifican la velocidad de propagación de la luz, y Lorentz devuelve, por tanto, la inmovilidad al éter. Michelson demostró con su interferómetro que las franjas no se desplazaban, como la teoría hacía esperar, dado el movimiento de la tierra. Desde 1881 a 1905 se repitieron las experiencias cada vez con más cuidado, dando siempre resultados negativos, los cuales chocaban violentamente contra los cálculos de la teoría, que daba TRES valores a la velocidad de la luz con relación a un observador, según se movía en un sentido u otro de la misma dirección o en dirección normal. Para explicar estas anomalías, introdujeron Fitzgerald y Lorentz sus famosas contracciones de la materia en movimiento, pero dotando al éter de una sola propiedad mecánica, la inmovilidad, y así podía servir para sistema de referencia en reposo absoluto. También Zeeman demostró con su maestría singular la hipótesis del éter inmóvil, es decir, que no experimenta el éter ningún arrastre, ni el empujón (digámoslo así) más insignificante por el movimiento vertiginoso de los núcleos de materia ponderable que se mueven en su seno. En pos de Lorentz y Fresnel (o al revés, para que no se enfade la cronología), llegó Zeeman a esta conclusión: Si el éter existe, debe ser inmóvil y ciertamente no es arrastrado por la materia en movimiento26 . Muy pronto veremos cómo piensa Einstein respecto del éter, y desvaneceremos algunas acusaciones. De momento nos basta con afirmar su inmovilidad, deduciendo, en conclusión, que si referimos al triedro de coordenadas fijo en el éter un movimiento, podemos aplicarle el calificativo de absoluto, y sabemos bien lo que queremos expresar con esta palabra. ¿Pero entonces, existen ejes privilegiados? Para contestar a esta pregunta, traduzcamos una página sintética del Presidente del Consejo de Ministros francés, el ilustre profesor Painlevé: «Insisto en esta conclusión— nos dice—: llamemos ejes privilegiados a todo triedro de referencia (que contenga a los observadores), con relación al cual todo punto material y todo rayo de luz en el vacío sideral extensísimo describe una recta en",
+   "en": "<i>Relatividad de Einstein y sus fundamentos físicos</i>, ch. III, pp. 94–101; as well as the works of Freundlich, Weyl, etc., etc. the road open for fixing the laws and characteristics of absolute motion, in the new acceptation in which we take this word, that is, insofar as motion can be referred to a system of immobile axes, defining its characteristics analytically, without any other motion intervening either in reference or in composition, and for this reason it is called absolute. Such has been the role played by the ether, which fills spaces and molecular interstices, the stars and atoms bathing in it. Now then: is the ether fixed, or when matter moves in its bosom is it dragged, more or less, by it? Here is a grave question. Becquerel recalls the most delicate experiments of Fizeau, in which he demonstrated that the ether is partially dragged by matter in motion. Lorentz explains Fizeau’s aberration by a dragging of electrons within matter, which modify the velocity of propagation of light, and Lorentz therefore restores immobility to the ether. Michelson demonstrated with his interferometer that the fringes did not shift, as the theory led one to expect, given the motion of the earth. From 1881 to 1905 the experiments were repeated with ever greater care, always giving negative results, which clashed violently against the calculations of the theory, which gave THREE values for the velocity of light with respect to an observer, depending on whether he moved in one direction or the other along the same line or in a normal direction. To explain these anomalies, Fitzgerald and Lorentz introduced their famous contractions of matter in motion, but endowing the ether with a single mechanical property, immobility, and thus it could serve as a system of reference in absolute rest. Zeeman also demonstrated with his singular mastery the hypothesis of the immobile ether, that is, that the ether experiences no dragging whatsoever, not even the most insignificant push (let us put it so) from the vertiginous motion of the nuclei of ponderable matter that move in its bosom. Following Lorentz and Fresnel (or the reverse, so that chronology may not be offended), Zeeman arrived at this conclusion: If the ether exists, it must be immobile and certainly is not dragged by matter in motion<sup>26</sup>. Very soon we shall see how Einstein thinks regarding the ether, and we shall dispel some accusations. For the moment it suffices us to affirm its immobility, deducing, in conclusion, that if we refer a motion to the trihedron of coordinates fixed in the ether, we can apply to it the qualifier ‘absolute,’ and we know well what we wish to express by this word. But then, do privileged axes exist? To answer this question, let us translate a synthetic page from the President of the French Council of Ministers, the illustrious Professor Painlevé: ‘I insist on this conclusion—he tells us—: let us call privileged axes every reference trihedron (containing the observers) with relation to which every material point and every ray of light in the vast sidereal vacuum describes a straight line in",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d30",
+   "from": [
+    46
+   ],
+   "k": "fn",
+   "pg": "178",
+   "pg_was": null,
+   "es": "26 Zeeman: L’Hypothèse de l’Éther immobile, art. en Scientia, I-II, 1917",
+   "en": "<sup>26</sup> Zeeman: L'Hypothèse de l'Éther immobile, art. in <i>Scientia</i>, I–II, 1917",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d31",
+   "from": [
+    47
+   ],
+   "k": "p",
+   "pg": "136",
+   "pg_was": "178",
+   "es": "movimiento uniforme. En la doctrina relativista, como en la doctrina clásica, existen ejes privilegiados, y estos ejes son los mismos, conviene a saber, de hecho los ejes de Copérnico o los ejes animados, con relación a éstos, de una traslación rectilínea y uniforme (ejes de Galileo). Para los newtonianos, estos ejes son absolutamente fijos o animados de un movimiento absoluto de traslación rectilínea y uniforme con relación al conjunto de los cuerpos del universo»27 . Inmóviles los que se apoyan en el éter; en traslación rectilínea y uniforme los que se refieren al sistema terrestre. Un bergsoniano se alarma ante semejantes afirmaciones, y nos lee con emoción ansiosa esta sentencia fulminante de su gran maestro: La esencia misma de la teoría de la Relatividad, es la supresión del sistema axial privilegiado28 . ¿En qué quedamos? ¿Dónde está la verdad? Podríamos haber dejado para las objeciones esta reflexión; pero como es tan concreta y se refiere a un detalle muy pequeño, la vamos a contestar de pasada, diciendo que, efectivamente, el Dr. Einstein afirma repetidas veces que todos los sistemas de referencia son equivalentes para la descripción de la naturaleza y expresión de sus leyes generales. Por eso adquieren el carácter de invariantes. Desde este punto de vista tiene razón el amigo bergsoniano. Pero no es menos cierto que puede tomarse como punto de partida un sistema fijo y referir a él los movimientos para mayor sencillez de sus expresiones analíticas; y precisamente por ser todos los sistemas equivalentes, podemos escoger uno en condiciones ventajosas, con la seguridad de que las leyes que deduzcamos tendrán el mismo valor en todos los otros sistemas; y bajo este aspecto tiene razón el profesor Painlevé. No hay contradicción alguna entre las manifestaciones del insigne filósofo y del político analista.",
+   "en": "uniform motion. In the relativistic doctrine, as in the classical doctrine, privileged axes exist, and these axes are the same, namely, in fact, the axes of Copernicus or the axes animated, with relation to these, by a rectilinear and uniform translation (Galilean axes). For the Newtonians, these axes are absolutely fixed or animated by an absolute motion of rectilinear and uniform translation with relation to the totality of the bodies of the universe’<sup>27</sup>. Immobile are those that rest upon the ether; in rectilinear and uniform translation are those that refer to the terrestrial system. A Bergsonian takes alarm before such affirmations, and reads to us with anxious emotion this thundering sentence from his great master: The very essence of the theory of Relativity is the suppression of the privileged axial system<sup>28</sup>. What are we to think? Where lies the truth? We could have left this reflection for the objections; but since it is so concrete and refers to a very small detail, we shall answer it in passing, saying that, indeed, Dr. Einstein affirms repeatedly that all systems of reference are equivalent for the description of nature and the expression of its general laws. For this reason they acquire the character of invariants. From this point of view the Bergsonian friend is right. But it is no less certain that a fixed system can be taken as the starting point and motions referred to it for the greater simplicity of their analytical expressions; and precisely because all systems are equivalent, we can choose one under advantageous conditions, with the assurance that the laws we deduce will have the same value in all other systems; and from this point of view Professor Painlevé is right. There is no contradiction whatsoever between the statements of the illustrious philosopher and those of the political analyst.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d32",
+   "from": [
+    48
+   ],
+   "k": "p",
+   "pg": "137",
+   "pg_was": "179",
+   "es": "Acciones a distancia — El fantasma del éter He aquí una cuestión famosísima que se suscitó con entusiasmo en torno de la mecánica newtoniana. Si la materia está formando cuerpos bien definidos y aislados los unos de los otros, separados por intersticios o espacios desprovistos de materia, o sea espacios vacíos, dicho se está que la acción atractiva o repulsiva que ejerzan los unos sobre los otros ha de ser a través de esos espacios, obrando los cuerpos donde no están, ejerciendo acciones a distancia. «Estas acciones a distancia sin intermediarios, advierte el célebre Dr. Gustavo Mie, crean entre los cuerpos materiales ciertos lazos o ligaduras, de tal suerte, que toda la modificación en la configuración de los cuerpos, por alejados que estén unos de otros, se deja sentir inmediatamente 27 Painlevé: Les Axiomes de la Mécanique. Examen critique, París, 1922, pág. XVII. 28 Bergson: Durée et Simultanéité. À propos de la théorie d’Einstein, París, Alcan,",
+   "en": "Actions at a distance — The phantom of the ether. Here is a most famous question that arose with enthusiasm around Newtonian mechanics. If matter forms well-defined bodies isolated from one another, separated by interstices or spaces devoid of matter, that is, empty spaces, it goes without saying that the attractive or repulsive action they exert upon one another must be through those spaces, the bodies acting where they are not, exercising actions at a distance. ‘These actions at a distance without intermediaries, notes the celebrated Dr. Gustav Mie, create among material bodies certain bonds or ties, such that every modification in the configuration of bodies, however far apart they may be from one another, makes itself felt immediately <sup>27</sup> Painlevé: <i>Les Axiomes de la Mécanique. Examen critique</i>, Paris, 1922, p. XVII. <sup>28</sup> Bergson: <i>Durée et Simultanéité. À propos de la théorie d’Einstein</i>, Paris, Alcan,",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d33",
+   "from": [
+    49
+   ],
+   "k": "fn",
+   "pg": "179",
+   "pg_was": null,
+   "es": "1922, pág. 165.",
+   "en": "1922, p. 165.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d34",
+   "from": [
+    50
+   ],
+   "k": "p",
+   "pg": "137",
+   "pg_was": "179",
+   "es": "en el lugar de la observación por una variación conexa de las acciones a distancia que proviene de los cuerpos modificados»29 . Para eso vino el éter; nunca mejor podrá aplicarse la frase repetida de que vino a llenar un vacío. En ese mar inmenso de materia imponderable, que llena los espacios casi infinitos en que brillan los astros; y los espacios interatómicos, en que brillan los corpúsculos, halla la ciencia una tabla de salvación. Ya no hay ese vacío; ya la acción de un cuerpo sobre otro tiene donde ir cabalgando. Claro que al hacer tan homogéneo el inmenso éter, se le hace físicamente imperceptible, porque la percepción de los fenómenos supone la heterogeneidad. Un cuerpo es ópticamente vacío si no presenta ninguna heterogeneidad. Absolutamente homogéneo él y su ambiente, sería invisible, pues solamente se ven los contornos y aquellas partes en que desaparece la homogeneidad. El aire sería ópticamente vacío, es decir, absolutamente invisible, si no tuviera partículas pequeñísimas en suspensión, las cuales le turban y le rompen su homogeneidad óptica30 . Cuando Wundt defendió con fuertes argumentos la acción a distancia, sin titubear ante las dificultades científicas y filosóficas, bien claramente manifestó su predilección idealista, sus locas aficiones a la intuición pura, donde se fabrican las experiencias del pensamiento (Gedankenexperiment) que dan los axiomas-leyes que regulan los fenómenos del Universo». Pero un físico no puede compartir ese idealismo, y si estudia la cuestión éter es para resolverla con vistas a los fenómenos experimentales31 . Así lo hizo Einstein. Fue estudiando concienzudamente la evolución histórica del éter como teoría científica32 , deteniéndose con verdadero placer ante el éter de Lorentz, dotado, como dijimos, de una sola propiedad mecánica: la inmovilidad. Ante este privilegio señalado, la ciencia se turbó y pensó en negar la existencia de tal éter. «Entonces los cuerpos electromagnéticos no representan estados de un medio, sino realidades independientes e irreductibles, exactamente como átomos de la materia ponderable. Esta manera de concebir las cosas se impone tanto más cuanto que, según la teoría de Lorentz, la radiación electromagnética lleva consigo el poder de impulsión y de energía, como la materia ponderable. . . La masa ponderable pierde así su posición privilegiada, y no aparece más que como una forma particular 29 Mie (G.): La théorie Einsteinienne de la gravitation (trad. del alemán). París,",
+   "en": "at the place of observation by a connected variation of the actions at a distance that comes from the modified bodies’<sup>29</sup>. For that purpose came the ether; never better can the repeated phrase be applied that it came to fill a void. In that immense sea of imponderable matter, which fills the almost infinite spaces in which the stars shine, and the interatomic spaces in which the corpuscles shine, science finds a lifeline. There is no longer that void; now the action of one body upon another has something upon which to ride. Of course, by making the immense ether so homogeneous, it is made physically imperceptible, because the perception of phenomena presupposes heterogeneity. A body is optically void if it presents no heterogeneity. Were it and its environment absolutely homogeneous, it would be invisible, for only contours and those parts where homogeneity disappears are seen. The air would be optically void, that is, absolutely invisible, if it did not have very small particles in suspension, which disturb it and break its optical homogeneity<sup>30</sup>. When Wundt defended with strong arguments action at a distance, without hesitating before the scientific and philosophical difficulties, he clearly manifested his idealist predilection, his mad fondness for pure intuition, where the thought experiments (<i>Gedankenexperiment</i>) are fabricated that give the axiom-laws that regulate the phenomena of the Universe. But a physicist cannot share that idealism, and if he studies the question of the ether it is to resolve it with a view to experimental phenomena<sup>31</sup>. So did Einstein. He was studying conscientiously the historical evolution of the ether as a scientific theory<sup>32</sup>, lingering with true pleasure before the ether of Lorentz, endowed, as we said, with a single mechanical property: immobility. Before this distinguished privilege, science was troubled and thought of denying the existence of such an ether. ‘Then the electromagnetic bodies do not represent states of a medium, but independent and irreducible realities, exactly like atoms of ponderable matter. This manner of conceiving things imposes itself all the more since, according to Lorentz’s theory, electromagnetic radiation carries with it the power of impulse and energy, like ponderable matter… Ponderable mass thus loses its privileged position, and appears as nothing more than a particular form <sup>29</sup> Mie (G.): <i>La théorie Einsteinienne de la gravitation</i> (trans. from the German). Paris,",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d35",
+   "from": [
+    51
+   ],
+   "k": "fn",
+   "pg": "138",
+   "pg_was": "179",
+   "es": "1922, págs. 38-40. 30 Mie (G.): Ob. cit., pág. 41. 31Wundt: Die Principien der mechanischen Naturlehre. Ein Kapitel aus einer",
+   "en": "1922, pp. 38–40. <sup>30</sup> Mie (G.): <i>Op. cit.</i>, p. 41. <sup>31</sup> Wundt: <i>Die Principien der mechanischen Naturlehre. Ein Kapitel aus einer</i>",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d36",
+   "from": [
+    52
+   ],
+   "k": "fn",
+   "pg": "180",
+   "pg_was": null,
+   "es": "Philosophie der Naturwissenschaften. Véase la crítica de esta obra en nuestro Boletín de Cosmología, publicado en La Ciencia Tomista, marzo de 1915, págs. 115-114. 32 A. Einstein: L’éther et la Théorie de la Relativité (trad. Solovine), París, 1921.",
+   "en": "<i>Philosophie der Naturwissenschaften</i>. See the review of this work in our Bulletin of Cosmology, published in <i>La Ciencia Tomista</i>, March 1915, pp. 115–114. <sup>32</sup> A. Einstein: <i>L'éther et la Théorie de la Relativité</i> (trans. Solovine), Paris, 1921.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d37",
+   "from": [
+    53,
+    54
+   ],
+   "k": "p",
+   "pg": "138",
+   "pg_was": "180",
+   "es": "Además de este trabajo de síntesis pueden verse en Freundlich (Los fundamentos de la teoría de la Gravitación de Einstein), en Becquerel (Le principe de Relativité), en Weyl (Temps, Espace, Matière) y en el mismo Chwolson (Traité de Physique, t. V) la notabilísima colección de memorias escritas por Einstein, solo o en colaboración, acerca de esta materia interesantísima de la energía»33 . Pero no vayamos tan lejos, dice Einstein, no rechacemos el éter de un modo tan rotundo; lo podemos admitir, quitándole la propiedad mecánica que le dejaba Lorentz. Así lo permite la relatividad generalizada. ¿Cómo? Pues relativizando (Relativierung) el éter de Lorentz. Hay en el Universo campos de gravitación y campos electromagnéticos. Ningún espacio, por mínimo que sea, puede concebirse sin potenciales de gravitación, los cuales le confieren sus propiedades métricas. La existencia del campo de gravitación está íntimamente ligada a la existencia del espacio. Por el contrario, puede muy bien concebirse una parte de espacio sin campo electromagnético. El campo electromagnético, al revés que el campo gravitario, no está, por consiguiente, ligado al éter, sino de una manera accesoria, por decirlo así; bien entendido que la naturaleza formal del campo magnético no está todavía determinada, en modo alguno, por la del éter gravitativo. . . Y como, según nuestras concepciones actuales, las partículas elementales de la materia no son otra cosa en su esencia que condensaciones del campo electromagnético, nuestra representación actual del mundo reconoce dos realidades que, aun estando ligadas por una conexión causal, están lógicamente separadas por completo la una de la otra; y estas realidades son el éter gravitativo y el campo electromagnético, o, como se les podría llamar aún, espacio y materia34 . Concluyamos afirmando que las acciones a distancia, en el sentido en que antes se defendían, son imposibles; se realizan a través de los campos de gravitación, como se ejerce la acción magnética a través de su propio campo. Cuando Ritz hacía una crítica profunda de todas las teorías inventadas para explicar el éter, llamándole al fin fantasma matemático, tenía que admitir la existencia de un intermediario que sirve de vehículo a las acciones de unos cuerpos sobre otros, o sea que sin él no puede explicarse la acción a distancia. Sin apelar a la enorme densidad de Lodge, ni asignarle aquella energía interna medida por la espantable cifra de 1033 , admitiremos que no existe vacío, que no hay espacio exento de campos gravitatorios, y, por tanto, que no se da el absurdo de las acciones a distancia35 .",
+   "en": "In addition to this work of synthesis one may see in Freundlich (<i>Los fundamentos de la teoría de la Gravitación de Einstein</i>), in Becquerel (<i>Le principe de Relativité</i>), in Weyl (<i>Temps, Espace, Matière</i>) and in Chwolson himself (<i>Traité de Physique</i>, vol. V) the most notable collection of memoirs written by Einstein, alone or in collaboration, on this most interesting subject. of energy’<sup>33</sup>. But let us not go so far, says Einstein; let us not reject the ether so roundly; we can admit it, removing the mechanical property that Lorentz left it. So generalized relativity permits. How? By relativizing (<i>Relativierung</i>) Lorentz’s ether. There are in the Universe gravitational fields and electromagnetic fields. No space, however minimal, can be conceived without gravitational potentials, which confer upon it its metric properties. The existence of the gravitational field is intimately bound to the existence of space. On the contrary, a part of space without an electromagnetic field can very well be conceived. The electromagnetic field, unlike the gravitational field, is not therefore bound to the ether except in an accessory manner, so to speak; it being well understood that the formal nature of the magnetic field is not yet determined, in any way, by that of the gravitational ether… And since, according to our current conceptions, the elementary particles of matter are nothing else in their essence but condensations of the electromagnetic field, our present representation of the world recognizes two realities that, although linked by a causal connection, are logically separated completely from one another; and these realities are the gravitational ether and the electromagnetic field, or, as they might still be called, space and matter<sup>34</sup>. Let us conclude by affirming that actions at a distance, in the sense in which they were formerly defended, are impossible; they are realized through gravitational fields, just as magnetic action is exercised through its own field. When Ritz made a profound critique of all the theories invented to explain the ether, calling it in the end a mathematical phantom, he had to admit the existence of an intermediary that serves as a vehicle for the actions of some bodies upon others, that is, that without it action at a distance cannot be explained. Without appealing to the enormous density of Lodge, nor assigning to it that internal energy measured by the frightful figure of \\(10^{33}\\), we shall admit that no void exists, that there is no space exempt from gravitational fields, and therefore that the absurdity of actions at a distance does not obtain<sup>35</sup>.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d38",
+   "from": [
+    55,
+    56,
+    57
+   ],
+   "k": "p",
+   "pg": "180",
+   "pg_was": null,
+   "es": "La identidad entre la materia y la energía He aquí una consecuencia muy notable de la teoría del movimiento, el resultado tal vez más importante de la relatividad, al sentir de Born36 . «Antes de la teoría de la Relatividad—dice Einstein—, la Física se apoyaba 33 Einstein, ob. cit., pág. 9. 34 Einstein: L’éther, etc., págs. 13, 14 y 15. 35 Véase Ritz (W.): Du rôle de l’éther en physique (artículo en Scientia, año II, n. VI); Lodge: The Ether of the Space. . . , obras que con otras analicé y critiqué en el Boletín de Cosmología de La Ciencia Tomista, marzo de 1913, pág. 116. 36La teoría de la Relatividad, etc., págs. 300 y siguientes. en dos principios de importancia fundamental, a saber: el principio de la conservación de la masa y el principio de la conservación de la energía. Ambos principios aparecían como independientes por completo. La teoría de la Relatividad los reduce a uno solo y lo demuestra»37 . Efectivamente. La teoría dualista parecía una conclusión impuesta por la intuición directa del Universo, por el común sentir de los hombres. Citemos dos pasajes clásicos donde se refleja vivamente este común sentir: «La Naturaleza presenta dos categorías de agentes, entre los cuales alza la experiencia una barrera infranqueable. La primera categoría comprende los agentes que poseen la propiedad de ser ponderables e impenetrables, y son las materias (la materia, los seres materiales). La segunda categoría comprende los agentes a los que faltan esas cualidades, son las fuerzas, llamadas igualmente las imponderables a causa de la propiedad negativa que las caracteriza. Las fuerzas son objetos indestructibles, variables e imponderables»38 . Esto que decía Mayer en 1842 repiten muchos hoy, más o menos sabios, entre ellos Janet, quien escribe textualmente: «El mundo en que vivimos es, en realidad, un mundo doble, o más bien está compuesto de dos mundos distintos: el uno es el mundo de la materia, el otro es el mundo de la energía. El cobre, el hierro, el carbón, he ahí el mundo de la materia; el trabajo mecánico, el calor. . . , he ahí las formas de la energía. Cada uno de ambos mundos es dominado por una ley idéntica. No se puede ni crear ni destruir la materia; no se puede ni crear ni destruir la energía. Materia y energía pueden revestir un gran número de formas, sin que jamás la materia pueda transformarse en energía o la energía en materia. Nosotros no podemos concebir energía sin materia ni materia sin energía»39 . Por eso, como principio general de la concepción dualista del Universo, debe establecerse lo siguiente: La materia sola es dotada de masa, peso y estructura; la energía no tiene ni masa, ni peso, ni estructura. Poco a poco se ha ido desmoronando la barrera que entre las dos categorías de seres había levantado la experiencia (para recordar la frase de Mayer), hasta llegar a la Teoría de la Relatividad de Einstein y la teoría de los quanta de Max Planck. La materia es energía y la energía es materia: ambas están dotadas de inercia, porque en realidad son la misma cosa. «La masa—dice Born—no es otra cosa que una forma de manifestarse la energía; la materia misma pierde su carácter primario como substancia indestructible; no es más que una concentración de energía. Dondequiera que campos eléctricos y magnéticos y otras acciones conduzcan a fuertes amontonamientos de energía, prodúcese el fenómeno de inercia de la masa. El electrón y los átomos son de esos lugares donde existe una enorme 37 Einstein: La théorie de la Relativité, etc., págs. 39, 40 y 41. 38Annalen der Pharmacie und Chemie, von Liebig und Wöhler. Cit. por Rougier,",
+   "en": "The identity between matter and energy. Here is a most notable consequence of the theory of motion, perhaps the most important result of relativity, in the view of Born<sup class=\"fn\">36</sup>. ‘Before the theory of Relativity—says Einstein—, Physics rested upon <sup class=\"fn\">33</sup> Einstein, op. cit., p. 9. <sup class=\"fn\">34</sup> Einstein: L’éther, etc., pp. 13, 14 and 15. <sup class=\"fn\">35</sup> See Ritz (W.): Du rôle de l’éther en physique (article in Scientia, year II, n. VI); Lodge: The Ether of the Space. . . , works which along with others I analysed and criticised in the Bulletin of Cosmology of La Ciencia Tomista, March 1913, p. 116. <sup class=\"fn\">36</sup> The Theory of Relativity, etc., pp. 300 ff. upon two principles of fundamental importance, namely: the principle of the conservation of mass and the principle of the conservation of energy. Both principles appeared as completely independent. The Theory of Relativity reduces them to a single one and demonstrates it’<sup class=\"fn\">37</sup>. Indeed. The dualistic theory seemed a conclusion imposed by the direct intuition of the Universe, by the common feeling of men. Let us cite two classical passages where this common feeling is vividly reflected: ‘Nature presents two categories of agents, between which experience raises an impassable barrier. The first category comprises those agents that possess the property of being ponderable and impenetrable, and these are the forms of matter (matter, material beings). The second category comprises the agents that lack those qualities; they are the forces, called also the imponderables on account of the negative property that characterises them. The forces are indestructible, variable, and imponderable objects’<sup class=\"fn\">38</sup>. What Mayer said in 1842 many repeat today, more or less learned, among them Janet, who writes verbatim: ‘The world in which we live is, in reality, a double world, or rather is composed of two distinct worlds: one is the world of matter, the other is the world of energy. Copper, iron, coal—there is the world of matter; mechanical work, heat. . . , there are the forms of energy. Each of these two worlds is governed by an identical law. One can neither create nor destroy matter; one can neither create nor destroy energy. Matter and energy may assume a great number of forms, without matter ever being able to transform itself into energy or energy into matter. We cannot conceive of energy without matter nor of matter without energy’<sup class=\"fn\">39</sup>. For this reason, as a general principle of the dualistic conception of the Universe, the following must be established: Matter alone is endowed with mass, weight and structure; energy has neither mass, nor weight, nor structure. Little by little the barrier that experience had raised between the two categories of beings has been crumbling (to recall Mayer’s phrase), until the arrival of Einstein’s Theory of Relativity and the quantum theory of Max Planck. Matter is energy and energy is matter: both are endowed with inertia, because in reality they are the same thing. ‘Mass—says Born—is nothing other than a form of manifestation of energy; matter itself loses its primary character as indestructible substance; it is nothing more than a concentration of energy. Wherever electric and magnetic fields and other actions lead to strong accumulations of energy, the phenomenon of inertia of mass is produced. The electron and the atoms are those places where an enormous <sup class=\"fn\">37</sup> Einstein: La théorie de la Relativité, etc., pp. 39, 40 and 41. <sup class=\"fn\">38</sup> Annalen der Pharmacie und Chemie, von Liebig und Wöhler. Cited by Rougier,",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d39",
+   "from": [
+    58
+   ],
+   "k": "fn",
+   "pg": "181",
+   "pg_was": null,
+   "es": "La Matière et l’Énergie (París), 1921. 39 Janet (P.): Leçons d’Électricité, 2.ª edición, págs. 2-5",
+   "en": "<i>La Matière et l'Énergie</i> (Paris), 1921. <sup>39</sup> Janet (P.): <i>Leçons d'Électricité</i>, 2nd edition, pp. 2–5",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d40",
+   "from": [
+    59
+   ],
+   "k": "p",
+   "pg": "140",
+   "pg_was": "181",
+   "es": "concentración de energía»40 . Además de los procedimientos analíticos, donde se luce siempre el Dr. Einstein41 , se llegó a la flamante conclusión por caminos experimentales. Experimentalmente comprobó Eötvös la identidad entre la masa pesada y la masa inerte utilizando balanzas de torsión muy sensibles42 . Experimentalmente se ha demostrado después del cálculo que un punto material, por radiación de energía, pierde masa: Freundlich, Lémeray, Becquerel, en sus obras respectivas, ya mencionadas, darán a mis lectores idea completa de este aspecto de la cuestión. Teórica y experimentalmente se ha llegado a demostrar la inercia de la energía. Toda radiación, en efecto, según Maxwell predijo para la electricidad y Bartoli para la termodinámica, ejerce una cierta presión hacia atrás sobre la fuente o foco que la emite en una sola dirección, y una presión hacia adelante sobre el obstáculo que la absorbe; a ésta se llama presión de radiación, la cual fue experimentalmente comprobada por Lebedef. La conciliación de estos hechos y predicciones con el principio de Relatividad, ha conducido a Einstein a demostrar la inercia de la energía, que por otra serie de consideraciones estaba ya consolidada43 .",
+   "en": "concentration of energy’<sup class=\"fn\">40</sup>. Besides the analytical procedures, in which Dr. Einstein always excels<sup class=\"fn\">41</sup>, the brilliant conclusion was also reached by experimental paths. Eötvös experimentally verified the identity between the gravitational mass and the inertial mass using very sensitive torsion balances<sup class=\"fn\">42</sup>. It has been experimentally demonstrated, after the calculation, that a material point, by radiation of energy, loses mass: Freundlich, Lémeray, Becquerel, in their respective works, already mentioned, will give my readers a complete idea of this aspect of the question. Theoretically and experimentally, the inertia of energy has been demonstrated. All radiation, indeed, as Maxwell predicted for electricity and Bartoli for thermodynamics, exerts a certain pressure backwards upon the source or focus that emits it in a single direction, and a forward pressure upon the obstacle that absorbs it; this is called radiation pressure, which was experimentally verified by Lebedef. The reconciliation of these facts and predictions with the principle of Relativity led Einstein to demonstrate the inertia of energy, which by another series of considerations was already established<sup class=\"fn\">43</sup>.",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d41",
+   "from": [
+    60
+   ],
+   "k": "p",
+   "pg": "141",
+   "pg_was": "182",
+   "es": "Inercia de la energía y energía de la inercia Detengámonos un momento en la contemplación de este paisaje intelectual. A nuestro lado el enorme físico Weyl se siente poseído de un entusiasmo inconcebible tratándose de cosas tan sutiles, y nos hace estas o parecidas reflexiones. Volved a recordar lo que aprendisteis en vuestra juventud. Aquella masa invariable que se atribuía a cada cuerpo, la m que escribía confiada vuestra Mecánica, era la expresión de la resistencia de la materia a las fuerzas aceleratrices. La Mecánica no prodigaba sus explicaciones acerca de ese dato preciso, m. Tras un largo proceso analítico, reconocemos ahora que la energía potencial contenida en el cuerpo material es origen de esta inercia. . . ; y aún podemos afirmar que no subsiste la misma porción de materia en diferentes instantes. . . ; lo que llamamos materia es, en su esencia, atómica, porque no tenemos costumbre de considerar la energía difusa en el campo como un campo material. De hecho, los átomos 40 Born: La teoría de la Relatividad de Einstein y sus fundamentos físicos, pág. 205. 41 Véase, por ejemplo, además de la obra de Einstein, La théorie de la Relativité,",
+   "en": "Inertia of energy and energy of inertia. Let us pause for a moment in the contemplation of this intellectual landscape. At our side the enormous physicist Weyl feels himself seized by an inconceivable enthusiasm, considering how subtle these things are, and makes to us these or similar reflections. Recall what you learned in your youth. That invariable mass which was attributed to each body, the <i>m</i> which your Mechanics wrote down with confidence, was the expression of the resistance of matter to accelerating forces. Mechanics did not lavish its explanations regarding that precise datum, <i>m</i>. After a long analytical process, we now recognise that the potential energy contained in the material body is the origin of this inertia. . . ; and we may even affirm that the same portion of matter does not persist at different instants. . . ; what we call matter is, in its essence, atomic, because we are not accustomed to regarding the energy diffused in the field as a material field. In fact, the atoms <sup class=\"fn\">40</sup> Born: La teoría de la Relatividad de Einstein y sus fundamentos físicos, p. 205. <sup class=\"fn\">41</sup> See, for example, besides Einstein’s work, La théorie de la Relativité,",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d42",
+   "from": [
+    61,
+    62
+   ],
+   "k": "p",
+   "pg": "11",
+   "pg_was": "182",
+   "es": "Born: La teoría de la Relatividad, etc., págs. 500 y siguientes; Lémeray: Le principe de la Relativité, ch. IX, n. 63 y sigts.; Becquerel: Le principe de Relativité; etc. Deux. partie, ch. XI, n. 55, etcétera, etc. 42 Pueden verse descritas las famosas y curiosísimas experiencias con las mismas palabras de Eötvös, en Schlick: Espacio y Tiempo en Física actual, apéndice VII, y en Erwin Freundlich: Los Fundamentos de la teoría de la Gravitación, etc., nota 21, pág. 115, etc. 43 A. Einstein: Ann. der Phys., t. XVIII, 1905, pág. 639. P. Langevin: L’inertie de",
+   "en": "Born: La teoría de la Relatividad, etc., pp. 500 ff.; Lémeray: Le principe de la Relativité, ch. IX, nn. 63 ff.; Becquerel: Le principe de Relativité; etc. Deux. partie, ch. XI, n. 55, etc., etc. <sup class=\"fn\">42</sup> The famous and most curious experiments can be seen described with the very words of Eötvös, in Schlick: Espacio y Tiempo en Física actual, appendix VII, and in Erwin Freundlich: Los Fundamentos de la teoría de la Gravitación, etc., note 21, p. 115, etc. <sup class=\"fn\">43</sup> A. Einstein: Ann. der Phys., vol. XVIII, 1905, p. 639. P. Langevin: L’inertie de",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d43",
+   "from": [
+    63
+   ],
+   "k": "fn",
+   "pg": "182",
+   "pg_was": null,
+   "es": "l’énergie et ses conséquences (Journal de Physique, juillet 1915, págs. 555 y siguientes). Cit. por Rougier (L.): La Matière et l’Énergie (París, 1921, ch. V).",
+   "en": "l'énergie et ses conséquences (<i>Journal de Physique</i>, July 1915, pp. 555 ff.). Cited by Rougier (L.): <i>La Matière et l'Énergie</i> (Paris, 1921, ch. V).",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d44",
+   "from": [
+    64
+   ],
+   "k": "p",
+   "pg": "183",
+   "pg_was": null,
+   "es": "y electrones no son los últimos elementos invariables en que las fuerzas naturales obran exteriormente, trasladándolas de un lugar a otro; ellos mismos son extensos y continuos, y en sus partículas más diminutas están sometidos a cambios rápidos. No solamente la materia engendra el campo, sino, inversamente, también la materia es una emanación del campo; las fórmulas que expresan los componentes del tensor de energía Gik por medio de las magnitudes de estado del campo, expresan las leyes que ligan dicho campo con la energía y la impulsión. Supuesto que no hay límites precisos entre la energía difusa en el campo y la que forma los electrones y los átomos, nosotros debemos concebir como antes la noción de materia en los casos en que debe conservar un sentido preciso: la materia es esa cosa real que está representada por el tensor de energía y de impulsión. En este sentido, el campo óptico, por ejemplo, está también ligado a la materia. Como la materia se confunde con el campo, la Mecánica se confunde con la Física. . . La materia, en el amplio sentido que adoptamos ahora, es lo que conocemos directamente por medio de nuestros sentidos. Si tomo en la mano un pedazo de hielo, en los puntos de contacto del hielo con mis órganos de sentir percibo la corriente de energía como una corriente calorífica (un desequilibrio de temperatura) y la corriente de impulsión como una presión; la corriente de energía en la superficie de mi retina determina mis percepciones ópticas. Tras de la materia, directamente evidente a nuestros órganos de los sentidos, se esconde el campo44 . Pero si la inercia tiene su energía, por la cual se manifiesta, también la energía tiene su inercia, que la mide y la declara. Examinando bien la materia, interrumpe el reflexivo Freundlich, veremos una gran cantidad de energía latente; de modo, que la inercia del cuerpo que observamos «consta de dos componentes: la inercia de la materia y la inercia de su contenido en energía. . . Mejor es atribuir el fenómeno de la inercia en los cuerpos a su contenido de energía»45 . Pero si la energía es inerte, está sometida a los campos gravitatorios. La luz tiene su peso46 ; el rayo de luz se torcerá o se doblará por efecto de la gravitación. La luz de una estrella, que camino de la tierra pasa muy cerca del sol, será desviada, en efecto, por el fuerte campo gravitatorio, y esta desviación se manifestará en un desplazamiento de la estrella47 . Einstein calculó teóricamente los desplazamientos que habían de experimentar los rayos luminosos de varias estrellas. El eclipse de sol de 1919 dió la razón a Einstein, confirmando de una manera brillante sus fórmulas y predicciones48 . 44Weyl (H.): Temps, Espace, Matière. Leçons sur la théorie de la relativité générale",
+   "en": "and electrons are not the last invariable elements upon which natural forces act externally, moving them from one place to another; they themselves are extended and continuous, and in their most minute particles they are subject to rapid changes. Not only does matter engender the field, but, conversely, matter is also an emanation of the field; the formulae that express the components of the energy tensor G<sub>ik</sub> by means of the magnitudes of state of the field express the laws that bind said field to energy and impulse. Since there are no precise boundaries between the energy diffused in the field and that which constitutes the electrons and the atoms, we must conceive, as before, the notion of matter in the cases in which it must preserve a precise meaning: matter is that real thing which is represented by the energy and impulse tensor. In this sense, the optical field, for example, is also bound to matter. Since matter merges with the field, Mechanics merges with Physics. . . Matter, in the broad sense that we now adopt, is what we know directly by means of our senses. If I take in my hand a piece of ice, at the points of contact of the ice with my organs of feeling I perceive the current of energy as a heat current (a disequilibrium of temperature) and the current of impulse as a pressure; the current of energy on the surface of my retina determines my optical perceptions. Behind matter, directly evident to our organs of sense, the field is concealed<sup class=\"fn\">44</sup>. But if inertia has its energy, by which it manifests itself, so too energy has its inertia, which measures it and declares it. Examining matter well, the reflective Freundlich interrupts, we shall see a great quantity of latent energy; so that the inertia of the body we observe ‘consists of two components: the inertia of the matter and the inertia of its energy content. . . It is better to attribute the phenomenon of inertia in bodies to their energy content’<sup class=\"fn\">45</sup>. But if energy is inert, it is subject to gravitational fields. Light has its weight<sup class=\"fn\">46</sup>; the ray of light will bend or be deflected by the effect of gravitation. The light of a star, which on its way to the earth passes very close to the sun, will be deviated, indeed, by the strong gravitational field, and this deviation will manifest itself in a displacement of the star<sup class=\"fn\">47</sup>. Einstein theoretically calculated the displacements that the luminous rays of various stars were to undergo. The solar eclipse of 1919 proved Einstein right, confirming in a brilliant manner his formulae and predictions<sup class=\"fn\">48</sup>. <sup class=\"fn\">44</sup> Weyl (H.): Temps, Espace, Matière. Leçons sur la théorie de la relativité générale",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d45",
+   "from": [
+    65
+   ],
+   "k": "fn",
+   "pg": "183",
+   "pg_was": null,
+   "es": "(Trad. Juvet, Leroy). París, 1922, párrafo 23, págs. 176-178. 45 Freundlich: Los fundamentos de la teoría de la Gravit. . . , págs. 24-25. 46 Véase Eddington: Espacio, Tiempo y Gravitación. . . , cap. VII, Peso de la luz, págs. 157 y siguientes. Véase también Michaud, Rayonnement et Gravitation, París, 1922, segunda parte, cap. IX; Lémeray: Le Principe de Relativité, ch. IX, n. 67. 47 Schlick: Teoría de la Relatividad, págs. 88-129, etc. 48 Einstein (A.): La Théorie de la Relativité (París, 1921). Apéndice II, La Déviation",
+   "en": "(Trans. Juvet, Leroy). Paris, 1922, para. 23, pp. 176–178. <sup>45</sup> Freundlich: <i>Los fundamentos de la teoría de la Gravit. . .</i>, pp. 24–25. <sup>46</sup> See Eddington: <i>Espacio, Tiempo y Gravitación. . .</i>, ch. VII, Weight of Light, pp. 157 ff. See also Michaud, <i>Rayonnement et Gravitation</i>, Paris, 1922, Part Two, ch. IX; Lémeray: <i>Le Principe de Relativité</i>, ch. IX, n. 67. <sup>47</sup> Schlick: <i>Teoría de la Relatividad</i>, pp. 88–129, etc. <sup>48</sup> Einstein (A.): <i>La Théorie de la Relativité</i> (Paris, 1921). Appendix II, La Déviation",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d46",
+   "from": [
+    66,
+    67,
+    68
+   ],
+   "k": "p",
+   "pg": "142",
+   "pg_was": "183",
+   "es": "Esto es experimental, como también lo es una consecuencia importantísima, a saber: que la pérdida de energía ha de producir disminución de masa, fenómeno que puede estudiarse principalmente en el Sol. La emisión constante de energía solar, medida por la enorme cifra de 9,4 × 1035 calorías-gramos por segundo, y la emisión de energía de las estrellas ha de producir una disminución de masa muy considerable. Para el sol, la fórmula E M= c2 nos da la despreciable cantidad de cuatro millones de toneladas por segundo. Despreciable, porque en el sol es un polvo. ¿Hay resultados verdaderos de observaciones auténticas, que nos prueben la disminución efectiva de la masa de las estrellas? Esto nos preguntamos con Vogt, quien da la respuesta en un artículo sintético de reciente y luminosa factura49 . Adviértase, desde luego, que la pérdida de energía observable es mínima con relación a la masa de la propia estrella. Si se da por buena la ley de Eddington en su teoría de la estructura interna de las estrellas, según la cual, la luminosidad absoluta de una estrella es función de su masa, resulta que la vida de esa estrella traspasa la enorme cifra de 10.000.000.000.000 de años para que sea perceptible la pérdida de masa resultante de la irradiación de la energía. Pero no debe asustarnos la cifra de años cuando los geólogos señalan edades parecidas para ciertos minerales terrestres. Lo cierto es que existen observaciones que avaloran la hipótesis de la pérdida de masa a consecuencia de la pérdida de energía. Si tiene algún valor el diagrama de Russell es, según la interpretación moderna de Eddington50 , el de demostrar que las estrellas deben sufrir en el curso de su evolución una pérdida de masa, que debe ser relativamente importante. De donde se infiere que la pérdida de masa de una estrella es proporcional a la luminosidad absoluta, la cual varía, a su vez, en razón directa de su masa. «El acuerdo perfecto de muchos resultados de observaciones de la teoría y otras consideraciones más generales hablan en favor de la disminución de la masa de las estrellas en el curso de su evolución»51 . de la Lumière par le champ de gravitation, págs. 112 y siguientes. 49 H. Vogt: Die Massenabnahme der Sterne in folge Ausstrahlung von Energie",
+   "en": "This is experimental, as is also a most important consequence, namely: that the loss of energy must produce a diminution of mass, a phenomenon that can be studied principally in the Sun. The constant emission of solar energy, measured by the enormous figure of 9.4 × 10<sup>35</sup> gram-calories per second, and the emission of energy from the stars must produce a very considerable diminution of mass. For the sun, the formula \\(M = \\frac{E}{c^2}\\) gives us the negligible quantity of four million tonnes per second. Negligible, because in the sun it is a speck of dust. Are there true results from authentic observations that prove to us the effective diminution of the mass of the stars? This we ask ourselves with Vogt, who gives the answer in a synthetic article of recent and luminous construction<sup class=\"fn\">49</sup>. Let it be noted, first of all, that the observable loss of energy is minimal in relation to the mass of the star itself. If Eddington’s law in his theory of the internal structure of the stars is taken as valid, according to which the absolute luminosity of a star is a function of its mass, it follows that the life of that star surpasses the enormous figure of 10,000,000,000,000 years for the loss of mass resulting from the radiation of energy to be perceptible. But the figure of years should not frighten us when geologists indicate similar ages for certain terrestrial minerals. What is certain is that observations exist which support the hypothesis of the loss of mass as a consequence of the loss of energy. If the Russell diagram has any value, it is, according to the modern interpretation of Eddington<sup class=\"fn\">50</sup>, that of demonstrating that the stars must suffer in the course of their evolution a loss of mass, which must be relatively important. Whence it is inferred that the loss of mass of a star is proportional to its absolute luminosity, which varies, in turn, in direct proportion to its mass. ‘The perfect agreement of many observational results with the theory and other more general considerations speak in favour of the diminution of the mass of the stars in the course of their evolution’<sup class=\"fn\">51</sup>. de la Lumière par le champ de gravitation, pp. 112 ff. <sup class=\"fn\">49</sup> H. Vogt: Die Massenabnahme der Sterne in folge Ausstrahlung von Energie",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d47",
+   "from": [
+    69
+   ],
+   "k": "p",
+   "pg": "143",
+   "pg_was": "184",
+   "es": "(Disminución de la masa de las estrellas como resultado de la irradiación de la energía) en Scientia, 1-VII-1925. 50 Eddington: On the relation between the masses and luminosities of the Stars",
+   "en": "(Diminution of the mass of the stars as a result of the radiation of energy) in Scientia, 1-VII-1925. <sup class=\"fn\">50</sup> Eddington: On the relation between the masses and luminosities of the Stars",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d48",
+   "from": [
+    70,
+    71
+   ],
+   "k": "p",
+   "pg": "184",
+   "pg_was": null,
+   "es": "(Art. en Monthly Notices, 84, n. 5). 51«Aber nicht nur diese gute Uebereinstimmung einzelner Beobachtungsergebnisse mit der Theorie, sondern auch schliesslich allgemeinere Betrachtungen sprechen sehr für eine Massenabnahme der Sterne in Verlauf ihrer Entwickelung». Vogt, loc. cit., p. 5.",
+   "en": "(Art. in Monthly Notices, 84, n. 5). <sup class=\"fn\">51</sup>«Aber nicht nur diese gute Uebereinstimmung einzelner Beobachtungsergebnisse mit der Theorie, sondern auch schliesslich allgemeinere Betrachtungen sprechen sehr für eine Massenabnahme der Sterne in Verlauf ihrer Entwickelung». Vogt, loc. cit., p. 5.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  },
+  {
+   "id": "d49",
+   "from": [
+    72,
+    73,
+    74
+   ],
+   "k": "p",
+   "pg": "143",
+   "pg_was": "185",
+   "es": "Conclusiones de este artículo ¡Qué espectáculo grandioso se adivina en el Universo! Estrellas luminosas y estrellas apagadas, quizá en igual proporción extendidas por la inmensidad de los espacios, provocan irradiaciones de energía con pérdida de materia; y por otra parte acumulaciones de materia, transformándose la energía en átomos materiales capaces de formar nuevas nebulosas, de donde saldrán nuevas estrellas que son inmensos globos gaseosos que pasan del rojo al blanco, los cuales, tras una vida inmensamente larga, volverán a decaer, a ver su materia desvanecida, mientras la energía que se irradió de allí va formando nuevos globos inmensos que desaparecerán igualmente. Concluyamos diciendo, con Schlick, que aquellos fenómenos de inercia y gravitación, entre los cuales no ponía relación intrínseca la Mecánica tradicional y permanecían frente a frente sin enlace ni unidad; aquella casualidad newtoniana de entrar el mismo factor masa en ambos fenómenos, casualidad inverosímil, tienen una explicación en la identidad entre la masa inerte y la masa gravitatoria. Dicha entidad es el fundamento empírico que nos da derecho a afirmar que los efectos de la inercia que observamos en un cuerpo son atribuíbles al influjo que sufre de otros cuerpos. . . Naturalmente, este influjo, según las concepciones modernas, no debe concebirse como mera acción a distancia, sino transmitida por un campo52 . Concluyamos estableciendo, como consecuencia del principio de identidad formulado por Einstein, que ya no deberá distinguirse, en el fondo, el movimiento rectilíneo y uniforme que la Mecánica clásica atribuye a la inercia, del movimiento que tiene un cuerpo bajo la acción de la gravitación. Concluyamos diciendo que las masas son tanto mayores cuanto la velocidad de los cuerpos más se acerca a la de la luz. Para el caso límite en que v = c se hace la masa infinitamente grande, lo cual quiere decir que no es posible con fuerzas finitas mover a un cuerpo con una velocidad igual o superior a la velocidad de la luz53 . Concluyamos reconociendo la flaqueza hipotética del llamado principio de inercia, base firmísima de la Mecánica clásica. «Se admite—dice un ilustre autor elemental, Branly (a quien cito para honrarme escribiendo su nombre)—que el movimiento de un punto material se continuaría indefinidamente, sin cambio alguno, si el rozamiento sobre el plano y la resistencia del aire fuesen nulos»54 . Y levantando los ojos al cielo y vislumbrando el campo de gravitación con que Einstein llena el Universo, en cuyo seno y por cuya virtud se mueven los mundos, concluyamos con una visión de paz55 : porque no es la gravitación un agente activo que lucha 52 Schlick: Teoría de la Relatividad. Espacio y Tiempo en la Física actual (Ed. Calpe), c. VI. 53 Cf. Born: La Teoría de la Relatividad de Einstein, etc., pág. 295. 54 Branly: Traité élémentaire de Physique, XIX. 55 Eddington: Espacio, Tiempo y Gravitación (Trad. Plans y Freyre), c. IX, pág. 192 contra la resistencia pasiva de la inercia. Gravitación e inercia son una misma cosa.",
+   "en": "Conclusions of this article. What a magnificent spectacle is glimpsed in the Universe! Luminous stars and extinguished stars, perhaps in equal proportion spread across the immensity of the spaces, provoke radiations of energy with loss of matter; and on the other hand accumulations of matter, the energy transforming itself into material atoms capable of forming new nebulae, whence new stars will emerge that are immense gaseous globes passing from red to white, which, after an immensely long life, will again decline, see their matter vanish, while the energy that radiated from there goes on forming new immense globes that will likewise disappear. Let us conclude by saying, with Schlick, that those phenomena of inertia and gravitation, between which the traditional Mechanics placed no intrinsic relation and which remained facing each other without connection or unity; that Newtonian coincidence of the same factor mass entering into both phenomena, an implausible coincidence, find their explanation in the identity between the inertial mass and the gravitational mass. Said identity is the empirical foundation that gives us the right to affirm that the effects of inertia which we observe in a body are attributable to the influence it suffers from other bodies. . . Naturally, this influence, according to modern conceptions, must not be conceived as mere action at a distance, but as transmitted by a field<sup class=\"fn\">52</sup>. Let us conclude by establishing, as a consequence of the principle of identity formulated by Einstein, that one must no longer distinguish, at bottom, the rectilinear and uniform motion that classical Mechanics attributed to inertia, from the motion of a body under the action of gravitation. Let us conclude by saying that the masses are the greater the more the velocity of the bodies approaches that of light. For the limiting case in which <i>v</i> = <i>c</i>, the mass becomes infinitely great, which means that it is not possible with finite forces to move a body at a velocity equal to or greater than the velocity of light<sup class=\"fn\">53</sup>. Let us conclude by recognising the hypothetical weakness of the so-called principle of inertia, the firmest foundation of classical Mechanics. ‘It is admitted—says an illustrious elementary author, Branly (whom I cite to honour myself by writing his name)—that the motion of a material point would continue indefinitely, without any change, if the friction on the plane and the resistance of the air were null’<sup class=\"fn\">54</sup>. And raising our eyes to heaven and glimpsing the field of gravitation with which Einstein fills the Universe, in whose bosom and by whose power the worlds move, let us conclude with a vision of peace<sup class=\"fn\">55</sup>: because gravitation is not an active agent that struggles <sup class=\"fn\">52</sup> Schlick: Teoría de la Relatividad. Espacio y Tiempo en la Física actual (Ed. Calpe), ch. VI. <sup class=\"fn\">53</sup> Cf. Born: La Teoría de la Relatividad de Einstein, etc., p. 295. <sup class=\"fn\">54</sup> Branly: Traité élémentaire de Physique, XIX. <sup class=\"fn\">55</sup> Eddington: Espacio, Tiempo y Gravitación (Trans. Plans y Freyre), ch. IX, p. 192 against the passive resistance of inertia. Gravitation and inertia are one and the same thing.",
+   "en_state": "pieces joined: retranslate",
+   "todo": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "why": "a footnote's text runs inside the paragraph; move it to its own note item"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": []
+  }
+ ],
+ "history": [
+  {
+   "status": "code_done",
+   "by": "restructure_drafts.py",
+   "at": "2026-12-06T02:50:09Z"
+  }
+ ]
+}

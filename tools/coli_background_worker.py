@@ -280,6 +280,83 @@ def emit(pending, model, run_id=""):
     return chunk
 
 
+# ---- verifying repaired drafts of the restructure sections (tools/restructure_drafts.py) ----------
+# Gemini (agy) works in its own folder and sets a draft's status to "agent_done"; the worker reads the
+# draft there (never writes it) and keeps its verdicts in data/sandbox/restructure/verify/<SECTION>.json.
+VERIFY = REPO / "data" / "sandbox" / "restructure" / "verify"
+
+
+def draft_dirs(ctl):
+    return [Path(os.path.expanduser(d)) if os.path.isabs(os.path.expanduser(d)) else REPO / d
+            for d in (ctl.get("verify_drafts") or ["~/Tempus-gemini/data/sandbox/restructure", "data/sandbox/restructure"])]
+
+
+def draft_hash(item):
+    return hashlib.sha256(((item.get("es") or "") + "\x00" + (item.get("en") or "")).encode()).hexdigest()[:16]
+
+
+def draft_next(ctl):
+    """The first item of a finished draft (agent_done) that has a verify task and no verdict for its current text."""
+    seen = set()
+    for d in draft_dirs(ctl):
+        for f in sorted(d.glob("*.json")) if d.exists() else []:
+            draft = load(f, {})
+            sid = draft.get("section")
+            if not sid or sid in seen or draft.get("status") != "agent_done":
+                continue
+            seen.add(sid)
+            res = load(VERIFY / f"{sid}.json", {}).get("items", {})
+            for it in draft.get("items") or []:
+                if any(t.get("op") == "verify" for t in it.get("todo") or []) and (res.get(it["id"]) or {}).get("hash") != draft_hash(it):
+                    return {"file": str(f), "section": sid, "item": it}
+    return None
+
+
+def verify_draft_item(dv, ctl, base):
+    sid, it = dv["section"], dv["item"]
+    es, en = plain(it.get("es")), plain(it.get("en"))
+    est = (len(es) + len(en)) / 3.5 + 150
+    key = f"{sid}/{it['id']}"
+    save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "asking", "asking_id": None, "asking_draft": key,
+                    "asking_since": now(), "pid": os.getpid()})
+    by, reply, usage, el = "model", "", {}, 0.0
+    cf = translation_checks.code_flags(it.get("es"), it.get("en"))
+    if cf:
+        v, reason, by = "FLAG", "code: " + cf, "code"
+    elif translation_checks.code_only(it, ctl):
+        v, reason, by = "OK", "code checks (no model needed)", "code"
+    elif est > ctl["max_prompt_tokens"]:
+        v, reason = "LONG", f"~{int(est)} tokens, over the local limit: Claude reads it"
+    else:
+        model = server_model(ctl.get("model") or "")
+        t0 = time.time()
+        try:
+            reply, usage = ask(model, es, en, ctl.get("reply") or "word", est)
+        except Exception as e:
+            save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "error", "error": str(e)[:200]})
+            time.sleep(60)
+            return
+        el = round(time.time() - t0, 1)
+        v, reason = verdict(reply)
+        text, tags = rate_log.features(es, en, est)
+        cfg = run_config(model, ctl, ctl.get("reply") or "word")
+        rate_log.append({"source": "worker", "task": "verify-draft", "run": "", "config": cfg, "config_id": rate_log.config_id(cfg),
+                         "item": {"key": key, "section": sid, "seq": it["id"], "kind": it.get("k"), "pg": it.get("pg")},
+                         "text": text, "tags": tags, "result": {"verdict": v, "reply_chars": len(reply)},
+                         "timing": {"wall_s": el, "s_per_est_token": round(el / max(1.0, est), 4)},
+                         "usage": usage, "server": server_turn(), "prefix": prefix_hit(usage),
+                         "load": round(os.getloadavg()[0], 2) if hasattr(os, "getloadavg") else None})
+    VERIFY.mkdir(parents=True, exist_ok=True)
+    rf = VERIFY / f"{sid}.json"
+    res = load(rf, {}) or {"section": sid, "draft": dv["file"], "items": {}}
+    res["items"][it["id"]] = {"verdict": v, "reason": reason, "by": by, "reply": reply[:200], "sec": el,
+                              "hash": draft_hash(it), "pg": it.get("pg"), "at": now()}
+    res["updated_at"] = now()
+    save(rf, res)
+    save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "running", "asking_draft": None, "last_draft": key,
+                    "last_draft_verdict": v})
+
+
 LOCK = RECERT / "worker.lock"
 
 
@@ -378,6 +455,12 @@ def main():
         if todo is None:
             if pending:
                 emit(pending, pending[-1]["model"], pending[-1].get("run", "")); pending = []
+            dv = draft_next(ctl)                      # repaired drafts waiting to be verified (restructure)
+            if dv and not ctl.get("paused"):
+                verify_draft_item(dv, ctl, base)
+                if args.once:
+                    return 0
+                continue
             save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "complete", "local_cursor_index": total, "queue_position": len(queue)})
             if args.once:
                 return 0
