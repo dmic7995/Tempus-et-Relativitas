@@ -231,11 +231,15 @@ def cmd_compare(a):
 def audit_one(pages, sec, minimum, pages_arg=None):
     items = [it for it in sec.get("seq") or [] if norm(it.get("es"))]
     ed = norm(" ".join(it.get("es") or "" for it in items)).split()
-    first = next((find(pages, " ".join(norm(it["es"]).split()[:8])) for it in items if len(norm(it["es"]).split()) >= 8), [])
-    last = next((find(pages, " ".join(norm(it["es"]).split()[-8:])) for it in reversed(items) if len(norm(it["es"]).split()) >= 8), [])
-    if not pages_arg and (not first or not last):
+    long_ = [norm(it["es"]).split() for it in items if len(norm(it["es"]).split()) >= 8]
+    firsts = sorted({p["pdf"] for w in long_[:3] for p in find(pages, " ".join(w[:8]))})
+    lasts = sorted({p["pdf"] for w in long_[-3:] for p in find(pages, " ".join(w[-8:]))})
+    # a common phrase can match a page far away: take the closest pair of start and end pages, start first
+    pairs = sorted(((l - f, f, l) for f in firsts for l in lasts if l >= f))
+    first, last = (pairs[0][1], pairs[0][2]) if pairs else (None, None)
+    if not pages_arg and first is None:
         return None
-    lo, hi = (to_pdf(pages_arg[0]), to_pdf(pages_arg[1])) if pages_arg else (first[0]["pdf"], last[-1]["pdf"])
+    lo, hi = (to_pdf(pages_arg[0]), to_pdf(pages_arg[1])) if pages_arg else (first, last)
     if hi < lo:
         lo, hi = hi, lo
     pr = [p for p in pages if lo <= p["pdf"] <= hi]
