@@ -1,32 +1,26 @@
 {
  "section": "C2A6",
  "phase": "U9",
- "status": "code_done",
+ "status": "agent_done",
  "built_at": "2026-12-06T02:50:09Z",
  "base_hash": "6e4ac26d09f20f3f",
  "items_before": 27,
- "items_after": 25,
+ "items_after": 50,
  "merged": 2,
- "pages_set": 15,
+ "pages_set": 50,
  "items": [
   {
-   "id": "d0",
+   "id": "d0a",
    "from": [
     0
    ],
    "k": "p",
    "pg": "111",
-   "pg_was": "153",
-   "es": "tores nos ayudaron a buscar la verdad. Pues las objeciones siempre son de agradecer, porque demuestran el interés que han despertado las cuestiones, excitan a la reflexión, fomentan el estudio, sometiendo a nuevo y detenido análisis las ideas, y, finalmente, haciendo que la verdad se tamice o se refine, solidifican los fundamentos de las doctrinas amadas y defendidas por nuestro espíritu132 . En ocho remansitos fuimos recogiendo las aguas de contradicción. Resumiremos las objeciones y les daremos a cada una su correspondiente contestación.",
-   "en": "opponents helped us seek the truth. For objections are always to be welcomed, because they demonstrate the interest that the questions have aroused, they excite reflection, they foster study, submitting ideas to new and careful analysis, and finally, making the truth be sifted or refined, they solidify the foundations of the doctrines loved and defended by our spirit. In eight little pools we collected the waters of contradiction. We shall summarise the objections and give each its corresponding answer.",
-   "en_state": "unchanged",
+   "pg_was": "111",
+   "es": "Hora es ya de contestar a los reparos con que nuestros amigos contradictores nos ayudaron a buscar la verdad. Pues las objeciones siempre son de agradecer, porque demuestran el interés que han despertado las cuestiones, excitan a la reflexión, fomentan el estudio, sometiendo a nuevo y detenido análisis las ideas, y, finalmente, haciendo que la verdad se tamice o se refine, solidifican los fundamentos de las doctrinas amadas y defendidas por nuestro espíritu<sup>132</sup>. En ocho remansitos fuimos recogiendo las <i>aguas de contradicción</i>. Resumiremos las objeciones y les daremos a cada una su correspondiente contestación.",
+   "en": "It is high time now to answer the objections with which our friendly opponents helped us seek the truth. For objections are always to be welcomed, because they show the interest that the questions have awakened, stimulate reflection, foster study by submitting ideas to fresh and careful analysis, and finally, by causing the truth to be sifted or refined, solidify the foundations of the doctrines loved and defended by our spirit<sup>132</sup>. Into eight little pools we gathered the <i>waters of contradiction</i>. We shall summarize the objections and give each one its corresponding reply.",
+   "en_state": "retranslated",
    "todo": [
-    {
-     "op": "restore_from_scan",
-     "who": "agent",
-     "why": "the section opens mid-sentence: its first line or two under the heading are missing; restore them from the printed page (p. 111)",
-     "scan_before": "llevamos dicho siguiendo su leal saber y entender y fiando en el refrán que ofrece aquí doble sentido para verdades el tiempo artículo sexto solución de las objeciones hora es ya de contestar a los reparos con que nuestros amigos contradic"
-    },
     {
      "op": "verify",
      "who": "local",
@@ -38,26 +32,238 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "restore_from_scan",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Restored missing opening lines on printed p. 111 ('Hora es ya de contestar a los reparos con que nuestros amigos contradic-') under ARTÍCULO SEXTO; restored italics and <sup>132</sup>.",
+     "why": "the section opens mid-sentence: its first line or two under the heading are missing; restore them from the printed page (p. 111)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated restored opening paragraph afresh from printed p. 111."
+    }
+   ]
   },
   {
-   "id": "d1",
+   "id": "d0fn132",
+   "from": [
+    0
+   ],
+   "k": "fn",
+   "pg": "111",
+   "pg_was": "111",
+   "es": "132 «Et ita ad sciendum veritatem multum valet videre rationes contrariarum opinionum». Santo Tomás: <i>De Coelo et Mundo</i>, lib. I, lect. 22, núm. 3.",
+   "en": "132 “Et ita ad sciendum veritatem multum valet videre rationes contrariarum opinionum.” Saint Thomas: <i>De Coelo et Mundo</i> [On the Heavens and the Earth], bk. I, lect. 22, no. 3.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Extracted note 132 (printed p. 111, note 1) embedded in d0 into its own fn item."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Kept Latin verbatim; added bracketed English translation after Latin title."
+    }
+   ]
+  },
+  {
+   "id": "d1h",
+   "from": [
+    1
+   ],
+   "k": "sh",
+   "pg": "111",
+   "pg_was": "111",
+   "es": "Primer argumento en contrario",
+   "en": "First Argument to the Contrary",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated printed subheading on p. 111 from d1."
+    }
+   ]
+  },
+  {
+   "id": "d1a",
+   "from": [
+    1
+   ],
+   "k": "p",
+   "pg": "111",
+   "pg_was": "111",
+   "es": "Resumen. Es inútil querer armonizar lo irreductible. El tiempo estudiado por Einstein y el de los filósofos sólo tienen de común el nombre. Los físicos, que hagan las combinaciones que necesiten para trabajar cómodamente en las investigaciones métricas de sus laboratorios; pero que dejen en paz a los metafísicos, que están muy por encima de esos campos científicos donde se cultivan las innovaciones.",
+   "en": "Summary. It is useless to try to harmonize the irreducible. The time studied by Einstein and that of the philosophers have only the name in common. Let the physicists make whatever combinations they need in order to work comfortably in the metric investigations of their laboratories; but let them leave in peace the metaphysicians, who stand far above those scientific fields where innovations are cultivated.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Verified Resumen paragraph spanning pp. 111-112 from d1."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed pp. 111-112.",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    }
+   ]
+  },
+  {
+   "id": "d1b",
+   "from": [
+    1,
+    3
+   ],
+   "k": "p",
+   "pg": "112",
+   "pg_was": "111",
+   "es": "Respuesta. Bien se manifiesta en estas expresiones la ojeriza que tiene el ilustre Maritain contra Einstein y sus discípulos. Los presenta como «destructores del tiempo <i>real</i>, de la realidad física que es la duración de lo que cambia»; y como defensores—<i>de fait sinon de intention</i>—de otra cosa muy diferente, de una entidad matemática que es una variable en una ecuación y que sólo tiene el nombre común con el <i>tiempo</i><sup>133</sup>. Puede el insigne filósofo parisién santiguarse ante la física moderna mientras dice: <i>Prenez garde a</i> [<i>sic</i>; prob. <i>à</i>] <i>la physique moderne!</i><sup>134</sup>. Le dan miedo sus engaños en medio de sus riquezas y maravillas. Pero no creo que la Física dé miedo a la Filosofía; no creo que se deba estudiar con tanta precaución y desconfianza. Por ver a través de la Matemática los fenómenos sensibles, no se los desnaturaliza ni se altera el juego de causas que en ellos interviene, estudiando sus elementos <i>cuantitativos</i> y <i>cualitativos</i> que también se reflejan en las fórmulas. Según Maritain, quiere reaccionar Einstein contra el matematicismo de la mecánica clásica, presentándose como filósofo de la naturaleza; y viene a caer en el mismo precipicio «persuadiéndose de que el <i>tiempo</i> que encuentra como término de las sabias manipulaciones matemáticas que efectúan con la letra $t$, ¡es el verdadero tiempo físico!». Esta admiración la pone también Maritain (pág. 361). Según el Doctor Angélico, eran las matemáticas un auxiliar poderoso para la ciencia natural, como lo demuestra en una brillante disertación al comentar el II lib. de los <i>Físicos</i><sup>135</sup>. Amantísimo como el que más de la claridad en las ideas, utilizó muchas veces la representación gráfica y los procedimientos algebraicos para esclarecer sus razonamientos metafísicos: siempre que Aristóteles le da pie en el texto de sus libros, se explaya nuestro Angélico Maestro con verdadera delectación y con un dominio pleno de la técnica en el desarrollo de los argumentos matemáticos y de los símbolos geométricos.",
+   "en": "Reply. Well revealed in these expressions is the ill will that the illustrious Maritain harbors against Einstein and his disciples. He presents them as “destroyers of <i>real</i> time, of the physical reality which is the duration of what changes”; and as defenders—<i>de fait sinon de intention</i>—of something quite different, a mathematical entity that is a variable in an equation and has only the name in common with <i>time</i><sup>133</sup>. The distinguished Parisian philosopher may cross himself before modern physics while saying: <i>Prenez garde a</i> [<i>sic</i>; prob. <i>à</i>] <i>la physique moderne!</i><sup>134</sup>. Its deceptions frighten him amid its riches and marvels. Yet I do not believe that Physics should frighten Philosophy; I do not believe it ought to be studied with so much wariness and distrust. Seeing sensible phenomena through Mathematics does not distort them nor alter the interplay of causes operative in them, when studying their <i>quantitative</i> and <i>qualitative</i> elements, which are also reflected in the formulae. According to Maritain, Einstein wishes to react against the mathematicism of classical mechanics, presenting himself as a philosopher of nature, and ends up falling into the same abyss, “persuading himself that the <i>time</i> he finds as the outcome of the clever mathematical manipulations they perform with the letter $t$ is true physical time!” Maritain puts that exclamation point there too (p. 361). According to the Angelic Doctor, mathematics was a powerful auxiliary to natural science, as he demonstrates in a brilliant disquisition while commenting on Book II of the <i>Physics</i><sup>135</sup>. As fond as anyone of clarity in ideas, he frequently used graphical representation and algebraic procedures to illuminate his metaphysical reasonings: whenever Aristotle gives him an opening in the text of his books, our Angelic Master expatiates with genuine delight and with complete technical mastery in developing mathematical arguments and geometric symbols.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Reunited printed paragraph 2 on p. 112 split across d1 and d3; restored italics, verbatim French, and <sup>133</sup>–<sup>135</sup>."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Printed p. 112 reads 'Prenez garde a la physique moderne!' (missing grave accent on 'a'); kept printed reading with [sic; prob. à]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated reunited paragraph afresh from printed p. 112."
+    }
+   ]
+  },
+  {
+   "id": "d1fn133",
    "from": [
     1,
     2
    ],
-   "k": "p",
-   "pg": "111",
-   "pg_was": "153",
-   "es": "Primer argumento en contrario Resumen.—Es inútil querer armonizar lo irreductible. El tiempo estudiado por Einstein y el de los filósofos sólo tienen de común el nombre. Los físicos, que hagan las combinaciones que necesiten para trabajar cómodamente en las investigaciones métricas de sus laboratorios; pero que dejen en paz a los metafísicos, que están muy por encima de esos campos científicos donde se cultivan las innovaciones. Respuesta.—Bien se manifiesta en estas expresiones la ojeriza que tiene el ilustre Maritain contra Einstein y sus discípulos. Los presenta como destructores del tiempo real, de la realidad física que es la duración de lo que cambia; y como defensores—de fait sinon de intention—de otra cosa muy diferente, de una entidad matemática que es una variable en una ecuación y que sólo tiene el nombre común con el tiempo133 . Puede el insigne filósofo parisiense santiguarse ante la física moderna mientras dice: Prenez garde à la physique moderne! 134 . Le dan miedo sus engaños en medio de sus riquezas y maravillas. Pero no creo que la Física dé miedo a la Filosofía; no creo que se deba estudiar con tanta precaución y desconfianza. Por ver a través de la Matemática los fenómenos sensibles, no se los desnaturaliza ni se altera el juego de causas que en ellos interviene, estudiando sus elementos cuantitativos y cualitativos que también se reflejan en las fórmulas. Según Maritain, quiere reaccionar Einstein contra el matematicismo de la mecánica clásica, presentándose como filósofo de la naturaleza; y viene a caer en el mismo precipicio «persuadiéndose de que el tiempo que encuentra como término de las sabias manipulaciones 132«Et ita ad sciendum veritatem multum valet videre rationes contrariarum opinionum». Santo Tomás: De Coelo et Mundo, lib. I, lect. 22, núm. 3. 133 J. Maritain: Einstein et la Notion du Temps, art. en La Revue Universelle, Août,",
-   "en": "First counter-argument. Summary.—It is useless to try to harmonise the irreducible. The time studied by Einstein and that of the philosophers have only the name in common. Let the physicists make whatever combinations they need to work comfortably in the metric investigations of their laboratories; but let them leave the metaphysicians in peace, who are far above those scientific fields where innovations are cultivated. Response.—In these expressions the ill-will that the illustrious Maritain has against Einstein and his disciples is well manifested. He presents them as destroyers of real time, of the physical reality that is the duration of what changes; and as defenders—de fait sinon de intention—of something very different, of a mathematical entity that is a variable in an equation and that has only the name in common with time. The distinguished Parisian philosopher may cross himself before modern physics while saying: Prenez garde à la physique moderne! He is frightened by its deceptions amid its riches and marvels. But I do not believe that Physics should frighten Philosophy; I do not believe it should be studied with such precaution and distrust. By seeing through Mathematics the sensible phenomena, one does not denature them nor alter the play of causes that intervene in them, studying their quantitative and qualitative elements that are also reflected in the formulae. According to Maritain, Einstein wishes to react against the mathematicism of classical mechanics, presenting himself as a philosopher of nature; and he comes to fall into the same precipice 'persuading himself that the time he finds as the result of the wise mathematical manipulations num'. St. Thomas: De Coelo et Mundo, lib. I, lect. 22, no. 3. 133 J. Maritain: Einstein et la Notion du Temps, art. in La Revue Universelle, Août,",
-   "en_state": "pieces joined: retranslate",
+   "k": "fn",
+   "pg": "112",
+   "pg_was": "154",
+   "es": "133 J. Maritain: <i>Einstein et la Notion du Temps</i>, art. en «La Revue Universelle», Août, 1920, p. 500.",
+   "en": "133 J. Maritain: <i>Einstein et la Notion du Temps</i> [Einstein and the Notion of Time], art. in “La Revue Universelle” [The Universal Review], August 1920, p. 500.",
+   "en_state": "retranslated",
    "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "United note 133 (printed p. 112, note 1) split across d1 and d2 into its own fn item; fixed pg from 154 to 112."
+    },
     {
      "op": "retranslate",
      "who": "agent",
-     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
-    },
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Kept French title and journal name verbatim with bracketed English translations."
+    }
+   ]
+  },
+  {
+   "id": "d1fn134",
+   "from": [
+    2
+   ],
+   "k": "fn",
+   "pg": "112",
+   "pg_was": "154",
+   "es": "134 Idem, <i>Ibid.</i>",
+   "en": "134 Idem, <i>Ibid.</i>",
+   "en_state": "retranslated",
+   "todo": [
     {
      "op": "verify",
      "who": "local",
@@ -69,39 +275,34 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
-  },
-  {
-   "id": "d2",
-   "from": [
-    3
-   ],
-   "k": "fn",
-   "pg": "154",
-   "pg_was": null,
-   "es": "1920, p. 500. 134Idem, Ibid.",
-   "en": "1920, p. 500. 134 Idem, Ibid.",
-   "en_state": "unchanged",
-   "todo": [
+   "done": [
     {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated note 134 (printed p. 112, note 2) from d2; fixed pg to 112."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Kept Latin verbatim."
     }
-   ],
-   "done": []
+   ]
   },
   {
-   "id": "d3",
+   "id": "d1fn135",
    "from": [
     4
    ],
-   "k": "p",
+   "k": "fn",
    "pg": "112",
-   "pg_was": "154",
-   "es": "matemáticas que efectúan con la letra t, ¡es el verdadero tiempo físico!». Esta admiración la pone también Maritain (pág. 361). Según el Doctor Angélico, eran las matemáticas un auxiliar poderoso para la ciencia natural, como lo demuestra en una brillante disertación al comentar el II lib. de los Físicos135 . Amantísimo como el que más de la claridad en las ideas, utilizó muchas veces la representación gráfica y los procedimientos algebraicos para esclarecer sus razonamientos metafísicos: siempre que Aristóteles le da pie en el texto de sus libros, se explaya nuestro Angélico Maestro con verdadera delectación y con un dominio pleno de la técnica en el desarrollo de los argumentos matemáticos y de los símbolos geométricos. Por otra parte, según claramente vimos hace poco, el tiempo, medida del movimiento, es una cantidad continua, de carácter esencialmente métrico; y como el movimiento que se adapta mejor a nuestros medios de conocer es el local, a través de él se nos ofrece el tiempo, bajo un aspecto geométrico indudable. La variable t simboliza esa cantidad, cuyas alteraciones en función de las otras variables expresa con igual derecho, como las variables x, y, z, manifiestan diferentes valores de las coordenadas espaciales. Cuando estudiamos el movimiento uniforme de un reloj y aplicamos a las saetas la fórmula de la velocidad e     2πr v= = t      t sabemos perfectamente lo que representa t y no hace falta ser Einstein para no confundir el símbolo con lo simbolizado, y para aplicar a lo simbolizado las consecuencias lógicas, que deduzca la razón de esta fórmula correspondientes a t. Por lo demás, los físicos eminentes de hoy, y cualquier hombre, aunque no sea doctor en Ciencias Físicas, tiene derecho a ser metafísico siempre que respete las leyes del pensamiento. Y no debe olvidarse que, como dice Duhem, hoy se habla de Metafísica en una multitud de casos en que los antiguos pronunciaban la palabra Física136 . Reciban los metafísicos con los brazos abiertos a los hombres de ciencia que les ofrecen los laureles de sus conquistas; que oigan amorosamente sus manifestaciones, procurando estudiar con atención los problemas que les plantean; que estudien Matemáticas, si no las saben, para medir el alcance de sus razonamientos e ilustrarse con su luz. . . Obrar de otra suerte es encastillarse dentro de las almenas que coronan la cumbre metafísica, donde ni se oyen las palabras de fuera, ni de allí se irradian orientaciones doctrinales para los sabios de buena voluntad. No es la metafísica un Olimpo estéril. . . Hoy todo buen metafísico ganará mucho si es un gran matemático, como lo fue Santo Tomás de Aquino.",
-   "en": "that they carry out with the letter t, is the true physical time!' This exclamation Maritain also places (p. 361). According to the Angelic Doctor, mathematics was a powerful auxiliary for natural science, as he demonstrates in a brilliant disquisition when commenting on the second book of the Physics. A most ardent lover of clarity in ideas, he used many times graphical representation and algebraic procedures to clarify his metaphysical reasonings: whenever Aristotle gives him occasion in the text of his books, our Angelic Master expatiates with true delight and with full mastery of the technique in the development of mathematical arguments and geometric symbols. On the other hand, as we clearly saw recently, time, the measure of movement, is a continuous quantity, of an essentially metric character; and since the movement that best adapts to our means of knowing is local movement, through it time presents itself to us under an undoubtedly geometric aspect. The variable t symbolises that quantity, whose alterations as a function of the other variables it expresses with equal right, as the variables x, y, z manifest different values of the spatial coordinates. When we study the uniform movement of a clock and apply to the hands the formula of velocity v = e/t = 2πr/t, we know perfectly well what t represents, and one need not be Einstein to avoid confusing the symbol with the symbolised, and to apply to the symbolised the logical consequences that reason deduces from this formula corresponding to t. For the rest, the eminent physicists of today, and any man, even if he is not a doctor in Physical Sciences, has the right to be a metaphysician provided he respects the laws of thought. And one should not forget that, as Duhem says, today one speaks of Metaphysics in a multitude of cases in which the ancients pronounced the word Physics. Let the metaphysicians receive with open arms the men of science who offer them the laurels of their conquests; let them lovingly hear their declarations, striving to study with attention the problems they pose; let them study Mathematics, if they do not know it, to measure the reach of their reasonings and enlighten themselves with its light. . . To act otherwise is to entrench oneself within the battlements that crown the metaphysical summit, where neither are the words from outside heard, nor from there do doctrinal orientations radiate for the wise of good will. Metaphysics is not a sterile Olympus. . . Today every good metaphysician will gain much if he is a great mathematician, as St. Thomas Aquinas was.",
-   "en_state": "unchanged",
+   "pg_was": "112",
+   "es": "135 Cf. <i>Comm. in Physic.</i>, lib. II, cap. II, lect. 3.",
+   "en": "135 Cf. <i>Comm. in Physic.</i> [Commentary on the Physics], bk. II, ch. II, lect. 3.",
+   "en_state": "retranslated",
    "todo": [
     {
      "op": "verify",
@@ -114,19 +315,160 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated note 135 (printed p. 112, note 3) from d4."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Kept Latin title verbatim with bracketed English translation."
+    }
+   ]
   },
   {
-   "id": "d4",
+   "id": "d3a",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "112",
+   "pg_was": "112",
+   "es": "Por otra parte, según claramente vimos hace poco, el tiempo, medida del movimiento, es una cantidad continua, de carácter esencialmente métrico; y como el movimiento que se adapta mejor a nuestros medios de conocer es el local, a través de él se nos ofrece el tiempo, bajo un aspecto geométrico indudable. La variable $t$ simboliza esa cantidad, cuyas alteraciones en función de las otras variables expresa con igual derecho, como las variables $x, y, z$, manifiestan diferentes valores de las coordenadas espaciales. Cuando estudiamos el movimiento uniforme de un reloj y aplicamos a las saetas la fórmula de la velocidad $$v = \\frac{e}{t} = \\frac{2\\pi r}{t}$$ sabemos perfectamente lo que <i>representa</i> $t$ y no hace falta ser Einstein para no confundir el símbolo con lo simbolizado, y para aplicar a lo simbolizado las consecuencias lógicas, que deduzca la razón de esta fórmula correspondientes a $t$.",
+   "en": "On the other hand, as we clearly saw not long ago, time, being the measure of motion, is a continuous quantity of an essentially metric character; and since the motion best suited to our means of knowing is local motion, time presents itself to us through it under an unmistakable geometric aspect. The variable $t$ symbolizes that quantity, whose changes as a function of the other variables it expresses with equal right, just as the variables $x, y, z$ manifest different values of the spatial coordinates. When we study the uniform motion of a clock and apply to its hands the formula of velocity $$v = \\frac{e}{t} = \\frac{2\\pi r}{t}$$ we know perfectly well what $t$ <i>represents</i>, and one need not be Einstein in order not to confuse the symbol with what is symbolized, and to apply to what is symbolized the logical consequences pertaining to $t$ that reason deduces from this formula.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated printed paragraph spanning pp. 112-113 from d3; formatted velocity equation in MathJax."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed pp. 112-113."
+    }
+   ]
+  },
+  {
+   "id": "d3b",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "113",
+   "pg_was": "112",
+   "es": "Por lo demás, los físicos eminentes de hoy, y cualquier hombre, aunque no sea doctor en Ciencias Físicas, tiene derecho a ser metafísico siempre que respete las leyes del pensamiento. Y no debe olvidarse que, como dice Duhem, «hoy se habla de <i>Metafísica</i> en una multitud de casos en que los antiguos pronunciaban la palabra <i>Física</i>»<sup>136</sup>. Reciban los metafísicos con los brazos abiertos a los hombres de ciencia que les ofrecen los laureles de sus conquistas; que oigan amorosamente sus manifestaciones, procurando estudiar con atención los problemas que les plantean; que estudien Matemáticas, si no las saben, para medir el alcance de sus razonamientos e ilustrarse con su luz... Obrar de otra suerte es encastillarse dentro de las almenas que coronan la cumbre metafísica, donde ni se oyen las palabras de fuera, ni de allí se irradian orientaciones doctrinales para los sabios de buena voluntad. No es la metafísica un Olimpo estéril... Hoy todo buen metafísico ganará mucho si es un gran matemático, como lo fué Santo Tomás de Aquino.",
+   "en": "For the rest, the eminent physicists of today—and any man, even if he is not a doctor in Physical Sciences—has the right to be a metaphysician provided he respects the laws of thought. And it must not be forgotten that, as Duhem says, “today one speaks of <i>Metaphysics</i> in a multitude of cases where the ancients uttered the word <i>Physics</i>”<sup>136</sup>. Let metaphysicians welcome with open arms the men of science who offer them the laurels of their conquests; let them listen affectionately to their declarations, striving to study attentively the problems they pose; let them study Mathematics, if they do not know it, in order to gauge the reach of their reasonings and enlighten themselves by its light... To act otherwise is to wall oneself up behind the battlements crowning the metaphysical summit, where neither are outside words heard nor do doctrinal orientations radiate outward for scholars of good will. Metaphysics is not a barren Olympus... Today every good metaphysician will gain greatly by being a great mathematician, as Saint Thomas Aquinas was.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated printed paragraph 2 on p. 113 from d3; restored italics and <sup>136</sup>."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed p. 113."
+    }
+   ]
+  },
+  {
+   "id": "d3fn136",
+   "from": [
+    4
+   ],
+   "k": "fn",
+   "pg": "113",
+   "pg_was": "112",
+   "es": "136 P. Duhem, <i>Essai sur la notion de la Theorie</i> [<i>sic</i>; prob. <i>Théorie</i>] <i>physique</i>, París, 1908, Avant-propos.",
+   "en": "136 P. Duhem, <i>Essai sur la notion de la Theorie</i> [<i>sic</i>; prob. <i>Théorie</i>] <i>physique</i> [Essay on the Notion of Physical Theory], Paris, 1908, Foreword.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated note 136 (printed p. 113, note 1) from d4; fixed pg to 113."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Printed p. 113 note (1) reads 'Theorie' (missing acute accent); kept printed reading with [sic; prob. Théorie]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Kept French title verbatim with bracketed English translation."
+    }
+   ]
+  },
+  {
+   "id": "d5h",
    "from": [
     5
    ],
-   "k": "fn",
-   "pg": "112",
-   "pg_was": "154",
-   "es": "135 Cf. Comm. in Physic., lib. II, cap. II, lect. 3. 136 P. Duhem, Essai sur la notion de la Théorie physique, París, 1908, Avant-propos",
-   "en": "135 Cf. Comm. in Physic., lib. II, cap. II, lect. 3. 136 P. Duhem, Essai sur la notion de la Théorie physique, Paris, 1908, Avant-propos.",
-   "en_state": "unchanged",
+   "k": "sh",
+   "pg": "113",
+   "pg_was": "235",
+   "es": "Se responde a la segunda objeción",
+   "en": "Reply to the Second Objection",
+   "en_state": "retranslated",
    "todo": [
     {
      "op": "verify",
@@ -139,19 +481,27 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated printed subheading on p. 113 from d5; fixed pg from 235 (ToC match) to 113."
+    }
+   ]
   },
   {
-   "id": "d5",
+   "id": "d5a",
    "from": [
-    6
+    5
    ],
    "k": "p",
-   "pg": "235",
-   "pg_was": "155",
-   "es": "Se responde a la segunda objeción En síntesis.—Puede resumirse en estas palabras: El concepto de simultaneidad, que es fundamentalísimo en las teorías relativistas del tiempo, se apoya en algunos experimentos de eficacia baladí, tales como el famoso de los relojes en que las agujas se colocan sobre las divisiones correspondientes para que se muevan sincrónicamente o indiquen el mismo tiempo. De manera que debemos afirmar que no es la simultaneidad la que precede al tiempo; es el tiempo el que precede a la simultaneidad. (P. Vial). Contestación.—El punto de apoyo de la precedente objeción es un pretendido círculo vicioso en que se encierra el doctor Einstein, cuando quiere ir de la simultaneidad al tiempo, debiendo verificar el viaje al revés, o sea del tiempo a la simultaneidad. Recordemos otra frase del P. Vial: «M. Einstein quiere llegar a la definición del tiempo por la defi-nición de la simultaneidad, como si ésta implicase aquélla. Pero él no define ni la simultaneidad ni el tiempo, porque si definiese uno de los dos, inutilizaría todo medio para llegar al otro, siendo la simultaneidad, por definición, la negación de todo intervalo de tiempo entre dos acontecimientos»137 . A propósito de simultaneidad, debemos anotar varias reflexiones que nos sugiere la objeción, y la desatan. Lo que Einstein ha querido demostrar, es que la simultaneidad es «relativa», así como lo es el tiempo, en cuya coincidencia actual se hace consistir dicha simultaneidad. Recordemos el ejemplo y saquemos también los relojes. Hay dos acontecimientos que llamaré A y A′ ; junto a cada uno hay dos relojes que llamo R y R′ , sincrónicamente regulados entre sí. Un observador O ve con claridad las esferas de R y R′ , y señalan el mismo minuto y el mismo segundo cuando acontecen A y A′ . He ahí la perfecta simultaneidad. Dice el P. Vial: ¡Claro! Como que los relojes andan tan acordes, señalan siempre la misma hora, y de esa coincidencia nace la simultaneidad, no viceversa. Reflexionemos. Hay una coincidencia entre A y R (pues al fin, el movimiento del reloj es un fenómeno); hay otra coincidencia entre A′ y R′ , por la misma razón. Hay la coincidencia de R y R′ , de la cual deduce O la de A y A′ , porque en su conciencia coinciden los cuatro fenómenos y por esa coincidencia, contrastada por el mismo observador de R y R′ , infiere la de A y A′ . Leed esas palabras, deduce, infiere. . . En las cuales veis el elemento subjetivo, la influencia del yo. Si hay otro observador O′ en movimiento, ya no serán coincidentes en su conciencia los acontecimientos A y A′ y las indicaciones de R y R′ ; y puede suceder que, si los A y A′ son acontecimientos de sonido (dos cañonazos, por ejemplo), se desdoblen las indicaciones coincidentes en el caso anterior de R y R′ con A y A′ , respectivamente, por las velocidades de propagación tan diferentes entre la luz y el sonido. Por eso decía Einstein, 137 P. Vial, O. P.: Les arguments de M. Einstein, art. cit. de la Revue des Sciences",
-   "en": "Response to the second objection. In synthesis.—It can be summarised in these words: The concept of simultaneity, which is most fundamental in the relativistic theories of time, rests on some experiments of paltry efficacy, such as the famous one of the clocks in which the hands are placed on the corresponding divisions so that they move synchronically or indicate the same time. So that we must affirm that it is not simultaneity that precedes time; it is time that precedes simultaneity. (Fr. Vial). Reply.—The fulcrum of the preceding objection is an alleged vicious circle in which Dr. Einstein encloses himself, when he wishes to go from simultaneity to time, having to make the journey in reverse, that is, from time to simultaneity. Let us recall another phrase of Fr. Vial: 'Mr. Einstein wishes to arrive at the definition of time through the definition of simultaneity, as if the latter implied the former. But he defines neither simultaneity nor time, because if he defined one of the two, he would render useless all means of arriving at the other, simultaneity being, by definition, the negation of all interval of time between two events.' Apropos of simultaneity, we must note several reflections that the objection suggests to us, and which untie it. What Einstein has wished to demonstrate is that simultaneity is 'relative,' just as time is relative, in whose actual coincidence said simultaneity is made to consist. Let us recall the example and let us also take out the clocks. There are two events that I shall call A and A'; beside each there are two clocks that I call R and R', synchronically regulated between them. An observer O sees clearly the faces of R and R', and they indicate the same minute and the same second when A and A' occur. There is the perfect simultaneity. Fr. Vial says: Of course! Since the clocks run so concordantly, they always indicate the same hour, and from that coincidence simultaneity is born, not vice versa. Let us reflect. There is a coincidence between A and R (for after all, the movement of the clock is a phenomenon); there is another coincidence between A' and R', for the same reason. There is the coincidence of R and R', from which O deduces that of A and A', because in his consciousness the four phenomena coincide and through that coincidence, verified by the same observer of R and R', he infers that of A and A'. Read those words, deduces, infers. . . In which you see the subjective element, the influence of the self. If there is another observer O' in motion, the events A and A' and the indications of R and R' will no longer be coincident in his consciousness; and it may happen that, if A and A' are sound events (two cannon shots, for example), the coincident indications in the previous case of R and R' with A and A' respectively come apart, because of the very different propagation velocities between light and sound. That is why Einstein said,",
-   "en_state": "unchanged",
+   "pg": "113",
+   "pg_was": "235",
+   "es": "En síntesis. Puede resumirse en estas palabras: El concepto de simultaneidad, que es fundamentalísimo en las teorías relativistas del <i>tiempo</i>, se apoya en algunos experimentos de eficacia baladí, tales como el famoso de los relojes en que las agujas se colocan sobre las divisiones correspondientes para que se muevan sincrónicamente o indiquen el mismo tiempo. De manera que debemos afirmar que «no es la simultaneidad la que precede al tiempo; es el tiempo el que precede a la simultaneidad». (P. Vial).",
+   "en": "In summary. It may be summed up in these words: The concept of simultaneity, which is most fundamental in relativistic theories of <i>time</i>, rests upon certain experiments of trivial efficacy, such as the famous one of the clocks whose hands are placed upon corresponding divisions so that they move synchronously or indicate the same time. So that we must affirm that “it is not simultaneity that precedes time; it is time that precedes simultaneity.” (Fr. Vial).",
+   "en_state": "retranslated",
    "todo": [
     {
      "op": "verify",
@@ -164,69 +514,363 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Verified En síntesis paragraph on p. 113 from d5; restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed p. 113."
+    }
+   ]
   },
   {
-   "id": "d6",
+   "id": "d5b",
+   "from": [
+    5
+   ],
+   "k": "p",
+   "pg": "113",
+   "pg_was": "235",
+   "es": "Contestación. El punto de apoyo de la precedente objeción es un pretendido círculo vicioso en que se encierra el doctor Einstein, cuando quiere ir de la simultaneidad al tiempo, debiendo verificar el viaje al revés, o sea del tiempo a la simultaneidad. Recordemos otra frase del P. Vial: «M. Einstein quiere llegar a la definición del tiempo por la definición de la simultaneidad, como si ésta implicase aquélla. Pero él no define ni la simultaneidad ni el tiempo, porque si definiese uno de los dos, inutilizaría todo medio para llegar al otro, siendo la simultaneidad, por definición, la negación de todo intervalo de tiempo entre dos acontecimientos»<sup>137</sup>.",
+   "en": "Answer. The fulcrum of the preceding objection is an alleged vicious circle in which Dr. Einstein encloses himself when he seeks to proceed from simultaneity to time, whereas he ought to make the journey in reverse—that is, from time to simultaneity. Let us recall another sentence of Fr. Vial: “M. Einstein seeks to arrive at the definition of time by way of the definition of simultaneity, as though the latter implied the former. Yet he defines neither simultaneity nor time, because if he defined one of the two he would render useless every means of arriving at the other, simultaneity being, by definition, the negation of any interval of time between two events”<sup>137</sup>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated Contestación paragraph spanning pp. 113-114 from d5; standardized <sup>137</sup>."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed pp. 113-114."
+    }
+   ]
+  },
+  {
+   "id": "d5fn137",
+   "from": [
+    5,
+    6
+   ],
+   "k": "fn",
+   "pg": "114",
+   "pg_was": "155",
+   "es": "137 P. Vial, O. P.: <i>Les arguments de M. Einstein</i>, art. cit. de la «Revue des Sciences Philos. et Theol. [<i>sic</i>; prob. Théol.]», 11 année, núm. 4, pág. 599.",
+   "en": "137 Fr. Vial, O. P.: <i>Les arguments de M. Einstein</i> [Mr. Einstein’s Arguments], art. cit. in the “Revue des Sciences Philos. et Theol. [<i>sic</i>; prob. Théol.]” [Review of Philosophical and Theological Sciences], year 11, no. 4, p. 599.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "United note 137 (printed p. 114, note 1) split across d5 and d6 into its own fn item; fixed pg from 155 to 114."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Printed p. 114 note (1) reads 'Theol.' (missing acute accent); kept printed reading with [sic; prob. Théol.]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Kept French title and journal name verbatim with bracketed English translations."
+    }
+   ]
+  },
+  {
+   "id": "d7a",
+   "from": [
+    5,
+    7
+   ],
+   "k": "p",
+   "pg": "114",
+   "pg_was": "155",
+   "es": "A propósito de simultaneidad, debemos anotar varias reflexiones que nos sugiere la objeción, y la desatan. Lo que Einstein ha querido demostrar, es que «la simultaneidad es relativa», así como lo es el <i>tiempo</i>, en cuya coincidencia actual se hace consistir dicha simultaneidad. Recordemos el ejemplo y saquemos también los relojes. Hay dos acontecimientos que llamaré <i>A</i> y <i>A’</i>; junto a cada uno hay dos relojes que llamo <i>R</i> y <i>R’</i>, sincrónicamente regulados entre sí. Un observador <i>O</i> ve con claridad las esferas de <i>R</i> y <i>R’</i>, y señalan el mismo minuto y el mismo segundo cuando acontecen <i>A</i> y <i>A’</i>. He ahí la perfecta simultaneidad. Dice el P. Vial: «¡Claro! Como que los relojes andan tan acordes, señalan siempre la misma hora, y de esa coincidencia nace la simultaneidad, no viceversa». Reflexionemos. Hay una coincidencia entre <i>A</i> y <i>R</i> (pues al fin, el movimiento del reloj es un fenómeno); hay otra coincidencia entre <i>A’</i> y <i>R’</i>, por la misma razón. Hay la coincidencia de <i>R</i> y <i>R’</i>, de la cual deduce <i>O</i> la de <i>A</i> y <i>A’</i>, porque en su conciencia coinciden los cuatro fenómenos y por esa coincidencia, contrastada por el mismo observador de <i>R</i> y <i>R’</i>, infiere la de <i>A</i> y <i>A’</i>. Leed esas palabras, <i>deduce</i>, <i>infiere</i>... En las cuales veis el elemento subjetivo, la influencia del yo. Si hay otro observador <i>O’</i> en movimiento, ya no serán coincidentes en su conciencia los acontecimientos <i>A</i> y <i>A’</i> y las indicaciones de <i>R</i> y <i>R’</i>; y puede suceder que, si los <i>A</i> y <i>A’</i> son acontecimientos de sonido (dos cañonazos, por ejemplo), se desdoblen las indicaciones coincidentes en el caso anterior de <i>R</i> y <i>R’</i> con <i>A</i> y <i>A’</i>, respectivamente, por las velocidades de propagación tan diferentes entre la luz y el sonido. Por eso decía Einstein, contestando a Bergson, que «el tiempo del filósofo es un tiempo psicológico y físico a la vez»<sup>138</sup>. A ningún tomista de buena ley debe extrañar la máxima influencia que el alma tiene en el génesis y desarrollo del <i>tiempo</i>, que no existe fuera del alma, sino en el <i>ahora</i> fugaz. Hemos aclarado ya estas ideas, glosando la frase lapidaria de Santo Tomás: «Et tempus non habet esse extra animam nisi secundum suum indivisibile»<sup>139</sup>. También hemos notado que el tiempo y el movimiento son conceptos <i>recíprocos</i>, y podemos conocer el uno por el otro, partiendo del que conozcamos mejor. Lo que desaparece es la simultaneidad <i>absoluta</i>, como se evapora la supuesta realidad del tiempo <i>absoluto</i>, del tiempo único, del tiempo <i>universal</i>, que, si algo significa, es la medida de las revoluciones de la esfera celeste, dentro de la cual se agitan, se mueven y viven todas las cosas. Y si alguien comienza a temblar, que recuerde para tranquilizarse la profunda reflexión de Balmes: «Esto de quitar toda idea de absoluto al tiempo, parece un absurdo a la imaginación, pero no a la razón... La idea de la medida del tiempo no es nada absoluto, es esencialmente relativo, es la percepción de las relaciones entre varias mudanzas...»<sup>140</sup>.",
+   "en": "Regarding simultaneity, we must note several reflections suggested by the objection, which untie it. What Einstein sought to demonstrate is that “simultaneity is relative,” just as <i>time</i> is, in whose actual coincidence that simultaneity is made to consist. Let us recall the example and bring out the clocks as well. There are two events that I shall call <i>A</i> and <i>A’</i>; beside each one are two clocks that I call <i>R</i> and <i>R’</i>, synchronously regulated with one another. An observer <i>O</i> sees clearly the dials of <i>R</i> and <i>R’</i>, and they show the same minute and the same second when <i>A</i> and <i>A’</i> occur. Behold perfect simultaneity. Fr. Vial says: “Of course! Because the clocks run so in accord, they always show the same hour, and from that coincidence simultaneity is born, not vice versa.” Let us reflect. There is a coincidence between <i>A</i> and <i>R</i> (for after all, the motion of the clock is a phenomenon); there is another coincidence between <i>A’</i> and <i>R’</i>, for the same reason. There is the coincidence of <i>R</i> and <i>R’</i>, from which <i>O</i> deduces that of <i>A</i> and <i>A’</i>, because in his consciousness all four phenomena coincide, and from that coincidence, verified by the same observer of <i>R</i> and <i>R’</i>, he infers that of <i>A</i> and <i>A’</i>. Read those words: <i>deduces</i>, <i>infers</i>... In them you see the subjective element, the influence of the self. If there is another observer <i>O’</i> in motion, events <i>A</i> and <i>A’</i> and the readings of <i>R</i> and <i>R’</i> will no longer be coincident in his consciousness; and it may happen that, if <i>A</i> and <i>A’</i> are sound events (two cannon shots, for example), the readings of <i>R</i> and <i>R’</i>—coincident in the previous case with <i>A</i> and <i>A’</i> respectively—split apart, owing to the vastly different velocities of propagation of light and sound. For that reason Einstein said, replying to Bergson, that “the philosopher’s time is at once psychological and physical”<sup>138</sup>. No genuine Thomist ought to be surprised at the utmost influence that the soul exercises in the genesis and development of <i>time</i>, which does not exist outside the soul save in the fleeting <i>now</i>. We have already clarified these ideas in glossing Saint Thomas’s lapidary sentence: “Et tempus non habet esse extra animam nisi secundum suum indivisibile”<sup>139</sup>. We have also noted that time and motion are <i>reciprocal</i> concepts, and we can know the one through the other, starting from whichever we know better. What disappears is <i>absolute</i> simultaneity, just as the supposed reality of <i>absolute</i> time, of unique time, of <i>universal</i> time evaporates—which, if it means anything, is the measure of the revolutions of the celestial sphere, within which all things stir, move, and live. And if anyone begins to tremble, let him recall, to reassure himself, the profound reflection of Balmes: “This business of removing every idea of the absolute from time seems absurd to the imagination, yet not to reason... The idea of the measure of time is nothing absolute; it is essentially relative; it is the perception of the relations among various changes...”<sup>140</sup>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Reunited printed paragraph spanning pp. 114-115 split across d5 and d7; fixed pg to 114, restored italics, Latin verbatim, and <sup>138</sup>–<sup>140</sup>.",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated reunited paragraph afresh from printed pp. 114-115."
+    }
+   ]
+  },
+  {
+   "id": "d7fn138",
    "from": [
     7
    ],
    "k": "fn",
-   "pg": "155",
-   "pg_was": null,
-   "es": "Philos. et Théol., 11e année, núm. 4, pág. 599.",
-   "en": "Philos. et Théol., 11th year, no. 4, p. 599.",
-   "en_state": "unchanged",
+   "pg": "114",
+   "pg_was": "155",
+   "es": "138 Einstein: <i>Bulletin de la Soc. Française de Philosophie</i>, t. XVII [<i>sic</i>; prob. XVIII], 1922, pág. 107.",
+   "en": "138 Einstein: <i>Bulletin de la Soc. Française de Philosophie</i> [Bulletin of the French Society of Philosophy], vol. XVII [<i>sic</i>; prob. XVIII], 1922, p. 107.",
+   "en_state": "retranslated",
    "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
     {
      "op": "certify",
      "who": "claude",
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Extracted note 138 (printed p. 114, note 2) embedded in d7 into its own fn item."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Printed p. 114 note (2) reads 't. XVII' (for t. XVIII, cf. p. 66); kept printed reading with [sic; prob. XVIII]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Kept French title verbatim with bracketed English translation."
+    }
+   ]
   },
   {
-   "id": "d7",
+   "id": "d7fn139",
+   "from": [
+    7
+   ],
+   "k": "fn",
+   "pg": "114",
+   "pg_was": "155",
+   "es": "139 Santo Tomás: <i>In Phys.</i>, lib. IV, lect. 23, n. 5.",
+   "en": "139 Saint Thomas: <i>In Phys.</i> [Commentary on the Physics], bk. IV, lect. 23, no. 5.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Extracted note 139 (printed p. 114, note 3) embedded in d7 into its own fn item."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Kept Latin title verbatim with bracketed English translation."
+    }
+   ]
+  },
+  {
+   "id": "d7fn140",
+   "from": [
+    7
+   ],
+   "k": "fn",
+   "pg": "115",
+   "pg_was": "155",
+   "es": "140 Balmes: <i>Filosofía Fundamental</i>, t. III, l. VII, cap. V, n. 31.",
+   "en": "140 Balmes: <i>Filosofía Fundamental</i> [Fundamental Philosophy], vol. III, bk. VII, ch. V, no. 31.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Extracted note 140 (printed p. 115, note 1) embedded in d7 into its own fn item."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Kept Spanish title verbatim with bracketed English translation."
+    }
+   ]
+  },
+  {
+   "id": "d8h",
+   "from": [
+    8
+   ],
+   "k": "sh",
+   "pg": "115",
+   "pg_was": "115",
+   "es": "Tercera objeción",
+   "en": "Third Objection",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated printed subheading on p. 115 from d8."
+    }
+   ]
+  },
+  {
+   "id": "d8a",
    "from": [
     8
    ],
    "k": "p",
-   "pg": "155",
-   "pg_was": null,
-   "es": "contestando a Bergson, que el tiempo del filósofo es un tiempo psicológico y físico a la vez138 . A ningún tomista de buena ley debe extrañar la máxima influencia que el alma tiene en el génesis y desarrollo del tiempo, que no existe fuera del alma, sino en el ahora fugaz. Hemos aclarado ya estas ideas, glosando la frase lapidaria de Santo Tomás: Et tempus non habet esse extra animam nisi secundum suum indivisibile 139 . También hemos notado que el tiempo y el movimiento son conceptos recíprocos, y podemos conocer el uno por el otro, partiendo del que conozcamos mejor. Lo que desaparece es la simultaneidad absoluta, como se evapora la supuesta realidad del tiempo absoluto, del tiempo único, del tiempo universal, que, si algo significa, es la medida de las revoluciones de la esfera celeste, dentro de la cual se agitan, se mueven y viven todas las cosas. Y si alguien comienza a temblar, que recuerde para tranquilizarse la profunda reflexión de Balmes: «Esto de quitar toda idea de absoluto al tiempo, parece un absurdo a la imaginación, pero no a la razón. . . La idea de la medida del tiempo no es nada absoluto, es esencialmente relativo, es la percepción de las relaciones entre varias mudanzas. . . »140 .",
-   "en": "answering Bergson, that the philosopher's time is a psychological and physical time at once. No Thomist of good standing should be surprised at the great influence that the soul has in the genesis and development of time, which does not exist outside the soul except in the fleeting now. We have already clarified these ideas, glossing the lapidary phrase of St. Thomas: Et tempus non habet esse extra animam nisi secundum suum indivisibile. We have also noted that time and movement are reciprocal concepts, and we can know the one through the other, starting from whichever we know better. What disappears is absolute simultaneity, as the supposed reality of absolute time evaporates, of the unique time, of the universal time, which, if it signifies anything, is the measure of the revolutions of the celestial sphere, within which all things stir, move and live. And if anyone begins to tremble, let him recall to calm himself the profound reflection of Balmes: 'This business of removing all idea of the absolute from time seems an absurdity to the imagination, but not to reason. . . The idea of the measure of time is nothing absolute, it is essentially relative, it is the perception of the relations between various changes. . .'",
-   "en_state": "unchanged",
+   "pg": "115",
+   "pg_was": "115",
+   "es": "Se recuerda, en resumen. Nada tiene que ver el tiempo escolástico con el tiempo de los relativistas, para quienes hay diversos tiempos, <i>reales</i> todos, y no un tiempo absoluto, que es lo que piden los escolásticos y aún el sentido común. La visión del mundo a través de las ideas einsteinianas, es visión a través de lentes ahumados. El Universo de la filosofía cristiana es brillante y espléndido, con un Ser eterno, muchos eviternos y muchos temporales. Los límites de nuestro tiempo son el <i>antes</i> y el <i>después</i>: el tiempo científico es una monstruosidad.",
+   "en": "Recalled in summary. Scholastic time has nothing to do with the time of the relativists, for whom there are diverse times, all of them <i>real</i>, and not one absolute time, which is what the Scholastics and even common sense demand. Viewing the world through Einsteinian ideas is viewing it through smoked lenses. The Universe of Christian philosophy is brilliant and splendid, with one eternal Being, many aeviternal beings, and many temporal ones. The limits of our time are the <i>before</i> and the <i>after</i>: scientific time is a monstrosity.",
+   "en_state": "retranslated",
    "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
     {
      "op": "check_by_eye",
      "who": "agent",
-     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated Se recuerda, en resumen paragraph on p. 115 from d8; kept printed 'aún el sentido común' and italics."
     },
     {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed p. 115."
     }
-   ],
-   "done": []
+   ]
   },
   {
-   "id": "d8",
+   "id": "d8b",
    "from": [
+    8,
     9
    ],
-   "k": "sh",
+   "k": "p",
    "pg": "115",
-   "pg_was": "156",
-   "es": "Tercera objeción Se recuerda, en resumen.—Nada tiene que ver el tiempo escolástico con el tiempo de los relativistas, para quienes hay diversos tiempos, reales todos, y no un tiempo absoluto, que es lo que piden los escolásticos y aún el sentido común. La visión del mundo a través de las ideas einsteinianas, es visión a través de lentes ahumados. El Universo de la filosofía cristiana es brillante y espléndido, con un Ser eterno, muchos eviternos y muchos temporales. Los límites de nuestro tiempo son el antes y el después: el tiempo científico es una monstruosidad. Se le contesta.—Podría comenzar la contestación a este argumento, repitiendo las palabras con que terminé la respuesta del anterior. El Padre Mélizan leyó a la sombra venerable de Prouille el libro de M. Fabre: Une Nouvelle figure du monde: Les Théories de Einstein, donde bebió las ideas relativistas que expone de una manera elemental y deficiente. Más que Crónica de Cosmología, escribió una nota bibliográfica en la Revue Thomiste. Simplemente: por lo que llevamos dicho, tanto en la exposición doctrinal como en la respuesta al argumento último, se habrá visto con claridad que el tiempo de los relativistas guarda con el tiempo escolástico la misma relación formal, supuesto que ambos son la medida del movimiento: el de los relativistas se contrae al movimiento espacial o local, siendo una función de las coordenadas de posición; el de los escolásticos abarca más fenómenos, pero incluye, por eso mismo, como caso particular 138 Einstein: Bulletin de la Soc. Française de Philosophie, t. XVII, 1922, pág. 107. 139 Santo Tomás: In Phys., lib. IV, lect. 23, n. 5. 140 Balmes: Filosofía Fundamental, t. III, l. VII, cap. V, n. 31",
-   "en": "Third objection. It is recalled, in summary.—Scholastic time has nothing to do with the time of the relativists, for whom there are various times, all real, and not one absolute time, which is what the Scholastics and even common sense demand. The vision of the world through Einsteinian ideas is a vision through smoked lenses. The Universe of Christian philosophy is brilliant and splendid, with one eternal Being, many aeviternal beings and many temporal ones. The limits of our time are the before and the after: scientific time is a monstrosity. The response.—One could begin the reply to this argument by repeating the words with which I concluded the response to the previous one. Father Mélizan read in the venerable shade of Prouille the book of M. Fabre: Une Nouvelle figure du monde: Les Théories de Einstein, where he drank the relativistic ideas that he expounds in an elementary and deficient manner. More than a Chronicle of Cosmology, he wrote a bibliographic note in the Revue Thomiste. Simply: from what we have said, both in the doctrinal exposition and in the response to the last argument, it will have been clearly seen that the time of the relativists bears with Scholastic time the same formal relation, since both are the measure of movement: that of the relativists contracts itself to spatial or local movement, being a function of the position coordinates; that of the Scholastics encompasses more phenomena, but includes, for that very reason, as a particular case",
-   "en_state": "unchanged",
+   "pg_was": "115",
+   "es": "Se le contesta. Podría comenzar la contestación a este argumento, repitiendo las palabras con que terminé la respuesta del anterior. El Padre Mélizan leyó a la sombra venerable de Prouille el libro de M. Fabre: «Une Nouvelle figure du monde: Les Theories [<i>sic</i>; prob. Théories] de Einstein», donde bebió las ideas relativistas que expone de una manera elemental y deficiente. Más que <i>Crónica de Cosmología</i>, escribió una nota bibliográfica en la <i>Revue Thomiste</i>. Simplemente: por lo que llevamos dicho, tanto en la exposición doctrinal como en la respuesta al argumento último, se habrá visto con claridad que el <i>tiempo de los relativistas</i> guarda con el <i>tiempo escolástico</i> la misma relación formal, supuesto que ambos son la medida del movimiento: el de los relativistas se contrae al movimiento espacial o local, siendo una función de las coordenadas de posición; el de los escolásticos abarca <i>más</i> fenómenos, pero <i>incluye</i>, por eso mismo, como caso particular y más intuitivo, el movimiento <i>local</i>. No hay en la realidad extrasubjetiva movimientos <i>absolutos</i>, y por eso no hay tiempo absoluto; sólo hay cosas que se mueven, cuyos movimientos <i>concretos</i> son medidos por tiempos <i>concretos y particulares</i>. La idea de <i>tiempo</i>, con su carácter de generalidad y espiritualidad, es fruto de la abstracción racional. Newton no es Santo Tomás; entre ellos hay más distancia doctrinal quc [<i>sic</i>; prob. que] cronológica.",
+   "en": "Reply to it. I could begin the answer to this argument by repeating the words with which I ended the reply to the preceding one. Father Mélizan read, in the venerable shadow of Prouille, the book of M. Fabre, “Une Nouvelle figure du monde: Les Theories [<i>sic</i>; prob. Théories] de Einstein” [A New Figure of the World: Einstein’s Theories], from which he drew the relativistic ideas that he expounds in an elementary and deficient manner. Rather than a <i>Chronicle of Cosmology</i>, he wrote a bibliographical note in the <i>Revue Thomiste</i>. Simply put: from what we have said, both in the doctrinal exposition and in the reply to the previous argument, it will have been clearly seen that the <i>time of the relativists</i> maintains the same formal relation with <i>Scholastic time</i>, since both are the measure of motion: that of the relativists restricts itself to spatial or local motion, being a function of the coordinates of position; that of the Scholastics embraces <i>more</i> phenomena, yet <i>includes</i>, for that very reason, as a particular and most intuitive case, <i>local</i> motion. There are in extrasubjective reality no <i>absolute</i> motions, and therefore there is no absolute time; there are only moving things, whose <i>concrete</i> motions are measured by <i>concrete and particular</i> times. The idea of <i>time</i>, with its character of generality and spirituality, is the fruit of rational abstraction. Newton is not Saint Thomas; between them there is a greater doctrinal distance than a chronological one.",
+   "en_state": "retranslated",
    "todo": [
     {
      "op": "verify",
@@ -239,19 +883,74 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Reunited Se le contesta paragraph on p. 115 split across d8 and d9; fixed pg from 109 to 115 and restored italics."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Printed p. 115 reads 'Les Theories' (missing acute accent) and 'quc cronológica'; kept printed readings with [sic; prob. ...]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated reunited paragraph afresh from printed p. 115, keeping French title verbatim with bracketed English translation."
+    }
+   ]
   },
   {
-   "id": "d9",
+   "id": "d10h",
+   "from": [
+    10
+   ],
+   "k": "sh",
+   "pg": "115",
+   "pg_was": "157",
+   "es": "Análisis de la cuarta objeción",
+   "en": "Analysis of the Fourth Objection",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated printed subheading on p. 115 from d10; fixed pg from 157 to 115.",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    }
+   ]
+  },
+  {
+   "id": "d10a",
    "from": [
     10
    ],
    "k": "p",
-   "pg": "109",
-   "pg_was": "156",
-   "es": "y más intuitivo, el movimiento local. No hay en la realidad extrasubjetiva movimientos absolutos, y por eso no hay tiempo absoluto; sólo hay cosas que se mueven, cuyos movimientos concretos son medidos por tiempos concretos y particulares. La idea de tiempo, con su carácter de generalidad y espiritualidad, es fruto de la abstracción racional. Newton no es Santo Tomás; entre ellos hay más distancia doctrinal que cronológica.",
-   "en": "and more intuitive, local movement. There are no absolute movements in extra-subjective reality, and therefore there is no absolute time; there are only things that move, whose concrete movements are measured by concrete and particular times. The idea of time, with its character of generality and spirituality, is the fruit of rational abstraction. Newton is not St. Thomas; between them there is more doctrinal than chronological distance.",
-   "en_state": "unchanged",
+   "pg": "115",
+   "pg_was": "157",
+   "es": "Resumen. El tiempo local que llamó Lorentz, o es una vulgaridad o una insigne falsedad. No hay medio. «En realidad, el tiempo, si es local, es de todos los lugares; de tal manera tiene cada lugar el suyo, que este mismo es de la universalidad de cuantos fenómenos se verifican en las cosas movibles, de las que se dicen que son temporales o sujetas al tiempo» (P. de Medio). El tiempo puramente local se ha defendido por una serie de despropósitos inverosímiles..., etc.",
+   "en": "Summary. What Lorentz called local time is either a platitude or a signal falsehood. There is no middle ground. “In reality, time, if it is local, belongs to all places; each place has its own in such a manner that this very time belongs to the universality of all phenomena that occur in movable things, of which it is said that they are temporal or subject to time” (Fr. de Medio). Purely local time has been defended by a series of implausible absurdities..., etc.",
+   "en_state": "retranslated",
    "todo": [
     {
      "op": "verify",
@@ -264,69 +963,34 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
-  },
-  {
-   "id": "d10",
-   "from": [
-    11
-   ],
-   "k": "p",
-   "pg": "157",
-   "pg_was": null,
-   "es": "Análisis de la cuarta objeción Resumen.—El tiempo local que llamó Lorentz, o es una vulgaridad o una insigne falsedad. No hay medio. «En realidad, el tiempo, si es local, es de todos los lugares; de tal manera tiene cada lugar el suyo, que este mismo es de la universalidad de cuantos fenómenos se verifican en las cosas movibles, de las que se dicen que son temporales o sujetas al tiempo» (P. de Medio). El tiempo puramente local se ha defendido por una serie de despropósitos inverosímiles. . . , etc. Respuesta.—Esto no es objeción, es una filípica. Malos son los dos términos de la disyuntiva con que brinda el P. de Medio a la teoría relativista del tiempo local: la vulgaridad o la falsedad, ambas de gran tamaño. Los lectores que después de la exposición doctrinal hayan comprendido el significado del tiempo local, sonreirán ante el dilema. La prueba que insinúa el objetante en contra, demuestra que el tiempo de cada lugar de la tierra es diferente, aún comparándolo con un fenómeno común a todo el globo, como es su movimiento de rotación diurna. El problema del eclipse, que dicho sea de paso, es de simultaneidad mejor que de tiempo local, no lo resuelve así la astronomía, donde se va calculando con fórmulas bien precisas, conocidísimas de los técnicos, las curvas límites de visibilidad, las fases en un punto dado de la tierra, así como la hora exacta de su principio y fin. En cada punto de la tierra se observa el eclipse a su hora, como es natural que así suceda, sin que haya dos, a no ser que se hallen en el mismo meridiano y dentro de la zona, por supuesto, que puedan observarlo al mismo tiempo. Esto es de experiencia vulgar. Se confunde, hablando de otra suerte, el tiempo del eclipse, que en los espacios es un fenómeno sujeto a tal tiempo, según el movimiento del astro y del cono de sombra, y el tiempo, durante el cual se observa en la tierra que es diferente para cada punto del globo. Esos despropósitos quizá se refieran a cosas parecidas a las que escribió el insigne Echegaray en su crónica El tiempo al revés 141 , donde tanto brilla la imaginación pintoresca del insigne literato. Y no son despropósitos los juegos chispeantes de una fantasía científica.",
-   "en": "Analysis of the fourth objection. Summary.—The local time that Lorentz named is either a vulgarity or a notable falsehood. There is no middle ground. 'In reality, time, if it is local, belongs to all places; in such a manner does each place have its own, that this same one belongs to the universality of all phenomena that occur in movable things, of which it is said that they are temporal or subject to time' (Fr. de Medio). Purely local time has been defended by a series of improbable absurdities. . . , etc. Response.—This is not an objection, it is a philippic. Bad are both terms of the disjunction with which Fr. de Medio treats the relativistic theory of local time: vulgarity or falsehood, both of great size. Readers who after the doctrinal exposition have understood the meaning of local time will smile before the dilemma. The proof that the objector insinuates against it demonstrates that the time of each place on earth is different, even comparing it with a phenomenon common to the entire globe, such as its diurnal rotation movement. The problem of the eclipse, which, be it said in passing, is more of simultaneity than of local time, is not solved thus by astronomy, where one calculates with very precise formulae, very well known to the experts, the limit curves of visibility, the phases at a given point on earth, as well as the exact hour of its beginning and end. At each point of the earth the eclipse is observed at its hour, as it is natural that it should be, without there being two, unless they are on the same meridian and within the zone, of course, that can observe it at the same time. This is a matter of common experience. Speaking otherwise, one confuses the time of the eclipse, which in the heavens is a phenomenon subject to such a time, according to the movement of the star and the cone of shadow, and the time during which it is observed on earth, which is different for each point of the globe. Those absurdities perhaps refer to things similar to what the illustrious Echegaray wrote in his chronicle Time in reverse, where the picturesque imagination of the illustrious writer shines so brightly. And they are not absurdities, the sparkling games of a scientific fantasy.",
-   "en_state": "unchanged",
-   "todo": [
+   "done": [
     {
      "op": "check_by_eye",
      "who": "agent",
-     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated Resumen paragraph spanning pp. 115-116 from d10."
     },
     {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed pp. 115-116."
     }
-   ],
-   "done": []
+   ]
   },
   {
-   "id": "d11",
+   "id": "d10b",
    "from": [
-    12
-   ],
-   "k": "fn",
-   "pg": "157",
-   "pg_was": null,
-   "es": "141 Vid. J. Echegaray: La ciencia popular, p. 383 y siguientes.",
-   "en": "141 See J. Echegaray: La ciencia popular, p. 383 ff.",
-   "en_state": "unchanged",
-   "todo": [
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
-   "done": []
-  },
-  {
-   "id": "d12",
-   "from": [
-    13
+    10
    ],
    "k": "p",
    "pg": "116",
    "pg_was": "157",
-   "es": "Quinto argumento contrario Lo que decía en sustancia.—Algo más grave nos dice la objeción que nos presenta al intervalo de Universo, creación de Minkowski, como la tumba del verdadero tiempo. Bajo las dimensiones espaciales perece ahogado, formando con ellas un falso Universo tetradimensional. Si oímos la voz de nuestra misma conciencia, notaremos que nos dice allá dentro: bien sabes que la cuarta dimensión es un desatino. Lo que debe contestarse.—El brillante polemista P. Ibeas corrobora esta argumentación con su fogoso estilo. Pero basta la reflexión de Schlick para desvanecer la fuerza de este argumento. Al introducir la coordenada tiempo como cantidad variable en el grupo de las espaciales, solamente se quiere facilitar la formulación matemática y el cálculo. «Sería erróneo querer relacionar alguna especulación metafísica con el hecho de introducir en nuestro problema la consideración cuatridimensional»142 . Esa es la verdad, ni más ni menos. Alguna vez dice el Padre Ibeas que cita de memoria; para trabajos científicos no vale fiarse de la memoria. Menciona, por ejemplo, para rechazarla, la célebre frase de Minkowski: «Las nociones de espacio y de tiempo se desvanecen como sombras; sólo la unión de los dos conceptos puede tender a la individualidad»; así cita el P. Ibeas, pero no dijo eso Minkowski, sino lo siguiente: Von Stunde an sollen Raum für sich und Zeit für sich völlig zu Schatten herabsinken und nur noch eine Art Union der beiden soll Selbständigkeit bewahren. «Desde ahora, el espacio por sí solo y el tiempo por sí solo pasan al olvido, y sólo una especie de unión de entrambos conservará existencia independiente». Como ven los lectores, hay bastante diferencia en las expresiones, siendo la segunda un pórtico para el Universo de Minkowski, pórtico y Universo que miran con simpatía los ojos del metafísico. Como es una gran verdad la frase de Schlick que copia bien el P. Ibeas: «Real es solamente la síntesis, la unidad de espacio, tiempo y cosas; cada uno de estos elementos, considerado en sí, es una abstracción»143 , frase que se entendería mejor si no se le quitase la anterior y la que sigue a esas palabras, y que en su conjunto contiene un pensamiento francamente tomista. Respecto de la voz de la conciencia, objeción psicológica que se plantea Eddington, hemos de trascribir la propia respuesta que se da el famoso escritor: «Imagino que esta voz habrá resonado frecuentemente en la historia de la física. ¿Es, por ventura, desatino decir que esta mesa sólida en que estoy escribiendo es una colección de electrones que se menean con velocidades prodigiosas en espacios vacíos que relativamente a las dimensiones electrónicas son tan grandes como los que existen entre los planetas del sistema solar? ¿Es un desatino decir que el aire sutil intenta aplastar mi cuerpo con una carga de catorce libras por pulgada cuadrada? 142 Schlick: Teoría de la Relatividad. Espacio y Tiempo en la Física actual, pág. 71. 143Idem, Ibidem, cap. V, p. 54",
-   "en": "Fifth counter-argument. What it said in substance.—Something graver the objection tells us that presents to us the interval of Universe, creation of Minkowski, as the tomb of true time. Under the spatial dimensions it perishes drowned, forming with them a false four-dimensional Universe. If we listen to the voice of our own consciousness, we shall notice that it tells us deep within: you well know that the fourth dimension is an absurdity. What should be answered.—The brilliant polemicist Fr. Ibeas corroborates this argumentation with his fiery style. But the reflection of Schlick suffices to dispel the force of this argument. In introducing the time coordinate as a variable quantity into the group of spatial ones, one only wishes to facilitate mathematical formulation and calculation. 'It would be erroneous to wish to relate any metaphysical speculation with the fact of introducing into our problem the four-dimensional consideration.' That is the truth, neither more nor less. Sometimes Fr. Ibeas says he cites from memory; for scientific works one must not trust memory. He mentions, for example, to reject it, the famous phrase of Minkowski: 'The notions of space and of time vanish like shadows; only the union of the two concepts can tend to individuality'; thus Fr. Ibeas cites, but Minkowski did not say that, but rather the following: Von Stunde an sollen Raum für sich und Zeit für sich völlig zu Schatten herabsinken und nur noch eine Art Union der beiden soll Selbständigkeit bewahren. 'From now on, space by itself and time by itself pass into oblivion, and only a kind of union of both preserves independent existence.' As the readers see, there is considerable difference in the expressions, the second being a portico for the Universe of Minkowski, a portico and Universe that the eyes of the metaphysician regard with sympathy. As it is a great truth, the phrase of Schlick that Fr. Ibeas copies well: 'Real is only the synthesis, the unity of space, time and things; each of these elements, considered in itself, is an abstraction,' a phrase that would be better understood if the preceding and following words were not removed, and which in their ensemble contains a thought that is frankly Thomistic. With respect to the voice of consciousness, a psychological objection that Eddington poses to himself, we must transcribe the very answer the famous writer gives himself: 'I imagine that this voice must have resounded frequently in the history of physics. Is it, perchance, absurd to say that this solid table on which I am writing is a collection of electrons moving with prodigious velocities in empty spaces that relatively to the electronic dimensions are as great as those existing between the planets of the solar system? Is it absurd to say that the thin air tries to crush my body with a load of fourteen pounds per square inch?",
-   "en_state": "unchanged",
+   "es": "Respuesta. Esto no es objeción, es una filípica. Malos son los dos términos de la disyuntiva con que brinda el P. de Medio a la teoría relativista del <i>tiempo local</i>: la vulgaridad o la falsedad, ambas de gran <i>tamaño</i>. Los lectores que después de la exposición doctrinal hayan comprendido el significado del tiempo <i>local</i>, sonreirán ante el dilema. La prueba que insinúa el objetante en contra, demuestra que el tiempo de cada lugar de la tierra es diferente, aún comparándolo con un fenómeno común a todo el globo, como es su movimiento de rotación diurna. El problema del eclipse, que dicho sea de paso, es de <i>simultaneidad</i> mejor que de tiempo local, no lo resuelve así la astronomía, donde se va calculando con fórmulas bien precisas, conocidísimas de los técnicos, las curvas límites de visibilidad, las fases en un punto dado de la tierra, así como la hora exacta de su principio y fin. En cada punto de la tierra se observa el eclipse a <i>su hora</i>, como es natural que así suceda, sin que haya dos, a no ser que se hallen en el mismo meridiano y dentro de la zona, por supuesto, que puedan observarlo al mismo tiempo. Esto es de experiencia vulgar. Se confunde, hablando de otra suerte, el <i>tiempo</i> del eclipse, que en los espacios es un fenómeno sujeto a <i>tal tiempo</i>, según el movimiento del astro y del cono de sombra, y el <i>tiempo</i>, durante el cual se observa en la tierra que es diferente para cada punto del globo. Esos <i>despropósitos</i> quizá se refieran a cosas parecidas a las que escribió el insigne Echegaray en su crónica <i>El tiempo al revés</i><sup>141</sup>, donde tanto brilla la imaginación pintoresca del insigne literato. Y no son <i>despropósitos</i> los juegos chispeantes de una fantasía científica.",
+   "en": "Reply. This is not an objection; it is a philippic. Harsh are both horns of the dilemma that Fr. de Medio offers the relativistic theory of <i>local time</i>: platitude or falsehood, both on a grand <i>scale</i>. Readers who, after the doctrinal exposition, have understood the meaning of <i>local</i> time will smile at the dilemma. The proof that the objector hints at to the contrary actually demonstrates that the time of each place on earth is different, even when compared with a phenomenon common to the entire globe, such as its motion of diurnal rotation. The problem of the eclipse—which, by the way, is a problem of <i>simultaneity</i> rather than of local time—is not solved thus by astronomy, where one calculates with very precise formulae, well known to specialists, the bounding curves of visibility, the phases at a given point on earth, as well as the exact hour of its beginning and end. At each point on earth the eclipse is observed at <i>its own hour</i>, as is naturally the case, without there being two points—unless they lie on the same meridian and within the zone, of course—that can observe it at the same time. This is a matter of everyday experience. Otherwise one confuses the <i>time</i> of the eclipse, which in space is a phenomenon subject to <i>such a time</i> according to the motion of the heavenly body and the shadow cone, with the <i>time</i> during which it is observed on earth, which is different for every point of the globe. Those <i>absurdities</i> perhaps refer to things akin to what the distinguished Echegaray wrote in his chronicle <i>El tiempo al revés</i> [Time in Reverse]<sup>141</sup>, where the colorful imagination of the illustrious man of letters shines so brightly. And the sparkling flights of a scientific fantasy are not <i>absurdities</i>.",
+   "en_state": "retranslated",
    "todo": [
     {
      "op": "verify",
@@ -339,19 +1003,280 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated Respuesta paragraph on p. 116 from d10; kept printed 'aún comparándolo', italics, and <sup>141</sup>."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed p. 116."
+    }
+   ]
+  },
+  {
+   "id": "d10fn141",
+   "from": [
+    11
+   ],
+   "k": "fn",
+   "pg": "116",
+   "pg_was": "157",
+   "es": "141 Vid. J. Echegaray: <i>La ciencia popular</i>, p. 383 y siguientes.",
+   "en": "141 See J. Echegaray: <i>La ciencia popular</i> [Popular Science], pp. 383 ff.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Verified note 141 (printed p. 116, note 1) from d11; fixed pg from 157 to 116."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Kept Spanish title verbatim with bracketed English translation."
+    }
+   ]
+  },
+  {
+   "id": "d12h",
+   "from": [
+    12
+   ],
+   "k": "sh",
+   "pg": "116",
+   "pg_was": "116",
+   "es": "Quinto argumento contrario",
+   "en": "Fifth Contrary Argument",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated printed subheading on p. 116 from d12."
+    }
+   ]
+  },
+  {
+   "id": "d12a",
+   "from": [
+    12
+   ],
+   "k": "p",
+   "pg": "116",
+   "pg_was": "116",
+   "es": "Lo que decía en sustancia. Algo más grave nos dice la objeción que nos presenta al <i>intervalo de Universo</i>, creación de Minkowski, como la tumba del verdadero <i>tiempo</i>. Bajo las dimensiones espacialcs [<i>sic</i>; prob. espaciales] perece ahogado, formando con ellas un falso Universo tetradimensional. Si oímos la voz de nuestra misma conciencia, notaremos que nos dice allá dentro: «bien sabes que la cuarta dimensión es un desatino».",
+   "en": "What it said in substance. Something more serious is told us by the objection that presents Minkowski’s creation, the <i>interval of Universe</i>, as the tomb of true <i>time</i>. Beneath the spatial dimensions it perishes drowned, forming with them a false four-dimensional Universe. If we listen to the voice of our own consciousness, we shall notice it saying deep within us: “you well know that the fourth dimension is an absurdity.”",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated Lo que decía en sustancia paragraph on p. 116 from d12; restored italics."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Printed p. 116 reads 'espacialcs'; kept printed reading with [sic; prob. espaciales]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed p. 116."
+    }
+   ]
+  },
+  {
+   "id": "d12b",
+   "from": [
+    12
+   ],
+   "k": "p",
+   "pg": "116",
+   "pg_was": "116",
+   "es": "Lo que debe contestarse. El brillante polemista P. Ibeas corrobora esta argumentación con su fogoso estilo. Pero basta la reflexión de Schlick para desvanecer la fuerza de este argumento. Al introducir la coordenada <i>tiempo</i> como cantidad variable en el grupo de las espaciales, solamente se quiere facilitar la formulación matemática y el cálculo. «Sería erróneo querer relacionar alguna especulación metafísica con el hecho de introducir en nuestro problema la consideración cuatridimensional»<sup>142</sup>. Esa es la verdad, ni más ni menos. Alguna vez dice el Padre Ibeas que cita de <i>memoria</i>; para trabajos científicos no vale fiarse de la memoria. Menciona, por ejemplo, para rechazarla, la célebre frase de Minkowski: «Las nociones de espacio y de tiempo se desvanecen como sombras; sólo la unión de los dos conceptos puede tender a la individualidad»; así cita el P. Ibeas, pero no dijo eso Minkowski, sino lo siguiente: «Von Stunde an sollen Raum für sich und Zeit für sich völlig zu Schatten herabsinken und nur nocheine [<i>sic</i>; prob. noch eine] Art Union der beiden soll Selbständigkeit bewahren». «Desde ahora, el espacio por sí solo y el tiempo por sí solo pasan al olvido, y sólo una especie de unión de entrambos conservará existencia independiente». Como ven los lectores, hay bastante diferencia en las expresiones, siendo la segunda un pórtico para el Universo de Minkowski, pórtico y <i>Universo</i> que miran con simpatía los ojos del metafísico. Como es una gran verdad la frase de Schlick que copia bien el P. Ibeas: «<i>Real</i> es solamente la síntesis, la unidad de espacio, tiempo y cosas; cada uno de estos elementos, considerado en sí, es una abstracción», frase que se entendería mejor si no se le quitase la anterior y la que sigue a esas palabras, y que en su conjunto contiene un pensamiento francamente tomista<sup>143</sup>.",
+   "en": "What must be answered. The brilliant polemicist Fr. Ibeas reinforces this argumentation with his fiery style. Yet Schlick’s reflection suffices to dissolve the force of this argument. In introducing the <i>time</i> coordinate as a variable quantity into the group of spatial ones, one seeks only to facilitate mathematical formulation and calculation. “It would be erroneous to wish to link any metaphysical speculation with the fact of introducing the four-dimensional consideration into our problem”<sup>142</sup>. That is the truth, neither more nor less. At times Father Ibeas says that he cites from <i>memory</i>; in scientific works it will not do to rely on memory. He mentions, for instance, in order to reject it, Minkowski’s celebrated sentence: “The notions of space and of time vanish like shadows; only the union of the two concepts can tend toward individuality”; thus cites Fr. Ibeas, yet Minkowski did not say that, but rather the following: “Von Stunde an sollen Raum für sich und Zeit für sich völlig zu Schatten herabsinken und nur nocheine [<i>sic</i>; prob. noch eine] Art Union der beiden soll Selbständigkeit bewahren.” “Henceforth space by itself and time by itself pass into oblivion, and only a kind of union of the two will preserve an independent existence.” As readers see, there is a considerable difference in the expressions, the second being a portal to Minkowski’s Universe—a portal and a <i>Universe</i> that the eyes of the metaphysician regard with sympathy. Just as Schlick’s sentence, which Fr. Ibeas copies accurately, is a great truth: “<i>Real</i> is only the synthesis, the unity of space, time, and things; each of these elements, considered in itself, is an abstraction”—a sentence that would be better understood if the sentence before it and the one following those words were not removed, and which as a whole contains a frankly Thomistic thought<sup>143</sup>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated Lo que debe contestarse paragraph spanning pp. 116-117 from d12; kept German verbatim and standardized <sup>142</sup>, <sup>143</sup>."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Printed p. 117 reads 'nocheine' (run together); kept printed reading with [sic; prob. noch eine]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed pp. 116-117, keeping Minkowski's German verbatim."
+    }
+   ]
+  },
+  {
+   "id": "d12fn142",
+   "from": [
+    12
+   ],
+   "k": "fn",
+   "pg": "116",
+   "pg_was": "116",
+   "es": "142 Schlick: <i>Teoría de la Relatividad.—Espacio y tiempo en la Física actual</i>, pág. 71.",
+   "en": "142 Schlick: <i>Teoría de la Relatividad.—Espacio y tiempo en la Física actual</i> [Theory of Relativity.—Space and Time in Contemporary Physics], p. 71.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Extracted note 142 (printed p. 116, note 2) embedded in d12 into its own fn item."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Kept Spanish title verbatim with bracketed English translation."
+    }
+   ]
+  },
+  {
+   "id": "d12fn143",
+   "from": [
+    12
+   ],
+   "k": "fn",
+   "pg": "117",
+   "pg_was": "116",
+   "es": "143 Idem, <i>Ibidem</i>, cap. V, p. 54.",
+   "en": "143 Idem, <i>Ibidem</i>, ch. V, p. 54.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Extracted note 143 (printed p. 117, note 1) embedded in d12 into its own fn item."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Kept Latin verbatim."
+    }
+   ]
   },
   {
    "id": "d13",
    "from": [
-    14
+    12,
+    13
    ],
    "k": "p",
    "pg": "117",
-   "pg_was": "158",
-   "es": "¿Es un desatino decir que el enjambre de estrellas que en este momento veo a través del telescopio, es un resplandor de una época que pasó hace 50.000 años? No nos dejemos seducir por esa voz. Está desacreditada»144 .",
-   "en": "Is it absurd to say that the swarm of stars that at this moment I see through the telescope is a glimmer from an epoch that passed 50,000 years ago? Let us not be seduced by that voice. It is discredited.'",
-   "en_state": "unchanged",
+   "pg_was": "117",
+   "es": "Respecto de la voz de la conciencia, objeción psicológica que se plantea Eddington, hemos de trascribir la propia respuesta que se da el famoso escritor: «Imagino que esta voz habrá resonado frecuentemente en la historia de la física. ¿Es, por ventura, desatino decir que esta mesa sólida en que estoy escribiendo es una colección de electrones que se menean con velocidades prodigiosas en espacios vacíos que relativamente a las dimensiones electrónicas son tan grandes como los que existen entre los planetas del sistema solar? ¿Es un desatino decir que el aire sutil intenta aplastar mi cuerpo con una carga de catorce libras por pulgada cuadrada? ¿Es un desatino decir que el enjambre de estrellas que en este momento veo a través del telescopio, es un resplandor de una época que pasó hace 50.000 años? No nos dejemos seducir por esa voz. Está desacreditada»<sup>144</sup>.",
+   "en": "Regarding the voice of consciousness, a psychological objection that Eddington raises for himself, we must transcribe the famous writer’s own reply: “I imagine that this voice must have sounded frequently in the history of physics. Is it perchance an absurdity to say that this solid table on which I am writing is a collection of electrons moving about with prodigious speeds in empty spaces which, relative to electronic dimensions, are as vast as those between the planets of the solar system? Is it an absurdity to say that the subtle air is trying to crush my body with a load of fourteen pounds per square inch? Is it an absurdity to say that the cluster of stars I see at this moment through the telescope is a glow from an era that passed 50,000 years ago? Let us not allow ourselves to be seduced by that voice. It is discredited”<sup>144</sup>.",
+   "en_state": "retranslated",
    "todo": [
     {
      "op": "verify",
@@ -364,39 +1289,107 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Reunited printed paragraph 2 on p. 117 split across d12 and d13; kept printed 'trascribir' and standardized <sup>144</sup>."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated reunited paragraph afresh from printed p. 117."
+    }
+   ]
+  },
+  {
+   "id": "d13fn144",
+   "from": [
+    16
+   ],
+   "k": "fn",
+   "pg": "117",
+   "pg_was": "117",
+   "es": "144 Eddington: <i>Espacio, Tiempo y Gravitación</i> (Traduc. Plans y Freire), Calpe, 1922, páginas 85-86.",
+   "en": "144 Eddington: <i>Espacio, Tiempo y Gravitación</i> [Space, Time and Gravitation] (trans. Plans y Freire), Calpe, 1922, pp. 85–86.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Verified note 144 (printed p. 117, note 2) from d16: restored printed 'Plans y Freire' and '1922' (was 'Freyre' and '1923')."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Kept Spanish title verbatim with bracketed English translation."
+    }
+   ]
   },
   {
    "id": "d14",
    "from": [
-    15
+    14
    ],
    "k": "sh",
-   "pg": "158",
-   "pg_was": null,
+   "pg": "117",
+   "pg_was": "158",
    "es": "Sexta objeción desvanecida",
-   "en": "Sixth objection dispelled",
-   "en_state": "unchanged",
+   "en": "Sixth Objection Dispelled",
+   "en_state": "retranslated",
    "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
     {
      "op": "certify",
      "who": "claude",
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Verified subheading on printed p. 117; fixed pg from 158 to 117."
+    }
+   ]
   },
   {
-   "id": "d15",
+   "id": "d15a",
    "from": [
-    16
+    15
    ],
    "k": "p",
    "pg": "117",
-   "pg_was": "158",
-   "es": "Recuerdo sintético de ella.—Si se admite el axioma de las teorías relativistas referente a los relojes, o sea, que éstos señalan con más lentitud las horas cuando están en movimiento que cuando están en reposo, resultará que como un observador del sistema móvil puede suponerse en movimiento o en reposo, sus relojes marcharán más deprisa y más despacio; y si en un mismo sistema hay más de un observador, podrán considerarse los unos moviéndose y los otros en reposo, en cuyo caso los relojes se adelantarán y retrasarán al mismo tiempo. Respuesta.—Esta objeción, que pudiera llamarse la contradicción de los relojes, tiene más de aparato que de fondo. En muy pocas palabras contestaremos, según la doctrina expuesta, que la frase axiomática «los relojes en movimiento marchan más lentamente que en reposo» debe entenderse en su justo valor. Por de pronto, hay el hecho de que si el sistema K ′ está en movimiento, no está en reposo, lo cual no depende de la voluntad del observador. Si los observadores O1 y O2 van en un vagón del tren, aunque se imaginen que están parados, andan, se mueven cuando se mueve el tren. Decir que es potestativo considerar el sistema K en movimiento o en reposo, es decir, que tanto los observadores de K como los de K ′ , han de hacer las mismas correcciones y utilizar las mismas fórmulas en sus cálculos, variando el signo cuando sea menester. Pero si hay una causa que ponga al sistema K en movimiento, entonces todos los observadores lo están. Además, debe compararse el reloj de K ′ con el reloj de K, no sólo en un momento, sino en diferentes instantes, a lo largo de un intervalo. Y entonces se verifica teóricamente la variación, aunque prácticamente no pueda comprobarse por la enorme lentitud de los movimientos con relación al de la luz. Concluyamos, pues; que todos los relojes de K están regulados de la misma manera con relación a los observadores de K, y todos los de K ′ están en iguales condiciones con relación a los observadores inquilinos de K ′ . Estos miran a los relojes de K, como los de K miran a sus propios relojes, y al calcular su tiempo, para los de K es más rápido el de K ′ inmóvil, y para los de K ′ es más lento el de K móvil.",
-   "en": "Synthetic recollection of it.—If the axiom of the relativistic theories concerning clocks is admitted, namely that these indicate the hours more slowly when they are in motion than when they are at rest, it will turn out that since an observer of the mobile system can be supposed in motion or at rest, his clocks will run faster and slower; and if in the same system there is more than one observer, some can be considered moving and the others at rest, in which case the clocks will advance and fall behind at the same time. Response.—This objection, which could be called the contradiction of the clocks, has more of show than of substance. In very few words we shall reply, according to the doctrine expounded, that the axiomatic phrase 'clocks in motion run more slowly than at rest' must be understood in its just value. To begin with, there is the fact that if system K' is in motion, it is not at rest, which does not depend on the observer's will. If observers O1 and O2 are in a railway carriage, even though they imagine they are stopped, they move, they are in motion when the train moves. To say that it is optional to consider system K in motion or at rest is to say that the observers of K as well as those of K' must make the same corrections and use the same formulae in their calculations, changing the sign when necessary. But if there is a cause that sets system K in motion, then all the observers are in motion. Moreover, the clock of K' must be compared with the clock of K, not only at one moment, but at different instants, throughout an interval. And then the variation is verified theoretically, although practically it cannot be verified because of the enormous slowness of the movements in relation to that of light. Let us conclude, then; that all the clocks of K are regulated in the same manner with respect to the observers of K, and all those of K' are in equal conditions with respect to the tenant observers of K'. The latter look at the clocks of K, as those of K look at their own clocks, and when calculating their time, for those of K the time of immobile K' is faster, and for those of K' the time of mobile K is slower.",
-   "en_state": "unchanged",
+   "pg_was": "117",
+   "es": "Recuerdo sintético de ella.—Si se admite el axioma de las teorías relativistas referente a los relojes, o sea, que éstos señalan con más lentitud las horas cuando están en movimiento que cuando están en reposo, resultará que como un observador del sistema móvil puede suponerse en movimiento o en reposo, sus relojes marcharán más deprisa y más despacio; y si en un mismo sistema hay más de un observador, podrán considerarse los unos moviéndose y los otros en reposo, en cuyo caso los relojes se adelantarán y retrasarán al mismo tiempo.",
+   "en": "Synthetic summary of it.—If one admits the axiom of the relativistic theories concerning clocks—namely, that they mark the hours more slowly when in motion than when at rest—it will follow that since an observer of the moving system may suppose himself in motion or at rest, his clocks will run both faster and slower; and if in one and the same system there is more than one observer, some may consider themselves moving and others at rest, in which case the clocks will run fast and slow at the same time.",
+   "en_state": "retranslated",
    "todo": [
     {
      "op": "verify",
@@ -409,19 +1402,74 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Verified printed paragraph 3 on p. 117 from d15."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed p. 117."
+    }
+   ]
   },
   {
-   "id": "d16",
+   "id": "d15b",
+   "from": [
+    15
+   ],
+   "k": "p",
+   "pg": "118",
+   "pg_was": "117",
+   "es": "Respuesta. Esta objeción, que pudiera llamarse «la contradicción de los relojes», tiene más de aparato que de fondo. En muy pocas palabras contestaremos, según la doctrina expuesta, que la frase axiomática «los relojes en movimiento marchan más lentamente que en reposo» debe entenderse en su justo valor. Por de pronto, hay el hecho de que si el sistema <i>K’</i> está en movimiento, no está en reposo, lo cual no depende de la voluntad del observador. Si los observadores $O_1$ y $O_2$ van en un vagón del tren, aunque se imaginen que están parados, <i>andan</i>, se mueven cuando se mueve el tren. Decir que es potestativo considerar el sistema <i>K’</i> en movimiento o en reposo, es decir, que tanto los observadores de <i>K</i> como los de <i>K’</i>, han de hacer las mismas correcciones y utilizar las mismas fórmulas en sus cálculos, variando el signo cuando sea menester. Pero si hay una causa que ponga al sistema <i>K’</i> en movimiento, entonces todos los observadores lo están. Además, debe compararse el reloj de <i>K’</i> con el reloj de <i>K</i>, no sólo en un momento, sino en diferentes instantes, a lo largo de un intervalo. Y entonces se verifica teóricamente la variación, aunque prácticamente no pueda comprobarse por la enorme lentitud de los movimientos con relación al de la luz. Concluyamos, pues; que todos los relojes de <i>K</i> están regulados de la misma manera con relación a los observadores de <i>K</i>, y todos los de <i>K’</i> están en iguales condiciones con relación a los observadores inquilinos de <i>K’</i>. Estos miran a los relojes de <i>K’</i>, como los de <i>K</i> miran a sus propios relojes, y al calcular <i>su tiempo</i>, para los de <i>K’</i> es más rápido el de <i>K</i> inmóvil, y para los de <i>K</i> es más lento el de <i>K’</i> móvil.",
+   "en": "Reply. This objection, which might be called “the contradiction of the clocks,” has more show than substance. In very few words we shall answer, in accordance with the doctrine set forth, that the axiomatic phrase “clocks in motion run more slowly than at rest” must be understood at its proper value. To begin with, there is the fact that if system <i>K’</i> is in motion, it is not at rest, which does not depend on the observer’s will. If observers $O_1$ and $O_2$ ride in a railway carriage, even if they imagine they are standing still, they <i>are moving</i>—they move when the train moves. To say that it is optional to regard system <i>K’</i> as in motion or at rest means that both the observers of <i>K</i> and those of <i>K’</i> must make the same corrections and use the same formulae in their calculations, changing the sign where necessary. Yet if there is a cause that sets system <i>K’</i> in motion, then all the observers in it are in motion. Moreover, the clock of <i>K’</i> must be compared with the clock of <i>K</i> not only at a single moment, but at different instants over an interval. And then the variation is verified theoretically, even though practically it cannot be observed owing to the immense slowness of motions in comparison with that of light. Let us conclude, then, that all the clocks of <i>K</i> are regulated in the same way relative to the observers of <i>K</i>, and all those of <i>K’</i> are on equal footing relative to the observers residing in <i>K’</i>. The latter view the clocks of <i>K’</i> just as those of <i>K</i> view their own clocks; and in calculating <i>their time</i>, for those in <i>K’</i> the clock of motionless <i>K</i> runs faster, and for those in <i>K</i> the clock of moving <i>K’</i> runs slower.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated Respuesta paragraph on p. 118 from d15; restored italics and MathJax symbols O_1, O_2."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed p. 118."
+    }
+   ]
+  },
+  {
+   "id": "d17h",
    "from": [
     17
    ],
-   "k": "fn",
-   "pg": "117",
-   "pg_was": "159",
-   "es": "144 Eddington: Espacio, Tiempo y Gravitación (Traduc. Plans y Freyre), Calpe, 1923, páginas 85–86.",
-   "en": "144 Eddington: Space, Time and Gravitation (Trans. Plans and Freyre), Calpe, 1923, pp. 85–86.",
-   "en_state": "unchanged",
+   "k": "sh",
+   "pg": "118",
+   "pg_was": "118",
+   "es": "Séptimo argumento de los contrarios",
+   "en": "Seventh Argument of the Opponents",
+   "en_state": "retranslated",
    "todo": [
     {
      "op": "verify",
@@ -434,44 +1482,187 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated printed subheading on p. 118 from d17."
+    }
+   ]
   },
   {
-   "id": "d17",
+   "id": "d17a",
+   "from": [
+    17
+   ],
+   "k": "p",
+   "pg": "118",
+   "pg_was": "118",
+   "es": "Exposición resumida. Si se admite la teoría relativista del tiempo, incurren los hombres en fragante contradicción, porque un observador en reposo no [<i>sic</i>; prob. omitir 'no'] podrá decir que dos fenómenos, el <i>A</i> y el <i>A’</i>, son simultáneos, porque ve que se realizan en el mismo instante de tiempo, mientras otro observador en movimiento afirma que los mismos acontecimientos <i>A</i> y <i>A’</i> no son simultáneos. El mismo Einstein lo dice paladinamente: «Acontecimientos simultáneos para un observador en movimiento, no lo son para un observador en reposo». Esta doctrina tergiversa la lógica y entroniza la contradicción y la paradoja.",
+   "en": "Brief exposition. If the relativistic theory of time is admitted, men fall into flagrant contradiction, because an observer at rest will be able to say that two phenomena, <i>A</i> and <i>A’</i>, are simultaneous—since he sees them occur at the same instant of time—while another observer in motion affirms that the same events <i>A</i> and <i>A’</i> are not simultaneous. Einstein himself states it openly: “Events simultaneous for an observer in motion are not so for an observer at rest.” This doctrine perverts logic and enthrones contradiction and paradox.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated Exposición resumida paragraph on p. 118 from d17; kept printed 'fragante' and italics."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Printed p. 118 reads 'en reposo no podrá decir' (stray 'no' reversing the sense); kept printed reading with [sic; prob. omitir 'no']."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed p. 118 according to intended sense."
+    }
+   ]
+  },
+  {
+   "id": "d17b",
+   "from": [
+    17
+   ],
+   "k": "p",
+   "pg": "118",
+   "pg_was": "118",
+   "es": "Respuesta. No hay contradicción ninguna entre las afirmaciones del observador <i>quieto</i> y las del observador <i>móvil</i>. Las palabras subrayadas lo explican todo. Si aún faltase algo de la exposición doctrinal, ampliamente desarrollada, diríamos que nada tiene de particular el hecho en que se apoya la objeción. Si ambos observadores hablasen de un fenómeno <i>absoluto</i> y afirmase el uno lo que niega el otro, pero refiriéndose (recalquemos el concepto) al <i>mismo</i> asunto en el <i>mismo</i> sentido y bajo <i>idéntico</i> aspecto, habría contradicción entre sus dichos. Pero ni hablan de fenómenos absolutos, ni por tanto se refieren al mismo sentido y al mismo aspecto. Para un habitante de Valparaíso, está Callao al Norte; para un panameño, está al Sur. Cuando es verano en España, es invierno en Buenos Aires, etc. Nuestra vida está llena de esta clase de fenómenos, prescindiendo del relativismo, inherentes a la persona: estar a derecha o izquierda, delante o detrás, arriba o abajo, etc., por eso diciendo cosas opuestas tienen razón los dos: el chileno y el panameño, el español y el argentino. Análogamente tienen razón los dos observadores de Einstein, uno <i>quieto</i> y otro <i>móvil</i>, aún permaneciendo idénticas las otras condiciones. Entre ellos no existe esa <i>oposición absoluta de afirmación y negación</i> que forma la característica de las oposiciones contradictorias, según el Angélico Doctor<sup>145</sup>.",
+   "en": "Reply. There is no contradiction whatever between the assertions of the <i>stationary</i> observer and those of the <i>moving</i> observer. The italicized words explain everything. If anything were still lacking from our amply developed doctrinal exposition, we would say that there is nothing unusual in the fact upon which the objection rests. If both observers were speaking of an <i>absolute</i> phenomenon and the one affirmed what the other denied—referring (let us stress the concept) to the <i>same</i> subject in the <i>same</i> sense and under the <i>identical</i> aspect—there would be a contradiction between their statements. Yet they neither speak of absolute phenomena nor, consequently, refer to the same sense and the same aspect. For an inhabitant of Valparaíso, Callao lies to the North; for a Panamanian, it lies to the South. When it is summer in Spain, it is winter in Buenos Aires, etc. Our life is full of this kind of phenomenon, quite apart from relativism, inherent in the person: being to the right or to the left, in front or behind, above or below, etc.; therefore, in saying opposite things, both are right—the Chilean and the Panamanian, the Spaniard and the Argentine. Analogously, both of Einstein’s observers are right, the one <i>stationary</i> and the other <i>moving</i>, even while all other conditions remain identical. Between them there does not exist that <i>absolute opposition of affirmation and negation</i> which forms the hallmark of contradictory oppositions, according to the Angelic Doctor<sup>145</sup>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated Respuesta paragraph spanning pp. 118-119 from d17; kept printed 'aún permaneciendo', italics, and <sup>145</sup>."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed pp. 118-119."
+    }
+   ]
+  },
+  {
+   "id": "d17fn145",
+   "from": [
+    18,
+    19
+   ],
+   "k": "fn",
+   "pg": "119",
+   "pg_was": "160",
+   "es": "145 Santo Tomás: «Contradictio est absoluta oppositio affirmationis et negationis». <i>In I Peryherm.</i>, lect. IX, n. 7 (E. L.).",
+   "en": "145 Saint Thomas: “Contradictio est absoluta oppositio affirmationis et negationis.” <i>In I Peryherm.</i> [Commentary on Book I of On Interpretation], lect. IX, no. 7 (Leonine ed.).",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "United note 145 (printed p. 119, note 1) split across d18 and d19 into its own fn item; fixed pg from 160 to 119."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Kept Latin verbatim; added bracketed English translation after Latin title."
+    }
+   ]
+  },
+  {
+   "id": "d18h",
+   "from": [
+    18
+   ],
+   "k": "sh",
+   "pg": "119",
+   "pg_was": "119",
+   "es": "Argumentos del ataque a fondo del profesor Maritain",
+   "en": "Arguments of Professor Maritain’s Full-Scale Attack",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated printed subheading on p. 119 from d18."
+    }
+   ]
+  },
+  {
+   "id": "d18a",
    "from": [
     18
    ],
    "k": "p",
-   "pg": "118",
-   "pg_was": "160",
-   "es": "Séptimo argumento de los contrarios Exposición resumida.—Si se admite la teoría relativista del tiempo, incurren los hombres en fragante contradicción, porque un observador en reposo no podrá decir que dos fenómenos, el A y el A′ , son simultáneos, porque ve que se realizan en el mismo instante de tiempo, mientras otro observador en movimiento afirma que los mismos acontecimientos A y A′ no son simultáneos. El mismo Einstein lo dice paladinamente: «Acontecimientos simultáneos para un observador en movimien-to, no lo son para un observador en reposo». Esta doctrina tergiversa la lógica y entroniza la contradicción y la paradoja. Respuesta.—No hay contradicción ninguna entre las afirmaciones del observador quieto y las del observador móvil. Las palabras subrayadas lo explican todo. Si aún faltase algo de la exposición doctrinal, ampliamente desarrollada, diríamos que nada tiene de particular el hecho en que se apoya la objeción. Si ambos observadores hablasen de un fenómeno absoluto y afirmase el uno lo que niega el otro, pero refiriéndose (recalquemos el concepto) al mismo asunto en el mismo sentido y bajo idéntico aspecto, habría contradicción entre sus dichos. Pero ni hablan de fenómenos absolutos, ni por tanto se refieren al mismo sentido y al mismo aspecto. Para un habitante de Valparaíso, está Callao al Norte; para un panameño, está al Sur. Cuando es verano en España, es invierno en Buenos Aires, etc. Nuestra vida está llena de esta clase de fenómenos, prescindiendo del relativismo, inherentes a la persona: estar a derecha o izquierda, delante o detrás, arriba o abajo, etc., por eso diciendo cosas opuestas tienen razón los dos: el chileno y el panameño, el español y el argentino. Análogamente tienen razón los dos observadores de Einstein, uno quieto y otro móvil, aún permaneciendo idénticas las otras condiciones. Entre ellos no existe esa oposición absoluta de afirmación y negación que forma la característica de las oposiciones contradictorias, según el Angélico Doctor145 .",
-   "en": "Seventh argument of the opponents. Summarised exposition.—If the relativistic theory of time is admitted, men incur a flagrant contradiction, because an observer at rest cannot say that two phenomena, A and A', are simultaneous, because he sees that they occur at the same instant of time, while another observer in motion affirms that the same events A and A' are not simultaneous. Einstein himself says plainly: 'Events simultaneous for an observer in motion are not so for an observer at rest.' This doctrine distorts logic and enthrones contradiction and paradox. Response.—There is no contradiction whatsoever between the affirmations of the quiet observer and those of the mobile observer. The underlined words explain everything. If something were still lacking from the doctrinal exposition, amply developed, we would say that there is nothing remarkable about the fact on which the objection rests. If both observers spoke of an absolute phenomenon and the one affirmed what the other denied, but referring (let us stress the concept) to the same matter in the same sense and under an identical aspect, there would be contradiction between their statements. But they do not speak of absolute phenomena, nor therefore do they refer to the same sense and the same aspect. For an inhabitant of Valparaíso, Callao is to the North; for a Panamanian, it is to the South. When it is summer in Spain, it is winter in Buenos Aires, etc. Our life is full of this kind of phenomena, apart from relativism, inherent to the person: being to the right or left, in front or behind, above or below, etc., and for this reason, saying opposite things, both are right: the Chilean and the Panamanian, the Spaniard and the Argentine. Analogously, the two observers of Einstein are right, one at rest and the other in motion, even with the other conditions remaining identical. Between them there does not exist that absolute opposition of affirmation and negation that constitutes the characteristic of contradictory oppositions, according to the Angelic Doctor.",
-   "en_state": "unchanged",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
-   "done": []
-  },
-  {
-   "id": "d18",
-   "from": [
-    19
-   ],
-   "k": "p",
    "pg": "119",
-   "pg_was": "160",
-   "es": "Argumentos del ataque a fondo del profesor Maritain Ya están contestados implícitamente los reparos opuestos por el ilustre profesor tomista de París, el Sr. Maritain a las doctrinas relativistas acerca del tiempo. Bien miradas las cosas, son dichos reparos consecuencia de la animosidad con que trata al profesor Einstein el profesor Maritain, según hemos notado en varias ocasiones. Al Sr. Maritain le desgobierna la antipatía que tiene a los físicos con pujos de filósofos. No los puede atravesar. . . Respondamos a la objeción, diciendo que en lo que menos piensa Einstein es en sustituir la noción de simultaneidad, que tenemos por 145 Santo Tomás: «Contradictio est absoluta oppositio affirmationis et negationis».",
-   "en": "Arguments of the full-scale attack of Professor Maritain. Already implicitly answered are the objections opposed by the illustrious Thomistic professor of Paris, Mr. Maritain, to the relativistic doctrines about time. Well considered, the said objections are a consequence of the animosity with which Professor Maritain treats Professor Einstein, as we have noted on various occasions. Mr. Maritain is unsettled by the antipathy he has toward physicists with metaphysical pretensions. He cannot stomach them. . . Let us respond to the objection, saying that the last thing Einstein is thinking of is substituting the notion of simultaneity, which we have through",
-   "en_state": "unchanged",
+   "pg_was": "119",
+   "es": "Ya están contestados implícitamente los reparos opuestos por el ilustre profesor tomista de París, el Sr. Maritain a las doctrinas relativistas acerca del tiempo. Bien miradas las cosas, son dichos reparos consecuencia de la animosidad con que trata al profesor Einstein el profesor Maritain, según hemos notado en varias ocasiones. Al Sr. Maritain le desgobierna la antipatía que tiene a los físicos con pujos de filósofos. No los puede atravesar...",
+   "en": "The objections raised by the illustrious Thomist professor of Paris, M. Maritain, against the relativistic doctrines concerning time have already been answered implicitly. Looking closely at things, those objections are a consequence of the animosity with which Professor Maritain treats Professor Einstein, as we have noted on several occasions. M. Maritain is carried away by his antipathy toward physicists with pretensions to being philosophers. He cannot abide them...",
+   "en_state": "retranslated",
    "todo": [
     {
      "op": "verify",
@@ -484,45 +1675,36 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
-  },
-  {
-   "id": "d19",
-   "from": [
-    20
-   ],
-   "k": "fn",
-   "pg": "160",
-   "pg_was": null,
-   "es": "In I Peryherm., lect. IX, n. 7 (E. L.)",
-   "en": "In I Peryherm., lect. IX, n. 7 (E. L.).",
-   "en_state": "unchanged",
-   "todo": [
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
-   "done": []
-  },
-  {
-   "id": "d20",
-   "from": [
-    21
-   ],
-   "k": "p",
-   "pg": "161",
-   "pg_was": null,
-   "es": "sentido común, por la definición métrica que sirve para comprobar la simultaneidad, real o aparente, de dos fenómenos en puntos distantes del espacio. Sólo trata de afinar esa idea, vaga e imprecisa, que de la simultaneidad tiene el vulgo. Sólo trata de llegar a la conclusión recogida por el propio Maritain: «Acontecimientos simultáneos con relación a la vía férrea no lo son ya con relación al tren que se mueve, e inversamente. Y por ello, cada sistema de coordenadas tiene su tiempo propio» (Maritain, ob. cit., p. 212). Cuando el insigne filósofo tomista dice Tenons ce raisonnement pour correct, hace una noble confesión con la cual pone su visto bueno a la simultaneidad de Einstein. Lo demás son divagaciones de un metafísico, que cree amenazadas las conquistas seculares del sentido común. Para luchar contra los relativistas, pone Maritain en ellos siniestras intenciones y predilección por las apariencias kantianas (predilección muy explicable, pues los hace resobrinos de Kant a los relativistas); y todo ello admitido plus ou moins consciemment, frase con la cual quiere Maritain cohonestar sus juicios algo injustos en el fondo y poco delicados en la forma. Tan de sentido común es la idea de simultaneidad como la de medida. Cuando se dice a las gentes del pueblo que son simultáneos el relámpago y el trueno, no se lo quieren creer, porque ven el relámpago ANTES de que oigan el trueno. Pero cuando ven a un leñador cortar el tronco de un árbol con el hacha, y ven que da el golpe y TARDAN en oírlo, ya van comprendiendo que se ve ANTES que se oye. Si entonces se les explica que la luz se propaga con mayor velocidad que el sonido, caen en la cuenta de que pueden ser simultáneos en realidad, aunque no lo sean para nosotros; y corrigen el concepto de simultaneidad de sentido común, por medio del concepto de medida, que es también de sentido común. A veces se me ocurre que es muy fácil y cómodo apelar siempre al sentido común y acudir a la filosofía del ser para evitar dificultades que hieren; como se meten precipitadamente en los chiqueros cuando un toro salta la valla y va por el callejón. Y también se me ocurre, no precisamente ahora, la frase que atribuyen al gran Aparisi: «el sentido común, es lo menos común». Contestemos, para terminar, dejando las metáforas y usando términos de Escuela: Concedo totum et nego consequentiam; pues entre antecedentes y consiguientes se esconde una falacia de mala sangre.",
-   "en": "common sense, with the metric definition that serves to verify the simultaneity, real or apparent, of two phenomena at distant points in space. He only tries to refine that vague and imprecise idea that the common people have of simultaneity. He only tries to arrive at the conclusion gathered by Maritain himself: 'Events simultaneous with respect to the railway are no longer so with respect to the moving train, and inversely. And for this reason, each system of coordinates has its own time' (Maritain, op. cit., p. 212). When the illustrious Thomistic philosopher says Tenons ce raisonnement pour correct, he makes a noble confession with which he puts his seal of approval on Einstein's simultaneity. The rest are divagations of a metaphysician who believes the secular conquests of common sense to be threatened. To fight against the relativists, Maritain attributes to them sinister intentions and a predilection for Kantian appearances (a very explicable predilection, for he makes the relativists great-great-nephews of Kant); and all this admitted plus ou moins consciemment, a phrase with which Maritain wishes to justify his judgments, somewhat unjust in substance and lacking in delicacy in form. Just as much of common sense is the idea of simultaneity as that of measure. When people of the village are told that lightning and thunder are simultaneous, they do not want to believe it, because they see the lightning BEFORE they hear the thunder. But when they see a woodcutter cutting the trunk of a tree with an axe, and see that he strikes the blow and DELAY in hearing it, they begin to understand that one sees BEFORE one hears. If then they are explained that light propagates with greater velocity than sound, they realise that they can be simultaneous in reality, even though they are not so for us; and they correct the common-sense concept of simultaneity by means of the concept of measure, which is also of common sense. Sometimes it occurs to me that it is very easy and comfortable to always appeal to common sense and resort to the philosophy of being to avoid difficulties that wound; as they rush precipitately into the pens when a bull jumps the barrier and goes through the alley. And it also occurs to me, not precisely now, the phrase attributed to the great Aparisi: 'common sense is the least common thing.' Let us respond, to conclude, leaving metaphors and using School terms: Concedo totum et nego consequentiam; for between antecedents and consequents a malicious fallacy lies hidden.",
-   "en_state": "unchanged",
-   "todo": [
+   "done": [
     {
      "op": "check_by_eye",
      "who": "agent",
-     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated printed paragraph 1 under subheading on p. 119 from d18."
     },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed p. 119."
+    }
+   ]
+  },
+  {
+   "id": "d20a",
+   "from": [
+    18,
+    20
+   ],
+   "k": "p",
+   "pg": "119",
+   "pg_was": "119",
+   "es": "Respondamos a la objeción, diciendo que en lo que menos piensa Einstein es en sustituir la noción de simultaneidad, que tenemos por sentido común, por la definición métrica que sirve para comprobar la simultaneidad, real o aparente, de dos fenómenos en puntos distantes del espacio. Sólo trata de afinar esa idea, vaga e imprecisa, que de la simultaneidad tiene el vulgo. Sólo trata de llegar a la conclusión recogida por el propio Maritain: <i>Acontecimientos simultáneos con relación a la vía férrea no lo son ya con relación al tren que se mueve, e inversamente</i>. Y por ello, cada sistema de coordenadas tiene su tiempo <i>propio</i> (Maritain, ob. cit., p. 212). Cuando el insigne filósofo tomista dice «Tenons ce raisonnement pour correct», hace una noble confesión con la cual pone su <i>visto bueno</i> a la simultaneiaad [<i>sic</i>; prob. simultaneidad] de Einstein. Lo demás son divagaciones de un metafísico, que cree amenazadas las conquistas seculares del sentido común. Para luchar contra los relativistas, pone Maritain en ellos siniestras intenciones y predilección por las apariencias kantianas (predilección muy explicable, pues los hace <i>resobrinos</i> de Kant a los relativistas); y todo ello admitido <i>plus ou moins consciemment</i>, frase con la cual quiere Maritain cohonestar sus juicios algo injustos en el fondo y poco delicados en la forma.",
+   "en": "Let us reply to the objection by saying that the last thing Einstein intends is to replace the notion of simultaneity that we hold by common sense with the metric definition serving to verify the simultaneity, real or apparent, of two phenomena at distant points in space. He seeks only to sharpen that vague and imprecise idea of simultaneity held by the public. He seeks only to arrive at the conclusion cited by Maritain himself: <i>Events simultaneous with respect to the railway track are no longer so with respect to the moving train, and conversely</i>. And therefore each coordinate system has its own <i>proper</i> time (Maritain, op. cit., p. 212). When the distinguished Thomist philosopher says “Tenons ce raisonnement pour correct,” he makes a noble confession by which he puts his <i>stamp of approval</i> upon Einstein’s simultaneity. The rest are digressions of a metaphysician who believes the age-old conquests of common sense to be threatened. In order to fight the relativists, Maritain imputes to them sinister intentions and a predilection for Kantian appearances (a very understandable predilection, since he makes the relativists <i>great-nephews</i> of Kant); and all of this admitted <i>plus ou moins consciemment</i>, a phrase with which Maritain tries to justify his judgments, somewhat unfair in substance and scarcely delicate in form.",
+   "en_state": "retranslated",
+   "todo": [
     {
      "op": "verify",
      "who": "local",
@@ -534,46 +1716,82 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Reunited printed paragraph 2 on p. 119 split across d18 and d20; fixed pg to 119, kept French verbatim and italics.",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Printed p. 119 reads 'simultaneiaad'; kept printed reading with [sic; prob. simultaneidad]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated reunited paragraph afresh from printed p. 119."
+    }
+   ]
   },
   {
-   "id": "d21",
+   "id": "d20b",
    "from": [
-    22
+    20
    ],
-   "k": "h",
-   "pg": "161",
-   "pg_was": null,
-   "es": "* *       *",
-   "en": "* *       *",
-   "en_state": "unchanged",
+   "k": "p",
+   "pg": "119",
+   "pg_was": "161",
+   "es": "Tan de sentido común es la idea de simultaneidad como la de medida. Cuando se dice a las gentes del pueblo que son simultáneos el relámpago y el trueno, no se lo quieren creer, porque <i>ven</i> el relámpago antes de que <i>oigan</i> el trueno. Pero cuando ven a un leñador cortar el tronco de un árbol con el hacha, y <i>ven</i> que da el golpe y tardan en oirlo, ya van comprendiendo que se <i>ve</i> antes que se <i>oye</i>. Si entonces se les explica que la luz se propaga con mayor velocidad que el sonido, caen en la cuenta de que pueden ser simultáneos en realidad, aunque no lo sean para nosotros; y corrigen el concepto de simultaneidad de sentido común, por medio del concepto de medida, que es también de sentido común.",
+   "en": "The idea of simultaneity belongs as much to common sense as does that of measurement. When one tells country folk that lightning and thunder are simultaneous, they refuse to believe it, because they <i>see</i> the lightning before they <i>hear</i> the thunder. Yet when they watch a woodcutter chopping a tree trunk with an ax, and <i>see</i> him strike the blow while there is a delay before they hear it, they soon come to understand that one <i>sees</i> before one <i>hears</i>. If it is then explained to them that light travels faster than sound, they realize that they can be simultaneous in reality even though they are not so for us; and they correct the common-sense concept of simultaneity by means of the concept of measurement, which also belongs to common sense.",
+   "en_state": "retranslated",
    "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
     {
      "op": "certify",
      "who": "claude",
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated printed paragraph spanning pp. 119-120 from d20; restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed pp. 119-120."
+    }
+   ]
   },
   {
-   "id": "d22",
+   "id": "d20c",
    "from": [
-    23,
-    24
+    20
    ],
    "k": "p",
    "pg": "120",
    "pg_was": "161",
-   "es": "Dos palabras al ilustre filósofo benedictino. No son necesarias más, porque hace una oposición de etiqueta, que ni siquiera es oposición, sino amable advertencia para llamarnos la atención y decir que nos fijemos en el elemento fijo de ese fluir continuo del tiempo. Está muy bien. Precisamente hemos dedicado largas páginas al estudio del nunc, del ahora importantísimo, señalado extrínsecamente a los seres por el inmenso reloj de la esfera celeste. Pero este reloj tan absoluto es relativo, porque es para los ojos humanos. Hemos distinguido un tiempo intrínseco, de muy próximo parentesco con el tiempo local, no sólo en cuanto ese tiempo intrínseco indica permanencia o duración en el ser (sola acepción recogida por el Rdmo. P. Gredt), sino en cuanto rinde duración de acción. Además, examinando profundamente la intervención del sujeto en el génesis del tiempo, nos decía Santo Tomás que sin el alma no existiría el tiempo, aunque existiesen cosas que se mueven y, por tanto, son mensurables. Apela el sabio profesor benedictino a la Mente divina; pero, comprendiendo que esos conceptos divinos, altísimos e inefables, aprovechan poco para la rastrera Física humana, sea de Galileo, de Newton o de Einstein, añade en nota una idea, que estaba esperando el lector: Mens absoluta, dice, has relationes tamen non cognoscit fingendo entia rationis, sed altiore modo. Estamos de acuerdo. La medida del tiempo, añade, tiene un valor universal; luego absoluto. Así arguye el P. Gredt, poniendo varias veces absolutum, id est, universaliter valens; generaliter (absolute), etc. Pero en esta igualdad se esconde una equivocación, como bien sabe el insigne profesor de Roma. Lo absoluto de un ser es lo esencial, lo inmutable y en cierta manera necesario; por contraposición a lo relativo, que es lo mudable, lo transitorio, lo accidental. Entre absoluto y relativo hay la misma distancia que entre sustancia y accidentes, hablando en escolástico. Y por eso lo absoluto y lo relativo pueden ser tan generales, como la sustancia y sus accidentes. La sustancia corpórea se diferencia esencialmente de la cantidad, que es su accidente, y ambos tienen igual generalidad. No hace falta insistir en estas nociones tan elementales que conviene, sin embargo, recordar, para evitar confusiones lamentables de cierto sabor hegeliano. Para concluir: Igual respuesta podemos dar al Padre Gredt que al Sr. Maritain: Concedo antecedens; et nego consequens et consequentiam.",
-   "en": "Two words to the illustrious Benedictine philosopher. No more are needed, because he mounts a ceremonial opposition, which is not even an opposition, but rather an amiable warning to draw our attention and say that we should fix our gaze on the fixed element of that continuous flowing of time. Very well. Precisely we have devoted long pages to the study of the nunc, of the most important now, extrinsically marked upon beings by the immense clock of the celestial sphere. But this clock, so absolute, is relative, because it is for human eyes. We have distinguished an intrinsic time, of very close kinship with local time, not only insofar as that intrinsic time indicates permanence or duration in being (the sole meaning gathered by the Most Rev. Fr. Gredt), but insofar as it yields duration of action. Moreover, examining profoundly the intervention of the subject in the genesis of time, St. Thomas told us that without the soul time would not exist, even though things that move and therefore are measurable would exist. The wise Benedictine professor appeals to the divine Mind; but, understanding that those divine concepts, most lofty and ineffable, profit little for lowly human Physics, whether of Galileo, of Newton or of Einstein, he adds in a note an idea that the reader was awaiting: Mens absoluta, he says, has relationes tamen non cognoscit fingendo entia rationis, sed altiore modo. We are in agreement. The measure of time, he adds, has a universal value; therefore absolute. Thus argues Fr. Gredt, putting several times absolutum, id est, universaliter valens; generaliter (absolute), etc. But in this equality an equivocation is hidden, as the illustrious professor of Rome well knows. The absolute of a being is what is essential, immutable and in a certain manner necessary; in contradistinction to the relative, which is the changeable, the transitory, the accidental. Between absolute and relative there is the same distance as between substance and accidents, speaking in Scholastic terms. And therefore the absolute and the relative can be as general as substance and its accidents. Corporeal substance differs essentially from quantity, which is its accident, and both have equal generality. It is not necessary to insist on these such elementary notions that it is convenient, however, to recall, to avoid lamentable confusions of a certain Hegelian flavour. To conclude: We can give the same answer to Father Gredt as to Mr. Maritain: Concedo antecedens; et nego consequens et consequentiam.",
-   "en_state": "pieces joined: retranslate",
+   "es": "A veces se me ocurre que es muy fácil y cómodo apelar siempre al <i>sentido común</i> y acudir a la <i>filosofía del ser</i> para evitar dificultades que hieren; como se meten precipitadamente en los chiqueros cuando un toro salta la valla y va por el callejón. Y también se me ocurre, no precisamente ahora, la frase que atribuyen al gran Aparisi: «el sentido común, es lo menos común».",
+   "en": "Sometimes it occurs to me that it is very easy and convenient always to appeal to <i>common sense</i> and take refuge in the <i>philosophy of being</i> to avoid painful difficulties—just as people rush headlong into the bullpens when a bull leaps the barrier and runs down the passageway. And there also comes to mind, not just now, the saying attributed to the great Aparisi: “common sense is the least common thing.”",
+   "en_state": "retranslated",
    "todo": [
-    {
-     "op": "retranslate",
-     "who": "agent",
-     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
-    },
     {
      "op": "verify",
      "who": "local",
@@ -585,38 +1803,153 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated printed paragraph 2 on p. 120 from d20; restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed p. 120."
+    }
+   ]
+  },
+  {
+   "id": "d20d",
+   "from": [
+    20
+   ],
+   "k": "p",
+   "pg": "120",
+   "pg_was": "161",
+   "es": "Contestemos, para terminar, dejando las metáforas y usando términos de Escuela: <i>Concedo totum et nego consequentiam</i>; pues entre antecedentes y consiguientes se esconde una falacia de mala sangre.",
+   "en": "Let us answer, in closing, leaving metaphors aside and using Scholastic terms: <i>Concedo totum et nego consequentiam</i>; for between premises and conclusions lurks a malicious fallacy.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Separated printed paragraph 3 on p. 120 from d20; kept Latin verbatim."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed p. 120."
+    }
+   ]
+  },
+  {
+   "id": "d21",
+   "from": [
+    21
+   ],
+   "k": "h",
+   "pg": "120",
+   "pg_was": "161",
+   "es": "* * *",
+   "en": "* * *",
+   "en_state": "unchanged",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Verified section-break asterisks on printed p. 120; fixed pg from 161 to 120."
+    }
+   ]
+  },
+  {
+   "id": "d22",
+   "from": [
+    22
+   ],
+   "k": "p",
+   "pg": "120",
+   "pg_was": "120",
+   "es": "Dos palabras al ilustre filósofo benedictino. No son necesarias más, porque hace una oposición de etiqueta, que ni siquiera es oposición, sino amable advertencia para llamarnos la atención y decir que nos <i>fijemos</i> en el elemento <i>fijo</i> de ese fluir continuo del tiempo. Está muy bien. Precisamente hemos dedicado largas páginas al estudio del <i>nunc</i>, del <i>ahora</i> importantísimo, señalado extrínsecamente a los seres por el inmenso reloj de la esfera celeste. Pero este reloj tan <i>absoluto</i> es <i>relativo</i>, porque es para los ojos <i>humanos</i>. Hemos distinguido un tiempo <i>intrínseco</i>, de muy próximo parentesco con el tiempo <i>local</i>, no sólo en cuanto ese tiempo <i>intrínseco</i> indica permanencia o duración en el ser (sola acepción recogida por el Rdmo. P. Gredt), sino en cuanto rinde duración de <i>acción</i>. Además, examinando profundamente la intervención del sujeto en el génesis del tiempo, nos decía Santo Tomás que sin el alma no existiría el tiempo, aunque existiesen cosas que se mueven y, por tanto, son mensurables. Apela el sabio profesor benedictino a la <i>Mente divina</i>; pero, comprendiendo que esos conceptos divinos, altísimos e inefables, aprovechan poco para la rastrera Física humana, sea de Galileo, de Newton o de Einstein, añade en nota una idea, que estaba esperando el lector: <i>Mens absoluta</i>, dice, <i>has relationes tamen non cognoscit fingendo entia rationis, sed altiore modo</i>. Estamos de acuerdo. La medida del tiempo, añade, tiene un valor universal; luego absoluto. Así arguye el P. Gredt, poniendo varias veces <i>absolutum, id est, universaliter valens</i>; <i>generaliter (absolute)</i>, etc. Pero en esta igualdad se esconde una equivocación, como bien sabe el insigne profesor de Roma. Lo <i>absoluto</i> de un ser es lo esencial, lo inmutable y en cierta manera necesario; por contraposición a lo <i>relativo</i>, que es lo mudable, lo transitorio, lo accidental. Entre <i>absoluto</i> y <i>relativo</i> hay la misma distancia que entre <i>sustancia</i> y <i>accidentes</i>, hablando en escolástico. Y por eso lo <i>absoluto</i> y lo <i>relativo</i> pueden ser tan <i>generales</i>, como la sustancia y sus accidentes. La sustancia corpórea se diferencia esencialmente de la cantidad, que es su accidente, y ambos tienen igual generalidad. No hace falta insistir en estas nociones tan elementales que conviene, sin embargo, recordar, para evitar confusiones lamentables de cierto sabor hegeliano. Para concluir: Igual respuesta podemos dar al Padre Gredt que al Sr. Maritain: <i>Concedo antecedens; et nego consequens et consecuentiam</i> [<i>sic</i>; prob. <i>consequentiam</i>].",
+   "en": "Two words to the illustrious Benedictine philosopher. No more are needed, because he makes a formal opposition—not even a real opposition, but a kindly reminder to draw our attention and tell us to <i>fix</i> upon the <i>fixed</i> element in that continuous flow of time. Very well. Precisely to the study of the <i>nunc</i>—that most important <i>now</i>, extrinsically marked out for beings by the immense clock of the celestial sphere—have we devoted long pages. Yet this clock, so <i>absolute</i>, is <i>relative</i>, because it is for <i>human</i> eyes. We have distinguished an <i>intrinsic</i> time, very closely akin to <i>local</i> time, not only insofar as that <i>intrinsic</i> time indicates permanence or duration in being (the sole sense taken up by the Most Rev. Fr. Gredt), but insofar as it yields duration of <i>action</i>. Moreover, examining deeply the intervention of the subject in the genesis of time, Saint Thomas told us that without the soul time would not exist, even though moving—and therefore measurable—things existed. The learned Benedictine professor appeals to the <i>divine Mind</i>; yet realizing that those divine, sublime, and ineffable concepts avail little for lowly human Physics—whether of Galileo, Newton, or Einstein—he adds in a note an idea the reader was waiting for: <i>Mens absoluta</i>, he says, <i>has relationes tamen non cognoscit fingendo entia rationis, sed altiore modo</i>. We are in agreement. The measure of time, he adds, has a universal value; therefore an absolute one. Thus argues Fr. Gredt, writing several times <i>absolutum, id est, universaliter valens</i>; <i>generaliter (absolute)</i>, etc. Yet in this equation lurks an equivocation, as the distinguished professor of Rome well knows. What is <i>absolute</i> in a being is what is essential, immutable, and in a certain manner necessary, in contrast with what is <i>relative</i>, which is mutable, transitory, accidental. Between <i>absolute</i> and <i>relative</i> lies the same distance as between <i>substance</i> and <i>accidents</i>, speaking scholastically. And therefore the <i>absolute</i> and the <i>relative</i> can be just as <i>general</i> as substance and its accidents. Corporeal substance differs essentially from quantity, which is its accident, and both have equal generality. There is no need to insist on notions so elementary, which it is nevertheless fitting to recall in order to avoid regrettable confusions with a certain Hegelian flavor. In conclusion: we may give the same reply to Father Gredt as to M. Maritain: <i>Concedo antecedens; et nego consequens et consecuentiam</i> [<i>sic</i>; prob. <i>consequentiam</i>].",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Verified printed paragraph spanning pp. 120-121 from d22; kept Latin verbatim and italics."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Printed p. 121 reads 'consecuentiam'; kept printed reading with [sic; prob. consequentiam]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed pp. 120-121.",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    }
+   ]
   },
   {
    "id": "d23",
    "from": [
-    25
+    23
    ],
    "k": "h",
-   "pg": "162",
-   "pg_was": null,
-   "es": "* *       *",
-   "en": "* *       *",
-   "en_state": "unchanged",
-   "todo": [
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
-   "done": []
-  },
-  {
-   "id": "d24",
-   "from": [
-    26
-   ],
-   "k": "p",
    "pg": "121",
-   "pg_was": "163",
-   "es": "Resueltas con estas breves indicaciones las principales dificultades nacidas en nuestro campo, se disipan las nieblas que obscurecían la inefable armonía de las doctrinas einsteinianas y tomistas en las altas cumbres de la Metafísica del Tiempo, bañadas con la luz perenne del Sol de las Escuelas, el Angélico Doctor Santo Tomás de Aquino.",
-   "en": "With these brief indications the principal difficulties born in our field having been resolved, the mists that obscured the ineffable harmony of the Einsteinian and Thomistic doctrines on the lofty summits of the Metaphysics of Time are dispelled, bathed in the perennial light of the Sun of the Schools, the Angelic Doctor St. Thomas Aquinas.",
+   "pg_was": "162",
+   "es": "* * *",
+   "en": "* * *",
    "en_state": "unchanged",
    "todo": [
     {
@@ -630,7 +1963,55 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Verified section-break asterisks on printed p. 121; fixed pg from 162 to 121."
+    }
+   ]
+  },
+  {
+   "id": "d24",
+   "from": [
+    24
+   ],
+   "k": "p",
+   "pg": "121",
+   "pg_was": "121",
+   "es": "Resueltas con estas breves indicaciones las principales dificultades nacidas en nuestro campo, se disipan las nieblas que obscurecían la inefable armonía de las doctrinas einsteinianas y tomistas en las altas cumbres de la Metafísica del Tiempo, bañadas con la luz perenne del Sol de las Escuelas, el Angélico Doctor Santo Tomás de Aquino.",
+   "en": "With the principal difficulties arisen in our own camp resolved by these brief indications, the mists disperse that obscured the ineffable harmony of the Einsteinian and Thomistic doctrines upon the lofty summits of the Metaphysics of Time, bathed in the perennial light of the Sun of the Schools, the Angelic Doctor Saint Thomas Aquinas.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Verified closing paragraph of Cap. II on printed p. 121."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:17:09Z",
+     "note": "Translated afresh from printed p. 121."
+    }
+   ]
   }
  ],
  "history": [
@@ -638,6 +2019,12 @@
    "status": "code_done",
    "by": "restructure_drafts.py",
    "at": "2026-12-06T02:50:09Z"
+  },
+  {
+   "status": "agent_done",
+   "by": "gemini",
+   "at": "2026-12-07T00:17:09Z",
+   "note": "Repaired C2A6 against 1926 scan pp. 111-121: restored missing opening lines on p. 111 under ARTÍCULO SEXTO, separated all 8 subheadings, 2 asterisk breaks, and all printed paragraphs, extracted and united all 14 footnotes (132-145), fixed misassigned page numbers (154-162, 235), formatted velocity equation in MathJax, marked 10 printed misprints with [sic; prob. ...], and retranslated all items afresh."
   }
  ]
 }
