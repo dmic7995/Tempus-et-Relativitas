@@ -7644,7 +7644,7 @@
    "phase": "U6",
    "work": "Cap. III, Art. 4",
    "status": "In progress",
-   "claimed_by": "",
+   "claimed_by": "gemini",
    "open": 400,
    "by_kind": {
     "ABRUPT_OPEN_ES": 82,
