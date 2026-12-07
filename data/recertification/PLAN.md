@@ -15,7 +15,7 @@ Generated from repository files (`data/sandbox/restructure/`, `data/urbano_phase
 
 ## Summary
 
-- **Lane A (Restructure):** 12 sections — 5 `applied` (`C2P`, `C2A1`, `C3P`, #60; `C2A2`, `C2A5`), 5 `agent_done` (`C2A3` #62, `C2A4` #64, `C2A6` #66, `C3A1` #68, `C3A2` #69), 2 `queued` (`C3A3`-`C3A4`, 55 `agent` tasks remaining).
+- **Lane A (Restructure):** 12 sections — 5 `applied` (`C2P`, `C2A1`, `C3P`, #60; `C2A2`, `C2A5`), 6 `agent_done` (`C2A3` #62, `C2A4` #64, `C2A6` #66, `C3A1` #68, `C3A2` #69, `C3A4` #75), 1 `queued` (`C3A3`, 13 `agent` tasks remaining — in progress on #74).
 - **Lane B (Restore):** 19 sound sections with 182 `lead` entries in `audit.json` (plus 2 clean sound sections with 0 missing runs: `APENDICE` p. 219, `AP9` p. 232).
 - **Lane C (Polish):** 14 items (6 `keep`, 8 `change`) approved and applied 6 Dec 2026.
 
@@ -36,7 +36,7 @@ Queued sections will be worked in book order (`C2A2` through `C3A4`), one sectio
 | `C3A1` | U7 | A | 125-144 | `agent_done` | 0 | — | 12 | colibri | `recertify/U7-C3A1` (#68) |
 | `C3A2` | U8 | A | 144-157 | `agent_done` | 0 | — | 20 | colibri | `recertify/U8-C3A2` (#69) |
 | `C3A3` | U10 | A | 158-163 | `queued` | 13 | check_by_eye: 5, restore_from_scan: 1, retranslate: 7 | 5 | gemini | — |
-| `C3A4` | U6 | A | 163-188 | `queued` | 42 | check_by_eye: 19, delete_junk: 1, restore_from_scan: 1, retranslate: 21 | 25 | gemini | — |
+| `C3A4` | U6 | A | 163-188 | `agent_done` | 0 | — | 25 | colibri | `recertify/U6-C3A4` (#75) |
 
 ## Lane B — Restore (Sound Sections with Audit Leads)
 
