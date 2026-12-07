@@ -137,8 +137,8 @@
    "complete": 0,
    "status": "Planned",
    "run": "",
-   "claimed_by": "",
-   "branch": "",
+   "claimed_by": "gemini",
+   "branch": "recertify/U4-C2A4",
    "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4); then copy the repaired text into B05–B11, which reprint the same pages",
    "weight_basis": "words",
    "scope": {
