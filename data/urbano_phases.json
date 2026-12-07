@@ -137,8 +137,8 @@
    "complete": 0,
    "status": "Planned",
    "run": "",
-   "claimed_by": "",
-   "branch": "",
+   "claimed_by": "gemini",
+   "branch": "recertify/U4-C2A4",
    "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4); then copy the repaired text into B05–B11, which reprint the same pages",
    "weight_basis": "words",
    "scope": {
@@ -275,8 +275,8 @@
    "complete": 0,
    "status": "Planned",
    "run": "",
-   "claimed_by": "",
-   "branch": "",
+   "claimed_by": "gemini",
+   "branch": "recertify/U9-C2A6",
    "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4); copy the repaired text into B13–B14",
    "weight_basis": "words",
    "scope": {
@@ -324,8 +324,8 @@
    "complete": 0,
    "status": "Planned",
    "run": "",
-   "claimed_by": "",
-   "branch": "",
+   "claimed_by": "gemini",
+   "branch": "recertify/U11-C2A2",
    "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4)",
    "weight_basis": "words",
    "scope": {
@@ -390,8 +390,8 @@
    "complete": 0,
    "status": "Planned",
    "run": "",
-   "claimed_by": "",
-   "branch": "",
+   "claimed_by": "gemini",
+   "branch": "recertify/U13-C2A5",
    "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4); copy the repaired text into B12",
    "weight_basis": "words",
    "scope": {
