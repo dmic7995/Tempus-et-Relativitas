@@ -201,20 +201,16 @@
       "section": "C3A3",
       "phase": "U10",
       "lane": "A",
-      "stage": "queued",
-      "draft_status": "code_done",
+      "stage": "agent_done",
+      "draft_status": "agent_done",
       "pages": "158-163",
-      "items": 9,
-      "agent_tasks_total": 13,
-      "agent_tasks": {
-        "check_by_eye": 5,
-        "restore_from_scan": 1,
-        "retranslate": 7
-      },
+      "items": 40,
+      "agent_tasks_total": 0,
+      "agent_tasks": {},
       "audit_missing_runs": 5,
-      "owner": "gemini",
-      "branch": null,
-      "pr": null,
+      "owner": "colibri",
+      "branch": "recertify/U10-C3A3",
+      "pr": 74,
       "related_prs": []
     },
     {
