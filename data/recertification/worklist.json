@@ -6926,1603 +6926,237 @@
   {
    "phase": "U5",
    "work": "Cap. II, Art. 3 + Divus Thomas I A12–A22",
-   "status": "Planned",
+   "status": "In progress",
    "claimed_by": "gemini",
-   "open": 206,
+   "open": 70,
    "by_kind": {
-    "TRUNCATED_OR_SPLIT_ES": 51,
-    "ABRUPT_OPEN_ES": 35,
-    "TRUNCATED_OR_SPLIT_EN": 35,
-    "ABRUPT_OPEN_EN": 34,
-    "ORPHAN_FRAGMENT": 19,
-    "EMBEDDED_FN": 14,
-    "MISALIGNED_EN": 5,
-    "LOW_WC_RATIO": 4,
-    "SHORT_JUNK": 3,
-    "HIGH_WC_RATIO": 2,
-    "WORD_SPLIT": 2,
-    "CITE_ARTIFACT": 2
+    "TRUNCATED_OR_SPLIT_EN": 24,
+    "TRUNCATED_OR_SPLIT_ES": 23,
+    "ABRUPT_OPEN_EN": 10,
+    "ABRUPT_OPEN_ES": 9,
+    "HIGH_WC_RATIO": 3,
+    "SHORT_JUNK": 1
    },
    "items": [
     {
      "section": "C2A3",
      "source": "book",
-     "index": 0,
-     "pg": "90",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"francesa, Langevin, Hadamard, Painlevé, Perrin, Le Roy, Becquerel, Ber...\"",
-     "es": "francesa, Langevin, Hadamard, Painlevé, Perrin, Le Roy, Becquerel, Bergson, etc. Tenía por fin discutir, según"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 0,
-     "pg": "90",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[0]->[1] continues lowercase",
-     "es": "francesa, Langevin, Hadamard, Painlevé, Perrin, Le Roy, Becquerel, Bergson, etc. Tenía por fin discutir, según"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
      "index": 1,
-     "pg": "90",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"palabra, un poco perezosa, pero firme, contestaba a las preguntas que ...\"",
-     "es": "palabra, un poco perezosa, pero firme, contestaba a las preguntas que le hacían y resolvía las dudas que le pr"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 1,
-     "pg": "90",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...Sesión con sus discursos el Bulletin de la Société française\"",
-     "es": "palabra, un poco perezosa, pero firme, contestaba a las preguntas que le hacían y resolvía las dudas que le pr"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 1,
-     "pg": "90",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...ity had nothing incompatible with the ideas of common sense,\"",
-     "es": "palabra, un poco perezosa, pero firme, contestaba a las preguntas que le hacían y resolvía las dudas que le pr"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 3,
-     "pg": "90",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"been obliged by the facts to bring down from the Olympus of a priori i...\"",
-     "es": "been obliged by the facts to bring down from the Olympus of a priori in order to adjust them and put them in a"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 3,
-     "pg": "90",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"been obliged by the facts to bring down from the Olympus of the a prio...\"",
-     "es": "been obliged by the facts to bring down from the Olympus of a priori in order to adjust them and put them in a"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 3,
-     "pg": "90",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...1923, pág. 3. Lecciones dadas en la Universidad de Princeton\"",
-     "es": "been obliged by the facts to bring down from the Olympus of a priori in order to adjust them and put them in a"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 3,
-     "pg": "90",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[3]->[4] continues lowercase",
-     "es": "been obliged by the facts to bring down from the Olympus of a priori in order to adjust them and put them in a"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 3,
-     "pg": "90",
-     "k": "p",
+     "pg": "66",
+     "k": "fn",
      "kind": "HIGH_WC_RATIO",
-     "detail": "EN/ES ratio 1.50 (63/42)",
-     "es": "been obliged by the facts to bring down from the Olympus of a priori in order to adjust them and put them in a"
+     "detail": "EN/ES ratio 1.46 (38/26)",
+     "es": "29 Publicó el extracto de la Sesión con sus discursos el Bulletin de la Société française de Philosophie-Compt"
     },
     {
      "section": "C2A3",
      "source": "book",
-     "index": 4,
-     "pg": "91",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"sobre todo en lo concerniente al tiempo, decía Einstein, asintiendo, q...\"",
-     "es": "sobre todo en lo concerniente al tiempo, decía Einstein, asintiendo, que «el tiempo del filósofo es un tiempo "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 4,
-     "pg": "91",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"especially concerning time, Einstein said, assenting, that 'the time o...\"",
-     "es": "sobre todo en lo concerniente al tiempo, decía Einstein, asintiendo, que «el tiempo del filósofo es un tiempo "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 5,
-     "pg": "91",
+     "index": 27,
+     "pg": "70",
      "k": "p",
      "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...movimiento o de quietud del sistema de referencia: es lo que\"",
-     "es": "El tiempo propio o local: ecuación de Minkowski Para estudiar un fenómeno, hemos de comenzar fijando su posici"
+     "detail": "ES lacks terminal punctuation: \"... x_2^2 + x_3^2 + x_4^2 = x_1'^2 + x_2'^2 + x_3'^2 + x_4'^2$$\"",
+     "es": "Para que estas expresiones respondan a la transformación de Lorentz, deben cumplir con la condición: $$x_1^2 +"
     },
     {
      "section": "C2A3",
      "source": "book",
-     "index": 5,
-     "pg": "91",
+     "index": 27,
+     "pg": "70",
      "k": "p",
      "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...ate of motion or rest of the system of reference: it is what\"",
-     "es": "El tiempo propio o local: ecuación de Minkowski Para estudiar un fenómeno, hemos de comenzar fijando su posici"
+     "detail": "EN lacks terminal punctuation: \"... x_2^2 + x_3^2 + x_4^2 = x_1'^2 + x_2'^2 + x_3'^2 + x_4'^2$$\"",
+     "es": "Para que estas expresiones respondan a la transformación de Lorentz, deben cumplir con la condición: $$x_1^2 +"
     },
     {
      "section": "C2A3",
      "source": "book",
-     "index": 5,
-     "pg": "91",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[5]->[6] continues lowercase",
-     "es": "El tiempo propio o local: ecuación de Minkowski Para estudiar un fenómeno, hemos de comenzar fijando su posici"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 6,
-     "pg": "91",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"expresa la última ecuación de la transformación de Galileo, t = t′ »33...\"",
-     "es": "expresa la última ecuación de la transformación de Galileo, t = t′ »33 . ¿Pero hay el mismo tiempo para todos "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 6,
-     "pg": "91",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"expresses the last equation of the Galilean transformation, t = t'33. ...\"",
-     "es": "expresa la última ecuación de la transformación de Galileo, t = t′ »33 . ¿Pero hay el mismo tiempo para todos "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 6,
-     "pg": "91",
+     "index": 28,
+     "pg": "70",
      "k": "p",
      "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...uves astronomiques de la Relativité (París, 1922), Gauthier-\"",
-     "es": "expresa la última ecuación de la transformación de Galileo, t = t′ »33 . ¿Pero hay el mismo tiempo para todos "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 6,
-     "pg": "91",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...is and is a primordial viewpoint of Relativism36, the famous\"",
-     "es": "expresa la última ecuación de la transformación de Galileo, t = t′ »33 . ¿Pero hay el mismo tiempo para todos "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 6,
-     "pg": "91",
-     "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 33 (Einstein:)",
-     "es": "expresa la última ecuación de la transformación de Galileo, t = t′ »33 . ¿Pero hay el mismo tiempo para todos "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 6,
-     "pg": "91",
-     "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 35 (Poincaré:)",
-     "es": "expresa la última ecuación de la transformación de Galileo, t = t′ »33 . ¿Pero hay el mismo tiempo para todos "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 7,
-     "pg": "92",
-     "k": "p",
-     "kind": "SHORT_JUNK",
-     "detail": "Very short ES paragraph (7 chars): \"Villars\"",
-     "es": "Villars"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 7,
-     "pg": "92",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...Villars\"",
-     "es": "Villars"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 7,
-     "pg": "92",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[7]->[8] continues lowercase",
-     "es": "Villars"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 8,
-     "pg": "92",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"tiempo local de Lorentz, quien suponía inmóvil el éter, donde fijaba l...\"",
-     "es": "tiempo local de Lorentz, quien suponía inmóvil el éter, donde fijaba los ejes de referencia, inmóviles también"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 9,
-     "pg": "92",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...'The dead men you kill enjoy good health.'\"",
-     "es": "«Los muertos que vos matáis, Gozan de buena salud.»"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 11,
-     "pg": "93",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"t' = (t − vx/c²) / √(1 − v²/c²)...\"",
-     "es": "1 − vc t (︁ )︁ ′ t = √︂ 2 1 − vc2"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 11,
-     "pg": "93",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...1 − vc t (︁       )︁ ′ t = √︂ 2 1 − vc2\"",
-     "es": "1 − vc t (︁ )︁ ′ t = √︂ 2 1 − vc2"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 11,
-     "pg": "93",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[11]->[12] continues lowercase",
-     "es": "1 − vc t (︁ )︁ ′ t = √︂ 2 1 − vc2"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 12,
-     "pg": "93",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"en que v es la velocidad que lleva el sistema y c, como siempre, la ve...\"",
-     "es": "en que v es la velocidad que lleva el sistema y c, como siempre, la velocidad de la luz en el vacío. Si introd"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 12,
-     "pg": "93",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"where v is the velocity of the system and c, as always, the velocity o...\"",
-     "es": "en que v es la velocidad que lleva el sistema y c, como siempre, la velocidad de la luz en el vacío. Si introd"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 12,
-     "pg": "93",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...stemas la cantidad imaginaria −1 ct, tendremos, haciendo que\"",
-     "es": "en que v es la velocidad que lleva el sistema y c, como siempre, la velocidad de la luz en el vacío. Si introd"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 12,
-     "pg": "93",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[12]->[13] continues lowercase",
-     "es": "en que v es la velocidad que lleva el sistema y c, como siempre, la velocidad de la luz en el vacío. Si introd"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 13,
-     "pg": "94",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"x1 = x                            x′1 = x′ x2 = y                     ...\"",
-     "es": "x1 = x x′1 = x′ x2 = y x′2 = y ′ x3 = z x′3 = z ′ √ √ x4 = −1 ct x′4 = −1 ct′ 37 Einstein: Zum Relativitäts-Pr"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 13,
-     "pg": "94",
-     "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 37 (Einstein:)",
-     "es": "x1 = x x′1 = x′ x2 = y x′2 = y ′ x3 = z x′3 = z ′ √ √ x4 = −1 ct x′4 = −1 ct′ 37 Einstein: Zum Relativitäts-Pr"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 14,
-     "pg": "94",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...2       2    2 x21 + x22 + x23 + x24 = x′1 + x′2 + x′3 + x′4\"",
-     "es": "Para que estas expresiones respondan a la transformación de Lorentz, deben cumplir con la condición: 2 2 2 2 x"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 14,
-     "pg": "94",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"... condition: x₁² + x₂² + x₃² + x₄² = x'₁² + x'₂² + x'₃² + x'₄\"",
-     "es": "Para que estas expresiones respondan a la transformación de Lorentz, deben cumplir con la condición: 2 2 2 2 x"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 15,
-     "pg": "94",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...     2     2 x2 + y 2 + z 2 − c2 t2 = x′ + y ′ + z ′ − c2 t′\"",
+     "detail": "ES lacks terminal punctuation: \"...$x^2 + y^2 + z^2 - c^2 t^2 = x'^2 + y'^2 + z'^2 - c^2 t'^2$$\"",
      "es": "Porque, efectivamente, con esta elección de valores coordenados, se satisface a la relación característica de "
     },
     {
      "section": "C2A3",
      "source": "book",
-     "index": 15,
-     "pg": "94",
+     "index": 28,
+     "pg": "70",
      "k": "p",
      "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...n is satisfied: x² + y² + z² − c²t² = x'² + y'² + z'² − c²t'\"",
+     "detail": "EN lacks terminal punctuation: \"...$x^2 + y^2 + z^2 - c^2 t^2 = x'^2 + y'^2 + z'^2 - c^2 t'^2$$\"",
      "es": "Porque, efectivamente, con esta elección de valores coordenados, se satisface a la relación característica de "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 16,
-     "pg": "95",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"... the coordinate axes in Minkowski's four-dimensional space.'\"",
-     "es": "Expresión que es idénticamente nula. He ahí el continuo famoso de Minkowski, a quien llamó mundo, y que puede "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 17,
-     "pg": "95",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...expresivo de mística: √ 3 × 105 Km. = −1 segundos de tiempo,\"",
-     "es": "Los misterios de la fórmula mística La característica, por tanto, de Minkowski fué considerar que cada fenómen"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 17,
-     "pg": "95",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[17]->[18] continues lowercase",
-     "es": "Los misterios de la fórmula mística La característica, por tanto, de Minkowski fué considerar que cada fenómen"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 17,
-     "pg": "95",
-     "k": "p",
-     "kind": "LOW_WC_RATIO",
-     "detail": "EN/ES ratio 0.61 (50/82)",
-     "es": "Los misterios de la fórmula mística La característica, por tanto, de Minkowski fué considerar que cada fenómen"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 18,
-     "pg": "95",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"el valor de c por segundo, que se contestaría a eso que la velocidad d...\"",
-     "es": "el valor de c por segundo, que se contestaría a eso que la velocidad de la luz, √ es el primer miembro y el ti"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 18,
-     "pg": "95",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"the value of \\(c\\) per second, one would answer to that that the veloc...\"",
-     "es": "el valor de c por segundo, que se contestaría a eso que la velocidad de la luz, √ es el primer miembro y el ti"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 18,
-     "pg": "95",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...e el grupo de Lorentz muy elegantemente de la invariancia de\"",
-     "es": "el valor de c por segundo, que se contestaría a eso que la velocidad de la luz, √ es el primer miembro y el ti"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 18,
-     "pg": "95",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...uces the Lorentz group very elegantly from the invariance of\"",
-     "es": "el valor de c por segundo, que se contestaría a eso que la velocidad de la luz, √ es el primer miembro y el ti"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 18,
-     "pg": "95",
-     "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 39 (Einstein:)",
-     "es": "el valor de c por segundo, que se contestaría a eso que la velocidad de la luz, √ es el primer miembro y el ti"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 21,
-     "pg": "96",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"nosotros que las propias moléculas, «puesto que la naturaleza nos ha d...\"",
-     "es": "nosotros que las propias moléculas, «puesto que la naturaleza nos ha dado— dice mi querido profesor el Dr. Cab"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 21,
-     "pg": "96",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"ourselves than the very molecules, 'since nature has given us—says my ...\"",
-     "es": "nosotros que las propias moléculas, «puesto que la naturaleza nos ha dado— dice mi querido profesor el Dr. Cab"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 22,
-     "pg": "97",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...oría de la Relatividad de Einstein y sus fundamentos físicos\"",
-     "es": "Importancia máxima de la medida del tiempo Se comprenderá, por lo que llevamos expuesto, que tiene una importa"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 22,
-     "pg": "97",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...ocal time, both as it refers to a characteristic note of any\"",
-     "es": "Importancia máxima de la medida del tiempo Se comprenderá, por lo que llevamos expuesto, que tiene una importa"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 24,
-     "pg": "97",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"fenómeno de la naturaleza, que así como se verifica en su espacio, tam...\"",
-     "es": "fenómeno de la naturaleza, que así como se verifica en su espacio, también lo hace en su tiempo, como en su si"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 24,
-     "pg": "97",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"phenomenon of nature, which just as it unfolds in its space, also does...\"",
-     "es": "fenómeno de la naturaleza, que así como se verifica en su espacio, también lo hace en su tiempo, como en su si"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 26,
-     "pg": "98",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...S 2 = (x2 − x1 )2 + (y2 − y1 )2 + (z2 − z1 )2\"",
-     "es": "S 2 = (x2 − x1 )2 + (y2 − y1 )2 + (z2 − z1 )2"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 26,
-     "pg": "98",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[26]->[27] continues lowercase",
-     "es": "S 2 = (x2 − x1 )2 + (y2 − y1 )2 + (z2 − z1 )2"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 27,
-     "pg": "98",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"siendo como se sabe (x1 , y1 , z1 ) y (x2 , y2 , z2 ) las coordenadas ...\"",
-     "es": "siendo como se sabe (x1 , y1 , z1 ) y (x2 , y2 , z2 ) las coordenadas de los puntos P1 y P2 en que se verifica"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 27,
-     "pg": "98",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"where, as is known, (x₁, y₁, z₁) and (x₂, y₂, z₂) are the coordinates ...\"",
-     "es": "siendo como se sabe (x1 , y1 , z1 ) y (x2 , y2 , z2 ) las coordenadas de los puntos P1 y P2 en que se verifica"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 27,
-     "pg": "98",
-     "k": "p",
-     "kind": "LOW_WC_RATIO",
-     "detail": "EN/ES ratio 0.62 (46/74)",
-     "es": "siendo como se sabe (x1 , y1 , z1 ) y (x2 , y2 , z2 ) las coordenadas de los puntos P1 y P2 en que se verifica"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 30,
-     "pg": "99",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...a Relatividad.—Espacio y Tiempo en la Física actual (traduc-\"",
-     "es": "De donde obtendríamos: √ τ2 − τ1 = (t2 − t1 )c −1 46 Schlick: Teoría de la Relatividad.—Espacio y Tiempo en la"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 30,
-     "pg": "99",
-     "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 46 (Schlick:)",
-     "es": "De donde obtendríamos: √ τ2 − τ1 = (t2 − t1 )c −1 46 Schlick: Teoría de la Relatividad.—Espacio y Tiempo en la"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 30,
-     "pg": "99",
-     "k": "p",
-     "kind": "WORD_SPLIT",
-     "detail": "\"sica actual (traduc-\" + \"ción por Morente), C\"",
-     "es": "De donde obtendríamos: √ τ2 − τ1 = (t2 − t1 )c −1 46 Schlick: Teoría de la Relatividad.—Espacio y Tiempo en la"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 32,
-     "pg": "100",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"o haciendo T = t 2 − t1       ;     τ 2 c2 = −(t2 − t1 )2 c2 ....\"",
-     "es": "o haciendo T = t 2 − t1 ; τ 2 c2 = −(t2 − t1 )2 c2 ."
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 32,
-     "pg": "100",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"or setting T = t₂ − t₁ ; τ²c² = −(t₂ − t₁)²c²....\"",
-     "es": "o haciendo T = t 2 − t1 ; τ 2 c2 = −(t2 − t1 )2 c2 ."
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 33,
-     "pg": "100",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...do de signo y sustituyendo en la fórmula anterior, obtenemos\"",
-     "es": "Cambiando de signo y sustituyendo en la fórmula anterior, obtenemos"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 33,
-     "pg": "100",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...ing sign and substituting in the previous formula, we obtain\"",
-     "es": "Cambiando de signo y sustituyendo en la fórmula anterior, obtenemos"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 34,
-     "pg": "100",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...S 2 = T 2 c2 − (x2 − x1 )2 − (y2 − y1 )2 − (z2 − z1 )2\"",
-     "es": "S 2 = T 2 c2 − (x2 − x1 )2 − (y2 − y1 )2 − (z2 − z1 )2"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 34,
-     "pg": "100",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[34]->[35] continues lowercase",
-     "es": "S 2 = T 2 c2 − (x2 − x1 )2 − (y2 − y1 )2 − (z2 − z1 )2"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 35,
-     "pg": "101",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"llamando l a la suma de los cuadrados de las diferencias...\"",
-     "es": "llamando l a la suma de los cuadrados de las diferencias"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 35,
-     "pg": "101",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"calling l the sum of the squares of the differences...\"",
-     "es": "llamando l a la suma de los cuadrados de las diferencias"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 35,
-     "pg": "101",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...llamando l a la suma de los cuadrados de las diferencias\"",
-     "es": "llamando l a la suma de los cuadrados de las diferencias"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 35,
-     "pg": "101",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...calling l the sum of the squares of the differences\"",
-     "es": "llamando l a la suma de los cuadrados de las diferencias"
     },
     {
      "section": "C2A3",
      "source": "book",
      "index": 37,
-     "pg": "101",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[37]->[38] continues lowercase",
-     "es": "Éste es el famoso invariante, el intervalo de Universo de Minkowski, lo único√que posee individualidad real47 "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 38,
-     "pg": "102",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"ds2 = c2 dt2 − dx2 − dy 2 − dz 2 ....\"",
-     "es": "ds2 = c2 dt2 − dx2 − dy 2 − dz 2 ."
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 38,
-     "pg": "102",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"ds² = c²dt² − dx² − dy² − dz²....\"",
-     "es": "ds2 = c2 dt2 − dx2 − dy 2 − dz 2 ."
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 39,
-     "pg": "102",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...                ∫︂ B ds = c          dt. A                 A\"",
-     "es": "Pero la distancia espacial puede considerarse como nula, dx = dy = dz = 0, y tendremos ds2 = c2 dt2 , ds = c d"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 40,
-     "pg": "102",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...pacio, Tiempo y Gravitación (Trad. Plans), c. III.—Becquerel\"",
-     "es": "Tal sería, por ejemplo, un fenómeno de ebullición sin mover la vasija; un fenómeno eléctrico sin traslación, e"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 40,
-     "pg": "102",
-     "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 47 (Eddington:)",
-     "es": "Tal sería, por ejemplo, un fenómeno de ebullición sin mover la vasija; un fenómeno eléctrico sin traslación, e"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 41,
-     "pg": "103",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...abajo Raum und Zeit, publicado con los de Lorentz y Einstein\"",
-     "es": "(J.): Le principe de Relativité, etc. París, 1922, ch. VI, § 20. 48 Minkowski, en su trabajo Raum und Zeit, pu"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 41,
-     "pg": "103",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"... Raum und Zeit, published with those of Lorentz and Einstein\"",
-     "es": "(J.): Le principe de Relativité, etc. París, 1922, ch. VI, § 20. 48 Minkowski, en su trabajo Raum und Zeit, pu"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 43,
-     "pg": "104",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[43]->[44] continues lowercase",
-     "es": "El tiempo de un fenómeno referido a un sistema en movimiento rectilíneo y uniforme Consideremos ahora el caso "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 44,
-     "pg": "104",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"t1 = t′1 = 0 t′2 t2 = √︂ 2 1 − Vc2...\"",
-     "es": "t1 = t′1 = 0 t′2 t2 = √︂ 2 1 − Vc2"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 44,
-     "pg": "104",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"t₁ = t'₁ = 0; t₂ = t'₂ / √(1 − V²/c²)...\"",
-     "es": "t1 = t′1 = 0 t′2 t2 = √︂ 2 1 − Vc2"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 44,
-     "pg": "104",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...t1 = t′1 = 0 t′2 t2 = √︂ 2 1 − Vc2\"",
-     "es": "t1 = t′1 = 0 t′2 t2 = √︂ 2 1 − Vc2"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 45,
-     "pg": "104",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...tivos del reloj, visto desde K, no es 1, sino 1 √︂ 2 1 − Vc2\"",
-     "es": "Luego el intervalo de tiempo que separa los dos golpes consecutivos del reloj, visto desde K, no es 1, sino 1 "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 45,
-     "pg": "104",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[45]->[46] continues lowercase",
-     "es": "Luego el intervalo de tiempo que separa los dos golpes consecutivos del reloj, visto desde K, no es 1, sino 1 "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 46,
-     "pg": "105",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"de segundo, esto es, que a consecuencia del movimiento del reloj O′ el...\"",
-     "es": "de segundo, esto es, que a consecuencia del movimiento del reloj O′ el intervalo del tiempo es más largo. «El "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 46,
-     "pg": "105",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"of a second, that is, as a consequence of the motion of clock O′, the ...\"",
-     "es": "de segundo, esto es, que a consecuencia del movimiento del reloj O′ el intervalo del tiempo es más largo. «El "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 46,
-     "pg": "105",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...: Los fundamentos de la teoría de la Gravitación de Einstein\"",
-     "es": "de segundo, esto es, que a consecuencia del movimiento del reloj O′ el intervalo del tiempo es más largo. «El "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 46,
-     "pg": "105",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...o suppose52, that this difference must not be applied to all\"",
-     "es": "de segundo, esto es, que a consecuencia del movimiento del reloj O′ el intervalo del tiempo es más largo. «El "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 46,
-     "pg": "105",
-     "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 50 (Einstein:)",
-     "es": "de segundo, esto es, que a consecuencia del movimiento del reloj O′ el intervalo del tiempo es más largo. «El "
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 48,
-     "pg": "105",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"fenómenos de K ′ en absoluto, sino solamente a los que pueden ser medi...\"",
-     "es": "fenómenos de K ′ en absoluto, sino solamente a los que pueden ser medidos por el reloj O′ . Así como no es dif"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 48,
-     "pg": "105",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"phenomena of K' absolutely, but only to those that can be measured by ...\"",
-     "es": "fenómenos de K ′ en absoluto, sino solamente a los que pueden ser medidos por el reloj O′ . Así como no es dif"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 48,
-     "pg": "105",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...hysiques d’une théorie de la gravitation («Archives de Genè-\"",
-     "es": "fenómenos de K ′ en absoluto, sino solamente a los que pueden ser medidos por el reloj O′ . Así como no es dif"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 50,
-     "pg": "106",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...ado, o sea las oscilaciones de H1 en ese O2      µV       H2\"",
-     "es": "Entonces, si hacemos vc = λ, tendremos para valor de los períodos T1′ = KT (1 + λ) }︄ [a, 3] T2′ = T K −1 (1 −"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 50,
-     "pg": "106",
-     "k": "p",
-     "kind": "LOW_WC_RATIO",
-     "detail": "EN/ES ratio 0.55 (189/341)",
-     "es": "Entonces, si hacemos vc = λ, tendremos para valor de los períodos T1′ = KT (1 + λ) }︄ [a, 3] T2′ = T K −1 (1 −"
+     "pg": "71",
+     "k": "fn",
+     "kind": "HIGH_WC_RATIO",
+     "detail": "EN/ES ratio 1.47 (28/19)",
+     "es": "41 Becquerel: Le principe de la Relativité et la Théorie de la Gravitation. Paris, 1922, G. V. p. 62."
     },
     {
      "section": "C2A3",
      "source": "book",
      "index": 51,
-     "pg": "106",
+     "pg": "73",
      "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"the period will be μV. The oscillations of clock O₂ will be \\(\\mu V \\s...\"",
-     "es": "√︁ período será µV [cite: 224]. Las oscilaciones del reloj O2 serán µV 1 − (λ + µ)2 y las de H2 será la difere"
+     "kind": "TRUNCATED_OR_SPLIT_ES",
+     "detail": "ES lacks terminal punctuation: \"... - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2 + (t_2 - t_1)^2.$$\"",
+     "es": "En el espacio-tiempo, en el Universo de Minkowski, hay también, como hemos indicado, cierta extensión por dist"
     },
     {
      "section": "C2A3",
      "source": "book",
      "index": 51,
-     "pg": "106",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"... 5] 2          λl     ⎪ H2 t2 = t(1 − λ ) − √ ⎪ ⎪ ⎭ c 1 − λ2\"",
-     "es": "√︁ período será µV [cite: 224]. Las oscilaciones del reloj O2 serán µV 1 − (λ + µ)2 y las de H2 será la difere"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 52,
-     "pg": "106",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...Pongamos un ejemplo. Hagamos\"",
-     "es": "Pongamos un ejemplo. Hagamos"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 52,
-     "pg": "106",
+     "pg": "73",
      "k": "p",
      "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...Let us give an example. Let us set\"",
-     "es": "Pongamos un ejemplo. Hagamos"
+     "detail": "EN lacks terminal punctuation: \"... - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2 + (t_2 - t_1)^2.$$\"",
+     "es": "En el espacio-tiempo, en el Universo de Minkowski, hay también, como hemos indicado, cierta extensión por dist"
     },
     {
      "section": "C2A3",
      "source": "book",
      "index": 53,
-     "pg": "107",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"λ = 4/5 and l/V = 1 minute. Then, if clock O₁ marks five minutes, we s...\"",
-     "es": "4 l λ= y = 1 minuto. 5 V Entonces, si el reloj O1 señala cinco minutos, tendremos:"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 55,
-     "pg": "107",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"t = 5 minutos √︃ 16 t1 = 5 ×      1−= 3 minutos. 25 √︃ 16     4:5 t2 =...\"",
-     "es": "t = 5 minutos √︃ 16 t1 = 5 × 1−= 3 minutos. 25 √︃ 16 4:5 t2 = 5 × 1 − − √︂ = 1 m. 40 s. 25 1 − 16 25"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 55,
-     "pg": "107",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"t = 5 minutes; t₁ = 5 × √(1 − 16/25) = 3 minutes; t₂ = 5 × √(1 − 16/25...\"",
-     "es": "t = 5 minutos √︃ 16 t1 = 5 × 1−= 3 minutos. 25 √︃ 16 4:5 t2 = 5 × 1 − − √︂ = 1 m. 40 s. 25 1 − 16 25"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 55,
-     "pg": "107",
+     "pg": "73",
      "k": "p",
      "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"... = 5 × 1 −    − √︂       = 1 m. 40 s. 25     1 − 16       25\"",
-     "es": "t = 5 minutos √︃ 16 t1 = 5 × 1−= 3 minutos. 25 √︃ 16 4:5 t2 = 5 × 1 − − √︂ = 1 m. 40 s. 25 1 − 16 25"
+     "detail": "ES lacks terminal punctuation: \"...adrados de las diferencias $$S^2 = \\mathrm{T}^2 c^2 - l^2.$$\"",
+     "es": "Cambiando de signo y sustituyendo en la fórmula anterior, obtenemos $$S^2 = \\mathrm{T}^2 c^2 - (x_2 - x_1)^2 -"
     },
     {
      "section": "C2A3",
      "source": "book",
-     "index": 57,
-     "pg": "108",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...täts-Problem (art. en «Scientia», vol. XV, p. 338 y siguien-\"",
-     "es": "La simultaneidad de dos fenómenos es también relativa De lo que llevamos dicho se deduce claramente que se fun"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 57,
-     "pg": "108",
-     "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 55 (Einstein:)",
-     "es": "La simultaneidad de dos fenómenos es también relativa De lo que llevamos dicho se deduce claramente que se fun"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 57,
-     "pg": "108",
-     "k": "p",
-     "kind": "WORD_SPLIT",
-     "detail": "\"V, p. 338 y siguien-\" + \"tes).\"",
-     "es": "La simultaneidad de dos fenómenos es también relativa De lo que llevamos dicho se deduce claramente que se fun"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 57,
-     "pg": "108",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[57]->[58] continues lowercase",
-     "es": "La simultaneidad de dos fenómenos es también relativa De lo que llevamos dicho se deduce claramente que se fun"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 58,
-     "pg": "108",
-     "k": "p",
-     "kind": "SHORT_JUNK",
-     "detail": "Very short ES paragraph (5 chars): \"tes).\"",
-     "es": "tes)."
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 58,
-     "pg": "108",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"tes)....\"",
-     "es": "tes)."
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 58,
-     "pg": "108",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"events)....\"",
-     "es": "tes)."
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 58,
-     "pg": "108",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[58]->[59] continues lowercase",
-     "es": "tes)."
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 59,
-     "pg": "109",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"los llamo simultáneos porque son uno y dos a la vez; «uno, en cuanto q...\"",
-     "es": "los llamo simultáneos porque son uno y dos a la vez; «uno, en cuanto que mi acto de atención es indivisible; d"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 59,
-     "pg": "109",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...ndamentos de la teoría de la Gravitación, loc. cit., pág. 22\"",
-     "es": "los llamo simultáneos porque son uno y dos a la vez; «uno, en cuanto que mi acto de atención es indivisible; d"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 59,
-     "pg": "109",
+     "index": 53,
+     "pg": "73",
      "k": "p",
      "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...vation to A and B are identical, that is, they have the same\"",
-     "es": "los llamo simultáneos porque son uno y dos a la vez; «uno, en cuanto que mi acto de atención es indivisible; d"
+     "detail": "EN lacks terminal punctuation: \"...quares of the differences: $$S^2 = \\mathrm{T}^2 c^2 - l^2.$$\"",
+     "es": "Cambiando de signo y sustituyendo en la fórmula anterior, obtenemos $$S^2 = \\mathrm{T}^2 c^2 - (x_2 - x_1)^2 -"
     },
     {
      "section": "C2A3",
      "source": "book",
-     "index": 59,
-     "pg": "109",
+     "index": 56,
+     "pg": "74",
      "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 56 (Bergson:)",
-     "es": "los llamo simultáneos porque son uno y dos a la vez; «uno, en cuanto que mi acto de atención es indivisible; d"
+     "kind": "TRUNCATED_OR_SPLIT_ES",
+     "detail": "ES lacks terminal punctuation: \"... elementos, será: $$ds^2 = c^2\\,dt^2 - dx^2 - dy^2 - dz^2.$$\"",
+     "es": "Puede suceder que en una reducida porción de materia haya muchos elementos o todos, que estén en cierto estado"
     },
     {
      "section": "C2A3",
      "source": "book",
-     "index": 59,
-     "pg": "109",
+     "index": 56,
+     "pg": "74",
      "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 57 (Einstein:)",
-     "es": "los llamo simultáneos porque son uno y dos a la vez; «uno, en cuanto que mi acto de atención es indivisible; d"
+     "kind": "TRUNCATED_OR_SPLIT_EN",
+     "detail": "EN lacks terminal punctuation: \"...elements will be: $$ds^2 = c^2\\,dt^2 - dx^2 - dy^2 - dz^2.$$\"",
+     "es": "Puede suceder que en una reducida porción de materia haya muchos elementos o todos, que estén en cierto estado"
     },
     {
      "section": "C2A3",
      "source": "book",
-     "index": 59,
-     "pg": "109",
+     "index": 57,
+     "pg": "74",
      "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 58 (Born:)",
-     "es": "los llamo simultáneos porque son uno y dos a la vez; «uno, en cuanto que mi acto de atención es indivisible; d"
+     "kind": "TRUNCATED_OR_SPLIT_ES",
+     "detail": "ES lacks terminal punctuation: \"... = c^2\\,dt^2$, $ds = c\\,dt$ $$\\int_A^B ds = c \\int_A^B dt.$$\"",
+     "es": "Pero la distancia espacial puede considerarse como nula, $dx = dy = dz = 0$, y tendremos $ds^2 = c^2\\,dt^2$, $"
     },
     {
      "section": "C2A3",
      "source": "book",
-     "index": 59,
-     "pg": "109",
+     "index": 57,
+     "pg": "74",
      "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 59 (Freundlich:)",
-     "es": "los llamo simultáneos porque son uno y dos a la vez; «uno, en cuanto que mi acto de atención es indivisible; d"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 59,
-     "pg": "109",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[59]->[60] continues lowercase",
-     "es": "los llamo simultáneos porque son uno y dos a la vez; «uno, en cuanto que mi acto de atención es indivisible; d"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 60,
-     "pg": "109",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"misma medida longitudinal. Por eso es necesario admitir la relatividad...\"",
-     "es": "misma medida longitudinal. Por eso es necesario admitir la relatividad de la simultaneidad, es decir, que pued"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 60,
-     "pg": "109",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"the same longitudinal measure. For this reason it is necessary to admi...\"",
-     "es": "misma medida longitudinal. Por eso es necesario admitir la relatividad de la simultaneidad, es decir, que pued"
+     "kind": "TRUNCATED_OR_SPLIT_EN",
+     "detail": "EN lacks terminal punctuation: \"...= c^2\\,dt^2$, $ds = c\\,dt$, $$\\int_A^B ds = c \\int_A^B dt.$$\"",
+     "es": "Pero la distancia espacial puede considerarse como nula, $dx = dy = dz = 0$, y tendremos $ds^2 = c^2\\,dt^2$, $"
     },
     {
      "section": "C2A3",
      "source": "book",
      "index": 62,
-     "pg": "110",
+     "pg": "74",
      "k": "p",
      "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...          B A′                     M′                     B′\"",
-     "es": "A M B A′ M′ B′"
+     "detail": "ES lacks terminal punctuation: \"...egin{aligned} t'_1 &= 0 \\\\ t'_2 &= 1 \\end{aligned}\\right\\}$$\"",
+     "es": "Consideremos ahora el caso en que el sistema K’ se halla en movimiento, y por tanto se mueven también los relo"
     },
     {
      "section": "C2A3",
      "source": "book",
      "index": 62,
-     "pg": "110",
+     "pg": "74",
      "k": "p",
      "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...          B\nA'                     M'                     B'\"",
-     "es": "A M B A′ M′ B′"
+     "detail": "EN lacks terminal punctuation: \"...egin{aligned} t'_1 &= 0 \\\\ t'_2 &= 1 \\end{aligned}\\right\\}$$\"",
+     "es": "Consideremos ahora el caso en que el sistema K’ se halla en movimiento, y por tanto se mueven también los relo"
     },
     {
      "section": "C2A3",
      "source": "book",
      "index": 63,
-     "pg": "110",
+     "pg": "75",
      "k": "p",
      "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...        B ′′ A                      M                      B\"",
-     "es": "A′′ M ′′ B ′′ A M B"
+     "detail": "ES lacks terminal punctuation: \"...t'_1 = 0$$ $$t_2 = \\frac{t'_2}{\\sqrt{1 - \\frac{V^2}{C^2}}}$$\"",
+     "es": "Visto el sistema K’ desde el K, no es lo mismo que visto desde el propio K’. Si el reloj O’ está animado con u"
     },
     {
      "section": "C2A3",
      "source": "book",
      "index": 63,
-     "pg": "110",
+     "pg": "75",
      "k": "p",
      "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...         B''\nA                      M                      B\"",
-     "es": "A′′ M ′′ B ′′ A M B"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 64,
-     "pg": "110",
-     "k": "p",
-     "kind": "LOW_WC_RATIO",
-     "detail": "EN/ES ratio 0.65 (115/178)",
-     "es": "En el instante t1 coinciden, y los fenómenos sucedidos a la vez en A y B son simultáneos para M y M ′ . Pero e"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 65,
-     "pg": "111",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...e de la Relativité, París, 1921 (trad. Rouvière), ch. VIII y\"",
-     "es": "Simultaneidad en fenómenos del cielo Supongamos que el fenómeno se verifica en un astro muy distante de nosotr"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 66,
-     "pg": "111",
-     "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 61 (Painlevé:)",
-     "es": "IX. . . 61 Painlevé: Les axiomes de la Mécanique, Examen critique."
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 66,
-     "pg": "111",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[66]->[67] continues lowercase",
-     "es": "IX. . . 61 Painlevé: Les axiomes de la Mécanique, Examen critique."
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 67,
-     "pg": "111",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"fenómeno se verificó realmente en el tiempo que le hemos señalado? Aho...\"",
-     "es": "fenómeno se verificó realmente en el tiempo que le hemos señalado? Ahora podemos responder que no, supuesto qu"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 67,
-     "pg": "111",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"did the phenomenon really occur at the time we have assigned to it? No...\"",
-     "es": "fenómeno se verificó realmente en el tiempo que le hemos señalado? Ahora podemos responder que no, supuesto qu"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 67,
-     "pg": "111",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...t1         t2                                 t′1        t′2\"",
-     "es": "fenómeno se verificó realmente en el tiempo que le hemos señalado? Ahora podemos responder que no, supuesto qu"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 67,
-     "pg": "111",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...1: on that day there was a real simultaneity of phenomena in\"",
-     "es": "fenómeno se verificó realmente en el tiempo que le hemos señalado? Ahora podemos responder que no, supuesto qu"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 68,
-     "pg": "112",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...e la Relativité (trad. por Solovine). París, 1923. Gauthier-\"",
-     "es": "Perseo y en la Tierra. Esta afirmación es verdadera en cuanto se admite la constancia del valor de c, la veloc"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 68,
-     "pg": "112",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...versed at a constant velocity by light, they will give the62\"",
-     "es": "Perseo y en la Tierra. Esta afirmación es verdadera en cuanto se admite la constancia del valor de c, la veloc"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 69,
-     "pg": "112",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...Villars, ch. VI\"",
-     "es": "Villars, ch. VI"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 69,
-     "pg": "112",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[69]->[70] continues lowercase",
-     "es": "Villars, ch. VI"
+     "detail": "EN lacks terminal punctuation: \"...t'_1 = 0$$ $$t_2 = \\frac{t'_2}{\\sqrt{1 - \\frac{V^2}{C^2}}}$$\"",
+     "es": "Visto el sistema K’ desde el K, no es lo mismo que visto desde el propio K’. Si el reloj O’ está animado con u"
     },
     {
      "section": "C2A3",
      "source": "book",
      "index": 70,
-     "pg": "112",
+     "pg": "75",
      "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"mismo valor para el intervalo de tiempo. Por esta consideración podemo...\"",
-     "es": "mismo valor para el intervalo de tiempo. Por esta consideración podemos llegar a la definición de la simultane"
+     "kind": "TRUNCATED_OR_SPLIT_ES",
+     "detail": "ES lacks terminal punctuation: \"...{V}\\right)^{-1} \\end{aligned}\\right\\} \\qquad [\\text{a, }1]$$\"",
+     "es": "Ampliemos estas ideas aplicándolas a una nueva hipótesis que nos indicará la virtualidad completa de las teorí"
     },
     {
      "section": "C2A3",
      "source": "book",
      "index": 70,
-     "pg": "112",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"the same value for the time interval. By this consideration we can arr...\"",
-     "es": "mismo valor para el intervalo de tiempo. Por esta consideración podemos llegar a la definición de la simultane"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 71,
-     "pg": "113",
+     "pg": "75",
      "k": "p",
      "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...sing that the observer is at O, the origin of coordinates,63\"",
-     "es": "Las regiones de lo pasado y de lo futuro Hay una idea que también choca profundamente con nuestra manera ordin"
+     "detail": "EN lacks terminal punctuation: \"...{V}\\right)^{-1} \\end{aligned}\\right\\} \\qquad [\\text{a, }1]$$\"",
+     "es": "Ampliemos estas ideas aplicándolas a una nueva hipótesis que nos indicará la virtualidad completa de las teorí"
     },
     {
      "section": "C2A3",
      "source": "book",
-     "index": 71,
-     "pg": "113",
-     "k": "p",
-     "kind": "EMBEDDED_FN",
-     "detail": "Possible embedded footnote 63 (Einstein:)",
-     "es": "Las regiones de lo pasado y de lo futuro Hay una idea que también choca profundamente con nuestra manera ordin"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 71,
-     "pg": "113",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[71]->[72] continues lowercase",
-     "es": "Las regiones de lo pasado y de lo futuro Hay una idea que también choca profundamente con nuestra manera ordin"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 72,
-     "pg": "113",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"punto de intersección del eje de los tiempos con el eje de las x. Cuan...\"",
-     "es": "punto de intersección del eje de los tiempos con el eje de las x. Cuando se lee, por lo tanto, que el plano de"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 72,
-     "pg": "113",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"the point of intersection of the time axis with the x-axis. When one r...\"",
-     "es": "punto de intersección del eje de los tiempos con el eje de las x. Cuando se lee, por lo tanto, que el plano de"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 72,
-     "pg": "113",
+     "index": 73,
+     "pg": "76",
      "k": "p",
      "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...davía estas regiones por el cono luminoso que da la ecuación\"",
-     "es": "punto de intersección del eje de los tiempos con el eje de las x. Cuando se lee, por lo tanto, que el plano de"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 72,
-     "pg": "113",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[72]->[73] continues lowercase",
-     "es": "punto de intersección del eje de los tiempos con el eje de las x. Cuando se lee, por lo tanto, que el plano de"
+     "detail": "ES lacks terminal punctuation: \"...{c}\\right)^{-1} \\end{aligned}\\right\\} \\qquad [\\text{a, }2]$$\"",
+     "es": "Ahora, en vez de palomas, son señales luminosas casi instantáneas, golpes de luz como en el telégrafo luminoso"
     },
     {
      "section": "C2A3",
      "source": "book",
      "index": 73,
-     "pg": "113",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"x21 + x22 − c2 t2 = 0...\"",
-     "es": "x21 + x22 − c2 t2 = 0"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 73,
-     "pg": "113",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"x₁² + x₂² − c²t² = 0...\"",
-     "es": "x21 + x22 − c2 t2 = 0"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 73,
-     "pg": "113",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...x21 + x22 − c2 t2 = 0\"",
-     "es": "x21 + x22 − c2 t2 = 0"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 73,
-     "pg": "113",
+     "pg": "76",
      "k": "p",
      "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...x₁² + x₂² − c²t² = 0\"",
-     "es": "x21 + x22 − c2 t2 = 0"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 14,
-     "pg": "94",
-     "k": "p",
-     "kind": "MISALIGNED_EN",
-     "detail": "EN begins: \"For these expressions to correspond to the Lorentz transformation, they must satisfy the c\"",
-     "es": "Para que estas expresiones respondan a la transformación de Lorentz, deben cumplir con la condición: 2 2 2 2 x"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 17,
-     "pg": "95",
-     "k": "p",
-     "kind": "MISALIGNED_EN",
-     "detail": "EN begins: \"The mysteries of the mystic formula. The characteristic, therefore, of Minkowski was to co\"",
-     "es": "Los misterios de la fórmula mística La característica, por tanto, de Minkowski fué considerar que cada fenómen"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 22,
-     "pg": "97",
-     "k": "p",
-     "kind": "MISALIGNED_EN",
-     "detail": "EN begins: \"Maximum importance of the measurement of time. It will be understood, from what we have ex\"",
-     "es": "Importancia máxima de la medida del tiempo Se comprenderá, por lo que llevamos expuesto, que tiene una importa"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 40,
-     "pg": "102",
-     "k": "p",
-     "kind": "MISALIGNED_EN",
-     "detail": "EN begins: \"Such would be, for example, a phenomenon of boiling without moving the vessel; an electric\"",
-     "es": "Tal sería, por ejemplo, un fenómeno de ebullición sin mover la vasija; un fenómeno eléctrico sin traslación, e"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 50,
-     "pg": "106",
-     "k": "p",
-     "kind": "CITE_ARTIFACT",
-     "detail": "stray \"[cite: N]\" tag in the text",
-     "es": "Entonces, si hacemos vc = λ, tendremos para valor de los períodos T1′ = KT (1 + λ) }︄ [a, 3] T2′ = T K −1 (1 −"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 51,
-     "pg": "106",
-     "k": "p",
-     "kind": "CITE_ARTIFACT",
-     "detail": "stray \"[cite: N]\" tag in the text",
-     "es": "√︁ período será µV [cite: 224]. Las oscilaciones del reloj O2 serán µV 1 − (λ + µ)2 y las de H2 será la difere"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 64,
-     "pg": "110",
-     "k": "p",
-     "kind": "MISALIGNED_EN",
-     "detail": "EN begins: \"At the instant t₁ they coincide, and the phenomena occurring at the same time at A and B a\"",
-     "es": "En el instante t1 coinciden, y los fenómenos sucedidos a la vez en A y B son simultáneos para M y M ′ . Pero e"
+     "detail": "EN lacks terminal punctuation: \"...{c}\\right)^{-1} \\end{aligned}\\right\\} \\qquad [\\text{a, }2]$$\"",
+     "es": "Ahora, en vez de palomas, son señales luminosas casi instantáneas, golpes de luz como en el telégrafo luminoso"
     },
     {
      "section": "A13",
@@ -9010,7 +7644,7 @@
    "phase": "U6",
    "work": "Cap. III, Art. 4",
    "status": "In progress",
-   "claimed_by": "",
+   "claimed_by": "gemini",
    "open": 400,
    "by_kind": {
     "ABRUPT_OPEN_ES": 82,
@@ -17266,7 +15900,7 @@
    "phase": "U10",
    "work": "Cap. III, Art. 3",
    "status": "Planned",
-   "claimed_by": "",
+   "claimed_by": "gemini",
    "open": 69,
    "by_kind": {
     "ABRUPT_OPEN_ES": 14,
@@ -19204,9 +17838,9 @@
    "work": "Bracketed translations of foreign titles",
    "status": "In progress",
    "claimed_by": "",
-   "open": 45,
+   "open": 42,
    "by_kind": {
-    "TITLE_NO_BRACKET": 45
+    "TITLE_NO_BRACKET": 42
    },
    "items": [
     {
@@ -19222,52 +17856,22 @@
     {
      "section": "C2A3",
      "source": "book",
-     "index": 1,
-     "pg": "90",
+     "index": 4,
+     "pg": "66",
      "k": "p",
      "kind": "TITLE_NO_BRACKET",
-     "detail": "<i>À propos de la philosophie de Kant, je crois que chaque philosophe a son Kant pr</i>",
-     "es": "palabra, un poco perezosa, pero firme, contestaba a las preguntas que le hacían y resolvía las dudas que le pr"
+     "detail": "<i>A propos de la philosophie de Kant, je crois que chaque philosophe a son Kant pr</i>",
+     "es": "Esto ya era mucho. Pero cuando Brunschvicg, apoyándose en el «mundo kantiano», le dió una conferencia sobre la"
     },
     {
      "section": "C2A3",
      "source": "book",
-     "index": 13,
-     "pg": "94",
-     "k": "p",
+     "index": 14,
+     "pg": "68",
+     "k": "fn",
      "kind": "TITLE_NO_BRACKET",
-     "detail": "<i>Zum Relativitäts-Problem</i>",
-     "es": "x1 = x x′1 = x′ x2 = y x′2 = y ′ x3 = z x′3 = z ′ √ √ x4 = −1 ct x′4 = −1 ct′ 37 Einstein: Zum Relativitäts-Pr"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 13,
-     "pg": "94",
-     "k": "p",
-     "kind": "TITLE_NO_BRACKET",
-     "detail": "<i>Die neue Mechanik</i>",
-     "es": "x1 = x x′1 = x′ x2 = y x′2 = y ′ x3 = z x′3 = z ′ √ √ x4 = −1 ct x′4 = −1 ct′ 37 Einstein: Zum Relativitäts-Pr"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 18,
-     "pg": "95",
-     "k": "p",
-     "kind": "TITLE_NO_BRACKET",
-     "detail": "<i>La théorie de la Relativité</i>",
-     "es": "el valor de c por segundo, que se contestaría a eso que la velocidad de la luz, √ es el primer miembro y el ti"
-    },
-    {
-     "section": "C2A3",
-     "source": "book",
-     "index": 57,
-     "pg": "108",
-     "k": "p",
-     "kind": "TITLE_NO_BRACKET",
-     "detail": "<i>Zum Relativitäts-Problem</i>",
-     "es": "La simultaneidad de dos fenómenos es también relativa De lo que llevamos dicho se deduce claramente que se fun"
+     "detail": "<i>La Théorie de la Relativité</i>",
+     "es": "33 Einstein: La Théorie de la Relativité..., 1e partie, chap. XVII."
     },
     {
      "section": "C3A1",
