@@ -1,0 +1,790 @@
+{
+  "generated_at": "2026-12-07T12:02:18Z",
+  "model": "Qwen3-Embedding-0.6B (local-models embed_file)",
+  "note": "Alignment leads only; nothing here changes data/book_data.json or drafts.",
+  "total_items": 1661,
+  "total_sections": 39,
+  "lowest_2pct_threshold": 0.6907,
+  "total_flagged": 35,
+  "flagged_closer_to_neighbor": 20,
+  "flagged_lowest_2pct": 34,
+  "counts_by_section": {
+    "book:INTRO": {
+      "total_items": 60,
+      "flagged": 1
+    },
+    "book:C1P": {
+      "total_items": 13,
+      "flagged": 0
+    },
+    "book:C1A1": {
+      "total_items": 7,
+      "flagged": 0
+    },
+    "book:C1A2": {
+      "total_items": 31,
+      "flagged": 0
+    },
+    "book:C1A3": {
+      "total_items": 91,
+      "flagged": 0
+    },
+    "book:C1A4": {
+      "total_items": 102,
+      "flagged": 0
+    },
+    "book:C1A5": {
+      "total_items": 26,
+      "flagged": 0
+    },
+    "book:C1A6": {
+      "total_items": 32,
+      "flagged": 0
+    },
+    "book:C2P": {
+      "total_items": 3,
+      "flagged": 0
+    },
+    "book:C2A1": {
+      "total_items": 29,
+      "flagged": 0
+    },
+    "book:C2A2": {
+      "total_items": 28,
+      "flagged": 1
+    },
+    "book:C2A3": {
+      "total_items": 77,
+      "flagged": 6
+    },
+    "book:C2A4": {
+      "total_items": 104,
+      "flagged": 21
+    },
+    "book:C2A5": {
+      "total_items": 10,
+      "flagged": 0
+    },
+    "book:C2A6": {
+      "total_items": 27,
+      "flagged": 0
+    },
+    "book:C3P": {
+      "total_items": 10,
+      "flagged": 0
+    },
+    "book:C3A1": {
+      "total_items": 75,
+      "flagged": 0
+    },
+    "book:C3A2": {
+      "total_items": 53,
+      "flagged": 0
+    },
+    "book:C3A3": {
+      "total_items": 21,
+      "flagged": 1
+    },
+    "book:C3A4": {
+      "total_items": 114,
+      "flagged": 1
+    },
+    "book:C3A5": {
+      "total_items": 47,
+      "flagged": 1
+    },
+    "book:C3A5b": {
+      "total_items": 16,
+      "flagged": 0
+    },
+    "book:C3A6": {
+      "total_items": 64,
+      "flagged": 0
+    },
+    "book:APENDICE": {
+      "total_items": 4,
+      "flagged": 0
+    },
+    "book:AP1": {
+      "total_items": 5,
+      "flagged": 0
+    },
+    "book:AP2": {
+      "total_items": 9,
+      "flagged": 0
+    },
+    "book:AP3": {
+      "total_items": 7,
+      "flagged": 0
+    },
+    "book:AP4": {
+      "total_items": 10,
+      "flagged": 0
+    },
+    "book:AP5": {
+      "total_items": 6,
+      "flagged": 0
+    },
+    "book:AP6": {
+      "total_items": 6,
+      "flagged": 0
+    },
+    "book:AP7": {
+      "total_items": 6,
+      "flagged": 1
+    },
+    "book:AP8": {
+      "total_items": 37,
+      "flagged": 1
+    },
+    "book:AP9": {
+      "total_items": 5,
+      "flagged": 0
+    },
+    "draft:C2A2": {
+      "total_items": 56,
+      "flagged": 1
+    },
+    "draft:C2A3": {
+      "total_items": 120,
+      "flagged": 0
+    },
+    "draft:C2A4": {
+      "total_items": 141,
+      "flagged": 0
+    },
+    "draft:C2A5": {
+      "total_items": 32,
+      "flagged": 0
+    },
+    "draft:C2A6": {
+      "total_items": 50,
+      "flagged": 0
+    },
+    "draft:C3A1": {
+      "total_items": 127,
+      "flagged": 0
+    }
+  },
+  "sections": {
+    "book:INTRO": {
+      "total_items": 60,
+      "flagged_count": 1,
+      "flagged": [
+        {
+          "key": "book:INTRO:32",
+          "sim_prev": 0.321,
+          "sim_own": 0.6889,
+          "sim_next": 0.3036,
+          "reasons": [
+            "lowest_2pct"
+          ],
+          "es_12": "Los tropiezos del camino inexplorado. . .",
+          "en_12": "The stumbling blocks of the unexplored road. . ."
+        }
+      ]
+    },
+    "book:C1P": {
+      "total_items": 13,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:C1A1": {
+      "total_items": 7,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:C1A2": {
+      "total_items": 31,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:C1A3": {
+      "total_items": 91,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:C1A4": {
+      "total_items": 102,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:C1A5": {
+      "total_items": 26,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:C1A6": {
+      "total_items": 32,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:C2P": {
+      "total_items": 3,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:C2A1": {
+      "total_items": 29,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:C2A2": {
+      "total_items": 28,
+      "flagged_count": 1,
+      "flagged": [
+        {
+          "key": "book:C2A2:10",
+          "sim_prev": 0.1447,
+          "sim_own": 0.6344,
+          "sim_next": 0.4348,
+          "reasons": [
+            "lowest_2pct"
+          ],
+          "es_12": "racionalmente imposible para los escolásticos y aun para los filósofos del sentido",
+          "en_12": "rationally impossible for the Scholastics and even for the philosophers of common"
+        }
+      ]
+    },
+    "book:C2A3": {
+      "total_items": 77,
+      "flagged_count": 6,
+      "flagged": [
+        {
+          "key": "book:C2A3:9",
+          "sim_prev": 0.1557,
+          "sim_own": 0.6858,
+          "sim_next": 0.1768,
+          "reasons": [
+            "lowest_2pct"
+          ],
+          "es_12": "«Los muertos que vos matáis, Gozan de buena salud.»",
+          "en_12": "'The dead men you kill enjoy good health.'"
+        },
+        {
+          "key": "book:C2A3:11",
+          "sim_prev": 0.4596,
+          "sim_own": 0.6838,
+          "sim_next": 0.5065,
+          "reasons": [
+            "lowest_2pct"
+          ],
+          "es_12": "1 − vc t (︁ )︁ ′ t = √︂ 2 1",
+          "en_12": "t' = (t − vx/c²) / √(1 − v²/c²)"
+        },
+        {
+          "key": "book:C2A3:40",
+          "sim_prev": 0.4799,
+          "sim_own": 0.6502,
+          "sim_next": 0.4063,
+          "reasons": [
+            "lowest_2pct"
+          ],
+          "es_12": "Tal sería, por ejemplo, un fenómeno de ebullición sin mover la vasija;",
+          "en_12": "Such would be, for example, a phenomenon of boiling without moving the"
+        },
+        {
+          "key": "book:C2A3:52",
+          "sim_prev": 0.2274,
+          "sim_own": 0.634,
+          "sim_next": 0.3008,
+          "reasons": [
+            "lowest_2pct"
+          ],
+          "es_12": "Pongamos un ejemplo. Hagamos",
+          "en_12": "Let us give an example. Let us set"
+        },
+        {
+          "key": "book:C2A3:58",
+          "sim_prev": 0.2248,
+          "sim_own": 0.5231,
+          "sim_next": 0.2076,
+          "reasons": [
+            "lowest_2pct"
+          ],
+          "es_12": "tes).",
+          "en_12": "events)."
+        },
+        {
+          "key": "book:C2A3:61",
+          "sim_prev": 0.2654,
+          "sim_own": 0.7842,
+          "sim_next": 0.8131,
+          "reasons": [
+            "closer_to_next"
+          ],
+          "es_12": "A′ M′ B′",
+          "en_12": "A' M' B'"
+        }
+      ]
+    },
+    "book:C2A4": {
+      "total_items": 104,
+      "flagged_count": 21,
+      "flagged": [
+        {
+          "key": "book:C2A4:65",
+          "sim_prev": 0.3005,
+          "sim_own": 0.5373,
+          "sim_next": 1.0,
+          "reasons": [
+            "closer_to_next",
+            "lowest_2pct"
+          ],
+          "es_12": "C",
+          "en_12": "D O B"
+        },
+        {
+          "key": "book:C2A4:66",
+          "sim_prev": 0.2797,
+          "sim_own": 0.3055,
+          "sim_next": 0.3086,
+          "reasons": [
+            "closer_to_next",
+            "lowest_2pct"
+          ],
+          "es_12": "D O B",
+          "en_12": "but we cannot give the now a static character, which would be"
+        },
+        {
+          "key": "book:C2A4:67",
+          "sim_prev": 0.2632,
+          "sim_own": 0.3237,
+          "sim_next": 0.2606,
+          "reasons": [
+            "lowest_2pct"
+          ],
+          "es_12": "M",
+          "en_12": "commutatam proportionem, sicut tempus ad motum ita et nunc ad mobile; unde"
+        },
+        {
+          "key": "book:C2A4:68",
+          "sim_prev": 0.287,
+          "sim_own": 0.2508,
+          "sim_next": 0.5304,
+          "reasons": [
+            "closer_to_prev",
+            "closer_to_next",
+            "lowest_2pct"
+          ],
+          "es_12": "A",
+          "en_12": "est quod mobile est aliud et aliud secundum rationem'. Phys., lib. IV,"
+        },
+        {
+          "key": "book:C2A4:70",
+          "sim_prev": 0.5752,
+          "sim_own": 0.5572,
+          "sim_next": 0.5018,
+          "reasons": [
+            "closer_to_prev",
+            "lowest_2pct"
+          ],
+          "es_12": "commutatam proportionem, sicut tempus ad motum ita et nunc ad mobile; unde",
+          "en_12": "of reflexive movement. To compare the nunc with point A has only"
+        },
+        {
+          "key": "book:C2A4:72",
+          "sim_prev": 0.6457,
+          "sim_own": 0.4614,
+          "sim_next": 0.4493,
+          "reasons": [
+            "closer_to_prev",
+            "lowest_2pct"
+          ],
+          "es_12": "fertur durante motu; et propter hoc oportet nunc esse semper alterum et",
+          "en_12": "continua sunt quorum terminus est idem. Et sic est etiam de nunc"
+        },
+        {
+          "key": "book:C2A4:75",
+          "sim_prev": 0.3708,
+          "sim_own": 0.5742,
+          "sim_next": 0.5797,
+          "reasons": [
+            "closer_to_next",
+            "lowest_2pct"
+          ],
+          "es_12": "continua sunt quorum terminus est idem. Et sic est etiam de nunc",
+          "en_12": "Time and eternity. The Angelic Doctor poses the problem of the identity"
+        },
+        {
+          "key": "book:C2A4:76",
+          "sim_prev": 0.53,
+          "sim_own": 0.6451,
+          "sim_next": 0.3947,
+          "reasons": [
+            "lowest_2pct"
+          ],
+          "es_12": "respectu omnium quae moventur ubicumque. Non enim diversificatur secundum diversa mobilia; sed",
+          "en_12": "in praeterito tempore fuerunt; neque etiam potest dici quod id quod est"
+        },
+        {
+          "key": "book:C2A4:77",
+          "sim_prev": 0.51,
+          "sim_own": 0.3412,
+          "sim_next": 0.6616,
+          "reasons": [
+            "closer_to_prev",
+            "closer_to_next",
+            "lowest_2pct"
+          ],
+          "es_12": "palabra, nace precisamente de esa impermeabilidad entre los tiempos110 .",
+          "en_12": "litatem consequitur, repeated in all his works. For this reason the eternity"
+        },
+        {
+          "key": "book:C2A4:79",
+          "sim_prev": 0.7619,
+          "sim_own": 0.5727,
+          "sim_next": 0.59,
+          "reasons": [
+            "closer_to_prev",
+            "closer_to_next",
+            "lowest_2pct"
+          ],
+          "es_12": "in praeterito tempore fuerunt; neque etiam potest dici quod id quod est",
+          "en_12": "Neither can it be affirmed with full reason that eternity is a"
+        },
+        {
+          "key": "book:C2A4:81",
+          "sim_prev": 0.538,
+          "sim_own": 0.5206,
+          "sim_next": 0.716,
+          "reasons": [
+            "closer_to_prev",
+            "closer_to_next",
+            "lowest_2pct"
+          ],
+          "es_12": "Et hujus diversitatis rationem quidam assignaverunt ex hoc quod aeternitas caret principio",
+          "en_12": "mensura motus. Unde secundum quod aliquod esse recedit a permanentia essendi, et"
+        },
+        {
+          "key": "book:C2A4:83",
+          "sim_prev": 0.5478,
+          "sim_own": 0.5416,
+          "sim_next": 0.4858,
+          "reasons": [
+            "closer_to_prev",
+            "lowest_2pct"
+          ],
+          "es_12": "sicut tempus respondet motui, ita nunc temporis respondet mobili; mobile autem est",
+          "en_12": "The Universe and time. Having demonstrated the non-identity between eternity and time,"
+        },
+        {
+          "key": "book:C2A4:88",
+          "sim_prev": 0.4925,
+          "sim_own": 0.4207,
+          "sim_next": 0.5235,
+          "reasons": [
+            "closer_to_prev",
+            "closer_to_next",
+            "lowest_2pct"
+          ],
+          "es_12": "infinitum, quod non finitur quodam alio, non est inconveniens». Idem: Ibidem, ad",
+          "en_12": "The Stagirite multiplies the reasons in the famous treatise of the Physics,"
+        },
+        {
+          "key": "book:C2A4:89",
+          "sim_prev": 0.4086,
+          "sim_own": 0.3122,
+          "sim_next": 0.4902,
+          "reasons": [
+            "closer_to_prev",
+            "closer_to_next",
+            "lowest_2pct"
+          ],
+          "es_12": "semper esse, ut motus coeli, secundum quosdam philosophos, tamen Deus ultra regnat,",
+          "en_12": "utile est ut consideretur ne forte aliquis quod fidei est demonstrare praesumens,"
+        },
+        {
+          "key": "book:C2A4:90",
+          "sim_prev": 0.4997,
+          "sim_own": 0.4393,
+          "sim_next": 0.6898,
+          "reasons": [
+            "closer_to_prev",
+            "closer_to_next",
+            "lowest_2pct"
+          ],
+          "es_12": "totelem ostendere non contra fidem locutum esse. . . Comm. in Phys.,",
+          "en_12": "In the Summa Contra Gentes he pauses with true satisfaction recounting the"
+        },
+        {
+          "key": "book:C2A4:95",
+          "sim_prev": 0.5129,
+          "sim_own": 0.439,
+          "sim_next": 0.578,
+          "reasons": [
+            "closer_to_prev",
+            "closer_to_next",
+            "lowest_2pct"
+          ],
+          "es_12": "aeternum. Ed. Leon. no añade al título más palabras. 123«Utrum coelum vel",
+          "en_12": "because these concepts date from some astronomical or terrestrial event, from which"
+        },
+        {
+          "key": "book:C2A4:99",
+          "sim_prev": 0.5947,
+          "sim_own": 0.449,
+          "sim_next": 0.5072,
+          "reasons": [
+            "closer_to_prev",
+            "closer_to_next",
+            "lowest_2pct"
+          ],
+          "es_12": "ad solares computantur ab initio mundi, sed ab aliqua determinata radice, puta",
+          "en_12": "aliquod creatum invenire ex quo possit sumi ratio quare sit tale vel"
+        },
+        {
+          "key": "book:C2A4:100",
+          "sim_prev": 0.3415,
+          "sim_own": 0.3361,
+          "sim_next": 0.4298,
+          "reasons": [
+            "closer_to_prev",
+            "closer_to_next",
+            "lowest_2pct"
+          ],
+          "es_12": "modi particularibus mutationibus opinionem accipere de novitate mundi totius. . . ».",
+          "en_12": "conditions of the Universe by altering its quantity, and therefore, we cannot"
+        },
+        {
+          "key": "book:C2A4:101",
+          "sim_prev": 0.3702,
+          "sim_own": 0.3997,
+          "sim_next": 0.4984,
+          "reasons": [
+            "closer_to_next",
+            "lowest_2pct"
+          ],
+          "es_12": "non deest potentia ab aeterno essentiam aliam a se producendi. Si vero",
+          "en_12": "The supreme intelligence and the first instant of the Universe. Let us"
+        },
+        {
+          "key": "book:C2A4:102",
+          "sim_prev": 0.5965,
+          "sim_own": 0.6425,
+          "sim_next": 0.6962,
+          "reasons": [
+            "closer_to_next",
+            "lowest_2pct"
+          ],
+          "es_12": "aliquod creatum invenire ex quo possit sumi ratio quare sit tale vel",
+          "en_12": "'Quidam vero non considerantes exitum Universi a Deo, coacti sunt circa incoeptionem"
+        },
+        {
+          "key": "book:C2A4:103",
+          "sim_prev": 0.4533,
+          "sim_own": 0.6432,
+          "sim_next": null,
+          "reasons": [
+            "lowest_2pct"
+          ],
+          "es_12": "condiciones del Universo alterando su cantidad, y por lo tanto, no podemos",
+          "en_12": "but it is not so. It is true that God, upon creating"
+        }
+      ]
+    },
+    "book:C2A5": {
+      "total_items": 10,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:C2A6": {
+      "total_items": 27,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:C3P": {
+      "total_items": 10,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:C3A1": {
+      "total_items": 75,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:C3A2": {
+      "total_items": 53,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:C3A3": {
+      "total_items": 21,
+      "flagged_count": 1,
+      "flagged": [
+        {
+          "key": "book:C3A3:20",
+          "sim_prev": 0.375,
+          "sim_own": 0.5683,
+          "sim_next": null,
+          "reasons": [
+            "lowest_2pct"
+          ],
+          "es_12": "parecidas a éstas.",
+          "en_12": "similar phrases to these are read."
+        }
+      ]
+    },
+    "book:C3A4": {
+      "total_items": 114,
+      "flagged_count": 1,
+      "flagged": [
+        {
+          "key": "book:C3A4:93",
+          "sim_prev": 0.3578,
+          "sim_own": 0.6899,
+          "sim_next": 0.5285,
+          "reasons": [
+            "lowest_2pct"
+          ],
+          "es_12": "nadie negará que el concepto fundamental de composición de fuerzas late y",
+          "en_12": "no one will deny that the fundamental concept of composition of forces"
+        }
+      ]
+    },
+    "book:C3A5": {
+      "total_items": 47,
+      "flagged_count": 1,
+      "flagged": [
+        {
+          "key": "book:C3A5:14",
+          "sim_prev": 0.3357,
+          "sim_own": 0.6429,
+          "sim_next": 0.4367,
+          "reasons": [
+            "lowest_2pct"
+          ],
+          "es_12": "Cadenas de motores y movidos — Contactos dinámicos que se extienden por",
+          "en_12": "Chains of movers and moved — Dynamic contacts extending throughout the entire"
+        }
+      ]
+    },
+    "book:C3A5b": {
+      "total_items": 16,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:C3A6": {
+      "total_items": 64,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:APENDICE": {
+      "total_items": 4,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:AP1": {
+      "total_items": 5,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:AP2": {
+      "total_items": 9,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:AP3": {
+      "total_items": 7,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:AP4": {
+      "total_items": 10,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:AP5": {
+      "total_items": 6,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:AP6": {
+      "total_items": 6,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "book:AP7": {
+      "total_items": 6,
+      "flagged_count": 1,
+      "flagged": [
+        {
+          "key": "book:AP7:1",
+          "sim_prev": 0.5838,
+          "sim_own": 0.5671,
+          "sim_next": 0.2695,
+          "reasons": [
+            "closer_to_prev",
+            "lowest_2pct"
+          ],
+          "es_12": "TERCERA PROPOSICIÓN.",
+          "en_12": "Third Proposition"
+        }
+      ]
+    },
+    "book:AP8": {
+      "total_items": 37,
+      "flagged_count": 1,
+      "flagged": [
+        {
+          "key": "book:AP8:15",
+          "sim_prev": 0.3497,
+          "sim_own": 0.5969,
+          "sim_next": 0.2723,
+          "reasons": [
+            "lowest_2pct"
+          ],
+          "es_12": "(6) Idem , idem ., n. 9.",
+          "en_12": "(6) Ibid. , ibid. , no. 9."
+        }
+      ]
+    },
+    "book:AP9": {
+      "total_items": 5,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "draft:C2A2": {
+      "total_items": 56,
+      "flagged_count": 1,
+      "flagged": [
+        {
+          "key": "draft:C2A2:d0h",
+          "sim_prev": null,
+          "sim_own": 0.6317,
+          "sim_next": 0.5051,
+          "reasons": [
+            "lowest_2pct"
+          ],
+          "es_12": "Primero: Actitud de recelo; los físicos y los metafísicos",
+          "en_12": "First: Attitude of Suspicion; the Physicists and the Metaphysicians"
+        }
+      ]
+    },
+    "draft:C2A3": {
+      "total_items": 120,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "draft:C2A4": {
+      "total_items": 141,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "draft:C2A5": {
+      "total_items": 32,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "draft:C2A6": {
+      "total_items": 50,
+      "flagged_count": 0,
+      "flagged": []
+    },
+    "draft:C3A1": {
+      "total_items": 127,
+      "flagged_count": 0,
+      "flagged": []
+    }
+  }
+}
