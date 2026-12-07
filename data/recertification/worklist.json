@@ -1,13 +1,13 @@
 {
  "generated_by": "tools/urbano_ledger.py",
- "as_of": "2026-12-06",
+ "as_of": "2026-12-07",
  "how_to_use": "One phase per pull request. Fix the items listed for the phase in data/book_data.json (and data/divus_thomas.json where listed), re-run the tool, commit both files. Procedure: data/recertification/WORKPLAN.md.",
  "phases": [
   {
    "phase": "U4",
    "work": "Cap. II, Art. 4 + Divus Thomas II B01–B11",
    "status": "Planned",
-   "claimed_by": "",
+   "claimed_by": "gemini",
    "open": 690,
    "by_kind": {
     "ABRUPT_OPEN_ES": 131,
@@ -6927,7 +6927,7 @@
    "phase": "U5",
    "work": "Cap. II, Art. 3 + Divus Thomas I A12–A22",
    "status": "Planned",
-   "claimed_by": "",
+   "claimed_by": "gemini",
    "open": 206,
    "by_kind": {
     "TRUNCATED_OR_SPLIT_ES": 51,
@@ -13028,7 +13028,7 @@
    "phase": "U7",
    "work": "Cap. III, Art. 1",
    "status": "Planned",
-   "claimed_by": "",
+   "claimed_by": "gemini",
    "open": 182,
    "by_kind": {
     "TRUNCATED_OR_SPLIT_ES": 41,
@@ -14869,7 +14869,7 @@
    "phase": "U8",
    "work": "Cap. III, Art. 2",
    "status": "Planned",
-   "claimed_by": "",
+   "claimed_by": "gemini",
    "open": 172,
    "by_kind": {
     "ABRUPT_OPEN_ES": 34,
@@ -16608,7 +16608,7 @@
    "phase": "U9",
    "work": "Cap. II, Art. 6 + Divus Thomas II B13–B14",
    "status": "Planned",
-   "claimed_by": "",
+   "claimed_by": "gemini",
    "open": 64,
    "by_kind": {
     "ABRUPT_OPEN_ES": 14,
@@ -17973,377 +17973,42 @@
   {
    "phase": "U11",
    "work": "Cap. II, Art. 2 + Divus Thomas I A05–A11",
-   "status": "Planned",
-   "claimed_by": "",
-   "open": 36,
+   "status": "In progress",
+   "claimed_by": "gemini",
+   "open": 3,
    "by_kind": {
-    "ABRUPT_OPEN_ES": 9,
-    "ABRUPT_OPEN_EN": 9,
-    "TRUNCATED_OR_SPLIT_ES": 7,
-    "TRUNCATED_OR_SPLIT_EN": 6,
-    "ORPHAN_FRAGMENT": 3,
-    "WORD_SPLIT": 2
+    "HIGH_WC_RATIO": 3
    },
    "items": [
     {
      "section": "C2A2",
      "source": "book",
-     "index": 1,
-     "pg": "80",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"y simultaneidad. Por eso también el propio Dr. Rossi quiere, ante todo...\"",
-     "es": "y simultaneidad. Por eso también el propio Dr. Rossi quiere, ante todo, poner en claro que la nueva definición"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 1,
-     "pg": "80",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"and simultaneity. For this reason Dr. Rossi himself also wishes, above...\"",
-     "es": "y simultaneidad. Por eso también el propio Dr. Rossi quiere, ante todo, poner en claro que la nueva definición"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
      "index": 2,
-     "pg": "80",
-     "k": "sh",
-     "kind": "WORD_SPLIT",
-     "detail": "\"aspetto scientifico-\" + \"sperimentale. Art. e\"",
-     "es": "Segundo: Simultaneidades ilusorias que provocan una revolución Los argumentos que usa el Dr. Einstein para ded"
+     "pg": "60",
+     "k": "fn",
+     "kind": "HIGH_WC_RATIO",
+     "detail": "EN/ES ratio 1.50 (39/26)",
+     "es": "13 Dott. Rossi: La simultaneità secondo Einstein sotto l’aspetto scientifico-sperimentale. Art. en la «Riv. di"
     },
     {
      "section": "C2A2",
      "source": "book",
-     "index": 3,
-     "pg": "81",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"sperimentale. Art. en la «Riv. di Fil. Neo-scol.», año XVI, fasc. I, e...\"",
-     "es": "sperimentale. Art. en la «Riv. di Fil. Neo-scol.», año XVI, fasc. I, enero-febrero de 1924, pág. 36. 14 Testig"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 3,
-     "pg": "81",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"experimental. Art. in 'Riv. di Fil. Neo-scol.,' year XVI, fasc. I, Jan...\"",
-     "es": "sperimentale. Art. en la «Riv. di Fil. Neo-scol.», año XVI, fasc. I, enero-febrero de 1924, pág. 36. 14 Testig"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 3,
-     "pg": "81",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...ents de Philosophie, obra comenzada en 1920 con una soberbia\"",
-     "es": "sperimentale. Art. en la «Riv. di Fil. Neo-scol.», año XVI, fasc. I, enero-febrero de 1924, pág. 36. 14 Testig"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 3,
-     "pg": "81",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"... Éléments de Philosophie, a work begun in 1920 with a superb\"",
-     "es": "sperimentale. Art. en la «Riv. di Fil. Neo-scol.», año XVI, fasc. I, enero-febrero de 1924, pág. 36. 14 Testig"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 4,
-     "pg": "81",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...isica dei fisici o la simultaneità secondo Einstein. Art. en\"",
-     "es": "Introduction générale à la Philosophie. 15 Maritain (J.): La Metafisica dei fisici o la simultaneità secondo E"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 4,
-     "pg": "81",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...he Physicists or Simultaneity according to Einstein. Art. in\"",
-     "es": "Introduction générale à la Philosophie. 15 Maritain (J.): La Metafisica dei fisici o la simultaneità secondo E"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 5,
-     "pg": "81",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...an, O. P., À propos de la 4e dimension (suite), en la «Revue\"",
-     "es": "«Riv. di Filosofia Neo-scolastica», fasc. sept.-oct., 1923. 16 Confr. P. Mélizan, O. P., À propos de la 4e dim"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 5,
-     "pg": "81",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \".... Mélizan, O.P., On the 4th dimension (cont.), in the 'Revue\"",
-     "es": "«Riv. di Filosofia Neo-scolastica», fasc. sept.-oct., 1923. 16 Confr. P. Mélizan, O. P., À propos de la 4e dim"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 7,
-     "pg": "82",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"verdaderos paralogismos. Así nos lo advierte el P. Vial en un artículo...\"",
-     "es": "verdaderos paralogismos. Así nos lo advierte el P. Vial en un artículo discreto publicado bajo el título Les a"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 7,
-     "pg": "82",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"true paralogisms. So warns us Fr. Vial in a discreet article published...\"",
-     "es": "verdaderos paralogismos. Así nos lo advierte el P. Vial en un artículo discreto publicado bajo el título Les a"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 10,
-     "pg": "83",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"racionalmente imposible para los escolásticos y aun para los filósofos...\"",
-     "es": "racionalmente imposible para los escolásticos y aun para los filósofos del sentido común. El mundo de Einstein"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 10,
-     "pg": "83",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"rationally impossible for the Scholastics and even for the philosopher...\"",
-     "es": "racionalmente imposible para los escolásticos y aun para los filósofos del sentido común. El mundo de Einstein"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 17,
-     "pg": "86",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"ibidem. 25 Esta última frase es de Eddington, en su libro precioso Esp...\"",
-     "es": "ibidem. 25 Esta última frase es de Eddington, en su libro precioso Espacio, Tiempo y Gravi-"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 17,
-     "pg": "86",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"ibidem. 25 This last phrase is from Eddington, in his precious book Sp...\"",
-     "es": "ibidem. 25 Esta última frase es de Eddington, en su libro precioso Espacio, Tiempo y Gravi-"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 17,
-     "pg": "86",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"... de Eddington, en su libro precioso Espacio, Tiempo y Gravi-\"",
-     "es": "ibidem. 25 Esta última frase es de Eddington, en su libro precioso Espacio, Tiempo y Gravi-"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 17,
-     "pg": "86",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"... from Eddington, in his precious book Space, Time and Gravi-\"",
-     "es": "ibidem. 25 Esta última frase es de Eddington, en su libro precioso Espacio, Tiempo y Gravi-"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 17,
-     "pg": "86",
-     "k": "p",
-     "kind": "WORD_SPLIT",
-     "detail": "\"cio, Tiempo y Gravi-\" + \"tación (trad. Plans \"",
-     "es": "ibidem. 25 Esta última frase es de Eddington, en su libro precioso Espacio, Tiempo y Gravi-"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 17,
-     "pg": "86",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[17]->[18] continues lowercase",
-     "es": "ibidem. 25 Esta última frase es de Eddington, en su libro precioso Espacio, Tiempo y Gravi-"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 18,
-     "pg": "86",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"tación (trad. Plans y Freyre), p. 85, Calpe, 1922.—Aduce estas palabra...\"",
-     "es": "tación (trad. Plans y Freyre), p. 85, Calpe, 1922.—Aduce estas palabras encerrando una dificultad que después "
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 18,
-     "pg": "86",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"tation (trans. Plans and Freyre), p. 85, Calpe, 1922.—He adduces these...\"",
-     "es": "tación (trad. Plans y Freyre), p. 85, Calpe, 1922.—Aduce estas palabras encerrando una dificultad que después "
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 18,
-     "pg": "86",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...mos como contera, a propósito del razonamiento oposicionista\"",
-     "es": "tación (trad. Plans y Freyre), p. 85, Calpe, 1922.—Aduce estas palabras encerrando una dificultad que después "
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 23,
-     "pg": "88",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"del Profesor Maritain, titulado Reflexiones sobre la Inteligencia, en ...\"",
-     "es": "del Profesor Maritain, titulado Reflexiones sobre la Inteligencia, en cuyas páginas caldeadas vi reflejada viv"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 23,
-     "pg": "88",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"of Professor Maritain, entitled Reflections on the Intelligence, in wh...\"",
-     "es": "del Profesor Maritain, titulado Reflexiones sobre la Inteligencia, en cuyas páginas caldeadas vi reflejada viv"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 23,
-     "pg": "88",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"... l’Intelligence et sur sa vie propre. Deux. édit. París, sin\"",
-     "es": "del Profesor Maritain, titulado Reflexiones sobre la Inteligencia, en cuyas páginas caldeadas vi reflejada viv"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 23,
-     "pg": "88",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...nt that have an absolute, that is, general character28. Both\"",
-     "es": "del Profesor Maritain, titulado Reflexiones sobre la Inteligencia, en cuyas páginas caldeadas vi reflejada viv"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 23,
-     "pg": "88",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[23]->[24] continues lowercase",
-     "es": "del Profesor Maritain, titulado Reflexiones sobre la Inteligencia, en cuyas páginas caldeadas vi reflejada viv"
+     "index": 6,
+     "pg": "60",
+     "k": "fn",
+     "kind": "HIGH_WC_RATIO",
+     "detail": "EN/ES ratio 1.67 (35/21)",
+     "es": "15 Maritain (J.): La Metafisica dei fisici o la simultaneità secondo Einstein. Art. en «Riv. di Filosofia Neo-"
     },
     {
      "section": "C2A2",
      "source": "book",
      "index": 24,
-     "pg": "88",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"año.—Ch. VII, p. 203. 28«Attamen hae relationes rationis fundamentum h...\"",
-     "es": "año.—Ch. VII, p. 203. 28«Attamen hae relationes rationis fundamentum habent reale in rebus. Hoc funda"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 24,
-     "pg": "88",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"year.—Ch. VII, p. 203. 28 'And yet these relations of reason have a re...\"",
-     "es": "año.—Ch. VII, p. 203. 28«Attamen hae relationes rationis fundamentum habent reale in rebus. Hoc funda"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 24,
-     "pg": "88",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...tiones rationis fundamentum habent reale in rebus. Hoc funda\"",
-     "es": "año.—Ch. VII, p. 203. 28«Attamen hae relationes rationis fundamentum habent reale in rebus. Hoc funda"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 24,
-     "pg": "88",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...ons of reason have a real foundation in things. This founda-\"",
-     "es": "año.—Ch. VII, p. 203. 28«Attamen hae relationes rationis fundamentum habent reale in rebus. Hoc funda"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 24,
-     "pg": "88",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[24]->[25] continues lowercase",
-     "es": "año.—Ch. VII, p. 203. 28«Attamen hae relationes rationis fundamentum habent reale in rebus. Hoc funda"
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 25,
-     "pg": "89",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"absolutos torpedean el relativismo de Einstein, aplicado al concepto d...\"",
-     "es": "absolutos torpedean el relativismo de Einstein, aplicado al concepto de tiempo."
-    },
-    {
-     "section": "C2A2",
-     "source": "book",
-     "index": 25,
-     "pg": "89",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"the absolute values torpedo Einstein's relativism as applied to the co...\"",
-     "es": "absolutos torpedean el relativismo de Einstein, aplicado al concepto de tiempo."
+     "pg": "62",
+     "k": "fn",
+     "kind": "HIGH_WC_RATIO",
+     "detail": "EN/ES ratio 1.47 (22/15)",
+     "es": "21 P. Ubach, La Teoría de la Relatividad en la Física moderna, 1920, p. 21."
     }
    ]
   },
@@ -18359,237 +18024,17 @@
   {
    "phase": "U13",
    "work": "Cap. II, Art. 5 + Divus Thomas II B12",
-   "status": "Planned",
-   "claimed_by": "",
-   "open": 44,
+   "status": "In progress",
+   "claimed_by": "gemini",
+   "open": 22,
    "by_kind": {
-    "ABRUPT_OPEN_ES": 10,
-    "ABRUPT_OPEN_EN": 10,
-    "TRUNCATED_OR_SPLIT_ES": 10,
-    "ORPHAN_FRAGMENT": 8,
-    "TRUNCATED_OR_SPLIT_EN": 6
+    "ABRUPT_OPEN_ES": 5,
+    "ABRUPT_OPEN_EN": 5,
+    "TRUNCATED_OR_SPLIT_ES": 5,
+    "ORPHAN_FRAGMENT": 4,
+    "TRUNCATED_OR_SPLIT_EN": 3
    },
    "items": [
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 0,
-     "pg": "150",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"las principales doctrinas, o sea las orientaciones fundamentales de la...\"",
-     "es": "las principales doctrinas, o sea las orientaciones fundamentales de las 131«Sed cum de hoc mundo dicitur non s"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 0,
-     "pg": "150",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"the principal doctrines, that is, the fundamental orientations of the ...\"",
-     "es": "las principales doctrinas, o sea las orientaciones fundamentales de las 131«Sed cum de hoc mundo dicitur non s"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 0,
-     "pg": "150",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...do dicitur non signatur quod sit aliquod tempus ante mundum,\"",
-     "es": "las principales doctrinas, o sea las orientaciones fundamentales de las 131«Sed cum de hoc mundo dicitur non s"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 0,
-     "pg": "150",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...do dicitur non signatur quod sit aliquod tempus ante mundum,\"",
-     "es": "las principales doctrinas, o sea las orientaciones fundamentales de las 131«Sed cum de hoc mundo dicitur non s"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 0,
-     "pg": "150",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[0]->[1] continues lowercase",
-     "es": "las principales doctrinas, o sea las orientaciones fundamentales de las 131«Sed cum de hoc mundo dicitur non s"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 1,
-     "pg": "150",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"nec aliquis locus extra ipsum: sed significatur quod Deus potuit mensu...\"",
-     "es": "nec aliquis locus extra ipsum: sed significatur quod Deus potuit mensuram loci aut temporis mundi facere major"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 1,
-     "pg": "150",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"nec aliquis locus extra ipsum: sed significatur quod Deus potuit mensu...\"",
-     "es": "nec aliquis locus extra ipsum: sed significatur quod Deus potuit mensuram loci aut temporis mundi facere major"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 1,
-     "pg": "150",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...eus mundum fecerit. . . ». Santo Tomás: Quodl. V, q. I, a. 1\"",
-     "es": "nec aliquis locus extra ipsum: sed significatur quod Deus potuit mensuram loci aut temporis mundi facere major"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 1,
-     "pg": "150",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[1]->[2] continues lowercase",
-     "es": "nec aliquis locus extra ipsum: sed significatur quod Deus potuit mensuram loci aut temporis mundi facere major"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 2,
-     "pg": "150",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"teorías relativistas y de las enseñanzas del Angélico Doctor. Es una l...\"",
-     "es": "teorías relativistas y de las enseñanzas del Angélico Doctor. Es una labor delicada y comprometida: porque en "
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 2,
-     "pg": "150",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"relativistic theories and the teachings of the Angelic Doctor. It is a...\"",
-     "es": "teorías relativistas y de las enseñanzas del Angélico Doctor. Es una labor delicada y comprometida: porque en "
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 5,
-     "pg": "151",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"... el tiempo, sobresale, por su poder intuitivo, el movimiento\"",
-     "es": "Conclusiones tomistas Aunque no sigamos un orden rigurosamente paralelo, procuraremos resumir los pensamientos"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 5,
-     "pg": "151",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...that is time, there stands out, for its intuitive power, the\"",
-     "es": "Conclusiones tomistas Aunque no sigamos un orden rigurosamente paralelo, procuraremos resumir los pensamientos"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 5,
-     "pg": "151",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[5]->[6] continues lowercase",
-     "es": "Conclusiones tomistas Aunque no sigamos un orden rigurosamente paralelo, procuraremos resumir los pensamientos"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 6,
-     "pg": "152",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"local, que se desarrolla a través de la extensión o del volumen. Puede...\"",
-     "es": "local, que se desarrolla a través de la extensión o del volumen. Puede ser que el móvil deje en la extensión o"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 6,
-     "pg": "152",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"local movement, which unfolds through extension or volume. It may be t...\"",
-     "es": "local, que se desarrolla a través de la extensión o del volumen. Puede ser que el móvil deje en la extensión o"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 6,
-     "pg": "152",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...la exactitud de todos los tiempos. Además, el movimiento del\"",
-     "es": "local, que se desarrolla a través de la extensión o del volumen. Puede ser que el móvil deje en la extensión o"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 6,
-     "pg": "152",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"...fy the exactness of all times. Moreover, the movement of the\"",
-     "es": "local, que se desarrolla a través de la extensión o del volumen. Puede ser que el móvil deje en la extensión o"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 6,
-     "pg": "152",
-     "k": "p",
-     "kind": "ORPHAN_FRAGMENT",
-     "detail": "[6]->[7] continues lowercase",
-     "es": "local, que se desarrolla a través de la extensión o del volumen. Puede ser que el móvil deje en la extensión o"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 7,
-     "pg": "152",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_ES",
-     "detail": "ES paragraph starts lowercase: \"primer cielo influye físicamente sobre todos los movimientos de los se...\"",
-     "es": "primer cielo influye físicamente sobre todos los movimientos de los seres, y por tanto, su medida regula, en c"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 7,
-     "pg": "152",
-     "k": "p",
-     "kind": "ABRUPT_OPEN_EN",
-     "detail": "EN paragraph starts lowercase: \"first heaven physically influences all the movements of beings, and th...\"",
-     "es": "primer cielo influye físicamente sobre todos los movimientos de los seres, y por tanto, su medida regula, en c"
-    },
-    {
-     "section": "C2A5",
-     "source": "book",
-     "index": 9,
-     "pg": "153",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_ES",
-     "detail": "ES lacks terminal punctuation: \"...frán que ofrece aquí doble sentido: para verdades, el tiempo\"",
-     "es": "No basta leer superficialmente estas conclusiones, resbalando las ideas por el alma, para que abracemos, conve"
-    },
     {
      "section": "B12",
      "source": "Divus Thomas II",
@@ -19767,12 +19212,12 @@
     {
      "section": "C2A2",
      "source": "book",
-     "index": 7,
-     "pg": "82",
-     "k": "p",
+     "index": 8,
+     "pg": "60",
+     "k": "fn",
      "kind": "TITLE_NO_BRACKET",
-     "detail": "<i>Les arguments de M. Einstein</i>",
-     "es": "verdaderos paralogismos. Así nos lo advierte el P. Vial en un artículo discreto publicado bajo el título Les a"
+     "detail": "<i>A propos de la 4e dimension</i>",
+     "es": "16 Confr. P. Mélizan, O. P. A propos de la 4e dimension (suite), en la «Revue Thomiste», año 1921, págs. 305-3"
     },
     {
      "section": "C2A3",
