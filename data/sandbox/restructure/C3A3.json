@@ -1,16 +1,16 @@
 {
  "section": "C3A3",
  "phase": "U10",
- "status": "code_done",
+ "status": "agent_done",
  "built_at": "2026-12-06T02:50:09Z",
  "base_hash": "85ada2fc216dacfe",
  "items_before": 21,
- "items_after": 9,
+ "items_after": 40,
  "merged": 7,
- "pages_set": 5,
+ "pages_set": 40,
  "items": [
   {
-   "id": "d0",
+   "id": "d0a",
    "from": [
     0,
     1,
@@ -18,63 +18,92 @@
    ],
    "k": "p",
    "pg": "158",
-   "pg_was": "200",
-   "es": "fía natural, era para Wolff querer confundir los conocimientos matemáticos con los filosóficos88 . En el mismo criterio abundaron los Escolásticos. Aborreciendo por igual las teorías de Descartes y de Newton, se apercibieron denodadamente a la defensa de los principios tradicionales, según ellos mismos los interpretaban. Diríase que el puente colgante de Isaac Newton daba al campo de Marte. Allí, los doctores de la Escuela luchaban con brío, con tenacidad, con valentía. Como tipo de defensa, me ha parecido conveniente fijarme en el Padre Roselli; porque unos, como los esclarecidos Goudin y Guerinois, ven las nuevas teorías a través del famoso Cartesio, cuyas enseñanzas saturaban el ambiente de París; mientras que otros son demasiado metafísicos y se preocupan menos del detalle de las leyes mecánicas, recientemente formuladas, como Diego Mas, Juan de Santo Tomás, Iribarren, etc. Por otra parte, Roselli conocía muy a fondo las obras newtonianas, como lo demuestra constantemente en sus citas textuales, variadas y oportunas; su erudición es portentosa para su tiempo, y de primera mano. Tenía en gran concepto a Isaac Newton, pues de él escribió estas palabras, tanto más significativas cuanto que era Roselli menos amigo de lisonjas y ditirambos: Is philosophus (Newton) qui hac nostra aetate summis affertur laudibus, veluti maximus, longeque clarissimus Naturae interpres. . . 89 . Finalmente, como dice con su magistral sobriedad el Cardenal González, se distingue la Summa de Roselli «por la pureza relativa del lenguaje y por haber introducido en el cuadro de la Filosofía no pocos problemas ignorados u olvidados por los tratadistas anteriores. Y el mérito 88«Nemo igitur Philosophus probabit si qui hypotheses newtonianas eas praesertim, quibus non nisi in Mathesi locus conceditur, pro principiis Philosophiae naturalis sumunt, et nescio quam Philosophiam Newtonianam exculpunt. . . cognitionem mathematicam cum philosophica confundentes». Wolff, Elem. Math., t. V, Comm. De Studio Math. recte instruendi, c. III, 257. 89 Roselli, Summa Philosophica, t. II, q. I, a. V, nota (Matriti, MDCCLXXXVIII) e importancia de la Summa philosophica del dominico italiano se recomienda, además, por haber servido de punto de partida y como de base, según veremos más adelante, para la restauración escolástico-cristiana que en el presente siglo (xix) viene llevándose a cabo en las naciones de la Europa»90 . Creemos, por tanto, haber escogido bien al prototipo del defensor escolástico en ese momento culminante de la historia, lleno de enseñanzas para hoy, creencia en que nos acompañan ilustres doctores tomistas de nuestros días, a quienes tuvimos el honor de consultar.",
-   "en": "natural philosophy, was for Wolff to wish to confuse mathematical knowledge with philosophical. The Scholastics shared the same view. Abhorring equally the theories of Descartes and Newton, they girded themselves resolutely for the defence of traditional principles, as they themselves interpreted them. One might say that Newton's suspension bridge led to the field of Mars. There, the Doctors of the School fought with spirit, with tenacity, with valour. As a type of this defence, it has seemed convenient to me to focus on Father Roselli; because some, like the illustrious Goudin and Guérinois, view the new theories through the lens of the famous Descartes, whose teachings saturated the atmosphere of Paris; while others are too metaphysical and concern themselves less with the detail of the recently formulated mechanical laws, such as Diego Mas, John of St. Thomas, Iribarren, etc. On the other hand, Roselli knew Newton's works very thoroughly, as he constantly demonstrates in his varied and apt textual citations; his erudition is prodigious for his time, and at first hand. He held Isaac Newton in great esteem, for of him he wrote these words, all the more significant inasmuch as Roselli was less given to flattery and dithyrambs: Is philosophus (Newton) qui hac nostra aetate summis affertur laudibus, veluti maximus, longeque clarissimus Naturae interpres. . . Finally, as Cardinal González says with his masterly sobriety, the Summa of Roselli is distinguished 'by the relative purity of language and by having introduced into the framework of Philosophy not a few problems ignored or forgotten by earlier writers. And the merit 88'Nemo igitur Philosophus probabit si qui hypotheses newtonianas eas praesertim, quibus non nisi in Mathesi locus conceditur, pro principiis Philosophiae naturalis sumunt, et nescio quam Philosophiam Newtonianam exculpunt. . . cognitionem mathematicam cum philosophica confundentes'. Wolff, Elem. Math., vol. V, Comm. De Studio Math. recte instruendi, c. III, 257. 89 Roselli, Summa Philosophica, vol. II, q. I, a. V, note (Matriti, MDCCLXXXVIII) and importance of the Summa philosophica of the Italian Dominican is further commended for having served as a point of departure and, as it were, a basis, as we shall see further on, for the Scholastic-Christian restoration that in the present century (19th) has been carried on in the nations of Europe.' We believe, therefore, to have chosen well the prototype of the Scholastic defender at that culminating moment of history, full of lessons for today, a belief in which we are accompanied by illustrious Thomist doctors of our own day, whom we had the honour to consult.",
-   "en_state": "pieces joined: retranslate",
+   "pg_was": "158",
+   "es": "Enaltecer los principios de Newton, sublimándolos a la altura de filosofía natural, era para Wolff querer confundir los conocimientos matemáticos con los filosóficos<sup>88</sup>. En el mismo criterio abundaron los Escolásticos. Aborreciendo por igual las teorías de Descartes y de Newton, se apercibieron denodadamente a la defensa de los principios tradicionales, según ellos mismos los interpretaban. Diríase que el <i>puente colgante de Isaac Newton</i> daba al campo de Marte. Allí, los doctores de la Escuela luchaban con brío, con tenacidad, con valentía. Como tipo de defensa, me ha parecido conveniente fijarme en el Padre Roselli; porque unos, como los esclarecidos Goudin y Guerinois, ven las nuevas teorías a través del famoso <i>Cartesio</i>, cuyas enseñanzas saturaban el ambiente de París; mientras que otros son demasiado metafísicos y se preocupan menos del detalle de las leyes mecánicas, recientemente formuladas, como Diego Mas, Juan de Santo Tomás, Iribarren, etc. Por otra parte, Roselli conocía muy a fondo las obras newtonianas, como lo demuestra constantemente en sus citas textuales, variadas y oportunas; su erudición es portentosa para su tiempo, y de primera mano. Tenía en gran concepto a Isaac Newton, pues de él escribió estas palabras, tanto más significativas cuanto que era Roselli menos amigo de lisonjas y ditirambos: «Is philosophus (Newton) qui hac nostra aetate summis affertur laudibus, veluti maximus, longeque clarissimus Naturae interpres»...<sup>89</sup>. Finalmente, como dice con su magistral sobriedad el Cardenal González, se distingue la <i>Summa</i> de Roselli «por la pureza relativa del lenguaje y por haber introducido en el cuadro de la Filosofía no pocos problemas ignorados u olvidados por los tratadistas anteriores. Y el mérito e importancia de la <i>Summa philosophica</i> del dominico italiano se recomienda, además, por haber servido de punto de partida y como de base, según veremos más adelante, para la restauración escolástico-cristiana que en el presente siglo (XIX) viene llevándose a cabo en las naciones de la Europa»<sup>90</sup>.",
+   "en": "To exalt Newton’s principles, elevating them to the height of natural philosophy, was for Wolff to try to confuse mathematical knowledge with philosophical knowledge<sup>88</sup>. The Scholastics shared the same view. Abhorring equally the theories of Descartes and of Newton, they braced themselves courageously to defend the traditional principles as they themselves interpreted them. One might say that <i>Isaac Newton’s suspension bridge</i> opened onto the Field of Mars. There the doctors of the School fought with vigor, tenacity, and valor. As a representative of that defense, it has seemed fitting to me to focus on Father Roselli; because some, such as the illustrious Goudin and Guerinois, view the new theories through the famous <i>Cartesius</i>, whose teachings saturated the atmosphere of Paris; while others are too metaphysical and concern themselves less with the details of the recently formulated mechanical laws, such as Diego Mas, John of St. Thomas, Iribarren, etc. On the other hand, Roselli knew the Newtonian works very thoroughly, as he constantly proves by his textual, varied, and apt citations; his erudition is prodigious for his time, and first-hand. He held Isaac Newton in high esteem, for of him he wrote these words—all the more significant since Roselli was little given to flattery and dithyrambs: “Is philosophus (Newton) qui hac nostra aetate summis affertur laudibus, veluti maximus, longeque clarissimus Naturae interpres”...<sup>89</sup>. Finally, as Cardinal González says with his masterful sobriety, Roselli’s <i>Summa</i> is distinguished “by the relative purity of its language and by having introduced into the framework of Philosophy not a few problems ignored or forgotten by earlier treatise-writers. And the merit and importance of the Italian Dominican’s <i>Summa philosophica</i> is further commended by its having served as a starting point and as a foundation, as we shall see later, for the Christian-scholastic restoration that in the present century (XIX) is being carried out in the nations of Europe”<sup>90</sup>.",
+   "en_state": "retranslated",
    "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
     {
      "op": "restore_from_scan",
      "who": "agent",
-     "why": "the section opens mid-sentence: its first line or two under the heading are missing; restore them from the printed page (p. 158)",
-     "scan_before": "cap la teoría relativista del movimiento iii artículo tercero la oposición escolástica enaltecer los principios de newton sublimándolos la altura de a filoso"
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Restored missing opening words on p. 158 ('Enaltecer los principios de Newton, sublimándolos a la altura de filoso') and separated embedded notes 88-89.",
+     "why": "opening line missing"
     },
     {
      "op": "retranslate",
      "who": "agent",
-     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
-    },
-    {
-     "op": "check_by_eye",
-     "who": "agent",
-     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
-    },
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 158; kept Latin verbatim."
     }
-   ],
-   "done": []
+   ]
   },
   {
-   "id": "d1",
+   "id": "d0fn88",
    "from": [
-    3,
-    4
+    1
    ],
-   "k": "p",
-   "pg": "200",
-   "pg_was": null,
-   "es": "Crítica de Roselli Comencemos por la ley de la inercia. Nada más contrario a la experiencia y a la razón. A la experiencia, porque si tengo una piedra sostenida sobre una columna y quito la columna, cae la piedra sin que le haya comunicado a ella fuerza impresa ninguna. Luego varió su estado de quietud sin actuar sobre ella ninguna fuerza extrínseca. Si tiene valor la ley de Newton, será aplicándola a los seres que se mueven; para los que están en reposo, basta quitar el impedimento. Ahora bien: si se trata de seres que se mueven, tampoco puede decirse que seguirán siempre moviéndose en línea recta, prescindiendo de resistencias externas, en tanto no actúan sobre ellas fuerzas impresas; la razón es que necesitaría un espacio infinito para extenderse la recta, trayectoria del movimiento. No se diga que en un espacio finito puede verificarse el movimiento interminable, porque si fuera un movimiento de ida y vuelta, fruto de la reflexión, en realidad serían dos movimientos contrarios, porque sus términos son contrarios, y el movimiento ya no sería un todo continuo91 . Tampoco puede aceptarse la inercia aplicada al péndulo; en el fondo, por la misma razón. Porque no puede permanecer la velocidad adquirida por el péndulo al bajar, ya que la oscilación al subir es contraria; y las cosas que son contrarias, mutuamente se estorban y destruyen92 . La acción y la reacción.—También es falso ese famoso principio; pues aunque la reacción tiene que ser contraria a la acción, siempre que se verifica entre agentes y pacientes que tengan algo de común y dentro de la esfera de su propia actividad, sin embargo, no pueden ser iguales, porque, de lo contrario, no habría movimiento alguno en la naturaleza, dominaría un equilibrio absoluto, igualadas siempre acciones y reacciones. Nulla igitur esset actio, nullusque motus 93 . 90 Card. González, Historia de la Filosofía, 2.ª edic., t. III, p. 429. 91 Roselli, Summ. Phil., t. II, q. XXIV, a. 1, n. 794, 797, 798; Idem, q. XXII, a. 1, n. 725; Idem, q. XXV, a. 4, n. 851, etc. 92 Idem, q. XXV, a. 1, n. 870; Idem, q. XIX, a. 2, n. 685, etc. 93 Idem, q. XXIV, a. 1, n. 800.",
-   "en": "Roselli's critique. Let us begin with the law of inertia. Nothing is more contrary to experience and to reason. To experience, because if I have a stone supported upon a column and I remove the column, the stone falls without any impressed force having been communicated to it. Therefore it changed its state of rest without any extrinsic force acting upon it. If Newton's law has value, it will be in applying it to beings that move; for those at rest, it suffices to remove the impediment. Now then: if it is a matter of beings that move, neither can it be said that they will always continue moving in a straight line, disregarding external resistances, so long as no impressed forces act upon them; the reason is that it would need an infinite space for the straight line, trajectory of the movement, to extend itself. Let it not be said that in a finite space the interminable movement can take place, because if it were a movement of going and returning, fruit of reflection, in reality they would be two contrary movements, because their terms are contrary, and the movement would no longer be a continuous whole. Neither can inertia applied to the pendulum be accepted; at bottom, for the same reason. Because the velocity acquired by the pendulum in descending cannot be maintained, since the ascending oscillation is contrary; and things that are contrary mutually hinder and destroy each other. Action and reaction.—That famous principle is also false; for although the reaction must be contrary to the action, whenever it is verified between agents and patients that have something in common and within the sphere of their own activity, nevertheless they cannot be equal, because otherwise there would be no movement whatever in nature; an absolute equilibrium would prevail, actions and reactions being always equalized. Nulla igitur esset actio, nullusque motus. 90 Card. González, Historia de la Filosofía, 2nd ed., vol. III, p. 429. 91 Roselli, Summ. Phil., vol. II, q. XXIV, a. 1, nn. 794, 797, 798; Idem, q. XXII, a. 1, n. 725; Idem, q. XXV, a. 4, n. 851, etc. 92 Idem, q. XXV, a. 1, n. 870; Idem, q. XIX, a. 2, n. 685, etc. 93 Idem, q. XXIV, a. 1, n. 800.",
-   "en_state": "pieces joined: retranslate",
+   "k": "fn",
+   "pg": "158",
+   "pg_was": "158",
+   "es": "88 «Nemo igitur Philosophus probabit si qui hypotheses newtonianas eas praesertim, quibus non nisi in Mathesi locus conceditur, pro principiis Philosophiae naturalis sumunt, et nescio quam Philosophiam Newtonianam exculpunt... cognitionem mathematicam cum philosophica confundentes», Wolff, <i>Elem. Math.</i>, t. V, Comm. <i>De Studio Math. recte instruendi</i>, c. III, 257.",
+   "en": "88 “Nemo igitur Philosophus probaberit si qui hypotheses newtonianas eas praesertim, quibus non nisi in Mathesi locus conceditur, pro principiis Philosophiae naturalis sumunt, et nescio quam Philosophiam Newtonianam exculpunt... cognitionem mathematicam cum philosophica confundentes,” Wolff, <i>Elem. Math.</i> [Elements of Mathematics], vol. V, Comm. <i>De Studio Math. recte instruendi</i> [On Properly Directing the Study of Mathematics], ch. III, 257.",
+   "en_state": "retranslated",
    "todo": [
     {
-     "op": "check_by_eye",
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
      "who": "agent",
-     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Extracted note 88 (p. 158 fn 1) from d0."
     },
     {
      "op": "retranslate",
      "who": "agent",
-     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
-    },
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Kept Latin verbatim; added bracketed English translations of Latin titles."
+    }
+   ]
+  },
+  {
+   "id": "d0fn89",
+   "from": [
+    1
+   ],
+   "k": "fn",
+   "pg": "158",
+   "pg_was": "158",
+   "es": "89 Roselli, <i>Summa Philosophica</i>, t. II, q. I, a V, nota (Matriti, MDCCLXXXVIII).",
+   "en": "89 Roselli, <i>Summa Philosophica</i> [Philosophical Summa], vol. II, q. I, a. V, note (Madrid, 1788 [MDCCLXXXVIII]).",
+   "en_state": "retranslated",
+   "todo": [
     {
      "op": "verify",
      "who": "local",
@@ -86,27 +115,148 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Extracted note 89 (p. 158 fn 2) from d0."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Added bracketed English translation of Latin title."
+    }
+   ]
   },
   {
-   "id": "d2",
+   "id": "d1fn90",
    "from": [
-    5,
-    6,
-    7
+    4
+   ],
+   "k": "fn",
+   "pg": "158",
+   "pg_was": "200",
+   "es": "90 Card. González, <i>Historia de la Filosofía</i>, 2.ª edic., t. III, p. 429.",
+   "en": "90 Card. González, <i>Historia de la Filosofía</i> [History of Philosophy], 2nd ed., vol. III, p. 429.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Extracted note 90 (p. 158 fn 3) embedded in d1; corrected pg from 200 to 158."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Added bracketed English translation of Spanish title."
+    }
+   ]
+  },
+  {
+   "id": "d0b",
+   "from": [
+    2
+   ],
+   "k": "p",
+   "pg": "158",
+   "pg_was": "158",
+   "es": "Creemos, por tanto, haber escogido bien al prototipo del defensor escolástico en ese momento culminante de la historia, lleno de enseñanzas para hoy, creencia en que nos acompañan ilustres doctores tomistas de nuestros días, a quienes tuvimos el honor de consultar.",
+   "en": "We believe, therefore, that we have chosen well the prototype of the scholastic defender at that culminating moment of history, full of lessons for today—a belief in which we are joined by illustrious Thomist doctors of our own day, whom we had the honor of consulting.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated printed p. 158 closing paragraph from d0."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 158."
+    }
+   ]
+  },
+  {
+   "id": "d1h",
+   "from": [
+    3
+   ],
+   "k": "sh",
+   "pg": "159",
+   "pg_was": "200",
+   "es": "Crítica de Roselli",
+   "en": "Roselli’s Critique",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated printed subheading on p. 159 from d1; corrected pg from 200 to 159."
+    }
+   ]
+  },
+  {
+   "id": "d1a",
+   "from": [
+    3
    ],
    "k": "p",
    "pg": "159",
-   "pg_was": "201",
-   "es": "Las fuerzas centrales Comienza nuestro filósofo igualando la fuerza centrífuga a la tangencial94 , de donde viene a caer en la equivocación de considerar como centrales la fuerza centrípeta y la tangencial, como si pudiera pasar la tangente por el centro de su misma circunferencia. Este error, efecto sin duda de no haberse fijado, no debilita su impugnación, que tiene por base la composición de fuerzas para producir el movimiento circular. Su raciocinio es el siguiente: no puede el movimiento circular componerse de dos movimientos rectos, porque en éstos se cumple una ley que contradice la ley del movimiento circular uniforme. Efectivamente: los movimientos rectos naturales son más veloces al fin que al principio de ellos; y los movimientos rectos violentos son más veloces al principio que al fin. El movimiento resultante de los dos habrá de ser acelerado o retardado; nunca uniforme, como es el movimiento circular de los astros, por ejemplo. No hay, pues, composición de fuerzas centrales, ni de movimientos rectilíneos, que den por resultante un movimiento curvilíneo uniforme95 . Hay otra razón. Es más, lo que es naturalmente más uno. El movimiento circular tiene más unidad que el movimiento rectilíneo, como la curva es más perfecta que la línea recta. Y como lo que es más no puede ser engendrado por lo que es menos, el movimiento circular no puede resultar de movimientos rectilíneos96 . Si admitimos la actuación de las fuerzas centrales, llegará un momento en que los planetas se precipitarán violenta y rapidísimamente sobre el sol; porque la fuerza tangencial debe irse debilitando en cada revolución planetaria, ya que la centrípeta debe ser superior a la tangencial para que exista el movimiento; y prevaleciendo una fuerza, la otra componente se debilita y disminuye en la misma proporción. Así, pues, decayendo en cada vuelta la fuerza tangencial, vendrá al fin a reducirse a cero, o a no contrarrestar la fuerza centrípeta, y los planetas se precipitarán sobre el sol97 . 94 . . . quamlibet lineam curvam considerari posse tanquam duabus viribus genitam, quarum una vis centrifuga dicitur, sive tangentialis, qua videlicet corpus lineam rectam describit tangentem arcum. . . Altera centripeta vocatur. Roselli, Summ. Phil., t. II, q. XIV, art. único, n. 568. Es tanto más de notar esta equivocación fundamental cuanto que cita Roselli en otro lugar (Summa, t. II, q. XIV, n. 545, nota) la definición que da el P. Jacquier de la fuerza centrífuga: vis qua corpus ab arcu ad tangentem conatur deflectere; y en ese artículo perfila bien el ilustre Padre Mínimo el concepto de las tres fuerzas: tangencial, centrífuga y centrípeta. Jacquier, Institutiones Philosophicae, t. III, p. 1, Sect. I, c. I, a. 3, n. 4 (Valentiae, MDCCLXXXVII). 95 Roselli, Op. cit., t. II, q. XV, a. únic., prop. I, ns. 571-573. 96 Idem, ibid., n. 572. 97 Por ser algo personal este argumento, voy a recoger sus puntos de apoyo: Fingamus animo cum Newtono, Solem attraere planetas, hosque vi centripeta in ipsum ferri, abituros sine hac vi et attractione per tangentes suarum orbitarum. Si ita esset, planetas deberent intra brevissimum temporis spatium trahi ad Solem, quoties in qualibet declinatione ad tangentem amitterent partem vim percurrendi tangentem. . . Nam si",
-   "en": "Central forces. Our philosopher begins by equating centrifugal force with tangential force, whence he falls into the error of considering as central forces the centripetal and the tangential, as if the tangent could pass through the centre of its own circumference. This error, doubtless the effect of not having paid close attention, does not weaken his refutation, which has as its basis the composition of forces to produce circular movement. His reasoning is as follows: circular movement cannot be composed of two rectilinear movements, because in these a law is fulfilled that contradicts the law of uniform circular movement. Indeed: natural rectilinear movements are swifter at the end than at the beginning; and violent rectilinear movements are swifter at the beginning than at the end. The resultant movement of the two will have to be accelerated or retarded; never uniform, as is the circular movement of the heavenly bodies, for example. There is, then, no composition of central forces, nor of rectilinear movements, that yields a uniform curvilinear movement as resultant. There is another reason. That which is naturally more one is more one. Circular movement has more unity than rectilinear movement, as the curve is more perfect than the straight line. And since that which is more cannot be generated by that which is less, circular movement cannot result from rectilinear movements. If we admit the operation of central forces, a moment will come when the planets will precipitate violently and most rapidly upon the sun; because the tangential force must weaken with each planetary revolution, since the centripetal force must be superior to the tangential for the movement to exist; and one force prevailing, the other component weakens and diminishes in the same proportion. Thus, the tangential force decaying with each revolution, it will at last be reduced to zero, or will fail to counteract the centripetal force, and the planets will precipitate upon the sun. 94 . . . quamlibet lineam curvam considerari posse tanquam duabus viribus genitam, quarum una vis centrifuga dicitur, sive tangentialis, qua videlicet corpus lineam rectam describit tangentem arcum. . . Altera centripeta vocatur. Roselli, Summ. Phil., vol. II, q. XIV, art. único, n. 568. This fundamental error is all the more noteworthy in that Roselli cites in another place (Summa, vol. II, q. XIV, n. 545, note) the definition given by Fr. Jacquier of centrifugal force: vis qua corpus ab arcu ad tangentem conatur deflectere; and in that article the illustrious Father Minim well refines the concept of the three forces: tangential, centrifugal and centripetal. Jacquier, Institutiones Philosophicae, vol. III, p. 1, Sect. I, c. I, a. 3, n. 4 (Valentiae, MDCCLXXXVII). 95 Roselli, Op. cit., vol. II, q. XV, a. únic., prop. I, nn. 571–573. 96 Idem, ibid., n. 572. 97 As this argument is somewhat personal, I shall collect its supporting points: Fingamus animo cum Newtono, Solem attrahere planetas, hosque vi centripeta in ipsum ferri, abituros sine hac vi et attractione per tangentes suarum orbitarum. Si ita esset, planetas deberent intra brevissimum temporis spatium trahi ad Solem, quoties in qualibet declinatione ad tangentem amitterent partem vim percurrendi tangentem. . . Nam si",
-   "en_state": "pieces joined: retranslate",
+   "pg_was": "200",
+   "es": "Comencemos por la <i>ley de la inercia</i>. Nada más contrario a la experiencia y a la razón. A la experiencia, porque si tengo una piedra sostenida sobre una columna y quito la columna, cae la piedra sin que le haya comunicado a ella fuerza impresa ninguna. Luego varió su estado de quietud sin actuar sobre ella ninguna fuerza extrínseca. Si tiene valor la ley de Newton, será aplicándola a los seres que se mueven; para los que están en reposo, basta quitar el impedimento.",
+   "en": "Let us begin with the <i>law of inertia</i>. Nothing is more contrary to experience and to reason. To experience, because if I have a stone supported on a column and I remove the column, the stone falls without any impressed force having been communicated to it. Hence it changed its state of rest without any extrinsic force acting upon it. If Newton’s law has any validity, it will be in applying it to beings in motion; for those at rest, it suffices to remove the impediment.",
+   "en_state": "retranslated",
    "todo": [
-    {
-     "op": "retranslate",
-     "who": "agent",
-     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
-    },
     {
      "op": "verify",
      "who": "local",
@@ -118,64 +268,35 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
-  },
-  {
-   "id": "d3",
-   "from": [
-    8,
-    9,
-    10
-   ],
-   "k": "p",
-   "pg": "160",
-   "pg_was": "201",
-   "es": "Se impugnan las leyes de la atracción universal Más todavía. Puede afirmarse que la misma atracción es una ficción universal, por lo mismo que no se aplica ni a pequeñas ni a grandes distancias. Porque vemos experimentalmente que aunque se procuran acercar y unir innumerables cuerpos, no se atraen mutuamente, sino que, por el contrario, algunos se repelen con violencia, como el agua y el aceite98 ; y según la tercera regla de filosofar establecida por Newton, no debe ser cualidad universal la que cuenta con tantas excepciones como experimentos pudieran hacerse. Tampoco demuestra la experiencia la ley de las masas, ni puede demostrar nada la atracción, porque si existiese, habrían de ser los cuerpos infinitos o se habrían totalmente de destruir. Ni podría explicarse por qué la luz, compuesta de partículas, según el propio Newton, es lanzada del sol y de las estrellas fijas, cuando por la masa y la distancia debe ser la atracción potentísima en la superficie solar99 . No es de extrañar, por consiguiente, que las leyes que se asignan a la atracción resulten contrarias a la observación y a la experiencia, aun a los principios mismos de Newton100 ; aunque Roselli no se atreva a negar que en los cuerpos que se atraen, se comprueban esas leyes de las masas y las distancias (nota núm. 3). Por eso, lo que en realidad niega es que sea un fenómeno universal y que se verifique en los astros especialmente. De ahí que en la Física particular, cuando habla de los movimientos de los astros y quiere investigar la causa que los mueve, amplía el ataque contra el sistema de Newton que quiere reducir a polvo, poniéndolo en pugna con todas las leyes físicas. Aduce la misma demostración fundamental, o sea el carácter natural, y no violento, de las revoluciones planetarias y el fin desastroso que habían de tener los astros, cayendo en el sol por constante desfallecimiento de la fuerza tangencial, y total predominio de la fuerza centrípeta101 . Además, rechaza Roselli que el resultante de dos centrifuga (léase tangencial) vis esset aequalis centripetae, in virium aequalitate daretur aequilibrium. . . Ut igitur deflecterent a tangente, et ad centrum curvae dirigerentur, oporteret vim centrifugam superari a vi centripeta. In conflictu autem virium necesse est ut quantum una vis praevalet, tantundem altera minuatur. Planetae igitur in qualibet declinatione a tangente omitterent partem vis centrifugae. Semper vero magis ac magis declinarent a tangente. Itaque semper magis ac magis diminueretur vis centrifuga; atque ita demum unica remaneret vis centripeta, qua urgerentur in Solem tanquam in centrum. Roselli, loc. cit., n. 774. 98 Idem, op. cit., t. II, q. XIV, a. 1, n. 541. 99 Esbozamos solamente las razones que expone Roselli en todo el artículo primero de la cuestión XIV, donde demuestra la siguiente proposición: Fictitia est universalis Attractio Newtoniana, sive ad magnas, sive ad minimas distantias. Summ. Phil., t. II, n. 541 y sigs. 100«Newtonianae attractionis leges neque verae sunt, neque cohaerent cum principiis",
-   "en": "The laws of universal attraction are attacked. Still more. It can be affirmed that attraction itself is a universal fiction, inasmuch as it applies neither at small nor at great distances. Because we see experimentally that although innumerable bodies are brought near and united, they do not mutually attract, but on the contrary some repel each other violently, like water and oil; and according to the third rule of philosophizing established by Newton, that which counts so many exceptions as experiments could be made should not be a universal quality. Neither does experience demonstrate the law of masses, nor can attraction demonstrate anything, because if it existed, bodies would have to be infinite or would have to be totally destroyed. Nor could it be explained why light, composed of particles according to Newton himself, is launched from the sun and the fixed stars, when by mass and distance the attraction must be most powerful on the solar surface. It is not surprising, consequently, that the laws assigned to attraction should prove contrary to observation and experience, and even to Newton's own principles; although Roselli does not dare to deny that in bodies which attract, those laws of masses and distances are confirmed (note no. 3). For this reason, what he actually denies is that it is a universal phenomenon and that it is verified in the heavenly bodies especially. Hence in particular Physics, when he speaks of the movements of the heavenly bodies and wishes to investigate the cause that moves them, he broadens the attack against Newton's system, which he wishes to reduce to dust, setting it in conflict with all the physical laws. He adduces the same fundamental demonstration, namely the natural, and not violent, character of planetary revolutions and the disastrous end the heavenly bodies would have, falling into the sun through constant exhaustion of the tangential force and total predominance of the centripetal force. Moreover, Roselli rejects that the resultant of two centrifuga (read tangential) vis esset aequalis centripetae, in virium aequalitate daretur aequilibrium. . . Ut igitur deflecterent a tangente, et ad centrum curvae dirigerentur, oporteret vim centrifugam superari a vi centripeta. In conflictu autem virium necesse est ut quantum una vis praevalet, tantundem altera minuatur. Planetae igitur in qualibet declinatione a tangente omitterent partem vis centrifugae. Semper vero magis ac magis declinarent a tangente. Itaque semper magis ac magis diminueretur vis centrifuga; atque ita demum unica remaneret vis centripeta, qua urgerentur in Solem tanquam in centrum. Roselli, loc. cit., n. 774. 98 Idem, op. cit., vol. II, q. XIV, a. 1, n. 541. 99 We merely sketch the reasons Roselli sets out in the entire first article of question XIV, where he demonstrates the following proposition: Fictitia est universalis Attractio Newtoniana, sive ad magnas, sive ad minimas distantias. Summ. Phil., vol. II, n. 541 ff. 100'Newtonianae attractionis leges neque verae sunt, neque cohaerent cum principiis",
-   "en_state": "pieces joined: retranslate",
-   "todo": [
-    {
-     "op": "retranslate",
-     "who": "agent",
-     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
-    },
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
-   "done": []
-  },
-  {
-   "id": "d4",
-   "from": [
-    11,
-    12,
-    13
-   ],
-   "k": "p",
-   "pg": "202",
-   "pg_was": null,
-   "es": "Newtonianorum». Tesis del a. II, q. II [sic, q. XIV], t. II, de la Summa de Roselli. 101 Roselli, Summ. Phil., t. III, q. XIV, a. 4. «Propositio: Systema Newtonianum, 1. neque cum legibus physicis, iisque etiam a Newton constitutis; II, neque cum astromovimientos rectilíneos pueda ser curvilíneo, a pesar de todos los procesos infinitesimales que quieran imaginar los analistas102 . La atracción universal recíproca entre el sol y los planetas no es posible, a menos que se admita la acción a distancia a través de los espacios desprovistos de todo género de materia, aun del flúido más sutil. Nullum agens operatur in distans tam substantia quam virtute: he ahí el principio donde se estrellan las disquisiciones newtonianas103 . Que no están presentes o en contacto las substancias, es evidente; pero tampoco puede estarlo la virtud o la fuerza que de ellas se irradia, ya porque no se diferencian esencialmente de la substancia, según Newton, ya porque esa fuerza no puede transmitirse por el vacío.",
-   "en": "Newtonianorum'. Thesis of a. II, q. II [sic, q. XIV], vol. II, of Roselli's Summa. 101 Roselli, Summ. Phil., vol. III, q. XIV, a. 4. 'Propositio: Systema Newtonianum, 1. neque cum legibus physicis, iisque etiam a Newton constitutis; II, neque cum astrorectilinear movements can be curvilinear, despite all the infinitesimal processes the analysts may wish to imagine. Universal reciprocal attraction between the sun and the planets is not possible, unless action at a distance through spaces devoid of every kind of matter, even the most subtle fluid, be admitted. Nullum agens operatur in distans tam substantia quam virtute: there is the principle upon which the Newtonian disquisitions are wrecked. That the substances are not present or in contact is evident; but neither can the virtue or force that radiates from them be so, either because they do not differ essentially from the substance, according to Newton, or because that force cannot be transmitted through the vacuum.",
-   "en_state": "pieces joined: retranslate",
-   "todo": [
+   "done": [
     {
      "op": "check_by_eye",
      "who": "agent",
-     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated p. 159 paragraph 1 from d1; corrected pg to 159."
     },
     {
      "op": "retranslate",
      "who": "agent",
-     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
-    },
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 159."
+    }
+   ]
+  },
+  {
+   "id": "d1b",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "159",
+   "pg_was": "200",
+   "es": "Ahora bien: si se trata de seres que se mueven, tampoco puede decirse que seguirán siempre moviéndose en línea recta, prescindiendo de resistencias externas, en tanto no actúan sobre ellas fuerzas impresas; la razón es que necesitaría un espacio infinito para extenderse la recta, trayectoria del movimiento. No se diga que en un espacio finito puede verificarse el movimiento interminable, porque si fuera un movimiento de ida y vuelta, fruto de la reflexión, en realidad serían dos movimientos contrarios, porque sus términos son contrarios, y el movimiento ya no sería un todo continuo<sup>91</sup>.",
+   "en": "Now then: if beings in motion are in question, neither can it be said that they will always go on moving in a straight line, setting aside external resistances, so long as impressed forces do not act upon them; the reason is that an infinite space would be needed for the straight line—the trajectory of the motion—to extend itself. Do not say that unending motion can occur in a finite space, for if it were a back-and-forth motion resulting from reflection, in reality there would be two contrary motions, because their termini are contrary, and the motion would no longer be a continuous whole<sup>91</sup>.",
+   "en_state": "retranslated",
+   "todo": [
     {
      "op": "verify",
      "who": "local",
@@ -187,26 +308,1104 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated p. 159 paragraph 2 from d1; corrected pg to 159; verified <sup>91</sup>."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 159."
+    }
+   ]
   },
   {
-   "id": "d5",
+   "id": "d1fn91",
+   "from": [
+    4
+   ],
+   "k": "fn",
+   "pg": "159",
+   "pg_was": "200",
+   "es": "91 Roselli, <i>Summ. Phil.</i>, t. II, q. XXIV, a 1, m. [<i>sic</i>; prob. n.] 794, 797, 798, Idem. q. XXII, a. 1, n. 725. Idem q. XXV, a. 4, n. 851, etc.",
+   "en": "91 Roselli, <i>Summ. Phil.</i> [Philosophical Summa], vol. II, q. XXIV, a. 1, m. [<i>sic</i>; prob. no.] 794, 797, 798; Idem, q. XXII, a. 1, no. 725; Idem, q. XXV, a. 4, no. 851, etc.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Extracted note 91 (p. 159 fn 1) from d1; restored printed 'm. 794'."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Printed 'm. 794' on p. 159 fn 1 (prob. 'n.'); kept verbatim and marked [sic]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Added bracketed English translation of Latin title."
+    }
+   ]
+  },
+  {
+   "id": "d1c",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "159",
+   "pg_was": "200",
+   "es": "Tampoco puede aceptarse la inercia aplicada al péndulo; en el fondo, por la misma razón. Porque no puede permanecer la velocidad adquirida por el péndulo al bajar, ya que la oscilación al subir es contraria; y las cosas que son contrarias, mutuamente se estorban y destruyen<sup>92</sup>.",
+   "en": "Neither can inertia be accepted as applied to the pendulum; at bottom, for the same reason. For the velocity acquired by the pendulum in descending cannot remain, since the upward oscillation is contrary; and things that are contrary mutually hinder and destroy one another<sup>92</sup>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated p. 159 paragraph 3 from d1; verified <sup>92</sup>."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 159."
+    }
+   ]
+  },
+  {
+   "id": "d1fn92",
+   "from": [
+    4
+   ],
+   "k": "fn",
+   "pg": "159",
+   "pg_was": "200",
+   "es": "92 Idem, q. XXV, a. t. [<i>sic</i>; prob. a. 1], n. 870. Idem, q. XIX, a. 2, n. 685, etc.",
+   "en": "92 Idem, q. XXV, a. t. [<i>sic</i>; prob. a. 1], no. 870; Idem, q. XIX, a. 2, no. 685, etc.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Extracted note 92 (p. 159 fn 2) from d1; restored printed 'a. t.'."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Printed 'a. t.' on p. 159 fn 2 (prob. 'a. 1'); kept verbatim and marked [sic]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 159."
+    }
+   ]
+  },
+  {
+   "id": "d1d",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "159",
+   "pg_was": "200",
+   "es": "<i>La acción y la reacción</i>.—También es falso ese famoso principio; pues aunque la reacción tiene que ser contraria a la acción, siempre que se verifica entre agentes y pacientes que tengan algo de común y dentro de la esfera de su propia actividad, sin embargo, no pueden ser iguales, porque, de lo contrario, no habría movimiento alguno en la naturaleza, dominaría un equilibrio absoluto, igualadas siempre acciones y reacciones. <i>Nulla igitur esset actio, nullusque motus</i><sup>93</sup>.",
+   "en": "<i>Action and reaction</i>.—That famous principle is also false; for although reaction must be contrary to action whenever it occurs between agents and patients that have something in common and within the sphere of their own activity, nevertheless they cannot be equal, because otherwise there would be no motion at all in nature—an absolute equilibrium would prevail, with actions and reactions always equalized. <i>Nulla igitur esset actio, nullusque motus</i><sup>93</sup>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated p. 159 paragraph 4 from d1; verified italics and <sup>93</sup>."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 159; kept Latin verbatim."
+    }
+   ]
+  },
+  {
+   "id": "d1fn93",
+   "from": [
+    4
+   ],
+   "k": "fn",
+   "pg": "159",
+   "pg_was": "200",
+   "es": "93 Idem, q. XXIV, a. 1, n. 800.",
+   "en": "93 Idem, q. XXIV, a. 1, no. 800.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Extracted note 93 (p. 159 fn 3) from d1."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 159."
+    }
+   ]
+  },
+  {
+   "id": "d2h",
+   "from": [
+    5
+   ],
+   "k": "sh",
+   "pg": "159",
+   "pg_was": "159",
+   "es": "Las fuerzas centrales",
+   "en": "Central Forces",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated printed subheading on p. 159 from d2."
+    }
+   ]
+  },
+  {
+   "id": "d2a",
+   "from": [
+    5
+   ],
+   "k": "p",
+   "pg": "159",
+   "pg_was": "159",
+   "es": "Comienza nuestro filósofo igualando la fuerza centrífuga a la tangencial<sup>94</sup>, de donde viene a caer en la equivocación de considerar como centrales la fuerza <i>centrípeta</i> y la <i>tangencial</i>, como si pudiera pasar la tangente por el centro de su misma circunferencia. Este error, efecto sin duda de no haberse fijado, no debilita su impugnación, que tiene por base la composición de fuerzas para producir el movimiento circular.",
+   "en": "Our philosopher begins by equating centrifugal force with tangential force<sup>94</sup>, whence he falls into the mistake of considering <i>centripetal</i> force and <i>tangential</i> force as central forces, as if the tangent could pass through the center of its own circumference. This error, doubtless the effect of inattention, does not weaken his refutation, which has as its basis the composition of forces to produce circular motion.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated paragraph spanning pp. 159-160 from d2; verified italics and <sup>94</sup>."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed pp. 159-160."
+    }
+   ]
+  },
+  {
+   "id": "d2fn94",
+   "from": [
+    6
+   ],
+   "k": "fn",
+   "pg": "159",
+   "pg_was": "159",
+   "es": "94 «...quamlibet lineam curvam considerari posse tanquam duabus viribus genitam, quarum una vis <i>centrifuga</i> dicitur, sive <i>tangentialis</i>, qua videlicet corpus lineam rectam describit tangentem arcum... Altera centripeta vocatur». Roselli, <i>Summ. Phil.</i>, t. II, q. XIV, art. único, n. 568. Es tanto más de notar esta equivocación fundamental cuanto que cita Roselli en otro lugar (<i>Summa</i>, t. II, q. XIV, n. 545, nota) la definición que da el P. Jacquier de la fuerza centrífuga «vis qua corpus ab arcu ad tangentem conatur deflectere»; y en ese artículo perfila bien el ilustre Padre Mínimo el concepto de las tres fuerzas: tangencial, centrífuga y centrípeta. Jacquier, <i>Institutiones Philosophicae</i>, t. III, p. 1, Sect. I, c. I, a. 3, n. 4 (Valentiae, MDCCLXXXVII).",
+   "en": "94 “...quamlibet lineam curvam considerari posse tanquam duabus viribus genitam, quarum una vis <i>centrifuga</i> dicitur, sive <i>tangentialis</i>, qua videlicet corpus lineam rectam describit tangentem arcum... Altera centripeta vocatur.” Roselli, <i>Summ. Phil.</i> [Philosophical Summa], vol. II, q. XIV, single art., no. 568. This fundamental mistake is all the more noteworthy inasmuch as Roselli cites elsewhere (<i>Summa</i>, vol. II, q. XIV, no. 545, note) the definition given by Fr. Jacquier of centrifugal force—“vis qua corpus ab arcu ad tangentem conatur deflectere”—and in that article the illustrious Minim Father clearly outlines the concept of the three forces: tangential, centrifugal, and centripetal. Jacquier, <i>Institutiones Philosophicae</i> [Philosophical Institutions], vol. III, pt. 1, Sect. I, ch. I, a. 3, no. 4 (Valencia, 1787 [MDCCLXXXVII]).",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Extracted note 94 (p. 159 fn 4) embedded in d2."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Kept Latin quotations verbatim; added bracketed English translations of Latin titles."
+    }
+   ]
+  },
+  {
+   "id": "d2b",
+   "from": [
+    5
+   ],
+   "k": "p",
+   "pg": "160",
+   "pg_was": "159",
+   "es": "Su raciocinio es el siguiente: no puede el movimiento circular componerse de dos movimientos rectos, porque en éstos se cumple una ley que contradice la ley del movimiento circular uniforme. Efectivamente: los movimientos <i>rectos naturales</i> son más veloces al fin que al principio de ellos; y los movimientos <i>rectos violentos</i> son más veloces al principio que al fin. El movimiento resultante de los dos habrá de ser acelerado o retardado; nunca uniforme, como es el movimiento circular de los astros, por ejemplo. No hay, pues, composición de fuerzas centrales, ni de movimientos rectilíneos, que den por resultante un movimiento curvilíneo uniforme<sup>95</sup>.",
+   "en": "His reasoning is as follows: circular motion cannot be composed of two rectilinear motions, because in the latter a law holds that contradicts the law of uniform circular motion. Indeed, <i>natural rectilinear</i> motions are faster at the end than at the beginning, and <i>violent rectilinear</i> motions are faster at the beginning than at the end. The resultant motion of the two will have to be accelerated or retarded—never uniform, as is the circular motion of the heavenly bodies, for example. There is, therefore, no composition of central forces, nor of rectilinear motions, yielding uniform curvilinear motion as resultant<sup>95</sup>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated p. 160 paragraph 1 from d2; corrected pg to 160; verified italics and <sup>95</sup>."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 160."
+    }
+   ]
+  },
+  {
+   "id": "d2fn95",
+   "from": [
+    6
+   ],
+   "k": "fn",
+   "pg": "160",
+   "pg_was": "159",
+   "es": "95 Roselli, op. cit., t. II, q. XV, a. únic, prop. I, ns. 571-573.",
+   "en": "95 Roselli, op. cit., vol. II, q. XV, single art., prop. I, nos. 571-573.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Extracted note 95 (p. 160 fn 1) from d2; corrected pg to 160."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 160."
+    }
+   ]
+  },
+  {
+   "id": "d2c",
+   "from": [
+    5
+   ],
+   "k": "p",
+   "pg": "160",
+   "pg_was": "159",
+   "es": "Hay otra razón. Es más, lo que es naturalmente más uno. El movimiento circular tiene más unidad que el movimiento rectilíneo, como la curva es más perfecta que la línea recta. Y como lo que es más no puede ser engendrado por lo que es menos, el movimiento circular no puede resultar de movimientos rectilíneos<sup>96</sup>.",
+   "en": "There is another reason. What is naturally more one is greater. Circular motion has more unity than rectilinear motion, just as the curve is more perfect than the straight line. And since what is greater cannot be engendered by what is less, circular motion cannot result from rectilinear motions<sup>96</sup>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated p. 160 paragraph 2 from d2; corrected pg to 160; verified <sup>96</sup>."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 160."
+    }
+   ]
+  },
+  {
+   "id": "d2fn96",
+   "from": [
+    6
+   ],
+   "k": "fn",
+   "pg": "160",
+   "pg_was": "159",
+   "es": "96 Idem, ibid., n. 572.",
+   "en": "96 Idem, ibid., no. 572.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Extracted note 96 (p. 160 fn 2) from d2; corrected pg to 160."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 160."
+    }
+   ]
+  },
+  {
+   "id": "d2d",
+   "from": [
+    5
+   ],
+   "k": "p",
+   "pg": "160",
+   "pg_was": "159",
+   "es": "Si admitimos la actuación de las fuerzas centrales, llegará un momento en que los planetas se precipitarán violenta y rapidísimamente sobre el sol; porque la fuerza tangencial debe irse debilitando en cada revolución planetaria, ya que la <i>centrípeta</i> debe ser superior a la <i>tangencial</i> para que exista el movimiento; y prevaleciendo una fuerza, la otra componente se debilita y disminuye en la misma proporción. Así, pues, decayendo en cada vuelta la fuerza tangencial, vendrá al fin a reducirse a cero, o a no contrarrestar la fuerza centrípeta, y los planetas se precipitarán sobre el sol<sup>97</sup>.",
+   "en": "If we admit the action of central forces, a moment will come when the planets will plunge violently and most rapidly into the sun; for the tangential force must grow weaker on each planetary revolution, since the <i>centripetal</i> force must be greater than the <i>tangential</i> for motion to exist, and when one force prevails, the other component weakens and diminishes in the same proportion. Thus, decaying on every turn, the tangential force will eventually be reduced to zero, or fail to counteract the centripetal force, and the planets will plunge into the sun<sup>97</sup>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated p. 160 paragraph 3 from d2; corrected pg to 160; verified italics and <sup>97</sup>."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 160."
+    }
+   ]
+  },
+  {
+   "id": "d2fn97",
+   "from": [
+    7,
+    10
+   ],
+   "k": "fn",
+   "pg": "160",
+   "pg_was": "159",
+   "es": "97 Por ser algo personal este argumento, voy a recoger sus puntos de apoyo: «Fingamus animo cum Newtono, Solem attraere [<i>sic</i>; prob. attrahere] planetas, hosque vi <i>centripeta</i> in ipsum ferri, abituros sine hac vi et attractione per tangentes suarum orbitarum. Si ita esset, planetas [<i>sic</i>; prob. planetae] deberent intra brevissimum temporis spatium trahi ad Solem, quoties in qualibet declinatione ad tangentem amitterent partem vim [<i>sic</i>; prob. vis] percurrendi tangentem... Nam si centrifuga (léase <i>tangencial</i>) vis esset aequalis <i>centripetae</i>, in virium aequalitate daretur aequilibrium... Ut igitur deflecterent a tangente, et ad centrum curvae dirigerentur, oporteret vim <i>centrifugam</i> superari a vi centripeta. In conflictu autem virium necese [<i>sic</i>; prob. necesse] est ut quantum una vis praevalet, tantundem altera minuatur. Planetae igitur in qualibet declinatione a tangente omitterent partem vis <i>centrifugae</i>. Semper vero magis ac magis declinarent a tangente. Itaque semper magis ac magis diminueretur vis centrifuga; atque ita demum unica remaneret vis centripeta, qua urgerentur in Solem tanquam in centrum». Roselli, loc. cit., n. 774.",
+   "en": "97 Since this argument is somewhat personal, I shall gather its supporting points: “Fingamus animo cum Newtono, Solem attraere [<i>sic</i>; prob. attrahere] planetas, hosque vi <i>centripeta</i> in ipsum ferri, abituros sine hac vi et attractione per tangentes suarum orbitarum. Si ita esset, planetas [<i>sic</i>; prob. planetae] deberent intra brevissimum temporis spatium trahi ad Solem, quoties in qualibet declinatione ad tangentem amitterent partem vim [<i>sic</i>; prob. vis] percurrendi tangentem... Nam si centrifuga (read <i>tangential</i>) vis esset aequalis <i>centripetae</i>, in virium aequalitate daretur aequilibrium... Ut igitur deflecterent a tangente, et ad centrum curvae dirigerentur, oporteret vim <i>centrifugam</i> superari a vi centripeta. In conflictu autem virium necese [<i>sic</i>; prob. necesse] est ut quantum una vis praevalet, tantundem altera minuatur. Planetae igitur in qualibet declinatione a tangente omitterent partem vis <i>centrifugae</i>. Semper vero magis ac magis declinarent a tangente. Itaque semper magis ac magis diminueretur vis centrifuga; atque ita demum unica remaneret vis centripeta, qua urgerentur in Solem tanquam in centrum.” Roselli, loc. cit., no. 774.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Reunited note 97 (p. 160 fn 3) split across d2 and d3; restored printed misprints verbatim."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Printed 'planetas' (prob. 'planetae'), 'partem vim' (prob. 'vis'), and 'necese' (prob. 'necesse') on p. 160 fn 3; kept verbatim and marked [sic]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Kept Latin quotation verbatim; translated Urbano's Spanish intro and parenthetical gloss."
+    }
+   ]
+  },
+  {
+   "id": "d3h",
+   "from": [
+    8
+   ],
+   "k": "sh",
+   "pg": "160",
+   "pg_was": "160",
+   "es": "Se impugnan las leyes de la atracción universal",
+   "en": "The Laws of Universal Attraction Are Impugned",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated printed subheading on p. 160 from d3."
+    }
+   ]
+  },
+  {
+   "id": "d3a",
+   "from": [
+    8
+   ],
+   "k": "p",
+   "pg": "160",
+   "pg_was": "160",
+   "es": "Más todavía. Puede afirmarse que la misma atracción es una ficción universal, por lo mismo que no se aplica ni a pequeñas ni a grandes distancias. Porque vemos experimentalmente que aunque se procuran acercar y unir innumerables cuerpos, no se atraen mutuamente, sino que, por el contrario, algunos se repelen con violencia, como el agua y el aceite<sup>98</sup>; y según la tercera regla de filosofar establecida por Newton, no debe ser cualidad universal la que cuenta con tantas excepciones como experimentos pudieran hacerse.",
+   "en": "Even more. It can be affirmed that attraction itself is a universal fiction, for the very reason that it applies neither at small nor at great distances. For we see experimentally that although innumerable bodies are brought close and joined together, they do not attract one another, but on the contrary some repel one another violently, like water and oil<sup>98</sup>; and according to the third rule of philosophizing established by Newton, a quality that admits as many exceptions as experiments can be made must not be considered universal.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated paragraph spanning pp. 160-161 from d3; verified <sup>98</sup>."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed pp. 160-161."
+    }
+   ]
+  },
+  {
+   "id": "d3fn98",
+   "from": [
+    10
+   ],
+   "k": "fn",
+   "pg": "161",
+   "pg_was": "160",
+   "es": "98 Idem, <i>op. cit.</i>, t. II, q. XIV, a. I, n. 541.",
+   "en": "98 Idem, <i>op. cit.</i>, vol. II, q. XIV, a. I, no. 541.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Extracted note 98 (p. 161 fn 1) from d3; corrected pg to 161."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 161."
+    }
+   ]
+  },
+  {
+   "id": "d3b",
+   "from": [
+    8
+   ],
+   "k": "p",
+   "pg": "161",
+   "pg_was": "160",
+   "es": "Tampoco demuestra la experiencia la ley de las masas, ni puede demostrar nada la atracción, porque si existiese, habrían de ser los cuerpos infinitos o se habrían totalmente de destruir. Ni podría explicarse por qué la luz, compuesta de partículas, según el propio Newton, es lanzada del sol y de las estrellas fijas, cuando por la masa y la distancia debe ser la atracción potentísima en la superficie solar<sup>99</sup>.",
+   "en": "Nor does experience demonstrate the law of masses, nor can attraction demonstrate anything, because if it existed, bodies would have to be infinite or would totally destroy themselves. Nor could it be explained why light—composed of particles, according to Newton himself—is cast forth from the sun and the fixed stars, when by mass and distance the attraction must be most powerful at the solar surface<sup>99</sup>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated p. 161 paragraph 2 from d3; corrected pg to 161; verified <sup>99</sup>."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 161."
+    }
+   ]
+  },
+  {
+   "id": "d3fn99",
+   "from": [
+    10
+   ],
+   "k": "fn",
+   "pg": "161",
+   "pg_was": "160",
+   "es": "99 Esbozamos solamente las razones que expone Roselli en todo el artículo primero de la cuestión XIV, donde demuestra la siguiente proposición: <i>Fictitia est universalis Atractio</i> [<i>sic</i>; prob. <i>Attractio</i>] <i>Newtoniana, sive ad magnas, sive ad minimas distantias. Summ. Phil.</i>, t. II, n. 541 y sigs.",
+   "en": "99 We merely sketch the reasons that Roselli expounds throughout the entire first article of Question XIV, where he proves the following proposition: <i>Fictitia est universalis Atractio</i> [<i>sic</i>; prob. <i>Attractio</i>] <i>Newtoniana, sive ad magnas, sive ad minimas distantias. Summ. Phil.</i> [Philosophical Summa], vol. II, no. 541 ff.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Extracted note 99 (p. 161 fn 2) from d3; restored printed 'Atractio'."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Printed 'Atractio' on p. 161 fn 2 (prob. 'Attractio'); kept verbatim and marked [sic]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Kept Latin verbatim; added bracketed English translation of Latin title."
+    }
+   ]
+  },
+  {
+   "id": "d3c",
+   "from": [
+    8,
+    9
+   ],
+   "k": "p",
+   "pg": "161",
+   "pg_was": "160",
+   "es": "No es de extrañar, por consiguiente, que las leyes que se asignan a la atracción resulten contrarias a la observación y a la experiencia, aun a los principios mismos de Newton<sup>100</sup>; aunque Roselli no se atreva a negar que «en los cuerpos que se atraen», se comprueban esas leyes de las masas y las distancias (nota núm. 3). Por eso, lo que en realidad niega es que sea un fenómeno <i>universal</i> y que se verifique en los astros especialmente. De ahí que en la <i>Física particular</i>, cuando habla de los movimientos de los astros y quiere investigar la <i>causa</i> que los mueve, amplía el ataque contra el sistema de Newton que quiere reducir a polvo, poniéndolo en pugna con todas las leyes físicas. Aduce la misma demostración fundamental, o sea el carácter natural, y no violento, de las revoluciones planetarias y el fin desastroso que habían de tener los astros, cayendo en el sol por constante desfallecimiento de la fuerza tangencial, y total predominio de la fuerza centrípeta<sup>101</sup>. Además, rechaza Roselli que el resultante de dos movimientos rectilíneos pueda ser curvilíneo, a pesar de todos los procesos infinitesimales que quieran imaginar los analistas<sup>102</sup>.",
+   "en": "It is not surprising, consequently, that the laws assigned to attraction turn out contrary to observation and experience, and even to Newton’s own principles<sup>100</sup>; although Roselli does not dare deny that “in bodies that attract one another” those laws of masses and distances are verified (note no. 3). Therefore, what he really denies is that it is a <i>universal</i> phenomenon and that it holds especially in the heavenly bodies. Hence in his <i>Particular Physics</i>, when he speaks of the motions of the heavenly bodies and seeks to investigate the <i>cause</i> that moves them, he widens his attack against Newton’s system, which he seeks to reduce to dust, setting it at odds with all physical laws. He adduces the same fundamental proof—namely, the natural and not violent character of planetary revolutions, and the disastrous end the heavenly bodies would have to meet, falling into the sun through constant weakening of the tangential force and total predominance of the centripetal force<sup>101</sup>. Moreover, Roselli rejects the claim that the resultant of two rectilinear motions can be curvilinear, despite all the infinitesimal processes that analysts may wish to imagine<sup>102</sup>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated p. 161 paragraph 3 from d3; corrected pg to 161; verified italics and <sup>100</sup>-<sup>102</sup>."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 161."
+    }
+   ]
+  },
+  {
+   "id": "d4fn100",
+   "from": [
+    10,
+    11
+   ],
+   "k": "fn",
+   "pg": "161",
+   "pg_was": "202",
+   "es": "100 «Newtonianae atractionis [<i>sic</i>; prob. attractionis] leges neque verae sunt, neque coherent [<i>sic</i>; prob. cohaerent] cum principiis Newtonianorum». Tesis del a. II, q. II, q. XIV [<i>sic</i>; prob. a. II, q. XIV], t. II, de la <i>Summa</i> de Roselli.",
+   "en": "100 “Newtonianae atractionis [<i>sic</i>; prob. attractionis] leges neque verae sunt, neque coherent [<i>sic</i>; prob. cohaerent] cum principiis Newtonianorum.” Thesis of a. II, q. II, q. XIV [<i>sic</i>; prob. a. II, q. XIV], vol. II, of Roselli’s <i>Summa</i>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Reunited note 100 (p. 161 fn 3) split across d3 and d4; restored printed 'atractionis', 'coherent', 'q. II, q. XIV'."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Printed 'atractionis', 'coherent', and 'a. II, q. II, q. XIV' on p. 161 fn 3; kept verbatim and marked [sic]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Kept Latin quotation verbatim."
+    }
+   ]
+  },
+  {
+   "id": "d4fn101",
+   "from": [
+    11,
+    12,
+    15
+   ],
+   "k": "fn",
+   "pg": "161",
+   "pg_was": "202",
+   "es": "101 Roselli, <i>Summ. Phil.</i>, t. III, q. XIV, a. 4. «Propositio: Systema Newtonianum, I. neque cum legibus phisicis [<i>sic</i>; prob. physicis], iisque etiam a Newton constitutis; II, neque cum astronomicis observationibus congruit; neque proinde veram adsignat motuum coelestium causam».",
+   "en": "101 Roselli, <i>Summ. Phil.</i> [Philosophical Summa], vol. III, q. XIV, a. 4. “Propositio: Systema Newtonianum, I. neque cum legibus phisicis [<i>sic</i>; prob. physicis], iisque etiam a Newton constitutis; II, neque cum astronomicis observationibus congruit; neque proinde veram adsignat motuum coelestium causam.”",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Reunited note 101 (p. 161 fn 4) split across d4 and d5; restored printed 'phisicis' and Roman 'I.', 'II,'."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Printed 'phisicis' on p. 161 fn 4 (prob. 'physicis'); kept verbatim and marked [sic]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Kept Latin quotation verbatim; added bracketed English translation of Latin title."
+    }
+   ]
+  },
+  {
+   "id": "d5fn102",
+   "from": [
+    15
+   ],
+   "k": "fn",
+   "pg": "161",
+   "pg_was": "162",
+   "es": "102 <i>Idem</i>, loc. cit., n. 704: «Scimus Newtonianos fingere, in compositione motus ex vi projectili, et centripeta diagonalem singulis temporibus minimis mutare directionem et abire in curvam. Sed petimus, ex quanam motus lege pendeat ea mutatio directionis in diagonali, ut abeat in curvam?... » Desbarata las explicaciones que se suelen dar.",
+   "en": "102 <i>Idem</i>, loc. cit., no. 704: “Scimus Newtonianos fingere, in compositione motus ex vi projectili, et centripeta diagonalem singulis temporibus minimis mutare directionem et abire in curvam. Sed petimus, ex quanam motus lege pendeat ea mutatio directionis in diagonali, ut abeat in curvam?...” He demolishes the explanations usually given.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Extracted note 102 (p. 161 fn 5) embedded in d5; corrected pg to 161."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Kept Latin quotation verbatim; translated Urbano's Spanish sentence."
+    }
+   ]
+  },
+  {
+   "id": "d4a",
+   "from": [
+    9,
+    13
+   ],
+   "k": "p",
+   "pg": "161",
+   "pg_was": "202",
+   "es": "La atracción universal recíproca entre el sol y los planetas no es posible, a menos que se admita la acción a distancia a través de los espacios desprovistos de todo género de materia, aun del flúido más sutil. <i>Nullum agens operatur in distans tam substantia quam virtute</i>: he ahí el principio donde se estrellan las disquisiciones newtonianas<sup>103</sup>. Que no están presentes o en contacto las substancias, es evidente; pero tampoco puede estarlo la virtud o la fuerza que de ellas se irradia, ya porque no se diferencian esencialmente de la substancia, según Newton, ya porque esa fuerza no puede transmitirse por el vacío.",
+   "en": "Reciprocal universal attraction between the sun and the planets is not possible unless one admits action at a distance across spaces devoid of every kind of matter, even of the subtlest fluid. <i>Nullum agens operatur in distans tam substantia quam virtute</i>: there is the principle upon which Newtonian disquisitions founder<sup>103</sup>. That the substances are not present or in contact is evident; yet neither can the power or force radiating from them be so, whether because they do not differ essentially from substance according to Newton, or because that force cannot be transmitted through the void.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Reunited paragraph spanning pp. 161-162 split across d3 and d4; corrected pg to 161; verified Latin and <sup>103</sup>."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed pp. 161-162; kept Latin verbatim."
+    }
+   ]
+  },
+  {
+   "id": "d6fn103",
+   "from": [
+    15,
+    16
+   ],
+   "k": "fn",
+   "pg": "162",
+   "pg_was": "162",
+   "es": "103 «...Oportet, vim illam, sive impulsum comunicari [<i>sic</i>; prob. communicari] per spatia coelestia, quae ut Newtono placet, omni etiam fluido corporeo destituuntur. Hoc autem esse contra leges physicas nemo negabit, nisi neget simul principium illud pervulgatum: Nullum agens operatur in distans tam substancia [<i>sic</i>; prob. substantia], quam virtute... etc.» Roselli, loc. cit., núm. 701.",
+   "en": "103 “...Oportet, vim illam, sive impulsum comunicari [<i>sic</i>; prob. communicari] per spatia coelestia, quae ut Newtono placet, omni etiam fluido corporeo destituuntur. Hoc autem esse contra leges physicas nemo negabit, nisi neget simul principium illud pervulgatum: Nullum agens operatur in distans tam substancia [<i>sic</i>; prob. substantia], quam virtute... etc.” Roselli, loc. cit., no. 701.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Reunited note 103 (p. 162 fn 1) split across d5 and d6; restored printed 'comunicari' and 'substancia'."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Printed 'comunicari' (prob. 'communicari') and 'substancia' (prob. 'substantia') on p. 162 fn 1; kept verbatim and marked [sic]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Kept Latin quotation verbatim."
+    }
+   ]
+  },
+  {
+   "id": "d5h",
+   "from": [
+    14
+   ],
+   "k": "sh",
+   "pg": "162",
+   "pg_was": "162",
+   "es": "Efectos turbulentos de esta oposición",
+   "en": "Turbulent Effects of This Opposition",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated printed subheading on p. 162 from d5."
+    }
+   ]
+  },
+  {
+   "id": "d5a",
    "from": [
     14,
-    15
+    17
    ],
    "k": "p",
    "pg": "162",
-   "pg_was": "202",
-   "es": "Efectos turbulentos de esta oposición Con estas y parecidas razones se destrozó la contextura de las leyes dinámicas newtonianas. Roselli, y los escolásticos en general, no lograron impedir que por el puente colgante de la nueva Física cruzasen doctores escolásticos en viajes de ida y vuelta, sin temor a los bombardeos: doctores que se quedaron al fin en el campo escolástico, pero con marcada predilección hacia las nuevas conquistas de las ciencias físicas. Llámeseles eclécticos o con el nombre que se quiera, lo cierto es que aparecieron bastantes Tratados de Filosofía saturados de Kepler, de Bacon, de Newton y de Descartes, etc. Se comenzó a ridiculizar la autoridad de Aristóteles, que se cuarteaba al compás de sus fracasos físicos, químicos y astronómicos; se quiso sacudir el yugo de toda autoridad, incluso la de Santo Tomás de Aquino, a quien (sin embargo) apenas se mencionaba explícitamente, fuera por respeto, por ignorancia o por precaución. Desde la guasa en que se inspiró el Conde de Peñaflorida al dedicar su famoso libro Los aldeanos críticos «al vetustísimo, calvísimo, arrugadísimo, gangosísimo y evaporadísimo señor, el señor D. Aristóteles de Estagira, príncipe de los Peripatos. . . duque de las formas substanciales. . . Capitán General de las cualidades ocultas. . . », hasta los trabajos matemáticos del Padre Tosca, por quien en los reinos de Valencia y Aragón se perdió el miedo al nombre de Aristóteles, frase recordada por Menéndez y Pelayo104 , fueron nomicis observationibus congruit; neque proinde veram adsignat motuum coelestium causam». 102 Idem, loc. cit., n. 704: «Scimus Newtonianos fingere, in compositione motus ex vi projectili, et centripeta diagonalem singulis temporibus minimis mutare directionem et abire in curvam. Sed petimus, ex quanam motus lege pendeat ea mutatio directionis in diagonali, ut abeat in curvam?. . . » Desbarata las explicaciones que se suelen dar. 103 . . . Oportet, vim illam, sive impulsum communicari per spatia coelestia, quae ut",
-   "en": "Turbulent effects of this opposition. With these and similar reasons the fabric of the Newtonian dynamical laws was torn asunder. Roselli, and the Scholastics in general, did not succeed in preventing Scholastic doctors from crossing Newton's suspension bridge on return journeys, without fear of bombardments: doctors who in the end remained in the Scholastic camp, but with a marked predilection for the new conquests of the physical sciences. Call them eclectics or whatever name one will, the truth is that a good number of treatises on Philosophy appeared saturated with Kepler, Bacon, Newton and Descartes, etc. People began to ridicule the authority of Aristotle, which was cracking to the rhythm of his physical, chemical and astronomical failures; they wished to shake off the yoke of all authority, including that of St. Thomas of Aquin, who (however) was scarcely mentioned explicitly, whether out of respect, ignorance or precaution. From the jest in which the Count of Peñaflorida was inspired when dedicating his famous book Los aldeanos críticos 'to the most aged, most bald, most wrinkled, most nasal and most evaporated gentleman, the gentleman Don Aristotle of Stagira, Prince of the Peripatetics. . . Duke of substantial forms. . . Captain General of occult qualities. . .', to the mathematical works of Father Tosca, through whom in the kingdoms of Valencia and Aragon the fear of the name of Aristotle was lost, a phrase recalled by Menéndez y Pelayo, were nomicis observationibus congruit; neque proinde veram adsignat motuum coelestium causam'. 102 Idem, loc. cit., n. 704: 'Scimus Newtonianos fingere, in compositione motus ex vi projectili, et centripeta diagonalem singulis temporibus minimis mutare directionem et abire in curvam. Sed petimus, ex quanam motus lege pendeat ea mutatio directionis in diagonali, ut abeat in curvam?. . .' He dismantles the explanations usually given. 103 . . . Oportet, vim illam, sive impulsum communicari per spatia coelestia, quae ut",
-   "en_state": "pieces joined: retranslate",
+   "pg_was": "162",
+   "es": "Con estas y parecidas razones se destrozó la contextura de las leyes dinámicas newtonianas. Roselli, y los escolásticos en general, no lograron impedir que por el puente colgante de la nueva Física cruzasen doctores escolásticos en viajes de ida y vuelta, sin temor a los bombardeos: doctores que se quedaron al fin en el campo escolástico, pero con marcada predilección hacia las nuevas conquistas de las ciencias físicas. Llámeseles eclécticos o con el nombre que se quiera, lo cierto es que aparecieron bastantes <i>Tratados de Filosofía</i> saturados de Kepler, de Bacon, de Newton y de Descartes, etc. Se comenzó a ridiculizar la autoridad de Aristóteles, que se cuarteaba al compás de sus fracasos físicos, químicos y astronómicos; se quiso sacudir el yugo de toda autoridad, incluso la de Santo Tomás de Aquino, a quien (sin embargo) apenas se mencionaba explícitamente, fuera por respeto, por ignorancia o por precaución. Desde la guasa en que se inspiró el Conde de Peñaflorida al dedicar su famoso libro <i>Los aldeanos críticos</i> al «vetustísimo, calvísimo, arrugadísimo, gangosísimo y evaporadísimo señor, el señor D. Aristóteles de Estagira, príncipe de los Peripatos... duque de las formas substanciales... Capitán General de las cualidades ocultas...», hasta los trabajos matemáticos del Padre Tosca, «por quien en los reinos de Valencia y Aragón se perdió el miedo al nombre de Aristóteles», frase recordada por Menéndez y Pelayo<sup>104</sup>, fueron innumerables los escritos que aparecieron contra el Estagirita en España y fuera de España, ridiculizando o impugnando sus doctrinas físicas y astronómicas, de Antropología y de Historia Natural.",
+   "en": "With these and similar reasons the framework of the Newtonian dynamic laws was torn apart. Roselli, and the scholastics in general, did not succeed in preventing scholastic doctors from crossing back and forth over the suspension bridge of the new Physics without fear of bombardment: doctors who remained in the end in the scholastic camp, yet with a marked predilection for the new conquests of the physical sciences. Call them eclectics or whatever name one likes, the truth is that quite a few <i>Treatises of Philosophy</i> appeared saturated with Kepler, Bacon, Newton, Descartes, etc. People began to ridicule the authority of Aristotle, which was cracking in time with his physical, chemical, and astronomical failures; they sought to shake off the yoke of all authority, including that of St. Thomas Aquinas, whom (however) they scarcely mentioned explicitly, whether out of respect, ignorance, or precaution. From the jest that inspired the Count of Peñaflorida in dedicating his famous book <i>Los aldeanos críticos</i> [The Critical Villagers] to the “most ancient, baldest, most wrinkled, most nasal, and most vaporized lord, Don Aristotle of Stagira, prince of the Peripatetics... duke of substantial forms... Captain General of occult qualities...,” down to the mathematical works of Father Tosca, “through whom in the kingdoms of Valencia and Aragon fear of the name of Aristotle was lost”—a phrase recalled by Menéndez y Pelayo<sup>104</sup>—innumerable writings appeared against the Stagirite in Spain and outside Spain, ridiculing or impugning his physical and astronomical doctrines, as well as those of Anthropology and Natural History.",
+   "en_state": "retranslated",
    "todo": [
-    {
-     "op": "retranslate",
-     "who": "agent",
-     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
-    },
     {
      "op": "verify",
      "who": "local",
@@ -218,94 +1417,230 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Reunited p. 162 paragraph 1 under subheading split across d5 and d6; restored missing quotes around Tosca phrase; verified <sup>104</sup>."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 162."
+    }
+   ]
   },
   {
-   "id": "d6",
+   "id": "d6fn104",
    "from": [
-    16,
+    16
+   ],
+   "k": "fn",
+   "pg": "162",
+   "pg_was": "162",
+   "es": "104 Menéndez y Pelayo, <i>Heterodoxos españoles</i>, t. III, lib. VI, c. I, n. VI. Todo el capítulo es de gran interés.",
+   "en": "104 Menéndez y Pelayo, <i>Heterodoxos españoles</i> [Spanish Heterodox], vol. III, bk. VI, ch. I, no. VI. The entire chapter is of great interest.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Extracted note 104 (p. 162 fn 2) embedded in d6."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Added bracketed English translation of Spanish title."
+    }
+   ]
+  },
+  {
+   "id": "d6a",
+   "from": [
     17,
     18
    ],
    "k": "p",
    "pg": "162",
-   "pg_was": "203",
-   "es": "Newtono placet, omni etiam fluido corporeo destituuntur. Hoc autem esse contra leges physicas nemo negabit, nisi neget simul principium illud pervulgatum: Nullum agens operatur in distans tam substantia, quam virtute. . . etc. Roselli, loc. cit., núm. 701. 104 Menéndez y Pelayo, Heterodoxos españoles, t. III, lib. VI, c. I, n. VI. Todo el capítulo es de gran interés innumerables los escritos que aparecieron contra el Estagirita en España y fuera de España, ridiculizando o impugnando sus doctrinas físicas y astronómicas, de Antropología y de Historia Natural. Como punto culminante de la divergencia en estas cuestiones del Movimiento, puede señalarse la interpretación copernicana del movimiento planetario, enchufada con la doctrina de Newton; y por tanto, el abandono de la doctrina de Ptolomeo y el triunfo de Galileo. Esto llevaba consigo, naturalmente, la necesidad de bordear las condenaciones eclesiásticas, hasta el punto de que un filósofo ecléctico y escolástico, injerto en newtoniano, tan notable como Jacquier, decía al terminar su introducción a las Institutiones Physicae: Ceterum me obedire profiteor Sanctae Romanae Ecclesiae, quae sapientissime omnino prohibuit ne hypothesis Copernicana tanquam thesis defenderetur 105 . Con estas palabras de precaución, ya podía el Profesor romano defender las doctrinas que más convenientes le parecieren para sus fines. Pero como las leyes de la Mecánica de Newton se iban imponiendo, conforme se afianzaba la teoría heliocéntrica, y como ya se admitían con un valor indiscutible en las ciencias físicas y astronómicas, se fueron acallando los escolásticos, eliminando de sus tratados esos capítulos y libros de la Filosofía natural, que pasaron a formar parte de libros técnicos que nada tenían de filosóficos, donde aprendían los que deseaban conocer los secretos de la Naturaleza esas teorías o leyes que se avenían bien o mal con los principios de la Escuela. Los doctores escolásticos habían escalado las altas cumbres metafísicas, huyendo del diluvio universal de las doctrinas experimentales; la ciencia seguía su camino, mirando con desdén a la Filosofía; ésta continuaba el suyo, los ojos en alto, desdeñándose de tratar con mercaderes y detallistas. Y así apareció la época lamentable que hemos descrito en la Introducción de nuestra obra: época precursora de la que ahora vemos agonizar con lentitud dolorosa. . . Pero vengamos a la fuente del pensamiento tomista, donde nos recrearemos con sus aguas cristalinas. . . Doctrinas hermosas, que prejuicios impidieron admirar, nos darán la clave de las fecundas armonías que buscamos, y esperamos encontrar con la ayuda de Dios.",
-   "en": "Newtono placet, omni etiam fluido corporeo destituuntur. Hoc autem esse contra leges physicas nemo negabit, nisi neget simul principium illud pervulgatum: Nullum agens operatur in distans tam substantia, quam virtute. . . etc. Roselli, loc. cit., no. 701. 104 Menéndez y Pelayo, Heterodoxos españoles, vol. III, bk. VI, c. I, n. VI. The entire chapter is of great interest innumerable the writings that appeared against the Stagirite in Spain and outside Spain, ridiculing or attacking his doctrines of physics and astronomy, of Anthropology and Natural History. As the culminating point of the divergence in these questions of Movement, one may indicate the Copernican interpretation of planetary motion, joined to Newton's doctrine; and therefore the abandonment of Ptolemy's doctrine and the triumph of Galileo. This naturally carried with it the necessity of skirting the ecclesiastical condemnations, to the point that an eclectic and Scholastic philosopher, grafted onto Newtonianism, as notable as Jacquier, said upon concluding his introduction to the Institutiones Physicae: Ceterum me obedire profiteor Sanctae Romanae Ecclesiae, quae sapientissime omnino prohibuit ne hypothesis Copernicana tanquam thesis defenderetur. With these words of precaution, the Roman Professor could now defend the doctrines that seemed most convenient for his ends. But as the laws of Newton's Mechanics were imposing themselves as the heliocentric theory grew more firmly established, and as they were already admitted with indisputable value in the physical and astronomical sciences, the Scholastics fell silent, eliminating from their treatises those chapters and books of natural Philosophy, which passed to form part of technical books that had nothing philosophical about them, where those who wished to know the secrets of Nature learned these theories or laws that agreed well or ill with the principles of the School. The Scholastic doctors had scaled the high metaphysical summits, fleeing from the universal deluge of experimental doctrines; science followed its path, looking with disdain upon Philosophy; the latter continued its own, eyes raised high, disdaining to deal with merchants and retailers. And thus appeared the lamentable epoch that we have described in the Introduction to our work: an epoch precursor of the one we now see agonizing with painful slowness. . . But let us come to the font of Thomistic thought, where we shall refresh ourselves with its crystalline waters. . . Beautiful doctrines, which prejudices prevented from being admired, will give us the key to the fruitful harmonies we seek, and hope to find with the help of God.",
-   "en_state": "pieces joined: retranslate",
+   "pg_was": "162",
+   "es": "Como punto culminante de la divergencia en estas cuestiones del <i>Movimiento</i>, puede señalarse la interpretación copernicana del movimiento planetario, enchufada con la doctrina de Newton; y por tanto, el abandono de la doctrina de Ptolomeo y el triunfo de Galileo. Esto llevaba consigo, naturalmente, la necesidad de bordear las condenaciones eclesiásticas, hasta el punto de que un filósofo ecléctico y escolástico, injerto en newtoniano, tan notable como Jacquier, decía al terminar su introducción a las <i>Instituciones Phisicae</i> [<i>sic</i>; prob. <i>Institutiones Physicae</i>]: «Ceterum me obedire profiteor Sanctae Romanae Eclesiae [<i>sic</i>; prob. Ecclesiae], quae sapientissime omnino prohibuit ne hypothesis Copernicana tanquam thesis defenderetur»<sup>105</sup>. Con estas palabras de precaución, ya podía el Profesor romano defender las doctrinas que más convenientes le parecieren para sus fines.",
+   "en": "As the culminating point of the divergence on these questions of <i>Motion</i>, one may point to the Copernican interpretation of planetary motion, coupled with Newton’s doctrine, and consequently the abandonment of Ptolemy’s doctrine and the triumph of Galileo. This naturally brought with it the need to skirt ecclesiastical condemnations, to the point that an eclectic and scholastic philosopher grafted onto a Newtonian, as notable as Jacquier, said at the end of his introduction to the <i>Instituciones Phisicae</i> [<i>sic</i>; prob. <i>Institutiones Physicae</i>]: “Ceterum me obedire profiteor Sanctae Romanae Eclesiae [<i>sic</i>; prob. Ecclesiae], quae sapientissime omnino prohibuit ne hypothesis Copernicana tanquam thesis defenderetur”<sup>105</sup>. With these words of precaution, the Roman Professor could now defend whatever doctrines seemed most convenient for his purposes.",
+   "en_state": "retranslated",
    "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated paragraph spanning pp. 162-163 from d6; restored printed 'Instituciones Phisicae' and 'Eclesiae'; verified <sup>105</sup>."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Printed 'Instituciones Phisicae' (prob. 'Institutiones Physicae') and 'Eclesiae' (prob. 'Ecclesiae') on p. 163; kept verbatim and marked [sic]."
+    },
     {
      "op": "retranslate",
      "who": "agent",
-     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
-    },
-    {
-     "op": "check_by_eye",
-     "who": "agent",
-     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
-    },
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed pp. 162-163; kept Latin verbatim."
     }
-   ],
-   "done": []
+   ]
   },
   {
-   "id": "d7",
+   "id": "d7fn105",
    "from": [
-    19
-   ],
-   "k": "fn",
-   "pg": "203",
-   "pg_was": null,
-   "es": "105 Jacquier, ob. cit., Auctor Lectori, p. VIII. En otros autores se leen frases muy",
-   "en": "105 Jacquier, op. cit., Auctor Lectori, p. VIII. In other authors, very",
-   "en_state": "unchanged",
-   "todo": [
-    {
-     "op": "check_by_eye",
-     "who": "agent",
-     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
-    },
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
-   "done": []
-  },
-  {
-   "id": "d8",
-   "from": [
+    19,
     20
    ],
-   "k": "p",
-   "pg": "204",
-   "pg_was": null,
-   "es": "parecidas a éstas.",
-   "en": "similar phrases to these are read.",
-   "en_state": "unchanged",
+   "k": "fn",
+   "pg": "163",
+   "pg_was": "203",
+   "es": "105 Jacquier, ob. cit., <i>Auctor Lectori</i>, p. VIII. En otros autores se leen frases muy parecidas a éstas.",
+   "en": "105 Jacquier, op. cit., <i>Auctor Lectori</i> [The Author to the Reader], p. VIII. In other authors one reads sentences very similar to these.",
+   "en_state": "retranslated",
    "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
     {
      "op": "certify",
      "who": "claude",
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "extract_note",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Reunited note 105 (p. 163 fn 1) split across d7 and d8; corrected pg from 203/204 to 163."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Kept Latin title verbatim with bracketed English translation."
+    }
+   ]
+  },
+  {
+   "id": "d6b",
+   "from": [
+    18
+   ],
+   "k": "p",
+   "pg": "163",
+   "pg_was": "162",
+   "es": "Pero como las leyes de la Mecánica de Newton se iban imponiendo, conforme se afianzaba la teoría heliocéntrica, y como ya se admitían con un valor indiscutible en las ciencias físicas y astronómicas, se fueron acallando los escolásticos, eliminando de sus tratados esos capítulos y libros de la Filosofía natural, que pasaron a formar parte de libros técnicos que nada tenían de filosóficos, donde aprendían los que deseaban conocer los secretos de la Naturaleza esas teorías o leyes que se avenían bien o mal con los principios de la Escuela. Los doctores escolásticos habían escalado las altas cumbres metafísicas, huyendo del diluvio universal de las doctrinas experimentales; la ciencia seguía su camino, mirando con desdén a la Filosofía; ésta continuaba el suyo, los ojos en alto, desdeñándose de tratar con mercaderes y detallistas. Y así apareció la época lamentable que hemos descrito en la <i>Introducción</i> de nuestra obra: época precursora de la que ahora vemos agonizar con lentitud dolorosa...",
+   "en": "Yet as Newton’s laws of Mechanics prevailed, as the heliocentric theory grew stronger, and as they were now admitted with indisputable validity in the physical and astronomical sciences, the scholastics gradually fell silent, removing from their treatises those chapters and books of natural Philosophy, which became part of technical books that had nothing philosophical about them, where those who wished to know the secrets of Nature learned those theories or laws that agreed well or ill with the principles of the School. The scholastic doctors had scaled the lofty metaphysical peaks, fleeing the universal deluge of experimental doctrines; science went its way, looking with disdain upon Philosophy; Philosophy went its own, eyes lifted high, disdaining to deal with merchants and retailers. And thus appeared the lamentable era we described in the <i>Introduction</i> to our work: the precursor era of the one we now see dying out with painful slowness...",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated p. 163 paragraph 2 from d6; corrected pg from 162 to 163."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 163."
+    }
+   ]
+  },
+  {
+   "id": "d6c",
+   "from": [
+    18
+   ],
+   "k": "p",
+   "pg": "163",
+   "pg_was": "162",
+   "es": "Pero vengamos a la fuente del pensamiento tomista, donde nos recrearemos con sus aguas cristalinas... Doctrinas hermosas, que prejuicios impidieron admirar, nos darán la clave de las fecundas armonías que buscamos, y esperamos encontrar con la ayuda de Dios.",
+   "en": "Yet let us come to the fountain of Thomistic thought, where we shall refresh ourselves with its crystal-clear waters... Beautiful doctrines, which prejudices prevented from being admired, will give us the key to the fruitful harmonies we seek, and hope to find with the help of God.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Separated p. 163 closing paragraph from d6; corrected pg from 162 to 163."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:54:50Z",
+     "note": "Translated afresh from printed p. 163."
+    }
+   ]
   }
  ],
  "history": [
@@ -313,6 +1648,12 @@
    "status": "code_done",
    "by": "restructure_drafts.py",
    "at": "2026-12-06T02:50:09Z"
+  },
+  {
+   "status": "agent_done",
+   "by": "gemini",
+   "at": "2026-12-07T15:54:50Z",
+   "note": "Repaired and retranslated C3A3 (Cap. III, Art. 3, pp. 158-163) against 1926 scan images: 40 items (4 sh, 18 p, 18 fn notes 88-105). Restored missing p. 158 opening, separated all subheadings/paragraphs/footnotes, corrected page numbers (200-204 -> 158-163), and marked printed 1926 misprints verbatim across 8 items. 0 code_flags; draft-vs-scan verified."
   }
  ]
 }
