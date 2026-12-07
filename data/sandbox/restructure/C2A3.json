@@ -1421,8 +1421,8 @@
    "k": "fn",
    "pg": "71",
    "pg_was": "95",
-   "es": "40 Becquerel deduce el grupo de Lorentz muy elegantemente de la invariancia de la velocidad de la luz.—<i>Le principe de la Relativité et la Théorie de la Gravitation</i>. Paris, 1922, chap. IV, § 15, p. 29-31.",
-   "en": "40 Becquerel deduces the Lorentz group very elegantly from the invariance of the velocity of light.—<i>Le principe de la Relativité et la Théorie de la Gravitation</i> [The Principle of Relativity and the Theory of Gravitation]. Paris, 1922, ch. IV, § 15, pp. 29–31.",
+   "es": "40 Becquerel deduce el grupo de Lorentz muy elegantemente de la invariancia de la velocidad de la luz —Becquerel: <i>Le principe de la Relativité et la Théorie de la Gravitation</i>. Paris, 1922, chap. IV, § 15, p. 29-31.",
+   "en": "40 Becquerel deduces the Lorentz group very elegantly from the invariance of the velocity of light—Becquerel: <i>Le principe de la Relativité et la Théorie de la Gravitation</i> [The Principle of Relativity and the Theory of Gravitation]. Paris, 1922, ch. IV, § 15, pp. 29–31.",
    "en_state": "retranslated",
    "todo": [
     {
@@ -1458,6 +1458,13 @@
      "by": "gemini",
      "at": "2026-12-06T20:25:37Z",
      "note": "Translated afresh with verbatim French title and bracketed English translation."
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:37:14Z",
+     "note": "Fresh certification catch (p. 71 fn 2): restored printed '—Becquerel:' after 'luz'."
     }
    ]
   },
@@ -2210,8 +2217,8 @@
    "k": "p",
    "pg": "73",
    "pg_was": "99",
-   "es": "Mas eso supondría que el observador de ambos fenómenos $P_1$ y $P_2$ puede medir con la misma unidad los cuatro sumandos, que deben ser homogéneos... Lo cual puede conseguirse según la <i>fórmula mística</i>, o bien introduciendo un <i>tiempo</i> ($\\tau$) definido por la igualdad $$\\tau = ct\\sqrt{-1}.$$ De donde obtendríamos; $$\\tau_2 - \\tau_1 = (t_2 - t_1)c\\sqrt{-1}$$ o haciendo $$\\mathrm{T} = t_2 - t_1 \\quad ; \\quad \\mathrm{T}^2 c^2 = -(t_2 - t_1)^2 c^2$$ [<i>sic</i>; prob. $\\tau^2 c^2 = -(t_2 - t_1)^2 c^2$].",
-   "en": "Yet that would suppose that the observer of both phenomena $P_1$ and $P_2$ can measure the four summands, which must be homogeneous, with the same unit... Which can be achieved by the <i>mystic formula</i>, or else by introducing a <i>time</i> ($\\tau$) defined by the equality $$\\tau = ct\\sqrt{-1}.$$ Whence we would obtain: $$\\tau_2 - \\tau_1 = (t_2 - t_1)c\\sqrt{-1}$$ or setting $$\\mathrm{T} = t_2 - t_1 \\quad ; \\quad \\mathrm{T}^2 c^2 = -(t_2 - t_1)^2 c^2$$ [<i>sic</i>; prob. $\\tau^2 c^2 = -(t_2 - t_1)^2 c^2$].",
+   "es": "Mas eso supondría que el observador de ambos fenómenos $P_1$ y $P_2$ puede medir con la misma unidad los cuatro sumandos, que deben ser homogéneos... Lo cual puede conseguirse según la <i>fórmula mística</i>, o bien introduciendo un <i>tiempo</i> ($\\tau$) definido por la igualdad $$\\tau = ct\\sqrt{-1}.$$ De donde obtendríamos; $$\\tau_2 - \\tau_1 = (t_2 - t_1)c\\sqrt{-1}$$ o haciendo $$\\mathrm{T} = t_2 - t_1 \\quad ; \\quad \\mathrm{T}^2 c^2 = -(t_2 - t_1)^2 c^2$$ [<i>sic</i>; prob. $(\\tau_2 - \\tau_1)^2 = -(t_2 - t_1)^2 c^2 = -\\mathrm{T}^2 c^2$].",
+   "en": "Yet that would suppose that the observer of both phenomena $P_1$ and $P_2$ can measure the four summands, which must be homogeneous, with the same unit... Which can be achieved by the <i>mystic formula</i>, or else by introducing a <i>time</i> ($\\tau$) defined by the equality $$\\tau = ct\\sqrt{-1}.$$ Whence we would obtain: $$\\tau_2 - \\tau_1 = (t_2 - t_1)c\\sqrt{-1}$$ or setting $$\\mathrm{T} = t_2 - t_1 \\quad ; \\quad \\mathrm{T}^2 c^2 = -(t_2 - t_1)^2 c^2$$ [<i>sic</i>; prob. $(\\tau_2 - \\tau_1)^2 = -(t_2 - t_1)^2 c^2 = -\\mathrm{T}^2 c^2$].",
    "en_state": "retranslated",
    "todo": [
     {
@@ -2246,6 +2253,13 @@
      "by": "gemini",
      "at": "2026-12-06T20:25:37Z",
      "note": "Translated reunited derivation afresh from printed p. 73."
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:37:14Z",
+     "note": "Fresh certification catch (p. 73): corrected bracketed [sic] note to '(\\tau_2 - \\tau_1)^2 = -(t_2 - t_1)^2 c^2 = -\\mathrm{T}^2 c^2'."
     }
    ]
   },
@@ -5049,6 +5063,12 @@
    "by": "gemini",
    "at": "2026-12-06T20:25:37Z",
    "note": "Repaired C2A3 against 1926 scan pp. 66-83: restored missing opening lines on p. 66, separated all 8 printed subheadings and all printed paragraphs, extracted and united all 36 footnotes (29-64), removed [cite: 224] and OCR diagram junk (d46-d48), formatted equations in MathJax, marked 20 printed misprints with [sic; prob. ...], and retranslated the section afresh."
+  },
+  {
+   "status": "agent_done",
+   "by": "gemini",
+   "at": "2026-12-07T15:37:14Z",
+   "note": "Fresh-eyes certification pass on pp. 66-83 found 2 fixes (restored printed '—Becquerel:' in d10fn40 on p. 71; corrected mathematical [sic] gloss in d21 on p. 73). Pushed for worker re-check of those 2 items before certifying."
   }
  ]
 }
