@@ -30,7 +30,7 @@ Queued sections will be worked in book order (`C2A2` through `C3A4`), one sectio
 | `C2A2` | U11 | A | 59-66 | `queued` | 8 | check_by_eye: 6, retranslate: 2 | 14 | gemini | — |
 | `C2A3` | U5 | A | 66-83 | `agent_done` | 0 | — | 15 | colibri | `recertify/U5-C2A3` (#62) |
 | `C2A4` | U4 | A | 84-106 | `queued` | 37 | check_by_eye: 6, delete_junk: 3, restore_from_scan: 1, retranslate: 27 | 19 | gemini | — |
-| `C2A5` | U13 | A | 106-111 | `queued` | 4 | check_by_eye: 1, restore_from_scan: 1, retranslate: 2 | 29 | gemini | — |
+| `C2A5` | U13 | A | 107-111 | `agent_done` | 0 | — | 29 | colibri | `recertify/U13-C2A5` (#65) |
 | `C2A6` | U9 | A | 111-121 | `queued` | 6 | check_by_eye: 3, restore_from_scan: 1, retranslate: 2 | 7 | gemini | — |
 | `C3P` | U14 | A | 122-124 | `agent_done` | 0 | — | 3 | colibri | `recertify/U14-C3P` (#50, #53) |
 | `C3A1` | U7 | A | 125-144 | `queued` | 52 | check_by_eye: 22, delete_junk: 1, extract_note: 7, restore_from_scan: 1, retranslate: 21 | 12 | gemini | — |
