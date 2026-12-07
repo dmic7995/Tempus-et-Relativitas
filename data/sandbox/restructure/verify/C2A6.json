@@ -1,0 +1,507 @@
+{
+  "section": "C2A6",
+  "draft": "/Users/danielmichael/Tempus-et-Relativitas/data/sandbox/restructure/from_branches/C2A6.json",
+  "items": {
+    "d0a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 320.0,
+      "hash": "7b20d77db93e32d8",
+      "pg": "111",
+      "at": "2026-12-07T13:34:53Z"
+    },
+    "d0fn132": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "6dbc15b9243a58b3",
+      "pg": "111",
+      "at": "2026-12-07T13:34:54Z"
+    },
+    "d1h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "408ad192bd6515fc",
+      "pg": "111",
+      "at": "2026-12-07T13:34:54Z"
+    },
+    "d1a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 331.5,
+      "hash": "60145011e33b3a9b",
+      "pg": "111",
+      "at": "2026-12-07T13:40:25Z"
+    },
+    "d1b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 1116.6,
+      "hash": "bcba99983b61afb7",
+      "pg": "112",
+      "at": "2026-12-07T13:59:04Z"
+    },
+    "d1fn133": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "9f52c79d03967d8d",
+      "pg": "112",
+      "at": "2026-12-07T19:05:59Z"
+    },
+    "d1fn134": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "a0839170ef0bcc6a",
+      "pg": "112",
+      "at": "2026-12-07T13:59:08Z"
+    },
+    "d1fn135": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "ebfe64111b0005c2",
+      "pg": "112",
+      "at": "2026-12-07T13:59:08Z"
+    },
+    "d3a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 512.3,
+      "hash": "e6eb472912f7dfcb",
+      "pg": "112",
+      "at": "2026-12-07T14:07:41Z"
+    },
+    "d3b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 689.3,
+      "hash": "ce71326999375baf",
+      "pg": "113",
+      "at": "2026-12-07T14:19:10Z"
+    },
+    "d3fn136": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "4206d0d2707b2544",
+      "pg": "113",
+      "at": "2026-12-07T14:19:13Z"
+    },
+    "d5h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "21d23ddb49ae3599",
+      "pg": "113",
+      "at": "2026-12-07T14:19:14Z"
+    },
+    "d5a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 286.4,
+      "hash": "99a15cbb75577ba8",
+      "pg": "113",
+      "at": "2026-12-07T14:24:01Z"
+    },
+    "d5b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 483.4,
+      "hash": "09e6c344807ba64e",
+      "pg": "113",
+      "at": "2026-12-07T14:32:05Z"
+    },
+    "d5fn137": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "c3632cc4c6236e49",
+      "pg": "114",
+      "at": "2026-12-07T14:32:09Z"
+    },
+    "d7a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 1181.7,
+      "hash": "1e1134cccae6c0b8",
+      "pg": "114",
+      "at": "2026-12-07T19:25:41Z"
+    },
+    "d7fn138": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "f684bb54fed9c885",
+      "pg": "114",
+      "at": "2026-12-07T15:05:10Z"
+    },
+    "d7fn139": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "8ff1cbd6acb76029",
+      "pg": "114",
+      "at": "2026-12-07T15:05:10Z"
+    },
+    "d7fn140": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "6e2e4a16f7d4a41e",
+      "pg": "115",
+      "at": "2026-12-07T15:05:10Z"
+    },
+    "d8h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "74af8699bf97e9bf",
+      "pg": "115",
+      "at": "2026-12-07T15:05:11Z"
+    },
+    "d8a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 354.6,
+      "hash": "382de3db43991e9f",
+      "pg": "115",
+      "at": "2026-12-07T15:11:06Z"
+    },
+    "d8b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 1131.7,
+      "hash": "830a402bac172aa8",
+      "pg": "115",
+      "at": "2026-12-07T15:29:58Z"
+    },
+    "d10h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "9cc4cb8ae132797e",
+      "pg": "115",
+      "at": "2026-12-07T16:05:12Z"
+    },
+    "d10a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 351.0,
+      "hash": "4867ffc334387730",
+      "pg": "115",
+      "at": "2026-12-07T16:11:03Z"
+    },
+    "d10b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 620.7,
+      "hash": "c5f3088f43bb2bc9",
+      "pg": "116",
+      "at": "2026-12-07T19:39:33Z"
+    },
+    "d10fn141": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "8600e7e6f2d08a76",
+      "pg": "116",
+      "at": "2026-12-07T16:36:51Z"
+    },
+    "d12h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "4a3c062f56ca0e7b",
+      "pg": "116",
+      "at": "2026-12-07T16:36:51Z"
+    },
+    "d12a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 179.2,
+      "hash": "67911da7555c8268",
+      "pg": "116",
+      "at": "2026-12-07T16:39:50Z"
+    },
+    "d12b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 690.6,
+      "hash": "9855d73cfa7dd65d",
+      "pg": "116",
+      "at": "2026-12-07T16:51:21Z"
+    },
+    "d12fn142": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "90bcb00fbd69b87a",
+      "pg": "116",
+      "at": "2026-12-07T16:51:23Z"
+    },
+    "d12fn143": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "b885a8cf7f79811d",
+      "pg": "117",
+      "at": "2026-12-07T16:51:23Z"
+    },
+    "d13": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 518.1,
+      "hash": "b5d528930c3351e4",
+      "pg": "117",
+      "at": "2026-12-07T17:00:02Z"
+    },
+    "d13fn144": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "deaef53e4fa7599f",
+      "pg": "117",
+      "at": "2026-12-07T17:00:02Z"
+    },
+    "d14": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "b4d01da5f69f049b",
+      "pg": "117",
+      "at": "2026-12-07T17:00:02Z"
+    },
+    "d15a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 430.9,
+      "hash": "feb9f25747305c79",
+      "pg": "117",
+      "at": "2026-12-07T17:07:13Z"
+    },
+    "d15b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 1092.2,
+      "hash": "b052567c0d193b7b",
+      "pg": "118",
+      "at": "2026-12-07T17:25:30Z"
+    },
+    "d17h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "68cd91a7367bca1e",
+      "pg": "118",
+      "at": "2026-12-07T17:55:57Z"
+    },
+    "d17a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 210.9,
+      "hash": "4d5c4ca6ee2f34df",
+      "pg": "118",
+      "at": "2026-12-07T17:59:28Z"
+    },
+    "d17b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 479.2,
+      "hash": "7cd7eb1edeadd82d",
+      "pg": "118",
+      "at": "2026-12-07T18:07:27Z"
+    },
+    "d17fn145": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "5d48f7e5b69f64f5",
+      "pg": "119",
+      "at": "2026-12-07T18:07:29Z"
+    },
+    "d18h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "1bb5460f080e777c",
+      "pg": "119",
+      "at": "2026-12-07T18:07:29Z"
+    },
+    "d18a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 172.1,
+      "hash": "adc0b3ff55a5514b",
+      "pg": "119",
+      "at": "2026-12-07T18:10:21Z"
+    },
+    "d20a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 501.5,
+      "hash": "fe37b9427c4f1041",
+      "pg": "119",
+      "at": "2026-12-07T19:47:57Z"
+    },
+    "d20b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 261.5,
+      "hash": "8825437ed6486a0d",
+      "pg": "119",
+      "at": "2026-12-07T18:22:44Z"
+    },
+    "d20c": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 149.1,
+      "hash": "b9bbdabe5c8850be",
+      "pg": "120",
+      "at": "2026-12-07T18:25:13Z"
+    },
+    "d20d": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 83.2,
+      "hash": "e0c2695d70afcbb0",
+      "pg": "120",
+      "at": "2026-12-07T18:26:36Z"
+    },
+    "d21": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "853a73a115b68a52",
+      "pg": "120",
+      "at": "2026-12-07T18:26:36Z"
+    },
+    "d22": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 949.6,
+      "hash": "58f9b6f82709ea9e",
+      "pg": "120",
+      "at": "2026-12-07T18:42:26Z"
+    },
+    "d23": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "853a73a115b68a52",
+      "pg": "121",
+      "at": "2026-12-07T18:42:28Z"
+    },
+    "d24": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 198.4,
+      "hash": "e918aa5f90c70137",
+      "pg": "121",
+      "at": "2026-12-07T18:45:46Z"
+    }
+  },
+  "updated_at": "2026-12-07T19:47:57Z"
+}
