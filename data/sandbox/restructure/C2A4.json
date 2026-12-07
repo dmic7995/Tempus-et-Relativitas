@@ -4310,8 +4310,8 @@
    "k": "fn",
    "pg": "100",
    "pg_was": "100",
-   "es": "113 «<i>Nunc</i> temporis est idem subjecto in toto tempore, sed differens ratione; eo quod sicut tempus respondet motui, ita <i>nunc</i> temporis respondet mobili; mobile autem est idem subjecto in toto decursu temporis, sed differens ratione inquantum est hic et ibi; et ista alternatio est motus». Santo Tomás: <i>Summ. Theol.</i>, I. P., q. X, art. 4, ad 2.",
-   "en": "113 “<i>Nunc</i> temporis est idem subjecto in toto tempore, sed differens ratione; eo quod sicut tempus respondet motui, ita <i>nunc</i> temporis respondet mobili; mobile autem est idem subjecto in toto decursu temporis, sed differens ratione inquantum est hic et ibi; et ista alternatio est motus.” Saint Thomas: <i>Summ. Theol.</i> [Summa Theologiae], Part I, q. X, a. 4, ad 2.",
+   "es": "113 «<i>Nunc</i> temporis est idem subjecto in toto tempore, sed differens ratione; eo quod sicut tempus respondet motui, ita <i>nunc</i> temporis respondet mobili; mobile autem est idem sujecto [<i>sic</i>; prob. subjecto] in toto decursu temporis, sed differens ratione inquantum est hic et ibi; et ista alternatio est motus». Santo Tomás: <i>Summ. Theol.</i>, I. P., q. X, art. 4, ad 2.",
+   "en": "113 “<i>Nunc</i> temporis est idem subjecto in toto tempore, sed differens ratione; eo quod sicut tempus respondet motui, ita <i>nunc</i> temporis respondet mobili; mobile autem est idem sujecto [<i>sic</i>; prob. subjecto] in toto decursu temporis, sed differens ratione inquantum est hic et ibi; et ista alternatio est motus.” Saint Thomas: <i>Summ. Theol.</i> [Summa Theologiae], Part I, q. X, a. 4, ad 2.",
    "en_state": "retranslated",
    "todo": [
     {
@@ -4351,6 +4351,12 @@
      "by": "gemini",
      "at": "2026-12-07T17:24:40Z",
      "note": "Fixed OCR 'sujecto'->printed 'subjecto' and removed erroneous [sic] on authentic Leonine 'alternatio' (pp. 100-101)."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T18:56:22Z",
+     "note": "Restored genuine 1926 misprint 'sujecto [sic; prob. subjecto]' on p. 100 fn 3 line 2 (while keeping authentic Leonine 'alternatio' unmarked)."
     }
    ]
   },
@@ -5808,7 +5814,12 @@
    "at": "2026-12-07T17:24:40Z",
    "by": "gemini",
    "note": "Applied 7 fresh-eyes certification catches on C2A4 (pp. 84-107): marked printed misprints in d1fn66 ('videntur'), d2fn73 ('εἴν'), d19fn104 ('quoddam est'), d23fn105 ('movile' 3x); removed two erroneous [sic] tags in d29fn113 (printed 'subjecto' and authentic Leonine 'alternatio'); matched printed italics in d23a and d34a."
+  },
+  {
+   "at": "2026-12-07T18:56:22Z",
+   "by": "gemini",
+   "note": "Restored genuine 1926 misprint 'sujecto [sic; prob. subjecto]' in d29fn113 (p. 100 fn 3 line 2)."
   }
  ],
- "updated": "2026-12-07T17:24:40Z"
+ "updated": "2026-12-07T18:56:22Z"
 }
