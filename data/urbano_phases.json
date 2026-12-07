@@ -235,8 +235,8 @@
    "complete": 0,
    "status": "Planned",
    "run": "",
-   "claimed_by": "",
-   "branch": "",
+   "claimed_by": "gemini",
+   "branch": "recertify/U7-C3A1",
    "deliverable": "Restructure (Stage 2) and translate again (Stage 3–4)",
    "weight_basis": "words",
    "scope": {
