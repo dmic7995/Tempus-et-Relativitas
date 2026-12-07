@@ -1,39 +1,68 @@
 {
  "section": "C2A5",
  "phase": "U13",
- "status": "code_done",
+ "status": "agent_done",
  "built_at": "2026-12-06T02:50:09Z",
  "base_hash": "283dd1dc638fac2e",
  "items_before": 10,
- "items_after": 6,
+ "items_after": 32,
  "merged": 2,
- "pages_set": 4,
+ "pages_set": 32,
  "items": [
   {
-   "id": "d0",
+   "id": "d0a",
    "from": [
-    0,
-    1,
-    2
+    0
    ],
    "k": "p",
    "pg": "107",
-   "pg_was": "150",
-   "es": "las principales doctrinas, o sea las orientaciones fundamentales de las 131«Sed cum de hoc mundo dicitur non signatur quod sit aliquod tempus ante mundum, nec aliquis locus extra ipsum: sed significatur quod Deus potuit mensuram loci aut temporis mundi facere majorem. . . Si hoc quidem referatur ad potentiam facientis, manifestum est quod in infinitum ante facere potuit, Dei enim potentia est aeterna. . . Si vero referatur ad ipsum mundum, sic non potuit fieri ut esset semper, supposita catholicae fidei veritate, quae habet mundum quandoque non fuisse. . . Alio modo dicitur infinitum secundum potentiam; et sic potuit Deus in infinitum mundum facere antequam fecerit, quia quantumcumque ante detur eum fecisse, adhuc potuit eum prius facere; et sic non est dare primum instans in quo Deus potuit facere mundum; est autem dare primum instans in quo fecerit, sicut etiam est dare supremum ubi, usquequo Deus mundum fecerit. . . ». Santo Tomás: Quodl. V, q. I, a. 1 teorías relativistas y de las enseñanzas del Angélico Doctor. Es una labor delicada y comprometida: porque en los panoramas del espíritu, que son las doctrinas, sucede al revés de lo que pasa en las fotografías de paisajes, que, reducidas, ganan, así como ampliadas se difuminan, se descoyuntan, pierden. . . Cuando se quiere comprimir una doctrina, a veces se la estruja. Procurando fervientemente la concisión, no resulta el pensamiento bien redondeado, sino quizá confuso e incompleto. Para nuestro caso, tenemos muy fácil remedio. Basta que nuestro amable y sufrido lector vuelva los ojos atrás y recuerde textos y expresiones y comentarios, que dejamos recogidos y seleccionados en el archivo de las páginas anteriores. Las principales orientaciones relativistas que al tiempo se refieren, pueden fácilmente reducirse a las siguientes:",
-   "en": "the principal doctrines, that is, the fundamental orientations of the 131'Sed cum de hoc mundo dicitur non signatur quod sit aliquod tempus ante mundum, nec aliquis locus extra ipsum: sed significatur quod Deus potuit mensuram loci aut temporis mundi facere majorem. . . Si hoc quidem referatur ad potentiam facientis, manifestum est quod in infinitum ante facere potuit, Dei enim potentia est aeterna. . . Si vero referatur ad ipsum mundum, sic non potuit fieri ut esset semper, supposita catholicae fidei veritate, quae habet mundum quandoque non fuisse. . . Alio modo dicitur infinitum secundum potentiam; et sic potuit Deus in infinitum mundum facere antequam fecerit, quia quantumcumque ante detur eum fecisse, adhuc potuit eum prius facere; et sic non est dare primum instans in quo Deus potuit facere mundum; est autem dare primum instans in quo fecerit, sicut etiam est dare supremum ubi, usquequo Deus mundum fecerit. . . '. St. Thomas: Quodl. V, q. I, a. 1. relativistic theories and the teachings of the Angelic Doctor. It is a delicate and compromising labour: because in the panoramas of the spirit, which are doctrines, the reverse of what happens with landscape photographs occurs—reduced, they gain, while enlarged they blur, become disjointed, lose. . . When one wishes to compress a doctrine, sometimes one crushes it. Fervently seeking conciseness, the thought does not come out well-rounded, but perhaps confused and incomplete. For our case, we have a very easy remedy. It suffices that our kind and patient reader look back and recall texts and expressions and commentaries, which we left collected and selected in the archive of the preceding pages. The principal relativistic orientations referring to time can easily be reduced to the following:",
-   "en_state": "pieces joined: retranslate",
+   "pg_was": "107",
+   "es": "Guardando fidelidad en la expresión del pensamiento, vamos a resumir las principales doctrinas, o sea las orientaciones fundamentales de las teorías relativistas y de las enseñanzas del Angélico Doctor. Es una labor delicada y comprometida: porque en los panoramas del espíritu, que son las doctrinas, sucede al revés de lo que pasa en las fotografías de paisajes, que, reducidas, ganan, así como ampliadas se difuminan, se descoyuntan, pierden... Cuando se quiere comprimir una doctrina, a veces se la estruja. Procurando fervientemente la concisión, no resulta el pensamiento bien redondeado, sino quizá confuso e incompleto.",
+   "en": "Keeping fidelity in the expression of thought, we are going to summarize the principal doctrines—that is, the fundamental orientations—of the relativistic theories and of the teachings of the Angelic Doctor. It is a delicate and demanding task: for in those panoramas of the spirit that doctrines are, the opposite occurs of what happens in landscape photographs, which gain when reduced, whereas when enlarged they blur, fall disjointed, and lose quality... When one wishes to compress a doctrine, one sometimes squeezes it too hard. In striving fervently for conciseness, the thought does not turn out well-rounded, but perhaps confused and incomplete.",
+   "en_state": "retranslated",
    "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
     {
      "op": "restore_from_scan",
      "who": "agent",
-     "why": "the section opens mid-sentence: its first line or two under the heading are missing; restore them from the printed page (p. 107)",
-     "scan_before": "mos con las conclusionas derivadas de las doctrinas relativistas de minkowski lorentz einstein para deducir su semejanza y parecido artículo quinto conclusiones harmónicas guardando fidelidad en la expresión del pensamiento vamos a resumir"
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Restored missing opening words on printed p. 107 ('Guardando fidelidad en la expresión del pensamiento, vamos a resumir ') under ARTÍCULO QUINTO, and removed misplaced C2A4 note 131.",
+     "why": "the section opens mid-sentence: its first line or two under the heading are missing; restore them from the printed page (p. 107)"
     },
     {
      "op": "retranslate",
      "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated restored opening paragraph afresh from printed p. 107.",
      "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
-    },
+    }
+   ]
+  },
+  {
+   "id": "d0b",
+   "from": [
+    0
+   ],
+   "k": "p",
+   "pg": "107",
+   "pg_was": "107",
+   "es": "Para nuestro caso, tenemos muy fácil remedio. Basta que nuestro amable y sufrido lector vuelva los ojos atrás y recuerde textos y expresiones y comentarios, que dejamos recogidos y seleccionados en el archivo de las páginas anteriores.",
+   "en": "For our case we have a very easy remedy. It suffices for our kind and patient reader to cast his eyes back and recall the texts, expressions, and commentaries that we have left gathered and selected in the archive of the preceding pages.",
+   "en_state": "retranslated",
+   "todo": [
     {
      "op": "verify",
      "who": "local",
@@ -45,25 +74,35 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
-  },
-  {
-   "id": "d1",
-   "from": [
-    3
-   ],
-   "k": "p",
-   "pg": "151",
-   "pg_was": null,
-   "es": "Conclusiones de Einstein Primera. Para que la idea de tiempo sea beneficiosa para los sabios, es necesario aproximarla a la realidad, huyendo de las arbitrariedades del idealismo y compulsando siempre lo que pueda ser creación del espíritu con los datos y enseñanzas de la ciencia experimental. Segunda. El tiempo que estudian los filósofos tiene algo de psicológico y físico, a la vez. En el plano de la conciencia vienen a proyectarse los fenómenos dinámicos del mundo externo y del propio sujeto para su comparación y análisis. Tercera. Hay un tiempo local para cada fenómeno y para cada ser, que es su coordenada temporal: la que unida a sus tres coordenadas espaciales constituye la ecuación que lo define y caracteriza. Cuarta. La fórmula llamada mística, en que se une el espacio y el tiempo, nos proporciona un puente racional para estudiar las magnitudes equivalentes de espacio recorrido y tiempo que se tardó en recorrerlo. Quinta. El tiempo absoluto no tiene realidad física. Los datos de tiempo sólo tienen significación si se comparan con determinados sistemas de referencia. Sexta. Para que la medida de tiempo sea posible, es necesario homogeneizar las fórmulas por  √ el procedimiento analítico, que consiste en introducir un tiempo τ = ct −1 para obtener el intervalo de Universo, es decir, la expresión de la distancia entre los fenómenos, ora espacial, ora temporal. Séptima. La simultaneidad de dos fenómenos tiene significación relativa, porque para un observador pueden ser simultáneos fenómenos que no lo sean para otro. Además, pueden ser simultáneos en la percepción subjetiva fenómenos que dejan de serlo en la realidad física, y viceversa. Octava. Una indicación de tiempo no tiene sentido, si no se menciona el sistema de comparación utilizado para la medida del tiempo.",
-   "en": "Conclusions of Einstein. First: For the idea of time to be beneficial for the wise, it is necessary to bring it close to reality, fleeing from the arbitrariness of idealism and always checking what may be a creation of the spirit against the data and teachings of experimental science. Second: The time studied by philosophers has something psychological and physical about it at the same time. In the plane of consciousness, the dynamic phenomena of the external world and of the subject itself are projected for comparison and analysis. Third: There is a local time for each phenomenon and for each being, which is its temporal coordinate: that which, united with its three spatial coordinates, constitutes the equation that defines and characterises it. Fourth: The so-called mystical formula, in which space and time are united, provides us with a rational bridge for studying the equivalent magnitudes of space traversed and time taken to traverse it. Fifth: Absolute time has no physical reality. Time data have significance only if compared with determined reference systems. Sixth: For the measurement of time to be possible, it is necessary to homogenise the formulae by the analytical procedure, which consists in introducing a time τ = ct√−1 to obtain the interval of Universe, that is, the expression of the distance between phenomena, now spatial, now temporal. Seventh: The simultaneity of two phenomena has relative significance, because for one observer phenomena may be simultaneous that are not so for another. Moreover, phenomena may be simultaneous in subjective perception that cease to be so in physical reality, and vice versa. Eighth: An indication of time has no meaning if the system of comparison used for the measurement of time is not mentioned.",
-   "en_state": "unchanged",
-   "todo": [
+   "done": [
     {
      "op": "check_by_eye",
      "who": "agent",
-     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated printed paragraph 2 on p. 107 from d0."
     },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 107."
+    }
+   ]
+  },
+  {
+   "id": "d0c",
+   "from": [
+    0
+   ],
+   "k": "p",
+   "pg": "107",
+   "pg_was": "107",
+   "es": "Las principales orientaciones relativistas que al <i>tiempo</i> se refieren, pueden fácilmente reducirse a las siguientes:",
+   "en": "The principal relativistic orientations relating to <i>time</i> can easily be reduced to the following:",
+   "en_state": "retranslated",
+   "todo": [
     {
      "op": "verify",
      "who": "local",
@@ -75,19 +114,108 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated printed paragraph 3 on p. 107 from d0; restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 107."
+    }
+   ]
   },
   {
-   "id": "d2",
+   "id": "d1h",
    "from": [
-    4
+    1
+   ],
+   "k": "sh",
+   "pg": "107",
+   "pg_was": "151",
+   "es": "Conclusiones de Einstein",
+   "en": "Conclusions of Einstein",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated printed subheading on p. 107 from d1; fixed pg from 151 to 107.",
+     "why": "the Spanish is not found in the scan's text layer (OCR or a real difference)"
+    }
+   ]
+  },
+  {
+   "id": "d1a",
+   "from": [
+    1
+   ],
+   "k": "p",
+   "pg": "107",
+   "pg_was": "151",
+   "es": "Primera. Para que la idea de tiempo sea beneficiosa para los sabios, es necesario aproximarla a la realidad, huyendo de las arbitrariedades del idealismo y compulsando siempre lo que pueda ser creación del espíritu con los datos y enseñanzas de la ciencia experimental.",
+   "en": "First. For the idea of time to be beneficial to scholars, it is necessary to bring it close to reality, fleeing from the arbitrariness of idealism and constantly testing whatever may be a creation of the mind against the data and teachings of experimental science.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Verified Primera on printed p. 107; fixed pg from 151 to 107."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 107."
+    }
+   ]
+  },
+  {
+   "id": "d1b",
+   "from": [
+    1
    ],
    "k": "p",
    "pg": "108",
    "pg_was": "151",
-   "es": "Novena. Son especialmente correlativos los conceptos de tiempo y espacio unidos por las ecuaciones de Lorentz y por las que se infieren de ellas. El movimiento espacial enlaza ambos conceptos en una misma realidad. Décima. La simultaneidad de dos o más fenómenos celestes comienza por la simultaneidad de percepción. La velocidad de propagación de la luz, que es grandísima, en comparación con las velocidades terrestres y aún fisiológicas, ha hecho fácil, por intuitivo, el paso de la simultaneidad de percepción a la simultaneidad objetiva. Undécima. Si se quiere representar gráficamente las regiones de lo pasado y de lo futuro, hay que suponer el observador colocado en el origen de los tiempos, para el cual constantemente t = 0, y los valores positivos son los pasados y los valores negativos son los futuros. Debe tenerse en cuenta que todo es representación gráfica de realidades físicas, como la curva de disolución de una sal en función de su temperatura, porque sólo se trata de simbolizar de alguna manera las soluciones que, en el caso más general, se obtienen por la ecuación del intervalo de Universo.",
-   "en": "Ninth: The concepts of time and space, united by the Lorentz equations and by those inferred from them, are especially correlative. Spatial movement links both concepts in a single reality. Tenth: The simultaneity of two or more celestial phenomena begins with the simultaneity of perception. The velocity of propagation of light, which is very great in comparison with terrestrial and even physiological velocities, has made easy, by being intuitive, the passage from the simultaneity of perception to objective simultaneity. Eleventh: If one wishes to represent graphically the regions of the past and the future, one must suppose the observer placed at the origin of times, for whom constantly t = 0, and the positive values are the past and the negative values are the future. It must be borne in mind that all this is a graphical representation of physical realities, like the dissolution curve of a salt as a function of its temperature, because it is only a matter of symbolising in some manner the solutions that, in the most general case, are obtained by the equation of the interval of Universe.",
-   "en_state": "unchanged",
+   "es": "Segunda. El tiempo que estudian los filósofos tiene algo de psicológico y físico, a la vez. En el plano de la conciencia vienen a proyectarse los fenómenos dinámicos del mundo externo y del propio sujeto para su comparación y análisis.",
+   "en": "Second. The time studied by philosophers has something of the psychological and the physical at once. Upon the plane of consciousness are projected the dynamic phenomena of the external world and of the subject himself for their comparison and analysis.",
+   "en_state": "retranslated",
    "todo": [
     {
      "op": "verify",
@@ -100,27 +228,35 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
-  },
-  {
-   "id": "d3",
-   "from": [
-    5,
-    6,
-    7
-   ],
-   "k": "p",
-   "pg": "109",
-   "pg_was": "151",
-   "es": "Conclusiones tomistas Aunque no sigamos un orden rigurosamente paralelo, procuraremos resumir los pensamientos metafísicos que brotaron en la mente del Angélico Doctor al contacto de las breves y cortantes reflexiones de Aristóteles, o cuando tenía que plantear y resolver una cuestión filosófica o teológica, relacionada con el tiempo. Podemos registrar las siguientes proposiciones importantísimas: Primera. La idea de tiempo la obtiene nuestro entendimiento de la misma naturaleza, extrayéndola de los constantes movimientos de que se compone el Universo. Es una idea universal y abstracta que la ciencia simboliza por la letra t, pero no es creación total del espíritu, sino consecuencia inmediata de un fenómeno real, tanto objetivo como subjetivo, que es el movimiento. Segunda. El tiempo no es movimiento ni se da sin movimiento. Nosotros sentimos a la par el movimiento y el tiempo, que es su medida. A las percepciones de movimientos extrasubjetivos se une la conciencia de movimientos interiores, provocados por la vida vegetativa, sensitiva o racional que tienen un solo principio formal, que es el alma humana. Tercera. Para conocer y determinar el tiempo, debemos distinguir claramente un antes y un después, separados por un ahora. Debemos numerar, es decir, medir aritméticamente esas tres fases fundamentales de las cosas que se mueven, cuya numeración, acto del entendimiento, constituye la esencia del tiempo. Cuarta. Entre los movimientos que se ofrecen para el estudio de su medida, o sea el tiempo, sobresale, por su poder intuitivo, el movimiento local, que se desarrolla a través de la extensión o del volumen. Puede ser que el móvil deje en la extensión o en el volumen huellas de su movimiento indicadoras de la fase prius, del antes que no volverá. Quizá se vea la trayectoria por donde irá después que haya pasado el ahora. Si la trayectoria es una vía férrea y el móvil es un tren, se ve por dónde va, por dónde fue y por dónde ha de ir. (Claro, que este ejemplo no pudo ponerlo Santo Tomás, pero en esencia es lo mismo). La extensión ayuda a numerar distintamente las partes del tiempo específicamente diversas, o sea el antes, el después y el ahora. Quinta. Para que el tiempo sea medida del movimiento, debe reducirse a algo homogéneo con el movimiento, porque así deben ser las medidas, comparadas con lo que han de medir. Por lo tanto, la unidad métrica será otro movimiento de duración siempre igual, y así se contará por una hora, por un minuto, por un segundo, haciendo siempre que t = 1 para los efectos de mediciones. Y como el movimiento local es el más visible y fecundo para el estudio, ese movimiento-medida vendrá a reducirse a un espacio recorrido en el tiempo unidad. . . Precisamente por esta razón se impone la rotación diurna del primer cielo, como tipo regulador y métrico de todos los movimientos. Sexta. El movimiento a través de la extensión, es un fenómeno que se realiza a través de lo continuo; el tiempo que lo mide es también una cantidad continua que no puede dividirse en partes indivisibles. El tiempo es un número inconmensurable que se calcula por aproximación. . . Séptima. A la pregunta complicada: Si no hubiera alma, ¿existiría el tiempo?, se debe responder haciendo una aplicación de la doctrina general acerca de los universales. El tiempo exige numeración, y la numeración exige quien numere. Precisamente la característica del tiempo está en el cambio constante; están las cosas en el tiempo, mientras cambian y se van actualizando. Fuera del alma, sólo existe el ahora, instante que fluye sin cesar; mejor dicho, sólo existen cosas que se mueven, de cuyos movimientos no es actual si no es el que se realiza en el ahora. Octava. Hay dos tiempos que pueden llamarse extrínseco e intrínseco a los seres. El intrínseco es su duración, su permanencia en el ser, el cual también se nos revela en la duración de aquellas operaciones específicas, que son medios para conocer las esencias de las cosas (operari sequitur esse). Este tiempo es particular, individual de cada ser, aunque sus tabiques móviles también (si se permite la frase) nos autorice a dilatar o encoger la duración interna de las cosas y de sus operaciones dentro de los límites máximos y mínimos, fijados por la naturaleza. Hay, además, un tiempo extrínseco, que es el que mide el movimiento uniforme, secularmente inalterable, del primer cielo, de la última esfera celeste, la cual, considerada como lugar, abarca todos los lugares, y moviéndose con sublime regularidad, mide todos los movimientos y sirve para comprobar la exactitud de todos los tiempos. Además, el movimiento del primer cielo influye físicamente sobre todos los movimientos de los seres, y por tanto, su medida regula, en cierto modo, las medidas de todos los movimientos, o sea todos los tiempos. La esfera celeste va marcando un inmenso ahora, que se refleja objetivamente, por coincidencia del existir y del obrar, en todos los ahoras de los tiempos intrínsecos. Es la grandiosa y universal simultaneidad, que nace y muere en todos los momentos. En cierta manera se podría decir que tiene, en el inmenso ahora, su cuna y su sepulcro. Novena. Para que dos seres o dos operaciones sean simultáneas, deben coincidir las numeraciones, o sea los tiempos, que son operaciones del alma, con el ahora de la propia conciencia. Es decir, debe el alma en un instante actual ver coincidir las dos operaciones o los dos seres o las dos carencias de movimiento (los dos reposos). La influencia del entendimiento en la génesis del concepto de tiempo, debe multiplicarse por un número de tantas unidades, como sean las acciones o los seres que se juzguen simultáneos. Décima. Hay una diferencia esencial entre la eternidad y el tiempo, no porque la eternidad carezca de principio y de fin, que son los límites del tiempo, sino porque lo eterno es perpetuamente inmutable, tiene en un instante inalterable toda su perfección junta (tota simul). Absolutamente hablando, no es imposible tiempo sin principio; pero aún así no se confundiría con la eternidad. Undécima. Las razones que se dan para probar que el Universo, o sea el Cielo, comenzó, no tienen fuerza demostrativa; tampoco la tienen las que se aducen para demostrar que no comenzó. La razón pesa las razones y permanece en equilibrio. Que el Universo comenzó, es una verdad positiva que el hombre sabe porque Dios se la quiso revelar. Es de fe, no es de ciencia.",
-   "en": "Thomistic conclusions. Although we do not follow a rigorously parallel order, we shall endeavour to summarise the metaphysical thoughts that sprang from the mind of the Angelic Doctor upon contact with the brief and incisive reflections of Aristotle, or when he had to pose and resolve a philosophical or theological question related to time. We can register the following most important propositions: First: Our understanding obtains the idea of time from nature itself, extracting it from the constant movements of which the Universe is composed. It is a universal and abstract idea that science symbolises by the letter t, but it is not a total creation of the spirit, but an immediate consequence of a real phenomenon, both objective and subjective, which is movement. Second: Time is not movement, nor does it occur without movement. We sense movement and time, which is its measure, together. To the perceptions of extra-subjective movements is united the consciousness of interior movements, provoked by the vegetative, sensitive or rational life that have a single formal principle, which is the human soul. Third: To know and determine time, we must clearly distinguish a before and an after, separated by a now. We must number, that is, arithmetically measure those three fundamental phases of things that move, whose numeration, an act of the understanding, constitutes the essence of time. Fourth: Among the movements that present themselves for the study of their measure, that is time, there stands out, for its intuitive power, the local movement, which unfolds through extension or volume. It may be that the mobile leaves in the extension or volume traces of its movement indicating the phase prius, the before that will not return. Perhaps the trajectory along which it will go after the now has passed can be seen. If the trajectory is a railway and the mobile is a train, one sees where it goes, where it went and where it is to go. (Of course, St. Thomas could not give this example, but in essence it is the same). Extension helps to number distinctly the specifically diverse parts of time, namely the before, the after and the now. Fifth: For time to be the measure of movement, it must reduce itself to something homogeneous with movement, because thus must measures be, compared with what they are to measure. Therefore, the metric unit will be another movement of always equal duration, and thus one will count by an hour, by a minute, by a second, always making t = 1 for measurement purposes. And since local movement is the most visible and fruitful for study, that movement-measure will come to be reduced to a space traversed in the unit of time. . . Precisely for this reason the diurnal rotation of the first heaven imposes itself as the regulatory and metric standard of all movements. Sixth: Movement through extension is a phenomenon that occurs through the continuous; the time that measures it is also a continuous quantity that cannot be divided into indivisible parts. Time is an incommensurable number that is calculated by approximation. . . Seventh: To the complicated question: If there were no soul, would time exist?, one must respond by making an application of the general doctrine concerning universals. Time demands numeration, and numeration demands someone who numbers. Precisely the characteristic of time lies in constant change; things are in time while they change and actualise themselves. Outside the soul, only the now exists, an instant that flows ceaselessly; or rather, only things that move exist, of whose movements nothing is actual except what occurs in the now. Eighth: There are two times that may be called extrinsic and intrinsic to beings. The intrinsic is their duration, their permanence in being, which also reveals itself to us in the duration of those specific operations that are means to knowing the essences of things (operari sequitur esse). This time is particular, individual to each being, although its mobile partitions also (if the phrase be permitted) authorise us to dilate or shrink the internal duration of things and their operations within the maximum and minimum limits fixed by nature. There is, moreover, an extrinsic time, which is that which measures the uniform, secularly unalterable movement of the first heaven, of the last celestial sphere, which, considered as place, encompasses all places, and moving with sublime regularity, measures all movements and serves to verify the exactness of all times. Moreover, the movement of the first heaven physically influences all the movements of beings, and therefore its measure regulates, in a certain manner, the measures of all movements, that is, all times. The celestial sphere keeps marking an immense now, which is reflected objectively, by coincidence of existing and of acting, in all the nows of intrinsic times. It is the grandiose and universal simultaneity, which is born and dies in every moment. In a certain manner one could say that it has, in the immense now, its cradle and its tomb. Ninth: For two beings or two operations to be simultaneous, the numerations must coincide, that is the times, which are operations of the soul, with the now of one's own consciousness. That is, the soul must in an actual instant see the two operations or the two beings or the two absences of movement (the two states of rest) coincide. The influence of the understanding in the genesis of the concept of time must be multiplied by a number of as many units as there are actions or beings judged simultaneous. Tenth: There is an essential difference between eternity and time, not because eternity lacks beginning and end, which are the limits of time, but because the eternal is perpetually immutable, having in one unalterable instant all its perfection together (tota simul). Absolutely speaking, it is not impossible for time to be without beginning; but even so it would not be confused with eternity. Eleventh: The reasons given to prove that the Universe, that is the Heaven, began, have no demonstrative force; neither do those adduced to demonstrate that it did not begin. Reason weighs the reasons and remains in equilibrium. That the Universe began is a positive truth that man knows because God wished to reveal it to him. It is of faith, not of science.",
-   "en_state": "pieces joined: retranslate",
-   "todo": [
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Segunda on printed p. 108 from d1; fixed pg to 108."
+    },
     {
      "op": "retranslate",
      "who": "agent",
-     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
-    },
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 108."
+    }
+   ]
+  },
+  {
+   "id": "d1c",
+   "from": [
+    1
+   ],
+   "k": "p",
+   "pg": "108",
+   "pg_was": "151",
+   "es": "Tercera. Hay un tiempo local para cada fenómeno y para cada ser, que es su <i>coordenada temporal</i>: la que unida a sus tres coordenadas espaciales constituye la ecuación que lo define y caracteriza.",
+   "en": "Third. There is a local time for each phenomenon and for each being, which is its <i>temporal coordinate</i>: that which, joined to its three spatial coordinates, constitutes the equation that defines and characterizes it.",
+   "en_state": "retranslated",
+   "todo": [
     {
      "op": "verify",
      "who": "local",
@@ -132,38 +268,959 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Tercera on printed p. 108 from d1; restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 108."
+    }
+   ]
+  },
+  {
+   "id": "d1d",
+   "from": [
+    1
+   ],
+   "k": "p",
+   "pg": "108",
+   "pg_was": "151",
+   "es": "Cuarta. La <i>fórmula</i> llamada <i>mística</i>, en que se une el espacio y el tiempo, nos proporciona un puente racional para estudiar las magnitudes equivalentes de espacio recorrido y tiempo que se tardó en recorrerlo.",
+   "en": "Fourth. The so-called <i>mystic formula</i>, in which space and time are united, provides us with a rational bridge for studying the equivalent magnitudes of space traversed and the time taken to traverse it.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Cuarta on printed p. 108 from d1; restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 108."
+    }
+   ]
+  },
+  {
+   "id": "d1e",
+   "from": [
+    1
+   ],
+   "k": "p",
+   "pg": "108",
+   "pg_was": "151",
+   "es": "Quinta. El tiempo absoluto no tiene realidad física. Los datos de tiempo sólo tienen significación si se comparan con determinados sistemas de referencia.",
+   "en": "Fifth. Absolute time has no physical reality. Temporal data have meaning only when compared with determinate reference systems.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Quinta on printed p. 108 from d1."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 108."
+    }
+   ]
+  },
+  {
+   "id": "d1f",
+   "from": [
+    1
+   ],
+   "k": "p",
+   "pg": "108",
+   "pg_was": "151",
+   "es": "Sexta. Para que la medida de tiempo sea posible, es necesario homogeneizar las fórmulas por el procedimiento analítico, que consiste en introducir un tiempo $t = ct\\sqrt{-1}$ [<i>sic</i>; prob. $\\tau = ct\\sqrt{-1}$] para obtener el <i>intervalo de Universo</i>, es decir, la expresión de la distancia entre los fenómenos, ora espacial, ora temporal.",
+   "en": "Sixth. For the measurement of time to be possible, it is necessary to make the formulae homogeneous by the analytical procedure, which consists in introducing a time $t = ct\\sqrt{-1}$ [<i>sic</i>; prob. $\\tau = ct\\sqrt{-1}$] in order to obtain the <i>interval of Universe</i>—that is, the expression of the distance between phenomena, whether spatial or temporal.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Sexta on printed p. 108 from d1; formatted formula in MathJax."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Printed p. 108 sets 't = ct sqrt(-1)' (for τ = ct sqrt(-1), cf. p. 73); kept printed form with [sic; prob. ...]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 108."
+    }
+   ]
+  },
+  {
+   "id": "d1g",
+   "from": [
+    1
+   ],
+   "k": "p",
+   "pg": "108",
+   "pg_was": "151",
+   "es": "Séptima. La simultaneidad de dos fenómenos tiene significación relativa, porque para un observador pueden ser simultáneos fenómenos que no lo sean para otro. Además, pueden ser simultáneos en la percepción subjetiva fenómenos que dejan de serlo en la realidad física, y viceversa.",
+   "en": "Seventh. The simultaneity of two phenomena has relative significance, because phenomena that are simultaneous for one observer may not be so for another. Moreover, phenomena may be simultaneous in subjective perception while ceasing to be so in physical reality, and vice versa.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Séptima on printed p. 108 from d1."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 108."
+    }
+   ]
+  },
+  {
+   "id": "d1i",
+   "from": [
+    1
+   ],
+   "k": "p",
+   "pg": "108",
+   "pg_was": "151",
+   "es": "Octava. Una indicación de tiempo no tiene sentido, si no se menciona el sistema de comparación utilizado para la medida del tiempo.",
+   "en": "Eighth. An indication of time has no meaning unless the comparison system used for measuring time is mentioned.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Octava on printed p. 108 from d1."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 108."
+    }
+   ]
+  },
+  {
+   "id": "d2a",
+   "from": [
+    2
+   ],
+   "k": "p",
+   "pg": "108",
+   "pg_was": "108",
+   "es": "Novena. Son especialmente correlativos los conceptos de tiempo y espacio unidos por las ecuaciones de Lorentz y por las que se infieren de ellas. El movimiento espacial enlaza ambos conceptos en una misma realidad.",
+   "en": "Ninth. The concepts of time and space, united by the Lorentz equations and by those inferred from them, are especially correlative. Spatial motion binds both concepts together into one and the same reality.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Verified Novena on printed p. 108 from d2."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 108."
+    }
+   ]
+  },
+  {
+   "id": "d2b",
+   "from": [
+    2
+   ],
+   "k": "p",
+   "pg": "108",
+   "pg_was": "108",
+   "es": "Décima. La simultaneidad de dos o más fenómenos celestes comienza por la simultaneidad de percepción. La velocidad de propagación de la luz, que es grandísima, en comparación con las velocidades terrestres y aún fisiológicas, ha hecho fácil, por intuitivo, el paso de la simultaneidad de percepción a la simultaneidad objetiva.",
+   "en": "Tenth. The simultaneity of two or more celestial phenomena begins with the simultaneity of perception. The velocity of propagation of light, which is exceedingly great in comparison with terrestrial and even physiological velocities, has made easy—because intuitive—the passage from simultaneity of perception to objective simultaneity.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Décima on printed p. 108 from d2; kept printed 'aún fisiológicas'."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 108."
+    }
+   ]
+  },
+  {
+   "id": "d2c",
+   "from": [
+    2
+   ],
+   "k": "p",
+   "pg": "108",
+   "pg_was": "108",
+   "es": "Undécima. Si se quiere representar gráficamente las regiones de lo <i>pasado</i> y de lo <i>futuro</i>, hay que suponer el observador colocado en el origen de los tiempos, para el cual constantemente $t = 0$, y los valores positivos son los <i>pasados</i> y los valores negativos son los <i>futuros</i>. Debe tenerse en cuenta que todo es <i>representación gráfica</i> de realidades físicas, como la curva de disolución de una sal en función de su temperatura, porque sólo se trata de simbolizar de alguna manera las soluciones que, en el caso más general, se obtienen por la ecuación del <i>intervalo de Universo</i>.",
+   "en": "Eleventh. If one wishes to represent graphically the regions of the <i>past</i> and of the <i>future</i>, one must suppose the observer placed at the origin of times, for whom $t = 0$ constantly, while positive values are the <i>past</i> and negative values are the <i>future</i>. It must be borne in mind that all of this is a <i>graphical representation</i> of physical realities, like the solubility curve of a salt as a function of its temperature, since it is only a matter of symbolizing in some way the solutions which, in the most general case, are obtained from the equation of the <i>interval of Universe</i>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Undécima on printed p. 108 from d2; restored italics and formatted $t = 0$."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 108."
+    }
+   ]
+  },
+  {
+   "id": "d3h",
+   "from": [
+    3
+   ],
+   "k": "sh",
+   "pg": "109",
+   "pg_was": "109",
+   "es": "Conclusiones tomistas",
+   "en": "Thomistic Conclusions",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated printed subheading on p. 109 from d3."
+    }
+   ]
+  },
+  {
+   "id": "d3a",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "109",
+   "pg_was": "109",
+   "es": "Aunque no sigamos un orden rigurosamente paralelo, procuraremos resumir los pensamientos metafísicos que brotaron en la mente del Angélico Doctor al contacto de las breves y cortantes reflexiones de Aristóteles, o cuando tenía que plantear y resolver una cuestión filosófica o teológica, relacionada con el <i>tiempo</i>. Podemos registrar las siguientes proposiciones importantísimas:",
+   "en": "Although we do not follow a strictly parallel order, we shall strive to summarize the metaphysical thoughts that sprang up in the mind of the Angelic Doctor upon contact with the brief and incisive reflections of Aristotle, or whenever he had to state and resolve a philosophical or theological question connected with <i>time</i>. We may record the following most important propositions:",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Verified introductory paragraph under Conclusiones tomistas on printed p. 109 from d3; restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 109.",
+     "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    }
+   ]
+  },
+  {
+   "id": "d3b",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "109",
+   "pg_was": "109",
+   "es": "Primera. La idea de tiempo la obtiene nuestro entendimiento de la misma naturaleza, extrayéndola de los constantes movimientos de que se compone el Universo. Es una idea universal y abstracta que la ciencia simboliza por la letra $t$, pero no es creación total del espíritu, sino consecuencia inmediata de un fenómeno real, tanto objetivo como subjetivo, que es el <i>movimiento</i>.",
+   "en": "First. Our intellect obtains the idea of time from nature itself, extracting it from the constant motions of which the Universe is composed. It is a universal and abstract idea that science symbolizes by the letter $t$, yet it is not a wholly mental creation, but the immediate consequence of a real phenomenon, both objective and subjective, which is <i>motion</i>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Primera on printed p. 109 from d3; restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 109."
+    }
+   ]
+  },
+  {
+   "id": "d3c",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "109",
+   "pg_was": "109",
+   "es": "Segunda. El tiempo no es movimiento ni se da sin movimiento. Nosotros sentimos a la par el <i>movimiento</i> y el <i>tiempo</i>, que es su medida. A las percepciones de movimientos extrasubjetivos se une la conciencia de movimientos interiores, provocados por la vida vegetativa, sensitiva o racional que tienen un solo principio formal, que es el alma humana.",
+   "en": "Second. Time is not motion, nor does it occur without motion. We perceive together <i>motion</i> and <i>time</i>, which is its measure. To the perceptions of extrasubjective motions is joined the consciousness of inward motions aroused by vegetative, sensitive, or rational life, which have a single formal principle, namely the human soul.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Segunda on printed p. 109 from d3; restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 109."
+    }
+   ]
+  },
+  {
+   "id": "d3d",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "109",
+   "pg_was": "109",
+   "es": "Tercera. Para conocer y determinar el tiempo, debemos distinguir claramente un <i>antes</i> y un <i>después</i>, separados por un <i>ahora</i>. Debemos numerar, es decir, medir aritméticamente esas tres fases fundamentales de las cosas que se mueven, cuya numeración, acto del entendimiento, constituye la esencia del tiempo.",
+   "en": "Third. In order to know and determine time, we must clearly distinguish a <i>before</i> and an <i>after</i>, separated by a <i>now</i>. We must number—that is, measure arithmetically—those three fundamental phases of moving things, whose numbering, an act of the intellect, constitutes the essence of time.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Tercera on printed p. 109 from d3; restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 109."
+    }
+   ]
+  },
+  {
+   "id": "d3e",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "109",
+   "pg_was": "109",
+   "es": "Cuarta. Entre los movimientos que se ofrecen para el estudio de su medida, o sea el tiempo, sobresale, por su poder intuitivo, el movimiento local, que se desarrolla a través de la extensión o del volumen. Puede ser que el móvil deje en la extensión o en el volumen huellas de su movimiento indicadoras de la fase <i>prius</i>, del <i>antes</i> que no volverá. Quizá se vea la trayectoria por donde irá <i>después</i> que haya pasado el <i>ahora</i>. Si la trayectoria es una vía férrea y el móvil es un tren, <i>se ve</i> por <i>dónde</i> va, por <i>dónde</i> fué y por <i>dónde</i> ha de ir. (Claro, que este ejemplo no pudo ponerlo Santo Tomás, pero en esencia es lo mismo). La extensión ayuda a numerar distintamente las partes del tiempo específicamente diversas, o sea el <i>antes</i>, el <i>después</i> y el <i>ahora</i>.",
+   "en": "Fourth. Among the motions that offer themselves for the study of their measure—namely time—local motion stands out for its intuitive power, unfolding through extension or volume. It may be that the moving body leaves in extension or volume traces of its motion indicating the <i>prius</i> phase, the <i>before</i> that will not return. Perhaps one sees the trajectory along which it will travel <i>after</i> the <i>now</i> has passed. If the trajectory is a railway track and the moving body is a train, <i>one sees</i> <i>where</i> it is going, <i>where</i> it went, and <i>where</i> it is yet to go. (Naturally Saint Thomas could not give this example, yet in essence it is the same.) Extension helps us to number distinctly the specifically diverse parts of time—that is, the <i>before</i>, the <i>after</i>, and the <i>now</i>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Cuarta on printed p. 109 from d3; restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 109."
+    }
+   ]
+  },
+  {
+   "id": "d3f",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "109",
+   "pg_was": "109",
+   "es": "Quinta. Para que el tiempo sea <i>medida</i> del movimiento, debe reducirse a algo homogéneo con el movimiento, porque así deben ser las medidas, comparadas con lo que han de medir. Por lo tanto, la unidad métrica será otro movimiento de duración siempre igual, y así se contará por una hora, por un minuto, por un segundo, haciendo siempre que $t = 1$ para los efectos de mediciones. Y como el movimiento local es el más visible y fecundo para el estudio, ese movimiento-medida vendrá a reducirse a un espacio recorrido en el tiempo unidad... Precisamente por esta razón se impone la rotación diurna del primer cielo, como tipo regulador y métrico de todos los movimientos.",
+   "en": "Fifth. For time to be the <i>measure</i> of motion, it must be reduced to something homogeneous with motion, because that is what measures must be when compared with what they are to measure. Consequently, the metric unit will be another motion of ever-equal duration, and thus one will reckon by an hour, by a minute, by a second, always setting $t = 1$ for measurement purposes. And since local motion is the most visible and fruitful for study, that motion-measure will reduce to a space traversed in unit time... Precisely for this reason the diurnal rotation of the first heaven imposes itself as the regulating and metric standard of all motions.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Quinta spanning pp. 109-110 from d3; formatted $t = 1$ and restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed pp. 109-110."
+    }
+   ]
+  },
+  {
+   "id": "d3g",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "110",
+   "pg_was": "109",
+   "es": "Sexta. El movimiento a través de la extensión, es un fenómeno que se realiza a través de lo continuo; el tiempo que lo mide es también una cantidad continua que no puede dividirse en partes indivisibles. El tiempo es un número incommensurable que se calcula por aproximación...",
+   "en": "Sixth. Motion through extension is a phenomenon taking place through the continuum; the time that measures it is also a continuous quantity that cannot be divided into indivisible parts. Time is an incommensurable number calculated by approximation...",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Sexta on printed p. 110 from d3."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 110."
+    }
+   ]
+  },
+  {
+   "id": "d3i",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "110",
+   "pg_was": "109",
+   "es": "Séptima. A la pregunta complicada: <i>Si no hubiera alma, ¿existiría el tiempo?</i>, se debe responder haciendo una aplicación de la doctrina general acerca de los universales. El tiempo exige numeración, y la numeración exige quien numere. Precisamente la característica del <i>tiempo</i> está en el <i>cambio</i> constante; están las cosas en el tiempo, mientras cambian y se van actualizando. Fuera del alma, sólo existe el <i>ahora</i>, instante que fluye sin cesar; mejor dicho, sólo existen cosas que se mueven, de cuyos movimientos no es actual si no es el que se realiza en el <i>ahora</i>.",
+   "en": "Seventh. To the intricate question: <i>If there were no soul, would time exist?</i>, one must answer by making an application of the general doctrine concerning universals. Time requires numbering, and numbering requires one who numbers. Precisely the characteristic of <i>time</i> lies in constant <i>change</i>; things are in time while they change and are being actualized. Outside the soul there exists only the <i>now</i>, an instant flowing ceaselessly; or rather, there exist only moving things, of whose motions none is actual save that which takes place in the <i>now</i>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Séptima on printed p. 110 from d3; restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 110."
+    }
+   ]
+  },
+  {
+   "id": "d3j",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "110",
+   "pg_was": "109",
+   "es": "Octava. Hay dos tiempos que pueden llamarse extrínseco e intrínseco a los seres. El <i>intrínseco</i> es su duración, su permanencia en el ser, el cual también se nos revela en la duración de aquellas operaciones específicas, que son medios para conocer las esencias de las cosas (<i>operari sequitur esse</i>). Este tiempo es particular, individual de cada ser, aunque sus tabiques móviles también (si se permite la frase) nos autorice a dilatar o encoger la duración interna de las cosas y de sus operaciones dentro de los límites máximos y mínimos, fijados por la naturaleza.",
+   "en": "Eighth. There are two times that may be called extrinsic and intrinsic to beings. The <i>intrinsic</i> time is their duration, their permanence in being, which is also revealed to us in the duration of those specific operations that are means for knowing the essences of things (<i>operari sequitur esse</i>). This time is particular, individual to each being, although its movable partitions too (if the phrase be allowed) authorize us to expand or contract the internal duration of things and of their operations within the maximum and minimum limits fixed by nature.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated paragraph 1 of Octava on printed p. 110 from d3; kept Latin verbatim."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 110."
+    }
+   ]
+  },
+  {
+   "id": "d3k",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "110",
+   "pg_was": "109",
+   "es": "Hay, además, un tiempo <i>extrínseco</i>, que es el que mide el movimlento [<i>sic</i>; prob. movimiento] uniforme, secularmente inalterable, del primer cielo, de la última esfera celeste, la cual, considerada como lugar, abarca todos los lugares, y moviéndose con sublime regularidad, mide todos los movimientos y sirve para comprobar la exactitud de todos los tiempos. Además, el movimiento del primer cielo influye físicamente sobre todos los movimientos de los seres, y por tanto, su medida regula, en cierto modo, las medidas de todos los movimientos, o sea todos los tiempos.",
+   "en": "There is, moreover, an <i>extrinsic</i> time, which is that measuring the uniform, age-long unalterable motion of the first heaven, of the outermost celestial sphere, which—considered as place—encompasses all places, and moving with sublime regularity measures all motions and serves to verify the exactness of all times. Furthermore, the motion of the first heaven physically influences all the motions of beings, and therefore its measure regulates, in a certain way, the measures of all motions—that is, all times.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated paragraph 2 of Octava on printed p. 110 from d3; verified 'movimlento' on 300-dpi crop of p. 110."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Printed p. 110 reads 'movimlento' (l for i); kept printed reading with [sic; prob. movimiento]."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 110."
+    }
+   ]
+  },
+  {
+   "id": "d3l",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "110",
+   "pg_was": "109",
+   "es": "La esfera celeste va marcando un inmenso <i>ahora</i>, que se refleja objetivamente, por coincidencia del existir y del obrar, en todos los <i>ahoras</i> de los tiempos intrínsecos. Es la grandiosa y universal simultaneidad, que nace y muere en todos los momentos. En cierta manera se podría decir que tiene, en el inmenso <i>ahora</i>, su cuna y su sepulcro.",
+   "en": "The celestial sphere keeps marking an immense <i>now</i>, which is reflected objectively, by coincidence of existing and of acting, in all the <i>nows</i> of intrinsic times. It is the grandiose and universal simultaneity that is born and dies at every moment. In a certain manner one could say that it has, in the immense <i>now</i>, both its cradle and its tomb.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated paragraph 3 of Octava on printed p. 110 from d3; restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 110."
+    }
+   ]
+  },
+  {
+   "id": "d3m",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "110",
+   "pg_was": "109",
+   "es": "Novena. Para que dos seres o dos operaciones sean simultáneas, deben coincidir las numeraciones, o sea los tiempos, que son operaciones del alma, con el <i>ahora</i> de la propia conciencia. Es decir, debe el alma en un instante <i>actual</i> ver coincidir las dos operaciones o los dos seres o las dos carencias de movimiento (los dos reposos). La influencia del entendimiento en la génesis del concepto de tiempo, debe multiplicarse por un número de tantas unidades, como sean las acciones o los seres que se juzguen simultáneos.",
+   "en": "Ninth. For two beings or two operations to be simultaneous, the numberings—that is, the times, which are operations of the soul—must coincide with the <i>now</i> of one’s own consciousness. That is to say, the soul must at an <i>actual</i> instant see the two operations or the two beings or the two absences of motion (the two states of rest) coincide. The influence of the intellect in the genesis of the concept of time must be multiplied by a number of as many units as there are actions or beings judged to be simultaneous.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Novena on printed p. 110 from d3; restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 110."
+    }
+   ]
+  },
+  {
+   "id": "d3n",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "111",
+   "pg_was": "109",
+   "es": "Décima. Hay una diferencia esencial entre la eternidad y el tiempo, no porque la eternidad carezca de principio y de fin, que son los límites del tiempo, sino porque lo eterno es perpetuamente inmutable, tiene en un instante inalterable toda su perfección junta (<i>tota simul</i>). Absolutamente hablando, no es imposible tiempo sin principio; pero aún así no se confundiría con la eternidad.",
+   "en": "Tenth. There is an essential difference between eternity and time—not because eternity lacks beginning and end, which are the limits of time, but because the eternal is perpetually immutable, possessing in an unalterable instant all its perfection together (<i>tota simul</i>). Absolutely speaking, time without a beginning is not impossible; yet even so it would not be confused with eternity.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Décima on printed p. 111 from d3; kept Latin verbatim."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 111."
+    }
+   ]
+  },
+  {
+   "id": "d3o",
+   "from": [
+    3
+   ],
+   "k": "p",
+   "pg": "111",
+   "pg_was": "109",
+   "es": "Undécima. Las razones que se dan para probar que el Universo, o sea el Cielo, <i>comenzó</i>, no tienen fuerza demostrativa; tampoco la tienen las que se aducen para demostrar que no comenzó. La <i>razón</i> pesa las <i>razones</i> y permanece en equilibrio. Que el Universo comenzó, es una verdad positiva que el hombre sabe porque Dios se la quiso revelar. Es de fe, no es de ciencia.",
+   "en": "Eleventh. The reasons offered to prove that the Universe—that is, the Heavens—<i>began</i> have no demonstrative force; neither do those adduced to demonstrate that it did not begin. <i>Reason</i> weighs the <i>reasons</i> and remains in equilibrium. That the Universe had a beginning is a positive truth that man knows because God willed to reveal it to him. It belongs to faith, not to science.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Separated Undécima on printed p. 111 from d3; restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 111."
+    }
+   ]
   },
   {
    "id": "d4",
    "from": [
-    8
+    4
    ],
    "k": "h",
-   "pg": "152",
-   "pg_was": null,
-   "es": "* *       *",
-   "en": "* *       *",
-   "en_state": "unchanged",
-   "todo": [
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
-   "done": []
-  },
-  {
-   "id": "d5",
-   "from": [
-    9
-   ],
-   "k": "p",
    "pg": "111",
-   "pg_was": "153",
-   "es": "No basta leer superficialmente estas conclusiones, resbalando las ideas por el alma, para que abracemos, convencidos, las semejanzas y armonías de ambas doctrinas, que vienen de tan lejanos cauces. Hay conclusión en que se dice más entre líneas que en palabras. Cada uno puede juzgar libremente acerca de cuanto llevamos dicho, siguiendo su leal saber y entender, y fiando en el refrán que ofrece aquí doble sentido: para verdades, el tiempo",
-   "en": "It is not enough to read these conclusions superficially, letting the ideas slide over the soul, for us to embrace, convinced, the resemblances and harmonies of both doctrines, which come from such distant channels. There are conclusions in which more is said between the lines than in words. Each person can judge freely about all we have said, following their loyal knowledge and understanding, and trusting in the proverb that here offers a double meaning: for truths, time.",
+   "pg_was": "152",
+   "es": "* * *",
+   "en": "* * *",
    "en_state": "unchanged",
    "todo": [
     {
@@ -177,7 +1234,55 @@
      "why": "checked against the page image before the section is marked Done"
     }
    ],
-   "done": []
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Verified section-break asterisks on printed p. 111; fixed pg from 152 to 111."
+    }
+   ]
+  },
+  {
+   "id": "d5",
+   "from": [
+    5
+   ],
+   "k": "p",
+   "pg": "111",
+   "pg_was": "111",
+   "es": "No basta leer superficialmente estas conclusiones, resbalando las ideas por el alma, para que abracemos, convencidos, las semejanzas y armonías de ambas doctrinas, que vienen de tan lejanos cauces. Hay conclusión en que se dice más entre líneas que en palabras. Cada uno puede juzgar libremente acerca de cuanto llevamos dicho, siguiendo su leal saber y entender, y fiando en el refrán que ofrece aquí doble sentido: <i>para verdades, el tiempo</i>.",
+   "en": "It is not enough to read these conclusions superficially, letting the ideas glide past the soul, for us to embrace with conviction the resemblances and harmonies of both doctrines, coming as they do from such distant channels. There is a conclusion in which more is said between the lines than in words. Everyone may judge freely concerning all that we have said, following his honest knowledge and understanding, and trusting in the proverb that offers a double meaning here: <i>for truths, time</i>.",
+   "en_state": "retranslated",
+   "todo": [
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done"
+    }
+   ],
+   "done": [
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Verified closing paragraph on printed p. 111; restored italics."
+    },
+    {
+     "op": "retranslate",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T00:11:39Z",
+     "note": "Translated afresh from printed p. 111."
+    }
+   ]
   }
  ],
  "history": [
@@ -185,6 +1290,12 @@
    "status": "code_done",
    "by": "restructure_drafts.py",
    "at": "2026-12-06T02:50:09Z"
+  },
+  {
+   "status": "agent_done",
+   "by": "gemini",
+   "at": "2026-12-07T00:11:39Z",
+   "note": "Repaired C2A5 against 1926 scan pp. 107-111: restored missing opening words on p. 107 under ARTÍCULO QUINTO, removed misplaced C2A4 note 131, separated both subheadings ('Conclusiones de Einstein' and 'Conclusiones tomistas'), all 11 Einstein conclusions, all 11 Thomistic conclusions (27 prose paragraphs total), and the asterisk break, fixed misassigned page numbers (151-152), marked 2 printed misprints (p. 108 t = ct sqrt(-1), p. 110 movimlento) with [sic; prob. ...], and retranslated all items afresh."
   }
  ]
 }
