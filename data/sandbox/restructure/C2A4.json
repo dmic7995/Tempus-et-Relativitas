@@ -291,8 +291,8 @@
    "k": "fn",
    "pg": "85",
    "pg_was": "85",
-   "es": "66 «...quando homines non mutantur secundum suam apprehensionem, aut si mutantur tamen latet eos, tunc non videntur eis quod pertranseat aliquod tempus... Tunc autem percipimus fieri tempus quando sentimus et <i>determinamus</i>, id es [<i>sic</i>; prob. est] numeramus, motum aut mutationem; manifeste sequitur quod tempus non sit sine motu, neque sine mutatione». <i>Phys.</i>, lib. IV, lect. 16, núm. 6. (Edit. Leon.).",
-   "en": "66 “...quando homines non mutantur secundum suam apprehensionem, aut si mutantur tamen latet eos, tunc non videntur eis quod pertranseat aliquod tempus... Tunc autem percipimus fieri tempus quando sentimus et <i>determinamus</i>, id es [<i>sic</i>; prob. est] numeramus, motum aut mutationem; manifeste sequitur quod tempus non sit sine motu, neque sine mutatione.” <i>Phys.</i> [Commentary on the Physics], bk. IV, lect. 16, no. 6 (Leonine ed.).",
+   "es": "66 «...quando homines non mutantur secundum suam apprehensionem, aut si mutantur tamen latet eos, tunc non videntur [<i>sic</i>; prob. videtur] eis quod pertranseat aliquod tempus... Tunc autem percipimus fieri tempus quando sentimus et <i>determinamus</i>, id es [<i>sic</i>; prob. est] numeramus, motum aut mutationem; manifeste sequitur quod tempus non sit sine motu, neque sine mutatione». <i>Phys.</i>, lib. IV, lect. 16, núm. 6. (Edit. Leon.).",
+   "en": "66 “...quando homines non mutantur secundum suam apprehensionem, aut si mutantur tamen latet eos, tunc non videntur [<i>sic</i>; prob. videtur] eis quod pertranseat aliquod tempus... Tunc autem percipimus fieri tempus quando sentimus et <i>determinamus</i>, id es [<i>sic</i>; prob. est] numeramus, motum aut mutationem; manifeste sequitur quod tempus non sit sine motu, neque sine mutatione.” <i>Phys.</i> [Commentary on the Physics], bk. IV, lect. 16, no. 6 (Leonine ed.).",
    "en_state": "retranslated",
    "todo": [
     {
@@ -326,6 +326,12 @@
      "by": "gemini",
      "at": "2026-12-06T20:52:10Z",
      "note": "Kept Latin verbatim; added bracketed English translation after Latin title."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T17:24:40Z",
+     "note": "Marked 1926 misprint 'videntur' for 'videtur' on p. 85 fn 2."
     }
    ]
   },
@@ -906,8 +912,8 @@
    "k": "fn",
    "pg": "87",
    "pg_was": "115",
-   "es": "73 Πότερον δὲ μὴ οὔσης τῆς ψυχῆς εἴη ἂν ὁ χρόνος ἢ οὔ, ἀπορήσειεν ἄν τις. <i>Phys.</i>, lib. IV, c. XIV. text. 131.",
-   "en": "73 Πότερον δὲ μὴ οὔσης τῆς ψυχῆς εἴη ἂν ὁ χρόνος ἢ οὔ, ἀπορήσειεν ἄν τις. <i>Phys.</i> [Physics], bk. IV, ch. XIV, text 131.",
+   "es": "73 Πότερον δὲ μὴ οὔσης τῆς ψυχῆς εἴν [<i>sic</i>; prob. εἴη] ἂν ὁ χρόνος ἢ οὔ, ἀπορήσειεν ἄν τις. <i>Phys.</i>, lib. IV, c. XIV. text. 131.",
+   "en": "73 Πότερον δὲ μὴ οὔσης τῆς ψυχῆς εἴν [<i>sic</i>; prob. εἴη] ἂν ὁ χρόνος ἢ οὔ, ἀπορήσειεν ἄν τις. <i>Phys.</i> [Physics], bk. IV, ch. XIV, text 131.",
    "en_state": "retranslated",
    "todo": [
     {
@@ -935,6 +941,12 @@
      "by": "gemini",
      "at": "2026-12-06T20:52:10Z",
      "note": "Kept Greek verbatim; added bracketed English translation after Latin title."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T17:24:40Z",
+     "note": "Restored 1926 Greek misprint 'εἴν' for 'εἴη' on p. 87 fn 3."
     }
    ]
   },
@@ -3639,8 +3651,8 @@
    "k": "fn",
    "pg": "97",
    "pg_was": "96",
-   "es": "104 «Hoc ergo quod movetur quo motum cognoscimus, et discernimus prius et posterius in ipso, sive sit punctum, sive sit lapis, sive quodcunque aliud, ex ea parte quod est quoddam est, quodcunque sit est idem, scilicet subjecto, sed ratione est alterum». Idem: <i>In Phys.</i>, lib. IV, cap. XI, lect. 18, n. 4.",
-   "en": "104 “Hoc ergo quod movetur quo motum cognoscimus, et discernimus prius et posterius in ipso, sive sit punctum, sive sit lapis, sive quodcunque aliud, ex ea parte quod est quoddam est, quodcunque sit est idem, scilicet subjecto, sed ratione est alterum.” Idem: <i>In Phys.</i> [Commentary on the Physics], bk. IV, ch. XI, lect. 18, no. 4.",
+   "es": "104 «Hoc ergo quod movetur quo motum cognoscimus, et discernimus prius et posterius in ipso, sive sit punctum, sive sit lapis, sive quodcunque aliud, ex ea parte quod est quoddam est [<i>sic</i>; prob. ens], quodcunque sit est idem, scilicet subjecto, sed ratione est alterum». Idem: <i>In Phys.</i>, lib. IV, cap. XI, lect. 18, n. 4.",
+   "en": "104 “Hoc ergo quod movetur quo motum cognoscimus, et discernimus prius et posterius in ipso, sive sit punctum, sive sit lapis, sive quodcunque aliud, ex ea parte quod est quoddam est [<i>sic</i>; prob. ens], quodcunque sit est idem, scilicet subjecto, sed ratione est alterum.” Idem: <i>In Phys.</i> [Commentary on the Physics], bk. IV, ch. XI, lect. 18, no. 4.",
    "en_state": "retranslated",
    "todo": [
     {
@@ -3668,6 +3680,12 @@
      "by": "gemini",
      "at": "2026-12-06T20:52:10Z",
      "note": "Kept Latin verbatim; added bracketed English translation after Latin title."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T17:24:40Z",
+     "note": "Marked 1926 misprint 'quoddam est' for 'quoddam ens' on p. 97 fn 2."
     }
    ]
   },
@@ -3683,8 +3701,8 @@
    "k": "p",
    "pg": "97",
    "pg_was": "97",
-   "es": "De donde se sigue, que el <i>ahora</i> deberá ser como el móvil que siendo idéntico a sí mismo varía relativamente: el <i>ahora</i> es siempre igual, es el mismo cuerpo que se mueve, <i>coincidiendo</i> con la conciencia observadora; pero racionalmente, modalmente es diferente en las franjas de lo <i>pasado</i> y de lo <i>futuro</i><sup>105</sup>. Es el <i>ahora</i> algo dinámico, sometido a inquietud y cambio constante, que divide lo pasado y lo futuro y a la vez los une y continúa<sup>106</sup>. Puede representarse en el punto de una línea continua (una circunferencia por ejemplo) trayectoria del móvil <i>M</i>, que en el instante actual ocupa la posición <i>A</i>. Este punto <i>A</i> sirve para límite del arco <i>CDA</i> trayectoria del pasado, y principio del arco <i>ABC</i> trayectoria del futuro: pero no podemos dar al ahora un carácter estático<sup>107</sup>, lo cual equivaldría a darle un valor indivisible, teniendo que admitir entre los topes de los dos <i>ahoras</i>, uno como límite posterior de lo pasado y otro como límite anterior de lo futuro, un nuevo instante estático como el que separa las dos fases del movimiento reflejo. Comparar el <i>nunc</i> con el punto <i>A</i> solo tiene valor representativo<sup>108</sup>.",
-   "en": "Whence it follows that the <i>now</i> must be like the mobile which, while remaining identical with itself, varies relatively: the <i>now</i> is always equal, it is the same moving body, <i>coinciding</i> with the observing consciousness; yet rationally, modally, it is different in the bands of the <i>past</i> and of the <i>future</i><sup>105</sup>. The <i>now</i> is something dynamic, subject to restlessness and constant change, which divides the past and the future and at the same time unites and continues them<sup>106</sup>. It may be represented by a point on a continuous line (a circumference, for example), the trajectory of the mobile <i>M</i>, which at the present instant occupies position <i>A</i>. This point <i>A</i> serves as the limit of arc <i>CDA</i>, the trajectory of the past, and the beginning of arc <i>ABC</i>, the trajectory of the future: yet we cannot assign a static character to the now<sup>107</sup>, which would be equivalent to giving it an indivisible value, forcing us to admit between the termini of the two <i>nows</i>—one as posterior limit of the past and the other as anterior limit of the future—a new static instant like the one separating the two phases of reflected motion. Comparing the <i>nunc</i> with point <i>A</i> has only representational value<sup>108</sup>.",
+   "es": "De donde se sigue, que el <i>ahora</i> deberá ser como el móvil que siendo idéntico a sí mismo varía relativamente: el <i>ahora</i> es siempre igual, es el mismo cuerpo que se mueve, <i>coincidiendo</i> con la conciencia observadora; pero racionalmente, modalmente es diferente en las franjas de lo <i>pasado</i> y de lo <i>futuro</i><sup>105</sup>. Es el <i>ahora</i> algo dinámico, sometido a inquietud y cambio constante, que divide lo pasado y lo futuro y a la vez los une y continúa<sup>106</sup>. Puede representarse en el punto de una línea continua (una circunferencia por ejemplo) trayectoria del móvil <i>M</i>, que en el instante actual ocupa la posición <i>A</i>. Este punto <i>A</i> sirve para límite del arco <i>CDA</i> trayectoria del pasado, y principio del arco <i>ABC</i> trayectoria del futuro: pero no podemos dar al ahora un carácter estático<sup>107</sup>, lo cual equivaldría a darle un valor indivisible, teniendo que admitir entre los topes de los dos <i>ahoras</i>, uno como límite posterior de lo pasado y <i>otro</i> como límite anterior de lo futuro, un nuevo instante estático como el que separa las dos fases del movimiento reflejo. Comparar el <i>nunc</i> con el punto <i>A</i> solo tiene valor representativo<sup>108</sup>.",
+   "en": "Whence it follows that the <i>now</i> must be like the mobile which, while remaining identical with itself, varies relatively: the <i>now</i> is always equal, it is the same moving body, <i>coinciding</i> with the observing consciousness; yet rationally, modally, it is different in the bands of the <i>past</i> and of the <i>future</i><sup>105</sup>. The <i>now</i> is something dynamic, subject to restlessness and constant change, which divides the past and the future and at the same time unites and continues them<sup>106</sup>. It may be represented by a point on a continuous line (a circumference, for example), the trajectory of the mobile <i>M</i>, which at the present instant occupies position <i>A</i>. This point <i>A</i> serves as the limit of arc <i>CDA</i>, the trajectory of the past, and the beginning of arc <i>ABC</i>, the trajectory of the future: yet we cannot assign a static character to the now<sup>107</sup>, which would be equivalent to giving it an indivisible value, forcing us to admit between the termini of the two <i>nows</i>—one as posterior limit of the past and the <i>other</i> as anterior limit of the future—a new static instant like the one separating the two phases of reflected motion. Comparing the <i>nunc</i> with point <i>A</i> has only representational value<sup>108</sup>.",
    "en_state": "retranslated",
    "todo": [
     {
@@ -3721,6 +3739,12 @@
      "at": "2026-12-06T20:52:10Z",
      "note": "Replaced fabricated/padded English on d20-d23 with a faithful translation of printed pp. 97-98.",
      "why": "translated in pieces: after the merge, translate the whole sentence afresh from the repaired Spanish"
+    },
+    {
+     "op": "fix_ocr",
+     "by": "gemini",
+     "at": "2026-12-07T17:24:40Z",
+     "note": "Restored printed italic on 'otro' (p. 98) in es and en."
     }
    ]
   },
@@ -3732,8 +3756,8 @@
    "k": "fn",
    "pg": "97",
    "pg_was": "96",
-   "es": "105 «Sic igitur se habet nunc ad tempus, sicut mobile ad motum: ergo secundum commutatam proportionem, sicut tempus ad motum ita et nunc ad mobile, unde si mobile in toto motu est idem subjecto sed differt ratione, oportebit ita esse et in nunc, quod sit idem subjecto et aliud ratione». <i>In Phys.</i>, lib. IV, cap. XI, lect. 18, n. 4, fin. «Relinquitur ergo quod tempus et nunc non sint sine invicem». <i>Ibidem</i>, n. 6.",
-   "en": "105 “Sic igitur se habet nunc ad tempus, sicut mobile ad motum: ergo secundum commutatam proportionem, sicut tempus ad motum ita et nunc ad mobile, unde si mobile in toto motu est idem subjecto sed differt ratione, oportebit ita esse et in nunc, quod sit idem subjecto et aliud ratione.” <i>In Phys.</i> [Commentary on the Physics], bk. IV, ch. XI, lect. 18, no. 4, fin. “Relinquitur ergo quod tempus et nunc non sint sine invicem.” <i>Ibidem</i>, no. 6.",
+   "es": "105 «Sic igitur se habet nunc ad tempus, sicut movile [<i>sic</i>; prob. mobile] ad motum: ergo secundum commutatam proportionem, sicut tempus ad motum ita et nunc ad movile [<i>sic</i>; prob. mobile], unde si movile [<i>sic</i>; prob. mobile] in toto motu est idem subjecto sed differt ratione, oportebit ita esse et in nunc, quod sit idem subjecto et aliud ratione». <i>In Phys.</i>, lib. IV, cap. XI, lect. 18, n. 4, fin. «Relinquitur ergo quod tempus et nunc non sint sine invicem». <i>Ibidem</i>, n. 6.",
+   "en": "105 “Sic igitur se habet nunc ad tempus, sicut movile [<i>sic</i>; prob. mobile] ad motum: ergo secundum commutatam proportionem, sicut tempus ad motum ita et nunc ad movile [<i>sic</i>; prob. mobile], unde si movile [<i>sic</i>; prob. mobile] in toto motu est idem subjecto sed differt ratione, oportebit ita esse et in nunc, quod sit idem subjecto et aliud ratione.” <i>In Phys.</i> [Commentary on the Physics], bk. IV, ch. XI, lect. 18, no. 4, fin. “Relinquitur ergo quod tempus et nunc non sint sine invicem.” <i>Ibidem</i>, no. 6.",
    "en_state": "retranslated",
    "todo": [
     {
@@ -3761,6 +3785,12 @@
      "by": "gemini",
      "at": "2026-12-06T20:52:10Z",
      "note": "Kept Latin verbatim; added bracketed English translation after Latin title."
+    },
+    {
+     "op": "mark_emendation",
+     "by": "gemini",
+     "at": "2026-12-07T17:24:40Z",
+     "note": "Restored 1926 misprint 'movile' (3x) for 'mobile' on p. 97 fn 3."
     }
    ]
   },
@@ -4280,8 +4310,8 @@
    "k": "fn",
    "pg": "100",
    "pg_was": "100",
-   "es": "113 «<i>Nunc</i> temporis est idem subjecto in toto tempore, sed differens ratione; eo quod sicut tempus respondet motui, ita <i>nunc</i> temporis respondet mobili; mobile autem est idem sujecto [<i>sic</i>; prob. subjecto] in toto decursu temporis, sed differens ratione inquantum est hic et ibi; et ista alternatio [<i>sic</i>; prob. alteratio] est motus». Santo Tomás: <i>Summ. Theol.</i>, I. P., q. X, art. 4, ad 2.",
-   "en": "113 “<i>Nunc</i> temporis est idem subjecto in toto tempore, sed differens ratione; eo quod sicut tempus respondet motui, ita <i>nunc</i> temporis respondet mobili; mobile autem est idem sujecto [<i>sic</i>; prob. subjecto] in toto decursu temporis, sed differens ratione inquantum est hic et ibi; et ista alternatio [<i>sic</i>; prob. alteratio] est motus.” Saint Thomas: <i>Summ. Theol.</i> [Summa Theologiae], Part I, q. X, a. 4, ad 2.",
+   "es": "113 «<i>Nunc</i> temporis est idem subjecto in toto tempore, sed differens ratione; eo quod sicut tempus respondet motui, ita <i>nunc</i> temporis respondet mobili; mobile autem est idem subjecto in toto decursu temporis, sed differens ratione inquantum est hic et ibi; et ista alternatio est motus». Santo Tomás: <i>Summ. Theol.</i>, I. P., q. X, art. 4, ad 2.",
+   "en": "113 “<i>Nunc</i> temporis est idem subjecto in toto tempore, sed differens ratione; eo quod sicut tempus respondet motui, ita <i>nunc</i> temporis respondet mobili; mobile autem est idem subjecto in toto decursu temporis, sed differens ratione inquantum est hic et ibi; et ista alternatio est motus.” Saint Thomas: <i>Summ. Theol.</i> [Summa Theologiae], Part I, q. X, a. 4, ad 2.",
    "en_state": "retranslated",
    "todo": [
     {
@@ -4315,6 +4345,12 @@
      "by": "gemini",
      "at": "2026-12-06T20:52:10Z",
      "note": "Kept Latin verbatim; added bracketed English translation after Latin title."
+    },
+    {
+     "op": "fix_ocr",
+     "by": "gemini",
+     "at": "2026-12-07T17:24:40Z",
+     "note": "Fixed OCR 'sujecto'->printed 'subjecto' and removed erroneous [sic] on authentic Leonine 'alternatio' (pp. 100-101)."
     }
    ]
   },
@@ -5591,8 +5627,8 @@
    "k": "p",
    "pg": "106",
    "pg_was": null,
-   "es": "Terminemos estas áridas disquisiciones con una cuestión que alguno juzgará baladí, pero que señala un matiz importante en las relaciones entre la Inteligencia Primera y el Universo creado. La cuestión la plantea esta pregunta: ¿puede Dios conocer el primer instante en que pudo crear el mundo? A primera vista, la omnisciencia divina resuelve la cuestión de plano; pero no es así. Cierto es que Dios, al crear el Universo, le encerró dentro de un lugar y le dió la medida de un tiempo. No existía el lugar y el tiempo antes de aparecer el Universo. Por lo tanto, si preguntamos dónde creó el mundo y cuándo lo pudo crear, nos enredamos en la sombra de la nada, pues el mundo, el tiempo y el lugar nacen al ser juntamente: ni <i>fuera</i> del mundo hay lugar, ni <i>antes</i> del mundo hubo tiempo. Hablamos del hecho, porque no cabe duda de la posibilidad, ya que el poder de Dios es eterno y desde la eternidad pudo manifestarlo. Infinitamente <i>antes</i> de que lo creara, <i>pudo</i> crearlo. Sabemos por la fe católica que el mundo <i>comenzó</i>: es el <i>hecho</i>. Y porque pudo el Supremo Hacedor crearlo <i>antes</i>, infinitamente <i>antes</i> de este <i>antes</i>, no es posible señalar un instante, antes del cual Dios <i>no pudiera</i> crear el mundo. Y por eso no lo puede Dios conocer, pues en realidad ni existe ni es posible. Se puede señalar un primer instante del comienzo actual, como hay un supremo <i>ubi en las esferas del Universo</i><sup>131</sup>.",
-   "en": "Let us conclude these arid disquisitions with a question that some will judge trivial, yet which marks an important nuance in the relations between the First Intelligence and the created Universe. The question is framed thus: can God know the first instant at which He could have created the world? At first glance, divine omniscience settles the question outright; yet it is not so. It is certain that God, in creating the Universe, enclosed it within a place and gave it the measure of a time. Place and time did not exist before the Universe appeared. Therefore, if we ask where He created the world and when He could have created it, we become entangled in the shadow of nothingness, for the world, time, and place come into being together: neither is there place <i>outside</i> the world, nor was there time <i>before</i> the world. We speak of the fact, because there is no doubt as to the possibility, since God’s power is eternal and from eternity He could have manifested it. Infinitely <i>before</i> He created it, He <i>could</i> have created it. We know by the Catholic faith that the world <i>began</i>: that is the <i>fact</i>. And because the Supreme Maker could have created it <i>before</i>—infinitely <i>before</i> this <i>before</i>—it is not possible to designate an instant prior to which God <i>could not</i> have created the world. And therefore God cannot know it, since in reality it neither exists nor is possible. One can designate a first instant of the actual beginning, just as there is a supreme <i>ubi in the spheres of the Universe</i><sup>131</sup>.",
+   "es": "Terminemos estas áridas disquisiciones con una cuestión que alguno juzgará baladí, pero que señala un matiz importante en las relaciones entre la Inteligencia Primera y el Universo creado. La cuestión la plantea esta pregunta: ¿puede Dios conocer el primer instante en que pudo crear el mundo? A primera vista, la omnisciencia divina resuelve la cuestión de plano; pero no es así. Cierto es que Dios, al crear el Universo, le encerró dentro de un lugar y le dió la medida de un tiempo. No existía el lugar y el tiempo antes de aparecer el Universo. Por lo tanto, si preguntamos dónde creó el mundo y cuándo lo pudo crear, nos enredamos en la sombra de la nada, pues el mundo, el tiempo y el lugar nacen al ser juntamente: ni <i>fuera</i> del mundo hay lugar, ni <i>antes</i> del mundo hubo tiempo. Hablamos del hecho, porque no cabe duda de la posibilidad, ya que el poder de Dios es eterno y desde la eternidad pudo manifestarlo. Infinitamente <i>antes</i> de que lo creara, <i>pudo</i> crearlo. Sabemos por la fe católica que el mundo <i>comenzó</i>: es el <i>hecho</i>. Y porque pudo el Supremo Hacedor crearlo <i>antes</i>, infinitamente <i>antes</i> de este <i>antes</i>, no es posible señalar un instante, antes del cual Dios <i>no pudiera</i> crear el mundo. Y por eso no lo puede Dios conocer, pues en realidad ni existe ni es posible. Se puede señalar un primer instante del comienzo actual, como hay un supremo <i>ubi en las esferas</i> del Universo<sup>131</sup>.",
+   "en": "Let us conclude these arid disquisitions with a question that some will judge trivial, yet which marks an important nuance in the relations between the First Intelligence and the created Universe. The question is framed thus: can God know the first instant at which He could have created the world? At first glance, divine omniscience settles the question outright; yet it is not so. It is certain that God, in creating the Universe, enclosed it within a place and gave it the measure of a time. Place and time did not exist before the Universe appeared. Therefore, if we ask where He created the world and when He could have created it, we become entangled in the shadow of nothingness, for the world, time, and place come into being together: neither is there place <i>outside</i> the world, nor was there time <i>before</i> the world. We speak of the fact, because there is no doubt as to the possibility, since God’s power is eternal and from eternity He could have manifested it. Infinitely <i>before</i> He created it, He <i>could</i> have created it. We know by the Catholic faith that the world <i>began</i>: that is the <i>fact</i>. And because the Supreme Maker could have created it <i>before</i>—infinitely <i>before</i> this <i>before</i>—it is not possible to designate an instant prior to which God <i>could not</i> have created the world. And therefore God cannot know it, since in reality it neither exists nor is possible. One can designate a first instant of the actual beginning, just as there is a supreme <i>ubi in the spheres</i> of the Universe<sup>131</sup>.",
    "en_state": "retranslated",
    "todo": [
     {
@@ -5620,6 +5656,12 @@
      "by": "gemini",
      "at": "2026-12-06T20:52:10Z",
      "note": "Translated restored paragraph afresh from printed p. 106."
+    },
+    {
+     "op": "fix_ocr",
+     "by": "gemini",
+     "at": "2026-12-07T17:24:40Z",
+     "note": "Trimmed over-extended italics on 'del Universo' to match printed p. 106."
     }
    ]
   },
@@ -5761,6 +5803,12 @@
    "by": "gemini",
    "at": "2026-12-07T15:26:20Z",
    "note": "Reviewed all 3 Colibri FLAG items against 1926 scan page images (pp. 97, 104, 106): (1) d19fn103 (p. 97 fn 1): fixed italic '<i>Nunc</i> stans' and aligned English citation to printed 'a. II, ad 1.<sup>um</sup>.' so the worker re-verifies it. (2) d33fn124 (p. 104 fn 2): false positive — '[Quodlibetal Questions]' is required by house style ([English translation] after foreign titles in notes); Spanish matches printed p. 104 fn 2 verbatim. (3) d34fn131 (p. 106 fn 2): false positive — the quotation is St. Thomas's Latin (Quodl. V, q. I, a. 1), kept verbatim per house style, not Spanish."
+  },
+  {
+   "at": "2026-12-07T17:24:40Z",
+   "by": "gemini",
+   "note": "Applied 7 fresh-eyes certification catches on C2A4 (pp. 84-107): marked printed misprints in d1fn66 ('videntur'), d2fn73 ('εἴν'), d19fn104 ('quoddam est'), d23fn105 ('movile' 3x); removed two erroneous [sic] tags in d29fn113 (printed 'subjecto' and authentic Leonine 'alternatio'); matched printed italics in d23a and d34a."
   }
- ]
+ ],
+ "updated": "2026-12-07T17:24:40Z"
 }
