@@ -3592,8 +3592,8 @@
    "k": "fn",
    "pg": "97",
    "pg_was": "96",
-   "es": "103 «<i>Nunc stans</i> dicitur facere aeternitatem secundum nostram apprehensionem. Sicut enim causatur in nobis apprehensio temporis, eo quod apprehendimus fluxum ipsius nunc, ita causatur in nobis apprehensio aeternitatis, inquantum apprehendimus nunc stans». Idem: <i>Summ. Theol.</i>, I. P., q. X, a. II, ad 1.<sup>um</sup>.",
-   "en": "103 “<i>Nunc stans</i> dicitur facere aeternitatem secundum nostram apprehensionem. Sicut enim causatur in nobis apprehensio temporis, eo quod apprehendimus fluxum ipsius nunc, ita causatur in nobis apprehensio aeternitatis, inquantum apprehendimus nunc stans.” Idem: <i>Summ. Theol.</i> [Summa Theologiae], Part I, q. X, a. 2, ad 1.",
+   "es": "103 «<i>Nunc</i> stans dicitur facere aeternitatem secundum nostram apprehensionem. Sicut enim causatur in nobis apprehensio temporis, eo quod apprehendimus fluxum ipsius nunc, ita causatur in nobis apprehensio aeternitatis, inquantum apprehendimus nunc stans». Idem: <i>Summ. Theol.</i>, I. P., q. X, a. II, ad 1.<sup>um</sup>.",
+   "en": "103 “<i>Nunc</i> stans dicitur facere aeternitatem secundum nostram apprehensionem. Sicut enim causatur in nobis apprehensio temporis, eo quod apprehendimus fluxum ipsius nunc, ita causatur in nobis apprehensio aeternitatis, inquantum apprehendimus nunc stans.” Idem: <i>Summ. Theol.</i> [Summa Theologiae], Part I, q. X, a. II, ad 1.<sup>um</sup>.",
    "en_state": "retranslated",
    "todo": [
     {
@@ -3621,6 +3621,13 @@
      "by": "gemini",
      "at": "2026-12-06T20:52:10Z",
      "note": "Kept Latin verbatim; added bracketed English translation after Latin title."
+    },
+    {
+     "op": "check_by_eye",
+     "who": "agent",
+     "by": "gemini",
+     "at": "2026-12-07T15:26:20Z",
+     "note": "Checked Colibri FLAG on p. 97 fn 1: matched printed italic '<i>Nunc</i> stans' and preserved exact citation 'a. II, ad 1.<sup>um</sup>.' in English so worker re-checks it."
     }
    ]
   },
@@ -5748,6 +5755,12 @@
    "by": "gemini",
    "at": "2026-12-06T20:52:10Z",
    "note": "Repaired C2A4 against 1926 scan pp. 84-107: restored missing opening lines on p. 84 and the entire missing closing subsection 'La suprema inteligencia y el primer instante del Universo' plus final two paragraphs and notes 130-131 on pp. 106-107; separated all 10 printed subheadings, 2 asterisk breaks, and all printed paragraphs; extracted and united all 67 footnotes (65-131); removed OCR diagram junk (d20-d23); formatted equations in MathJax; marked 22 printed misprints with [sic; prob. ...]; and retranslated the section afresh."
+  },
+  {
+   "status": "agent_done",
+   "by": "gemini",
+   "at": "2026-12-07T15:26:20Z",
+   "note": "Reviewed all 3 Colibri FLAG items against 1926 scan page images (pp. 97, 104, 106): (1) d19fn103 (p. 97 fn 1): fixed italic '<i>Nunc</i> stans' and aligned English citation to printed 'a. II, ad 1.<sup>um</sup>.' so the worker re-verifies it. (2) d33fn124 (p. 104 fn 2): false positive — '[Quodlibetal Questions]' is required by house style ([English translation] after foreign titles in notes); Spanish matches printed p. 104 fn 2 verbatim. (3) d34fn131 (p. 106 fn 2): false positive — the quotation is St. Thomas's Latin (Quodl. V, q. I, a. 1), kept verbatim per house style, not Spanish."
   }
  ]
 }
