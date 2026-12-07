@@ -331,6 +331,8 @@ def sync_branch_drafts(ctl):
                 continue
             if draft.get("status") != "agent_done" or not draft.get("section"):
                 continue
+            if not ref.endswith("-" + draft["section"]):
+                continue                     # a branch carries other sections' drafts from main: take only its own
             draft["_from_branch"] = ref
             out = BRANCH_DRAFTS / f"{draft['section']}.json"
             if load(out, {}) != draft:
