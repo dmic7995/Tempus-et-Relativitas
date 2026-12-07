@@ -1,6 +1,6 @@
 {
  "generated_by": "tools/recert_analytics.py",
- "as_of": "2026-12-06",
+ "as_of": "2026-12-07",
  "measure": "tools/urbano_ledger.py measure() (scan_recertify.py flags plus translation and apparatus checks), accepted flags excluded",
  "families": {
   "Continuity": [
@@ -28,24 +28,24 @@
   ]
  },
  "totals": {
-  "open": 1997,
+  "open": 1942,
   "units": 76,
   "book": {
    "units": 33,
-   "items": 1135,
-   "es_words": 116824,
-   "en_words": 119685,
-   "open": 1548,
-   "flagged_items": 464,
-   "clean_word_pct": 50.9,
+   "items": 1185,
+   "es_words": 116770,
+   "en_words": 119997,
+   "open": 1493,
+   "flagged_items": 449,
+   "clean_word_pct": 53.3,
    "grades": {
     "minor": 11,
-    "clean": 15,
-    "restructure": 7
+    "clean": 16,
+    "restructure": 6
    },
    "by_family": {
-    "Continuity": 1434,
-    "Translation": 68,
+    "Continuity": 1376,
+    "Translation": 71,
     "Apparatus": 46
    }
   },
@@ -69,16 +69,16 @@
    }
   },
   "by_kind": {
-   "ABRUPT_OPEN_ES": 371,
-   "ABRUPT_OPEN_EN": 362,
-   "TRUNCATED_OR_SPLIT_ES": 375,
-   "TRUNCATED_OR_SPLIT_EN": 313,
-   "ORPHAN_FRAGMENT": 308,
-   "WORD_SPLIT": 32,
+   "ABRUPT_OPEN_ES": 357,
+   "ABRUPT_OPEN_EN": 348,
+   "TRUNCATED_OR_SPLIT_ES": 363,
+   "TRUNCATED_OR_SPLIT_EN": 304,
+   "ORPHAN_FRAGMENT": 301,
+   "WORD_SPLIT": 30,
    "EMBEDDED_FN": 25,
    "SHORT_JUNK": 12,
    "MISALIGNED_EN": 63,
-   "HIGH_WC_RATIO": 40,
+   "HIGH_WC_RATIO": 43,
    "LOW_WC_RATIO": 7,
    "UNTRANSLATED": 1,
    "TITLE_NO_BRACKET": 45,
@@ -86,21 +86,21 @@
    "CITE_ARTIFACT": 2
   },
   "by_family": {
-   "Continuity": 1798,
-   "Translation": 111,
+   "Continuity": 1740,
+   "Translation": 114,
    "Apparatus": 88
   },
-  "pareto_80_units": 10,
+  "pareto_80_units": 9,
   "baseline_scan": {
    "date": "2026-11-28",
    "flags": 1516,
-   "now": 1466
+   "now": 1411
   },
   "ledger": {
-   "overall_complete_pct": 77.1,
+   "overall_complete_pct": 78.1,
    "completed_phases": 4,
    "total_phases": 22,
-   "next_phase": "U4: Cap. II, Art. 4 + Divus Thomas II B01–B11"
+   "next_phase": "U6: Cap. III, Art. 4"
   }
  },
  "chapters": [
@@ -144,20 +144,20 @@
   {
    "chapter": "Cap. II — Time",
    "units": 7,
-   "items": 278,
-   "es_words": 30870,
-   "en_words": 32192,
-   "open": 641,
-   "flagged_items": 186,
-   "clean_word_pct": 23.7,
+   "items": 328,
+   "es_words": 30816,
+   "en_words": 32504,
+   "open": 586,
+   "flagged_items": 171,
+   "clean_word_pct": 32.6,
    "grades": {
     "minor": 3,
-    "clean": 1,
-    "restructure": 3
+    "clean": 2,
+    "restructure": 2
    },
    "by_family": {
-    "Continuity": 586,
-    "Translation": 47,
+    "Continuity": 528,
+    "Translation": 50,
     "Apparatus": 8
    }
   },
@@ -281,20 +281,20 @@
   {
    "source": "book",
    "units": 33,
-   "items": 1135,
-   "es_words": 116824,
-   "en_words": 119685,
-   "open": 1548,
-   "flagged_items": 464,
-   "clean_word_pct": 50.9,
+   "items": 1185,
+   "es_words": 116770,
+   "en_words": 119997,
+   "open": 1493,
+   "flagged_items": 449,
+   "clean_word_pct": 53.3,
    "grades": {
     "minor": 11,
-    "clean": 15,
-    "restructure": 7
+    "clean": 16,
+    "restructure": 6
    },
    "by_family": {
-    "Continuity": 1434,
-    "Translation": 68,
+    "Continuity": 1376,
+    "Translation": 71,
     "Apparatus": 46
    }
   },
@@ -786,43 +786,38 @@
    "pages": "59–65",
    "phase": "U11",
    "phases": {
-    "U11": 36,
+    "U11": 3,
     "U18": 1
    },
-   "items": 28,
-   "es_words": 2987,
-   "en_words": 2730,
-   "en_es_ratio": 0.914,
-   "open": 37,
-   "flagged_items": 12,
-   "flagged_share": 0.429,
-   "clean_word_pct": 51.2,
-   "per_kwords": 12.4,
+   "items": 56,
+   "es_words": 3072,
+   "en_words": 3179,
+   "en_es_ratio": 1.035,
+   "open": 4,
+   "flagged_items": 4,
+   "flagged_share": 0.071,
+   "clean_word_pct": 97.3,
+   "per_kwords": 1.3,
    "grade": "minor",
    "by_kind": {
-    "ABRUPT_OPEN_ES": 9,
-    "ABRUPT_OPEN_EN": 9,
-    "TRUNCATED_OR_SPLIT_ES": 7,
-    "TRUNCATED_OR_SPLIT_EN": 6,
-    "ORPHAN_FRAGMENT": 3,
-    "WORD_SPLIT": 2,
+    "HIGH_WC_RATIO": 3,
     "TITLE_NO_BRACKET": 1
    },
    "by_family": {
-    "Continuity": 36,
-    "Translation": 0,
+    "Continuity": 0,
+    "Translation": 3,
     "Apparatus": 1
    },
    "bands": [
-    3,
-    8,
-    3,
+    1,
     2,
     0,
     0,
-    9,
+    1,
     0,
-    12,
+    0,
+    0,
+    0,
     0
    ]
   },
@@ -936,42 +931,34 @@
    "title": "Conclusiones harmónicas",
    "pages": "107–110",
    "phase": "U13",
-   "phases": {
-    "U13": 22
-   },
-   "items": 10,
-   "es_words": 1902,
-   "en_words": 1880,
-   "en_es_ratio": 0.988,
-   "open": 22,
-   "flagged_items": 7,
-   "flagged_share": 0.7,
-   "clean_word_pct": 25.0,
-   "per_kwords": 11.6,
-   "grade": "restructure",
-   "by_kind": {
-    "ABRUPT_OPEN_ES": 5,
-    "ABRUPT_OPEN_EN": 5,
-    "TRUNCATED_OR_SPLIT_ES": 5,
-    "TRUNCATED_OR_SPLIT_EN": 3,
-    "ORPHAN_FRAGMENT": 4
-   },
+   "phases": {},
+   "items": 32,
+   "es_words": 1763,
+   "en_words": 1743,
+   "en_es_ratio": 0.989,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
    "by_family": {
-    "Continuity": 22,
+    "Continuity": 0,
     "Translation": 0,
     "Apparatus": 0
    },
    "bands": [
-    5,
-    4,
-    2,
     0,
     0,
-    3,
-    5,
-    2,
     0,
-    1
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
    ]
   },
   {
@@ -3505,131 +3492,126 @@
   {
    "id": "C3A4",
    "open": 400,
-   "cum_pct": 20.0
+   "cum_pct": 20.6
   },
   {
    "id": "C2A4",
    "open": 386,
-   "cum_pct": 39.4
+   "cum_pct": 40.5
   },
   {
    "id": "C3A1",
    "open": 203,
-   "cum_pct": 49.5
+   "cum_pct": 50.9
   },
   {
    "id": "C3A2",
    "open": 174,
-   "cum_pct": 58.2
+   "cum_pct": 59.9
   },
   {
    "id": "C2A3",
    "open": 163,
-   "cum_pct": 66.4
+   "cum_pct": 68.3
   },
   {
    "id": "B11",
    "open": 70,
-   "cum_pct": 69.9
+   "cum_pct": 71.9
   },
   {
    "id": "C3A3",
    "open": 69,
-   "cum_pct": 73.4
+   "cum_pct": 75.4
   },
   {
    "id": "B09",
    "open": 53,
-   "cum_pct": 76.0
+   "cum_pct": 78.2
   },
   {
    "id": "B08",
    "open": 44,
-   "cum_pct": 78.2
+   "cum_pct": 80.4
   },
   {
    "id": "INDEX",
    "open": 41,
-   "cum_pct": 80.3
+   "cum_pct": 82.5
   },
   {
    "id": "B10",
    "open": 39,
-   "cum_pct": 82.2
-  },
-  {
-   "id": "C2A2",
-   "open": 37,
-   "cum_pct": 84.1
+   "cum_pct": 84.6
   },
   {
    "id": "B07",
    "open": 36,
-   "cum_pct": 85.9
+   "cum_pct": 86.4
   },
   {
    "id": "C2A6",
    "open": 32,
-   "cum_pct": 87.5
+   "cum_pct": 88.1
   },
   {
    "id": "C1A3",
    "open": 30,
-   "cum_pct": 89.0
+   "cum_pct": 89.6
   },
   {
    "id": "B05",
    "open": 29,
-   "cum_pct": 90.4
-  },
-  {
-   "id": "C2A5",
-   "open": 22,
-   "cum_pct": 91.5
+   "cum_pct": 91.1
   },
   {
    "id": "B06",
    "open": 22,
-   "cum_pct": 92.6
+   "cum_pct": 92.2
   },
   {
    "id": "B12",
    "open": 22,
-   "cum_pct": 93.7
+   "cum_pct": 93.4
   },
   {
    "id": "B13",
    "open": 19,
-   "cum_pct": 94.7
+   "cum_pct": 94.3
   },
   {
    "id": "A19",
    "open": 18,
-   "cum_pct": 95.6
+   "cum_pct": 95.3
   },
   {
    "id": "C3A6",
    "open": 14,
-   "cum_pct": 96.3
+   "cum_pct": 96.0
   },
   {
    "id": "A17",
    "open": 13,
-   "cum_pct": 96.9
+   "cum_pct": 96.7
   },
   {
    "id": "B14",
    "open": 13,
-   "cum_pct": 97.6
+   "cum_pct": 97.3
   },
   {
    "id": "C1A4",
    "open": 7,
-   "cum_pct": 97.9
+   "cum_pct": 97.7
   },
   {
    "id": "A18",
    "open": 6,
+   "cum_pct": 98.0
+  },
+  {
+   "id": "C2A2",
+   "open": 4,
    "cum_pct": 98.2
   },
   {
@@ -3709,16 +3691,16 @@
   }
  ],
  "bands_book": [
-  172,
-  150,
-  168,
-  121,
-  157,
-  162,
-  151,
-  162,
-  175,
-  130
+  165,
+  140,
+  163,
+  119,
+  158,
+  159,
+  137,
+  160,
+  163,
+  129
  ],
  "baseline_delta": [
   {
@@ -3784,7 +3766,7 @@
   {
    "id": "C2A2",
    "baseline": 36,
-   "now": 36,
+   "now": 3,
    "state_baseline": "restructure"
   },
   {
@@ -3802,7 +3784,7 @@
   {
    "id": "C2A5",
    "baseline": 22,
-   "now": 22,
+   "now": 0,
    "state_baseline": "restructure"
   },
   {

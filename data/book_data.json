@@ -2457,172 +2457,340 @@
      "title": "Se exponen los argumentos en contrario",
      "seq": [
       {
-       "k": "sh",
-       "es": "Primero: Actitud de recelo; los físicos y los metafísicos En Francia primeramente, y en Italia después, se alzaron algunos sabios contra las teorías relativistas, rechazándolas como contrarias a los conceptos tradicionales de la Mecánica clásica. Basta leer la encuesta de Scientia, la gran Revista boloniense y poliglota, para convencerse del núcleo de oposición que forman ahora los sabios italianos militantes bajo la bandera del Dr. La Rosa. Mientras discutan en el plano de las ciencias experimentales, poco debe importarnos, porque no llega el fuego a las doctrinas metafísicas. Pero como también en Metafísica se habla de tiempo, duración, simultaneidad, etc., cabe tomar en serio las doctrinas de Einstein acerca de los mismos conceptos, no sea que se agriete la Metafísica por filtraciones de teorías físicas. Esta es la causa de la actitud adoptada por el Dr. Rossi, por ejemplo, quien anda temeroso por si con las nuevas teorías puede tocarse el lado filosófico de la cuestión del movimiento absoluto, o pueden arañarse los conceptos tradicionales del espacio, tiempo",
-       "pg": "80",
-       "en": "First: Attitude of suspicion; the physicists and the metaphysicians. In France first, and in Italy afterwards, some scholars rose against the relativistic theories, rejecting them as contrary to the traditional concepts of classical Mechanics. It suffices to read the survey of <i>Scientia</i>, the great Bolognese and polyglot Review, to be convinced of the nucleus of opposition now formed by the Italian scholars militant under the banner of Dr. La Rosa. So long as they argue on the plane of the experimental sciences, it should matter little to us, because the fire does not reach the metaphysical doctrines. But since in Metaphysics too one speaks of time, duration, simultaneity, etc., it is fitting to take seriously Einstein’s doctrines concerning these same concepts, lest Metaphysics be cracked by seepage from physical theories. This is the cause of the attitude adopted by Dr. Rossi, for example, who goes about in fear lest with the new theories one might touch the philosophical side of the question of absolute motion, or scratch the traditional concepts of space, time"
+       "es": "Primero: Actitud de recelo; los físicos y los metafísicos",
+       "en": "First: Attitude of Suspicion; the Physicists and the Metaphysicians",
+       "pg": "59",
+       "k": "sh"
       },
       {
-       "k": "p",
-       "es": "y simultaneidad. Por eso también el propio Dr. Rossi quiere, ante todo, poner en claro que la nueva definición de la simultaneidad con todas las consecuencias más o menos paradójicas que se derivan de tal definición, no está ligada necesariamente con el principio de la relatividad propiamente dicho13 . En cuyas palabras se vislumbran dos sentimientos: por una parte, el cariño del sabio hacia las teorías físicas; y por otra parte, el recelo del filósofo, que aparta el estorbo de la simultaneidad como insuperable, de la teoría predilecta hacia la que sienten recelo también sus compañeros metafísicos. En efecto: por el mismo escenario había resonado la voz potente de Maritain que gritaba desde la empinada cumbre metafísica, al oir el ruido de los científicos que deseaban llegar a las alturas y perturbar la calma de los filósofos que silenciosamente contemplan la verdad. Maritain, el gran tomista que escribió admirables páginas sobre los problemas de la filosofía alumbrados con el reflector del Dr. Angélico14 , se indignó con el barullo relativista y les dijo a los físicos que sintieron pujos de filosofar, que no debían confundir las islas, porque una cosa son las hipótesis que se hacen en los laboratorios, para medir los fenómenos, y las condiciones que se llevan a las fórmulas para hallar los valores de los coeficientes, y otra muy diferente las definiciones que indican el carácter constante, lo que hay de inalterable en el vaivén de los propios fenómenos. Por eso los físicos no tienen derecho a invadir el campo de la Filosofía y trastornarlo todo con innovaciones, que les serán muy necesarias a ellos para sus trabajos de medidas, pero son inútiles y perturbadoras para los trabajos de abstracción que hace el metafísico15 . Concluyamos afirmando, dice Maritain, que es inútil querer armonizar lo irreductible. Cuando se discutieron en el Congreso de Filosofía de Oxford de 1920 las ideas de Einstein, respondió vivamente el mismo Maritain que entre el tiempo de Einstein y el de los filósofos no había de común más que el nombre. Y tenía razón16 .",
-       "pg": "80",
-       "en": "and simultaneity. For this reason Dr. Rossi himself also wishes, above all, to make clear that the new definition of simultaneity, with all the more or less paradoxical consequences that derive from it, is not necessarily linked with the principle of relativity properly so called<sup>13</sup>. In which words one glimpses two sentiments: on the one hand, the savant's affection for the physical theories; and on the other, the philosopher's misgiving, who pushes aside the obstacle of simultaneity as insuperable, away from the beloved theory toward which his metaphysical companions also feel suspicion. Indeed: across the same stage had resounded the powerful voice of Maritain, who cried from the steep metaphysical summit, upon hearing the noise of the scientists who wished to reach the heights and disturb the calm of the philosophers who silently contemplate the truth. Maritain, the great Thomist who wrote admirable pages on the problems of philosophy illuminated by the searchlight of the Angelic Doctor<sup>14</sup>, was indignant at the relativistic commotion and told the physicists who felt the urge to philosophize that they must not confuse the islands, because one thing is the hypotheses made in laboratories to measure phenomena, and the conditions carried into formulae to find the values of coefficients, and quite another are the definitions that indicate the constant character, what is unalterable in the ebb and flow of the phenomena themselves. Therefore the physicists have no right to invade the field of Philosophy and upset everything with innovations, which may be very necessary for their measurement work, but are useless and disturbing for the works of abstraction that the metaphysician performs<sup>15</sup>. Let us conclude by affirming, says Maritain, that it is useless to try to harmonize the irreducible. When Einstein's ideas were discussed at the Oxford Congress of Philosophy of 1920, Maritain himself responded vigorously that between Einstein's time and that of the philosophers there was nothing in common but the name. And he was right<sup>16</sup>."
+       "es": "En Francia primeramente, y en Italia después, se alzaron algunos sabios contra las teorías relativistas, rechazándolas como contrarias a los conceptos tradicionales de la Mecánica clásica. Basta leer la <i>encuesta</i> de <i>Scientia</i>, la gran Revista boloniense y políglota, para convencerse del núcleo de oposición que forman ahora los sabios italianos militantes bajo la bandera del Dr. La Rosa. Mientras discutan en el plano de las ciencias experimentales, poco debe importarnos, porque no llega el fuego a las doctrinas metafísicas. Pero como también en Metafísica se habla de <i>tiempo, duración, simultaneidad,</i> etc., cabe tomar en serio las doctrinas de Einstein acerca de los mismos conceptos, no sea que se agriete la Metafísica por filtraciones de teorías físicas. Esta es la causa de la actitud adoptada por el Dr. Rossi, por ejemplo, quien anda temeroso por si con las nuevas teorías puede <i>tocarse</i> el lado filosófico de la cuestión del movimiento absoluto, o pueden arañarse los conceptos tradicionales del espacio, tiempo y simultaneidad. Por eso también el propio Dr. Rossi quiere, ante todo, poner en claro que «la nueva definición de la simultaneidad con todas las consecuencias más o menos paradójicas que se derivan de tal definición, no está ligada necesariamente con el principio de la relatividad propiamente dicho»<sup>13</sup>. En cuyas palabras se vislumbran dos sentimientos: por una parte, el cariño del <i>sabio</i> hacia las teorías físicas; y por otra parte, el recelo del <i>filósofo</i>, que aparta el estorbo de la simultaneidad como insuperable, de la teoría predilecta hacia la que sienten <i>recelo</i> también sus compañeros metafísicos.",
+       "en": "In France first, and in Italy afterward, some scholars rose up against the relativistic theories, rejecting them as contrary to the traditional concepts of classical Mechanics. It suffices to read the <i>survey</i> of <i>Scientia</i>, the great Bolognese and polyglot Review, to be convinced of the nucleus of opposition now formed by the Italian scholars militant under the banner of Dr. La Rosa. So long as they argue on the plane of the experimental sciences, it should matter little to us, because the fire does not reach the metaphysical doctrines. Yet since in Metaphysics too one speaks of <i>time, duration, simultaneity,</i> etc., it is fitting to take seriously Einstein’s doctrines concerning these same concepts, lest Metaphysics be cracked by seepage from physical theories. This is the cause of the attitude adopted by Dr. Rossi, for example, who goes about in fear lest with the new theories the philosophical side of the question of absolute motion be <i>touched</i>, or the traditional concepts of space, time, and simultaneity be scratched. For this reason Dr. Rossi himself also wishes, above all, to make clear that “the new definition of simultaneity, with all the more or less paradoxical consequences that derive from such a definition, is not necessarily linked with the principle of relativity properly so called”<sup>13</sup>. In which words two sentiments are glimpsed: on the one hand, the affection of the <i>savant</i> for the physical theories; and on the other hand, the misgiving of the <i>philosopher</i>, who sets aside the obstacle of simultaneity as insuperable from the favored theory toward which his metaphysical companions also feel <i>suspicion</i>.",
+       "pg": "59",
+       "k": "p"
       },
       {
-       "k": "sh",
-       "es": "Segundo: Simultaneidades ilusorias que provocan una revolución Los argumentos que usa el Dr. Einstein para deducir de la simultaneidad el concepto del tiempo, y de éste la relatividad de la simultaneidad, son 13 Dott. Rossi: La simultaneità secondo Einstein sotto l’aspetto scientifico-",
-       "pg": "80",
-       "en": "Second: Illusory simultaneities that provoke a revolution. The arguments that Dr. Einstein uses to deduce from simultaneity the concept of time, and from this the relativity of simultaneity, are 13 Dott. Rossi: Simultaneity according to Einstein."
+       "es": "13 Dott. Rossi: <i>La simultaneità secondo Einstein sotto l’aspetto scientifico-sperimentale</i>. Art. en la «Riv. di Fil. Neo-scol.», año XVI, fasc. I, enero-febrero de 1924, pág. 36.",
+       "en": "13 Dott. Rossi: <i>La simultaneità secondo Einstein sotto l’aspetto scientifico-sperimentale</i> [Simultaneity according to Einstein from the Scientific-Experimental Point of View]. Art. in the “Riv. di Fil. Neo-scol.” [Neo-Scholastic Review of Philosophy], year XVI, fasc. I, January–February 1924, p. 36.",
+       "pg": "60",
+       "k": "fn"
       },
       {
-       "k": "p",
-       "es": "sperimentale. Art. en la «Riv. di Fil. Neo-scol.», año XVI, fasc. I, enero-febrero de 1924, pág. 36. 14 Testigos son los Éléments de Philosophie, obra comenzada en 1920 con una soberbia",
-       "pg": "81",
-       "en": "experimental. Art. in 'Riv. di Fil. Neo-scol.,' year XVI, fasc. I, January-February 1924, p. 36. 14 Witnesses are the Éléments de Philosophie, a work begun in 1920 with a superb"
+       "es": "En efecto: por el mismo escenario había resonado la voz potente de Maritain que gritaba desde la empinada cumbre metafísica, al oir el ruido de los científicos que deseaban llegar a las alturas y perturbar la calma de los filósofos que silenciosamente contemplan la verdad.",
+       "en": "Indeed: across the same stage had resounded the powerful voice of Maritain, crying out from the steep metaphysical summit upon hearing the clamor of the scientists who wished to reach the heights and disturb the calm of the philosophers who silently contemplate the truth.",
+       "pg": "60",
+       "k": "p"
       },
       {
-       "k": "p",
-       "es": "Introduction générale à la Philosophie. 15 Maritain (J.): La Metafisica dei fisici o la simultaneità secondo Einstein. Art. en",
-       "pg": "81",
-       "en": "Introduction générale à la Philosophie. 15 Maritain (J.): The Metaphysics of the Physicists or Simultaneity according to Einstein. Art. in"
+       "es": "Maritain, el gran tomista que escribió admirables páginas sobre los problemas de la filosofía alumbrados con el reflector del Dr. Angélico<sup>14</sup>, se indignó con el barullo relativista y les dijo a los físicos que sintieron pujos de filosofar, que no debían confundir las islas, porque una cosa son las <i>hipótesis</i> que se hacen en los laboratorios, para medir los fenómenos, y las <i>condiciones</i> que se llevan a las fórmulas para hallar los valores de los coeficientes, y otra muy diferente las definiciones que indican el carácter constante, lo que hay de inalterable en el vaivén de los propios fenómenos. Por eso los físicos no tienen derecho a invadir el campo de la Filosofía y trastornarlo todo con innovaciones, que les serán muy necesarias a ellos para sus trabajos de <i>medidas</i>, pero son inútiles y perturbadoras para los trabajos de abstracción que hace el metafísico<sup>15</sup>.",
+       "en": "Maritain, the great Thomist who wrote admirable pages on the problems of philosophy illuminated by the searchlight of the Angelic Doctor<sup>14</sup>, grew indignant at the relativistic commotion and told the physicists who felt the urge to philosophize that they must not confuse the islands, because one thing are the <i>hypotheses</i> made in laboratories in order to measure phenomena, and the <i>conditions</i> introduced into formulae to find the values of coefficients, and quite another are the definitions that indicate the constant character, what is unalterable amid the ebb and flow of the phenomena themselves. For this reason physicists have no right to invade the field of Philosophy and throw everything into disorder with innovations that may be very necessary to them for their work of <i>measurement</i>, but are useless and disruptive for the works of abstraction performed by the metaphysician<sup>15</sup>.",
+       "pg": "60",
+       "k": "p"
       },
       {
-       "k": "p",
-       "es": "«Riv. di Filosofia Neo-scolastica», fasc. sept.-oct., 1923. 16 Confr. P. Mélizan, O. P., À propos de la 4e dimension (suite), en la «Revue",
-       "pg": "81",
-       "en": "'Riv. di Filosofia Neo-scolastica,' fasc. Sept.-Oct., 1923. 16 Cf. Fr. Mélizan, O.P., On the 4th dimension (cont.), in the 'Revue"
+       "es": "14 Testigos son los <i>Eléments de Philosophie</i>, obra comenzada en 1920 con una soberbia <i>Introduction générale à la Philosophie</i>.",
+       "en": "14 Witnesses are the <i>Eléments de Philosophie</i> [Elements of Philosophy], a work begun in 1920 with a superb <i>Introduction générale à la Philosophie</i> [General Introduction to Philosophy].",
+       "pg": "60",
+       "k": "fn"
       },
       {
-       "k": "fn",
-       "es": "Thomiste», año 1921, págs. 305–306.",
-       "pg": "82",
-       "en": "Thomiste,' year 1921, pp. 305–306."
+       "es": "15 Maritain (J.): <i>La Metafisica dei fisici o la simultaneità secondo Einstein</i>. Art. en «Riv. di Filosofia Neo-scolastica», fasc. sept.-oct., 1923.",
+       "en": "15 Maritain (J.): <i>La Metafisica dei fisici o la simultaneità secondo Einstein</i> [The Metaphysics of the Physicists, or Simultaneity according to Einstein]. Art. in “Riv. di Filosofia Neo-scolastica” [Neo-Scholastic Review of Philosophy], fasc. Sept.–Oct., 1923.",
+       "pg": "60",
+       "k": "fn"
       },
       {
-       "k": "p",
-       "es": "verdaderos paralogismos. Así nos lo advierte el P. Vial en un artículo discreto publicado bajo el título Les arguments de M. Einstein, que después apareció en folleto17 . El doctor israelita quiere sacar la noción de tiempo de la simultaneidad e inducirnos a creer que ésta implica la noción de tiempo. Lo cual es ilusorio, porque la simultaneidad es un hecho que supone ya el tiempo. Cuando el Dr. Einstein coloca los tres relojes síncronos, cuyas posiciones de las agujas son simultáneas por ocupar iguales divisiones en la esfera; y que por ser simultáneas nos dan la noción de tiempo, no hace el doctor sino invertir los términos. «En realidad, las posiciones de las agujas de los relojes son simultáneas (sobre las divisiones correspondientes), porque estos relojes, idénticos y regulados, indican el mismo tiempo. No es la simultaneidad la que precede al tiempo: es el tiempo el que precede a la simultaneidad». Si analizamos lo que él llama «hecho capital» o sea (recordando el viajero del tren y el observador de la vía) que dos acontecimientos, como dos relámpagos, los cuales son simultáneos con relación a la vía, no lo son con respecto al tren, debemos decir que el hecho está mal entendido y peor resuelto. «Los acontecimientos son simultáneos y no simultáneos, según el observador que los contempla, pero no en realidad, no en sí mismos». Suponiendo que los relámpagos son simultáneos en el momento de partir el tren, cuando los dos observadores coinciden en un punto, no puede ya M. Einstein, está incapacitado M. Einstein para suponer que son simultáneos después para el observador del tren y el de la vía, a menos de admitir que dos rayos de luz, que van entrambos al encuentro, puedan encontrarse en un sitio y en otro; a menos que se admita que dos móviles pueden estar a la vez juntos y separados o en todas partes al mismo tiempo. Evidentemente eso sería una revolución en la Mecánica del Mundo18 .",
-       "pg": "82",
-       "en": "true paralogisms. So warns us Fr. Vial in a discreet article published under the title <i>Les arguments de M. Einstein</i>, which later appeared as a pamphlet<sup class=\"fn\">17</sup>. The Israelite doctor wishes to draw the notion of time from simultaneity and to induce us to believe that the latter implies the notion of time. Which is illusory, because simultaneity is a fact that already presupposes time. When Dr. Einstein places the three synchronous clocks, whose hand-positions are simultaneous because they occupy equal divisions on the dial; and which, being simultaneous, give us the notion of time, the doctor does nothing but invert the terms. 'In reality, the positions of the clock hands are simultaneous (on the corresponding divisions) because these clocks, identical and regulated, indicate the same time. It is not simultaneity that precedes time: it is time that precedes simultaneity.' If we analyze what he calls the 'capital fact'—that is, (recalling the train traveler and the observer on the track) that two events, like two lightning flashes, which are simultaneous with respect to the track, are not so with respect to the train—we must say that the fact is misunderstood and worse resolved. 'The events are simultaneous and not simultaneous according to the observer who contemplates them, but not in reality, not in themselves.' Supposing that the lightning flashes are simultaneous at the moment the train departs, when the two observers coincide at a point, Mr. Einstein can no longer, Mr. Einstein is incapacitated from supposing that they are simultaneous afterwards for both the observer on the train and the one on the track, unless one admits that two rays of light, both going to meet each other, can meet at one place and at another; unless one admits that two moving bodies can be at once together and apart, or in all places at the same time. Evidently that would be a revolution in the Mechanics of the World<sup class=\"fn\">18</sup>."
+       "es": "Concluyamos afirmando, dice Maritain, que es inútil querer armonizar lo irreductible. Cuando se discutieron en el Congreso de Filosofía de Oxford de 1920 las ideas de Einstein, respondió vivamente el mismo Maritain que entre el tiempo de Einstein y el de los filósofos no había de común más que el nombre. Y tenía razón<sup>16</sup>.",
+       "en": "Let us conclude by affirming, says Maritain, that it is useless to try to harmonize the irreducible. When Einstein’s ideas were discussed at the Oxford Congress of Philosophy of 1920, Maritain himself replied spiritedly that between Einstein’s time and that of the philosophers there was nothing in common save the name. And he was right<sup>16</sup>.",
+       "pg": "60",
+       "k": "p"
       },
       {
-       "k": "sh",
-       "es": "Tercero: El tiempo científico no puede compararse con el tiempo escolástico Verdaderamente, aun mirando con simpatía las teorías de la Relatividad, no debe perderse el tiempo, fundiendo tiempos, quiero decir, interpretando en sentido escolástico las elucubraciones de Einstein y, antes, de Lorentz, porque éstas se refieren a otro tiempo. Así como es vano buscar armas en el Parque relativista contra la Metafísica, así también lo es buscarlas en su favor. A veces sus palabras parecen las de un escolástico de pura cepa, como cuando afirma que el tiempo no tiene una realidad absoluta; pero ellos quieren decir que hay diversos tiempos reales todos, lo cual es 17Vial (F.) en la «Revue des Sciences Philosophiques et Théologiques», año 1921,",
-       "pg": "82",
-       "en": "Third: Scientific time cannot be compared with Scholastic time. Truly, even looking with sympathy at the theories of Relativity, one must not waste time fusing times—that is, interpreting in a Scholastic sense the concepts of Einstein, which belong to a different order of discourse. The time of the physicist, measured by clocks and light signals, is not the same as the time of the philosopher, which is the number of motion according to before and after. The two concepts operate at different levels and should not be confused."
+       "es": "16 Confr. P. Mélizan, O. P. <i>A propos de la 4e dimension</i> (suite), en la «Revue Thomiste», año 1921, págs. 305-306.",
+       "en": "16 Cf. Fr. Mélizan, O. P., <i>A propos de la 4e dimension</i> (suite) [Concerning the 4th Dimension (continued)], in the “Revue Thomiste” [Thomistic Review], year 1921, pp. 305–306.",
+       "pg": "60",
+       "k": "fn"
       },
       {
-       "k": "fn",
-       "es": "págs. 589–603. Después lo editó Gauthier-Villars, París, 1922. 18Vial, ibidem, pág. 602",
-       "pg": "83",
-       "en": "pp. 589–603. Later it was published by Gauthier-Villars, Paris, 1922. 18 Vial, ibidem, p. 602."
+       "es": "Segundo: Simultaneidades ilusorias que provocan una revolución",
+       "en": "Second: Illusory Simultaneities That Provoke a Revolution",
+       "pg": "60",
+       "k": "sh"
       },
       {
-       "k": "p",
-       "es": "racionalmente imposible para los escolásticos y aun para los filósofos del sentido común. El mundo de Einstein es sombrío y penumbroso, un fantasma sin color, árbol sin savia, con las ramas secas de las fórmulas matemáticas; es como un encerado negro, lleno de símbolos algebraicos. La filo-sofía cristiana no se contenta con esos panoramas de invierno; quiere una concepción del Universo más brillante y majestuosa. La duración, por ejemplo, de las cosas materiales, medida por el movimiento, es el tiempo. En Dios hay duración sin sucesión, duración eterna de un instante sin fin, siempre actual, siempre nunc. En los seres angélicos hay sucesión, sin duración medida localmente: es el evo. Nuestro movimiento local es medido por el tiempo entre los límites del antes y el después. Debemos rechazar el tiempo científico como una monstruosidad convencional. . . 19 .",
-       "pg": "83",
-       "en": "rationally impossible for the Scholastics and even for the philosophers of common sense. The world of Einstein is sombre and half-lit, a phantom without colour, a tree without sap, with the dry branches of mathematical formulae; it is like a blackboard covered with chalk marks that signify reality without possessing it. Such is the caricature that some opponents draw. But it is a caricature, not a portrait. The mathematical formulae of Einstein do not replace reality; they describe it, in the same way that a map describes a territory without being the territory itself."
+       "es": "Los argumentos que usa el Dr. Einstein para deducir de la simultaneidad el concepto del tiempo, y de éste la relatividad de la simultaneidad, son verdaderos paralogismos. Así nos lo advierte el P. Vial en un artículo discreto publicado bajo el título <i>Les arguments de M. Einstein</i>, que después apareció en folleto<sup>17</sup>. El doctor israelita quiere sacar la noción de tiempo de la simultaneidad e inducirnos a creer que ésta implica la noción de tiempo. Lo cual es ilusorio, porque la simultaneidad es un hecho que supone ya el tiempo. Cuando el Dr. Einstein coloca los tres relojes síncronos, cuyas posiciones de las agujas son simultáneas por ocupar iguales divisiones en la esfera; y que por ser simultáneas nos dan la noción de tiempo, no hace el doctor sino invertir los términos. «En realidad, las posiciones de las agujas de los relojes son simultáneas (sobre las divisiones correspondientes), porque estos relojes, idénticos y regulados, indican el <i>mismo</i> tiempo. No es la simultaneidad la que precede al tiempo: es el tiempo el que precede a la simultaneidad».",
+       "en": "The arguments that Dr. Einstein uses to deduce the concept of time from simultaneity, and from the latter the relativity of simultaneity, are genuine paralogisms. So Fr. Vial warns us in a judicious article published under the title <i>Les arguments de M. Einstein</i> [Mr. Einstein’s Arguments], which afterward appeared as a pamphlet<sup>17</sup>. The Israelite doctor wishes to draw the notion of time from simultaneity and induce us to believe that the latter implies the notion of time. This is illusory, because simultaneity is a fact that already presupposes time. When Dr. Einstein sets up the three synchronous clocks, whose hand-positions are simultaneous because they occupy identical divisions on the dial—and which, by being simultaneous, supposedly give us the notion of time—the doctor does nothing but invert the terms. “In reality, the positions of the clock hands are simultaneous (upon the corresponding divisions) because these clocks, identical and regulated, indicate the <i>same</i> time. It is not simultaneity that precedes time: it is time that precedes simultaneity.”",
+       "pg": "60",
+       "k": "p"
       },
       {
-       "k": "sh",
-       "es": "Cuarto: El tiempo local es una falsedad, fuente de otras muchas Lo que llaman el «tiempo local» de Lorentz y aparece como un gran descubrimiento, se reduce a una gran vulgaridad o una insigne falsedad. En realidad, el tiempo, si es local, es de todos los lugares; de tal manera tiene cada lugar el suyo, que éste mismo es de la universalidad de cuantos fenómenos se verifican en las cosas movibles, de las que se dice que son temporales o sujetas al tiempo. Cierto que en un mismo instante, los lugares distantes tienen horas diferentes marcadas en sus relojes, pero la diferencia de esos tiempos locales no impide la simultaneidad objetiva de los mismos fenómenos; así, al mismo tiempo pueden ver un eclipse los habitantes de una localidad y los de otras regiones más apartadas en el globo. «Nada diremos de los despropósitos inverosímiles que se han escrito con motivo de la supuesta relatividad del tiempo y del tiempo puramente local, llegándose a suponer al tiempo (sic) a manera de fenómeno reversible o variable en su duración intrínseca con los diferentes modos extraterrestres»20 . Concluyamos, pues, que tiene razón el P. Ubach cuando dice que el tiempo local de Lorentz, para el que postuló Einstein la objetividad, eso que llamamos tiempo y que se cree diferentemente realizado en lugares diversos, es una concepción completamente inexacta21 .",
-       "pg": "84",
-       "en": "Fourth: Local time is a falsehood, the source of many others. What they call Lorentz’s ‘local time’ and which appears as a great discovery, reduces itself to a great vulgarity or a notable falsehood. In reality, time, if it is local, belongs to all places; each place has its own in such a manner that this very time belongs to the universality of all phenomena that occur in movable things, which are said to be temporal or subject to time. It is true that at one and the same instant, distant places have different hours marked on their clocks, but the difference of those local times does not impede the objective simultaneity of the same phenomena; thus, at the same time the inhabitants of one locality and those of other more distant regions of the globe can observe an eclipse. ‘We shall say nothing of the implausible absurdities that have been written on account of the supposed relativity of time and of purely local time, going so far as to suppose time (<i>sic</i>) to be a kind of reversible phenomenon or variable in its intrinsic duration with the different extraterrestrial modes’<sup>20</sup>. Let us conclude, then, that Fr. Ubach is right when he says that Lorentz’s local time, for which Einstein postulated objectivity, that which we call time and which is believed to be differently realized in diverse places, is a completely inexact conception<sup>21</sup>."
+       "es": "17 Vial (F.) en la «Revue des Sciences Philosophiques et Théologiques», año 1925 [<i>sic</i>; prob. 1921], págs. 589-603. Después lo editó Gautier-Villars [<i>sic</i>; prob. Gauthier-Villars], Paris, 1922.",
+       "en": "17 Vial (F.) in the “Revue des Sciences Philosophiques et Théologiques” [Review of Philosophical and Theological Sciences], year 1925 [<i>sic</i>; prob. 1921], pp. 589–603. Later published by Gautier-Villars [<i>sic</i>; prob. Gauthier-Villars], Paris, 1922.",
+       "pg": "60",
+       "k": "fn"
       },
       {
-       "k": "fn",
-       "es": "19 Mélizan, O. P.: Théories einsteiniennes. Art. en «Revue Thomiste», año 1921,",
-       "pg": "84",
-       "en": "19 Mélizan, O.P.: Einsteinian Theories. Art. in 'Revue Thomiste,' year 1921,"
+       "es": "Si analizamos lo que él llama <i>hecho capital</i> o sea (recordando el viajero del tren y el observador de la vía) que dos acontecimientos, como dos relámpagos, los cuales son simultáneos con relación a la vía, no lo son con respecto al tren, debemos decir que el hecho está mal entendido y peor resuelto.",
+       "en": "If we analyze what he calls the <i>capital fact</i>—namely (recalling the traveler on the train and the observer on the track), that two events, such as two lightning flashes, which are simultaneous with respect to the track are not so with respect to the train—we must say that the fact is poorly understood and worse resolved.",
+       "pg": "61",
+       "k": "p"
       },
       {
-       "k": "fn",
-       "es": "págs. 431–42. 20 P. de Medio, O. P.: Relatividad y Energía, Espacio y Tiempo. Oviedo, 1923,",
-       "pg": "84",
-       "en": "pp. 431–42. 20 Fr. de Medio, O.P.: Relativity and Energy, Space and Time. Oviedo, 1923,"
+       "es": "Los acontecimientos son simultáneos y no simultáneos, según el observador que los contempla, pero no «en realidad», no «en sí mismos». Suponiendo que los relámpagos son simultáneos en el momento de partir el tren, cuando los dos observadores coinciden en un punto, no puede ya M. Einstein, está incapacitado M. Einstein para suponer que son simultáneos después para el observador del tren y el de la vía, «a menos de admitir que dos rayos de luz, que van entrambos al encuentro, puedan encontrarse en un sitio y en otro; a menos que se admita que dos móviles pueden estar a la vez juntos y separados o en todas partes al mismo tiempo. Evidentemente eso sería una revolución en la Mecánica del Mundo»<sup>18</sup>.",
+       "en": "The events are simultaneous and not simultaneous according to the observer who contemplates them, but not “in reality,” not “in themselves.” Supposing that the lightning flashes are simultaneous at the moment the train departs, when the two observers coincide at a point, M. Einstein can no longer—M. Einstein is incapacitated from—supposing that they are simultaneous afterward for the observer on the train and the one on the track, “unless one admits that two rays of light, both traveling to meet one another, can meet in one place and in another; unless one admits that two moving bodies can be at once together and apart, or in all places at the same time. Evidently that would be a revolution in the Mechanics of the World”<sup>18</sup>.",
+       "pg": "61",
+       "k": "p"
       },
       {
-       "k": "fn",
-       "es": "pág. 32, etc. 21 P. Ubach: La Teoría de la Relatividad en la Física moderna, 1920, p. 21.",
-       "pg": "85",
-       "en": "p. 32, etc. 21 Fr. Ubach: The Theory of Relativity in Modern Physics, 1920, p. 21."
+       "es": "18 Vial, <i>ibidem</i>, pág. 602.",
+       "en": "18 Vial, <i>ibidem</i>, p. 602.",
+       "pg": "61",
+       "k": "fn"
       },
       {
-       "k": "sh",
-       "es": "Quinto: El intervalo de universo de Minkowski ahoga la noción de tiempo Aceptada por el Relativismo la noción de Minkowski, sólo tiene realidad el intervalo de Universo, el espacio-tiempo «cronotópico», como acertadamente lo llamó Gioberti22 . Se difumina el tiempo, se desvanece, se va. A diferencia de lo que sucedía en el sistema clásico, donde se refleja el sentir de la propia conciencia que distingue perfectamente el tiempo y el espacio, no son dos multiplicidades distintas e independientes, sino una sola multiplicidad de cuatro dimensiones, siendo así que es imposible la homogeneización verdad del tiempo y del espacio23 . Debemos rechazar como falsa la afirmación de Minkowski: «las nociones de espacio y de tiempo se desvanecen como sombras; sólo la unión de los dos conceptos puede tender a la individualidad»24 . Tendiendo a la individualidad dicha unión, el tiempo se ahoga bajo las dimensiones espaciales, convertido en una de ellas y formando con ellas un Universo ilusorio tetradimensional. ¿Dónde se pone esa cuarta dimensión? ¿Con qué metro puedo medir los tiempos? Francamente: por muy fecunda que sea, según los analistas, la teoría del Universo de cuatro dimensiones, es difícil, es imposible dejar de oir la voz de la conciencia que protesta y dice: en el fondo de tu inteligencia, bien sabes que una cuarta dimensión es un desatino25 .",
-       "pg": "85",
-       "en": "Fifth: Minkowski’s interval of universe drowns the notion of time. Once the notion of Minkowski is accepted by Relativism, only the interval of Universe has reality, the ‘chronotopic’ space-time, as Gioberti aptly called it<sup>22</sup>. Time is blurred, it vanishes, it departs. Unlike what occurred in the classical system, where the feeling of one’s own consciousness, which perfectly distinguishes time and space, is reflected, they are not two distinct and independent multiplicities, but a single multiplicity of four dimensions, it being the case that the true homogenization of time and space is impossible<sup>23</sup>. We must reject as false Minkowski’s affirmation: ‘the notions of space and of time vanish like shadows; only the union of the two concepts can tend towards individuality’<sup>24</sup>. Since said union tends towards individuality, time is drowned beneath the spatial dimensions, converted into one of them and forming with them an illusory four-dimensional Universe. Where is this fourth dimension placed? With what metre can I measure times? Frankly: however fruitful the theory of the four-dimensional Universe may be, according to the analysts, it is difficult, it is impossible to stop hearing the voice of consciousness that protests and says: in the depth of your intelligence, you know well that a fourth dimension is an absurdity<sup>25</sup>."
+       "es": "Tercero: El tiempo científico no puede compararse con el tiempo escolástico",
+       "en": "Third: Scientific Time Cannot Be Compared with Scholastic Time",
+       "pg": "61",
+       "k": "sh"
       },
       {
-       "k": "sh",
-       "es": "Sexto: La contradicción de los relojes es fruto de la relatividad Uno de los axiomas de la teoría de la relatividad acerca del tiempo, es que los relojes en movimiento señalan con más lentitud las horas y los minutos: en general, el tiempo. Si el sistema K ′ se mueve con movimiento rectilíneo y uniforme con respecto al K, los relojes que puede haber en el primero marchan más lentamente que los relojes del segundo sistema, relativamente inmóvil. Ahora bien: un observador del sistema K ′ puede considerar con igual derecho su sistema inmóvil, y moviéndose el sistema K con referencia a él, que éste inmóvil y moviéndose el K ′ : consideración para la cual se siente autorizado por la teoría de la relatividad. 22 Vid. Marcolongo: Relatività ristretta. II parte. 23 P. Ibeas, O. S. A.: Las teorías de la Relatividad de Einstein. Madrid, págs. 95–97. 24 Ya veremos que no es así la frase de Minkowski, pero así la cita el P. Ibeas, ob. cit.,",
-       "pg": "85",
-       "en": "Sixth: The contradiction of the clocks is the fruit of relativity. One of the axioms of the theory of relativity concerning time is that clocks in motion indicate hours and minutes more slowly: in general, time. If system K' moves relative to K, the clocks of K' run slower as seen from K. But reciprocally, from K', the clocks of K appear to run slower. Both statements are true simultaneously. This seems like a flat contradiction, and it is the objection that most troubles the opponents. The resolution lies in understanding that the comparison of distant clocks requires a definition of simultaneity, and that definition is different for the two observers."
+       "es": "Verdaderamente, aun mirando con simpatía las teorías de la Relatividad, no debe perderse el <i>tiempo</i>, fundiendo tiempos, quiero decir, interpretando en sentido escolástico las elucubraciones de Einstein y, antes, de Lorentz, porque éstas se refieren a otro <i>tiempo</i>. Así como es vano buscar armas en el Parque relativista contra la Metafísica, así también lo es buscarlas en su favor. A veces sus palabras parecen las de un escolástico de pura cepa, como cuando afirma que el tiempo no tiene una realidad <i>absoluta</i>; pero ellos quieren decir que hay diversos tiempos <i>reales</i> todos, «lo cual es racionalmente imposible» para los escolásticos y aun para los filósofos del sentido común.",
+       "en": "Truly, even looking with sympathy upon the theories of Relativity, one must not waste <i>time</i> by fusing times—that is to say, by interpreting in a Scholastic sense the lucubrations of Einstein and, before him, of Lorentz, because these refer to another <i>time</i>. Just as it is vain to seek weapons in the relativistic Arsenal against Metaphysics, so too is it vain to seek them in its favor. At times his words seem those of a pure-blooded Scholastic, as when he affirms that time has no <i>absolute</i> reality; yet they mean that there are diverse times, all of them <i>real</i>, “which is rationally impossible” for the Scholastics and even for the philosophers of common sense.",
+       "pg": "61",
+       "k": "p"
       },
       {
-       "k": "p",
-       "es": "ibidem. 25 Esta última frase es de Eddington, en su libro precioso Espacio, Tiempo y Gravi-",
-       "pg": "86",
-       "en": "ibidem. 25 This last phrase is from Eddington, in his precious book Space, Time and Gravi-"
+       "es": "El mundo de Einstein es sombrío y penumbroso, un fantasma sin color, árbol sin savia, con las ramas secas de las fórmulas matemáticas; es como un encerado negro, lleno de símbolos algebraicos. La filosofía cristiana no se contenta con esos panoramas de invierno; quiere una concepción del Universo más brillante y majestuosa. La duración, por ejemplo, de las cosas materiales, medida por el movimiento, es el <i>tiempo</i>. En Dios hay duración sin sucesión, duración eterna de un instante <i>sin fin</i>, siempre <i>actual</i>, siempre <i>nunc</i>. En los seres angélicos hay sucesión, sin duración medida localmente: es el <i>evo</i>. Nuestro movimiento local es medido por el tiempo entre los límites del <i>antes</i> y el <i>después</i>. Debemos rechazar el tiempo <i>científico</i> como una monstruosidad convencional...<sup>19</sup>.",
+       "en": "Einstein’s world is somber and shadowy, a colorless phantom, a tree without sap bearing the dry branches of mathematical formulae; it is like a black slate filled with algebraic symbols. Christian philosophy is not content with such wintry panoramas; it desires a more brilliant and majestic conception of the Universe. The duration, for example, of material things, measured by motion, is <i>time</i>. In God there is duration without succession, the eternal duration of an instant <i>without end</i>, always <i>actual</i>, always <i>nunc</i>. In angelic beings there is succession without locally measured duration: it is the <i>aevum</i>. Our local motion is measured by time between the limits of <i>before</i> and <i>after</i>. We must reject <i>scientific</i> time as a conventional monstrosity...<sup>19</sup>.",
+       "pg": "61",
+       "k": "p"
       },
       {
-       "k": "p",
-       "es": "tación (trad. Plans y Freyre), p. 85, Calpe, 1922.—Aduce estas palabras encerrando una dificultad que después resuelve. Nosotros las ponemos como contera, a propósito del razonamiento oposicionista",
-       "pg": "86",
-       "en": "tation (trans. Plans and Freyre), p. 85, Calpe, 1922.—He adduces these words enclosing a difficulty that he afterwards resolves. We place them here as a conclusion, apropos of the oppositionist reasoning."
+       "es": "19 Mélizan, O. P.: <i>Théories einsteiniennes</i>. Art. en «Revue Thomiste», año 1921, págs. 431-42.",
+       "en": "19 Mélizan, O. P.: <i>Théories einsteiniennes</i> [Einsteinian Theories]. Art. in “Revue Thomiste” [Thomistic Review], year 1921, pp. 431–42.",
+       "pg": "62",
+       "k": "fn"
       },
       {
-       "k": "p",
-       "es": "Luego resultará que los relojes del sistema K ′ marcharán más lentamente que los del sistema K, si K ′ se considera moviéndose, y marcharán más de prisa que los del propio sistema K, si K ′ se considera inmóvil. De donde viene a inferirse que los relojes de un sistema se atrasarán o adelantarán según el capricho del observador, variable cada momento. Más todavía: es posible que en el sistema K ′ haya más de un observador, por ejemplo, en un vagón de tren que se mueve. Entonces, puede un observador considerar como inmóvil el sistema K y móvil el K ′ , y otro, viceversa, móvil el K e inmóvil el K ′ . En cuyo caso, los relojes de K ′ , el del observador O1 y el del observador O2 , adelantarían y atrasarían al mismo tiempo, lo cual implica verdadera contradicción. Luego no puede admitirse un principio relativista, que da una contradicción lógica por fruto.",
-       "pg": "87",
-       "en": "Then it will turn out that the clocks of system K' will run more slowly than those of system K, if K' is considered in motion, and they will run faster than those of the very system K, if K' is considered at rest. Whence it is inferred that the clocks mark the same hours, minutes and seconds, and that the supposed contraction is a phantom born of the mathematical formalism but without physical reality. This objection misunderstands the theory: the slowing of moving clocks is not a phantom but a real, measurable effect, confirmed experimentally by the behaviour of unstable particles whose lifetime increases when they travel at high speed."
+       "es": "Cuarto: El tiempo local es una falsedad, fuente de otras muchas.",
+       "en": "Fourth: Local Time Is a Falsehood, Source of Many Others.",
+       "pg": "62",
+       "k": "sh"
       },
       {
-       "k": "sh",
-       "es": "Séptimo: La contradicción de dos observadores que dicen los dos verdad, hace rechazar la teoría Pero no sólo son los relojes los que se contradicen, señalando las horas, minutos y segundos; son también los hombres. En efecto: si se admite la teoría relativista, resultaría el absurdo de que dos observadores podrán decir cosas contradictorias respecto de un mismo fenómeno, y tener ambos razón. Para verlo, supongamos a un observador en reposo y a otro en movimiento. El que está en reposo me dice que los fenómenos A y B son simultáneos, porque los ve realizar en el mismo instante de tiempo, o porque se ha persuadido, mediante el cálculo, teniendo en cuenta el tiempo empleado por la luz en recorrer el espacio que los separa, de que efectivamente se han verificado en el mismo día, a la misma hora y minuto y segundo. Pero el observador en movimiento deduce por sus cálculos o por su inspección que tales fenómenos no son simultáneos, sino que hay tal diferencia entre los tiempos en que se verificaron los dos. Éste no se equivoca, ni el primero tampoco, porque afirma Einstein que «dos acontecimientos simultáneos para un observador en movimiento, no lo son para un observador en reposo». Luego el sistema relativista es revolucionario, una mezcla absurda de Talmud y de Escolasticismo26 .",
-       "pg": "87",
-       "en": "Seventh: The contradiction of two observers who both speak the truth makes the theory rejectable. But it is not only the clocks that contradict each other, marking the hours, minutes and seconds; it is also the men. Indeed: if the relativistic theory is admitted, the absurdity would result that two observers could say contradictory things about one and the same phenomenon, and both be right. To see this, let us suppose an observer at rest and another in motion. The one at rest tells me that phenomena A and B are simultaneous, because he sees them occur at the same instant of time, or because he has convinced himself, by calculation, taking into account the time employed by light in traversing the space that separates them, that they have indeed occurred on the same day, at the same hour and minute and second. But the observer in motion deduces by his calculations or by his inspection that such phenomena are not simultaneous, but that there is a certain difference between the times at which the two occurred. The latter is not mistaken, nor is the former, because Einstein affirms that ‘two events simultaneous for an observer in motion are not so for an observer at rest.’ Therefore the relativistic system is revolutionary, an absurd mixture of Talmud and Scholasticism<sup>26</sup>."
+       "es": "Lo que llaman el <i>tiempo local</i> de Lorentz y aparece como un gran descubrimiento, «se reduce a una gran vulgaridad o una insigne falsedad. En realidad, el tiempo, si es local, es de todos los lugares; de tal manera tiene cada lugar el suyo, que éste mismo es de la universalidad de cuantos fenómenos se verifican en las cosas movibles, de las que se dice que son temporales o sujetas al tiempo». Cierto que en un mismo instante, los lugares distantes tienen horas diferentes marcadas en sus relojes, pero la diferencia de esos tiempos locales no impide la simultaneidad objetiva de los mismos fenómenos; así, al mismo tiempo pueden ver un eclipse los habitantes de una localidad y los de otras regiones más apartadas en el globo.",
+       "en": "What they call Lorentz’s <i>local time</i>, which appears as a great discovery, “reduces itself to a great platitude or a signal falsehood. In reality, time, if it is local, belongs to all places; each place has its own in such a manner that this very time belongs to the universality of all phenomena that occur in movable things, which are said to be temporal or subject to time.” It is true that at one and the same instant distant places have different hours marked on their clocks, yet the difference of those local times does not impede the objective simultaneity of the same phenomena; thus, at the same time the inhabitants of one locality and those of other more distant regions of the globe can see an eclipse.",
+       "pg": "62",
+       "k": "p"
       },
       {
-       "k": "sh",
-       "es": "Octavo: La oposición a fondo del Profesor Santiago Maritain Posteriormente a la publicación de este Capítulo, en las áureas páginas del Divus Thomas, de Piacenza (Italia), llegó a mis manos el célebre libro 26 Menciona en globo estas dos dificultades Thirring (H.), en su obra L’idée de la",
-       "pg": "87",
-       "en": "Eighth: The full-scale opposition of Professor Jacques Maritain. Subsequently to the publication of this Chapter, in the golden pages of the Divus Thomas, of Piacenza (Italy), there came to my hands the famous book 26 He mentions in globo these two difficulties"
+       "es": "«Nada diremos de los despropósitos inverosímiles que se han escrito con motivo de la supuesta relatividad del tiempo y del tiempo <i>puramente local</i>, llegándose a suponer al tiempo (sic) a manera de fenómeno reversible o variable en su duración intrínseca con los diferentes modos extraterrestres»<sup>20</sup>.",
+       "en": "“We shall say nothing of the implausible absurdities that have been written on the occasion of the supposed relativity of time and of <i>purely local</i> time, going so far as to suppose time (<i>sic</i>) to be a kind of reversible phenomenon or one variable in its intrinsic duration with the different extraterrestrial modes”<sup>20</sup>.",
+       "pg": "62",
+       "k": "p"
       },
       {
-       "k": "fn",
-       "es": "Théorie de la Relativité (trad. Solovine), París, 1923, P. I, ch. VII.",
-       "pg": "88",
-       "en": "Theory of Relativity (trans. Solovine), Paris, 1923, Part I, ch. VII."
+       "es": "20 P. de Medio, O. P.: <i>Relatividad y Energía, Espacio y Tiempo</i>. Oviedo, 1923, pág. 32, etc.",
+       "en": "20 Fr. de Medio, O. P.: <i>Relatividad y Energía, Espacio y Tiempo</i> [Relativity and Energy, Space and Time]. Oviedo, 1923, p. 32, etc.",
+       "pg": "62",
+       "k": "fn"
       },
       {
-       "k": "p",
-       "es": "del Profesor Maritain, titulado Reflexiones sobre la Inteligencia, en cuyas páginas caldeadas vi reflejada vivamente la orientación antirrelativista del sabio doctor, que anteriormente dejo retratada. El insigne filósofo tomista, cuando habla de Einstein, le tira a matar, como vulgarmente se dice. Fundándose en una frase ingenua y clara, dentro del sistema tomista, del Profesor Einstein, también cree que «su manera de pensar está dominada enteramente, si no por el sistema kantiano, al menos por los principios espirituales y las grandes concepciones del idealismo trascendental»27 . No quiere Maritain detenerse a discutir la teoría físico-matemática de Einstein, dejando a los especialistas la tarea de ponderarla. Lo que desea es destruir la maravillosa presunción con que los sabios (Einstein, en especial) se arrogan el derecho de revisar las nociones comunes de espacio, tiempo, simultaneidad, «cuya elucidación pertenece a una ciencia superior que traspasa por completo su competencia», cual es la filosofía (pág. 208). Einstein exige una definición de la simultaneidad que le dé la posibilidad de decidir experimentalmente si dos fenómenos son o no son simultáneos; esto es, en realidad una definición de la simultaneidad que no sea otra cosa que un método de medida para comprobar la simultaneidad. Apela para ello al ejemplo de los relámpagos o a la observación simultánea de los puntos A y B en el famoso tren. Pero, si bien se mira, replica Maritain, se verá que sólo pretende Einstein definir la relatividad a distancia, la simultaneidad de dos sucesos que se verifican en lugares distintos, dando por conocida la simultaneidad en el mismo lugar; y así demuestra que ya tiene en el espíritu la idea de simultaneidad (qu’il a dans l’esprit un concept de simultanéité, p. 210), y solamente desea un método de medida, un criterio experimental de la simultaneidad. Pero una vez que se halló este método, se declara que constituye la misma definición de la simultaneidad. . . «y se sustituye brutalmente por esta definición, hecha intangible, la noción del sentido común, que ella supone». No se puede tolerar semejante audacia, y por consiguiente debe rechazarse la simultaneidad del filósofo israelita. Así habla Maritain. El Rdmo. P. Gredt, O. S. B., no es tan categórico en sus afirmaciones ni tan cruel en sus ataques, como si la sangre sajona le apagase el fuego de la oposición. Siguiendo la exposición del tiempo local dada por Thirring, vindica el fundamento real de las relaciones de medida del tiempo, y señala el cuándo, el τὸ πότε de Aristóteles, como fundamento extrínseco y real de dichas mediciones. Este cuándo tiene un valor absoluto, o sea universal, y por lo tanto, se dan también relaciones de medida temporal que tienen carácter absoluto, o sea general28 . Ambos 27 Maritain, Réflexions sur l’Intelligence et sur sa vie propre. Deux. édit. París, sin",
-       "pg": "88",
-       "en": "of Professor Maritain, entitled <i>Reflections on the Intelligence</i>, in whose heated pages I saw vividly reflected the anti-relativist orientation of the learned doctor, which I have already portrayed above. The distinguished Thomistic philosopher, when he speaks of Einstein, goes for the kill, as the saying goes. Basing himself on an ingenuous and clear phrase, within the Thomistic system, of Professor Einstein, he too believes that 'his way of thinking is dominated entirely, if not by the Kantian system, at least by the spiritual principles and the great conceptions of transcendental idealism'<sup class=\"fn\">27</sup>. Maritain does not wish to stop and discuss the physico-mathematical theory of Einstein, leaving to the specialists the task of weighing it. What he wishes is to destroy the marvelous presumption with which the learned (Einstein, in particular) arrogate to themselves the right to revise the common notions of space, time, simultaneity, 'whose elucidation belongs to a higher science that completely transcends their competence,' namely, philosophy (p. 208). Einstein demands a definition of simultaneity that gives him the possibility of deciding experimentally whether two phenomena are or are not simultaneous; that is, in reality a definition of simultaneity that is nothing other than a method of measurement for verifying simultaneity. He appeals for this to the example of the lightning flashes or to the simultaneous observation of points A and B on the famous train. But, if one looks carefully, replies Maritain, one will see that Einstein only claims to define distant relativity, the simultaneity of two events that occur in different places, taking as known the simultaneity at the same place; and thus he demonstrates that he already has in his mind the idea of simultaneity (<i>qu'il a dans l'esprit un concept de simultanéité</i>, p. 210), and only desires a method of measurement, an experimental criterion of simultaneity. But once this method was found, it is declared that it constitutes the very definition of simultaneity… 'and the notion of common sense, which it presupposes, is brutally replaced by this definition, now made intangible.' Such audacity cannot be tolerated, and consequently the simultaneity of the Israelite philosopher must be rejected. Thus speaks Maritain. The Most Reverend Fr. Gredt, O.S.B., is not so categorical in his affirmations nor so cruel in his attacks, as if Saxon blood tempered in him the fire of opposition. Following the exposition of local time given by Thirring, he vindicates the real foundation of the relations of measurement of time, and points to the 'when,' the τὸ πότε of Aristotle, as the extrinsic and real foundation of such measurements. This 'when' has an absolute value, that is, a universal one, and therefore there also exist relations of temporal measurement that have an absolute, that is, general character<sup class=\"fn\">28</sup>. Both"
+       "es": "Concluyamos, pues, que tiene razón el P. Ubach cuando dice que el tiempo local de Lorentz, para el que postuló Einstein la objetividad, eso que llamamos tiempo y que se cree diferentemente realizado en lugares diversos, es una concepción completamente inexacta<sup>21</sup>.",
+       "en": "Let us conclude, then, that Fr. Ubach is right when he says that Lorentz’s local time, for which Einstein postulated objectivity—that which we call time and which is believed to be differently realized in diverse places—is a completely inexact conception<sup>21</sup>.",
+       "pg": "62",
+       "k": "p"
       },
       {
-       "k": "p",
-       "es": "año.—Ch. VII, p. 203. 28«Attamen hae relationes rationis fundamentum habent reale in rebus. Hoc funda",
-       "pg": "88",
-       "en": "year.—Ch. VII, p. 203. 28 'And yet these relations of reason have a real foundation in things. This founda-"
+       "es": "21 P. Ubach, <i>La Teoría de la Relatividad en la Física moderna</i>, 1920, p. 21.",
+       "en": "21 Fr. Ubach, <i>La Teoría de la Relatividad en la Física moderna</i> [The Theory of Relativity in Modern Physics], 1920, p. 21.",
+       "pg": "62",
+       "k": "fn"
       },
       {
-       "k": "p",
-       "es": "absolutos torpedean el relativismo de Einstein, aplicado al concepto de tiempo.",
-       "pg": "89",
-       "en": "the absolute values torpedo Einstein's relativism as applied to the concept of time."
+       "es": "Quinto: El intervalo de universo de Minkowski ahoga la noción de tiempo.",
+       "en": "Fifth: Minkowski’s Interval of Universe Drowns the Notion of Time.",
+       "pg": "62",
+       "k": "sh"
       },
       {
-       "k": "h",
-       "es": "* *       *",
-       "pg": "89",
-       "en": "* *       *"
+       "es": "Aceptada por el Relativismo la noción de Minkowski, sólo tiene realidad <i>el intervalo de Universo</i>, el espacio-tiempo <i>cronotópico</i>, como acertadamente lo llamó Gioberti<sup>22</sup>. Se difumina el tiempo, se desvanece, se va. A diferencia de lo que sucedía en el sistema clásico, donde se refleja el sentir de la propia conciencia que distingue perfectamente el <i>tiempo</i> y el <i>espacio</i>, no son dos <i>multiplicidades distintas e independientes</i>, sino una sola multiplicidad de cuatro dimensiones, siendo así que «es imposible la homogeneización verdad del tiempo y del espacio»<sup>23</sup>. Debemos rechazar como falsa la afirmación de Minkowski «las nociones de espacio y de tiempo se desvanecen como sombras; sólo la unión de los dos conceptos puede tender a la individualidad»<sup>24</sup>.",
+       "en": "Once Minkowski’s notion is accepted by Relativism, only <i>the interval of Universe</i> has reality—the <i>chronotopic</i> space-time, as Gioberti aptly called it.<sup>22</sup> Time grows dim, vanishes, departs. Unlike what happened in the classical system, wherein is reflected the testimony of our own consciousness distinguishing <i>time</i> and <i>space</i> perfectly, they are not two <i>distinct and independent multiplicities</i>, but a single four-dimensional multiplicity, whereas “the true homogenization of time and space is impossible”<sup>23</sup>. We must reject as false Minkowski’s assertion, “the notions of space and of time vanish like shadows; only the union of the two concepts can tend toward individuality”<sup>24</sup>.",
+       "pg": "62",
+       "k": "p"
       },
       {
-       "k": "p",
-       "es": "Creemos haber expuesto con toda lealtad las objeciones que se presentan por uno y otro lado contra las doctrinas relativistas. Algunas vienen del campo científico, pero con vestido filosófico; otras proceden del alcázar de la Filosofía, y llegan alarmadas como si el alcázar amenazara desplomarse, corroídos los cimientos metafísicos de tiempo y de simultaneidad, de espacio y de infinito, de absoluto y de relativo, de efecto y de causa. . . ¿Pero es de veras que existe esa perenne tradición de conceptos metafísicos acerca del tiempo y de la simultaneidad? ¿Argüímos en nombre de principios legítimos tomistas o más bien influenciados por ciertas inyecciones newtonianas? ¿Hay, en realidad, esa formidable oposición de ideas? Justo será que despacio lo veamos, concediendo primero la palabra al Dr. Einstein.",
-       "pg": "90",
-       "en": "We believe we have expounded with all loyalty the objections that are presented from one side and the other against the relativistic doctrines. Some come from the scientific field, but dressed in philosophical garb; others proceed from the alcazar of Philosophy, and arrive alarmed to the fortress of Science. We have tried to present them all with fairness, letting the opponents speak in their own words wherever possible. Now it is time to examine the relativistic doctrines themselves, to see what Einstein actually teaches about time, and then to compare his teachings with those of St. Thomas."
+       "es": "22 Vid. Marcolongo: <i>Relalività</i> [<i>sic</i>; prob. <i>Relatività</i>] <i>ristretta</i>. II parte.",
+       "en": "22 See Marcolongo: <i>Relalività</i> [<i>sic</i>; prob. <i>Relatività</i>] <i>ristretta</i> [Special Relativity]. Part II.",
+       "pg": "62",
+       "k": "fn"
+      },
+      {
+       "es": "23 P. Ibeas, O. S. A.: <i>Las teorías de la Relatividad de Einstein</i>. Madrid, págs. 95-97.",
+       "en": "23 Fr. Ibeas, O. S. A.: <i>Las teorías de la Relatividad de Einstein</i> [Einstein’s Theories of Relativity]. Madrid, pp. 95–97.",
+       "pg": "63",
+       "k": "fn"
+      },
+      {
+       "es": "24 Ya veremos que no es así la frase de Minkowski, pero así la cita el P. Ibeas, <i>ob. cit.</i>, ibidem.",
+       "en": "24 We shall see presently that Minkowski’s phrase is not thus, yet thus does Fr. Ibeas cite it, <i>op. cit.</i>, ibidem.",
+       "pg": "63",
+       "k": "fn"
+      },
+      {
+       "es": "Tendiendo a la individualidad dicha unión, el tiempo se ahoga bajo las dimensiones espaciales, convertido en una de ellas y formando con ellas un Universo ilusorio tetradimensional. ¿Dónde se pone esa cuarta dimensión? ¿Con qué <i>metro</i> puedo medir los <i>tiempos</i>?",
+       "en": "As this union tends toward individuality, time is drowned beneath the spatial dimensions, converted into one of them and forming with them an illusory four-dimensional Universe. Where is that fourth dimension placed? With what <i>meter-stick</i> can I measure <i>times</i>?",
+       "pg": "63",
+       "k": "p"
+      },
+      {
+       "es": "Francamente: por muy fecunda que sea, según los analistas, la teoría del Universo de cuatro dimensiones, es difícil, es imposible dejar de oir la voz de la conciencia que protesta y dice: «en el fondo de tu inteligencia, bien sabes que una cuarta dimensión es un desatino»<sup>25</sup>.",
+       "en": "Frankly: however fruitful the theory of the four-dimensional Universe may be according to the analysts, it is difficult—it is impossible—to cease hearing the voice of consciousness protesting and saying: “in the depths of your intelligence, you well know that a fourth dimension is an absurdity”<sup>25</sup>.",
+       "pg": "63",
+       "k": "p"
+      },
+      {
+       "es": "25 Esta última frase es de Eddington, en su libro precioso <i>Espacio, Tiempo y Gravitación</i> (trad. Plans y Freire), p. 85, Calpe, 1922.—Aduce estas palabras encerrando una dificultad que después resuelve. Nosotros las ponemos como contera, a propósito del razonamiento oposicionista.",
+       "en": "25 This last phrase is from Eddington, in his splendid book <i>Espacio, Tiempo y Gravitación</i> [Space, Time and Gravitation] (trans. Plans y Freire), p. 85, Calpe, 1922.—He adduces these words as framing a difficulty which he afterward resolves. We set them down as a finishing touch, apropos of the oppositionist reasoning.",
+       "pg": "63",
+       "k": "fn"
+      },
+      {
+       "es": "Sexto: La contradicción de los relojes es fruto de la relatividad",
+       "en": "Sixth: The Contradiction of the Clocks Is the Fruit of Relativity",
+       "pg": "63",
+       "k": "sh"
+      },
+      {
+       "es": "Uno de los axiomas de la teoría de la relatividad acerca del tiempo, es que los relojes en movimiento señalan con más lentitud las horas y los minutos: en general, el tiempo. Si el sistema <i>K’</i> se mueve con movimiento rectilíneo y uniforme con respecto al <i>K</i>, los relojes que puede haber en el primero marchan más lentamente que los relojes del segundo sistema, relativamente inmóvil.",
+       "en": "One of the axioms of the theory of relativity concerning time is that clocks in motion mark hours and minutes more slowly—in general, time. If system <i>K’</i> moves with rectilinear and uniform motion with respect to <i>K</i>, the clocks that may be in the former run more slowly than the clocks of the second, relatively motionless system.",
+       "pg": "63",
+       "k": "p"
+      },
+      {
+       "es": "Ahora bien: un observador del sistema <i>K’</i> puede considerar con igual derecho su sistema inmóvil, y moviéndose el sistema <i>K</i>, con referencia a él, que éste inmóvil y moviéndose el <i>K’</i> consideración para la cual se siente autorizado por la teoría de la relatividad.",
+       "en": "Now then: an observer in system <i>K’</i> may with equal right consider his own system motionless, and system <i>K</i> moving with reference to it, or the latter motionless and <i>K’</i> moving: a consideration for which he feels authorized by the theory of relativity.",
+       "pg": "63",
+       "k": "p"
+      },
+      {
+       "es": "Luego resultará que los relojes del sistema <i>K’</i> marcharán más lentamente que los del sistema <i>K</i>, si <i>K’</i> se considera moviéndose, y marcharán más de prisa que los del propio sistema <i>K</i>, si <i>K’</i> se considera inmóvil.",
+       "en": "Therefore it will turn out that the clocks of system <i>K’</i> will run more slowly than those of system <i>K</i> if <i>K’</i> is considered as moving, and will run faster than those of system <i>K</i> itself if <i>K’</i> is considered as motionless.",
+       "pg": "63",
+       "k": "p"
+      },
+      {
+       "es": "De donde viene a inferirse que los relojes de un sistema se atrasarán o adelantarán según el capricho del observador, variable cada momento. Más todavía: es posible que en el sistema <i>K’</i> haya más de un observador, por ejemplo, en un vagón de tren que se mueve. Entonces, puede un observador considerar como inmóvil el sistema <i>K</i> y móvil el <i>K’</i>, y otro, viceversa, móvil el <i>K</i> e inmóvil el <i>K’</i>. En cuyo caso, los relojes de <i>K’</i>, el del observador <i>O</i><sub>1</sub> y el del observador <i>O</i><sub>2</sub>, adelantarían y atrasarían al mismo tiempo, lo cual implica verdadera contradicción. Luego no puede admitirse un principio relativista, que da una contradicción lógica por fruto.",
+       "en": "Whence it comes to be inferred that the clocks of a system will run slow or fast according to the observer’s whim, variable at every moment. Still more: it is possible that in system <i>K’</i> there be more than one observer, for example in a moving railway carriage. Then one observer may consider system <i>K</i> as motionless and <i>K’</i> as moving, and another, vice versa, <i>K</i> as moving and <i>K’</i> as motionless. In which case the clocks of <i>K’</i>—that of observer <i>O</i><sub>1</sub> and that of observer <i>O</i><sub>2</sub>—would run fast and slow at the same time, which implies a genuine contradiction. Therefore a relativistic principle that yields a logical contradiction as its fruit cannot be admitted.",
+       "pg": "63",
+       "k": "p"
+      },
+      {
+       "es": "Séptimo: La contradicción de dos observadores que dicen los dos verdad, hace rechazar la teoría",
+       "en": "Seventh: The Contradiction of Two Observers Who Both Speak the Truth Causes the Theory to Be Rejected",
+       "pg": "64",
+       "k": "sh"
+      },
+      {
+       "es": "Pero no sólo son los relojes los que se contradicen, señalando las horas, minutos y segundos; son también los hombres. En efecto: si se admite la teoría relativista, resultaría el absurdo de que dos observadores podrán decir cosas contradictorias respecto de un mismo fenómeno, y tener ambos razón.",
+       "en": "Yet it is not only clocks that contradict one another in marking the hours, minutes, and seconds; it is also men. Indeed: if the relativistic theory is admitted, the absurdity would result that two observers could say contradictory things regarding one and the same phenomenon, and both be right.",
+       "pg": "64",
+       "k": "p"
+      },
+      {
+       "es": "Para verlo, supongamos a un observador en reposo y a otro en movimiento. El que está en reposo me dice que los fenómenos <i>A</i> y <i>B</i> son simultáneos, porque los ve realizar en el mismo instante de tiempo, o porque se ha persuadido, mediante el cálculo, teniendo en cuenta el tiempo empleado por la luz en recorrer el espacio que los separa, de que efectivamente se han verificado en el mismo día, a la misma hora y minuto y segundo. Pero el observador en movimiento deduce por sus cálculos o por su inspección que tales fenómenos no son simultáneos, sino que hay tal diferencia τ entre los tiempos en que se verificaron los dos. Éste no se equivoca, ni el primero tampoco, porque afirma Einstein que dos «acontecimientos simultáneos para un observador en movimiento, no lo son para un observador en reposo». Luego el sistema relativista es revolucionario, una mezcla absurda de Talmud y de Escolasticismo<sup>26</sup>.",
+       "en": "To see this, let us suppose one observer at rest and another in motion. The one at rest tells me that phenomena <i>A</i> and <i>B</i> are simultaneous, because he sees them occur at the same instant of time, or because he has persuaded himself by calculation, taking into account the time taken by light to traverse the space separating them, that they indeed took place on the same day, at the same hour and minute and second. Yet the observer in motion deduces by his calculations or by his inspection that such phenomena are not simultaneous, but rather that there is a certain difference τ between the times at which the two occurred. The latter is not mistaken, nor is the former either, because Einstein affirms that two “events simultaneous for an observer in motion are not so for an observer at rest.” Therefore the relativistic system is revolutionary, an absurd mixture of Talmud and Scholasticism<sup>26</sup>.",
+       "pg": "64",
+       "k": "p"
+      },
+      {
+       "es": "26 Menciona en globo estas dos dificultades Thirring (H.), en su obra <i>L’idée de la Théorie de la Relativité</i> (trad. <i>Solovine</i>), Paris 1923, P. I., ch. VII.",
+       "en": "26 H. Thirring mentions these two difficulties together in his work <i>L’idée de la Théorie de la Relativité</i> [The Idea of the Theory of Relativity] (trans. <i>Solovine</i>), Paris 1923, Part I, ch. VII.",
+       "pg": "64",
+       "k": "fn"
+      },
+      {
+       "es": "Octavo: La oposición a fondo del Profesor Santiago Maritain",
+       "en": "Eighth: The Thoroughgoing Opposition of Professor Jacques Maritain",
+       "pg": "64",
+       "k": "sh"
+      },
+      {
+       "es": "Posteriormente a la publicación de este Capítulo, en las áureas páginas del <i>Divus Thomas</i>, de Piacenza (Italia), llegó a mis manos el célebre libro del Profesor Maritain, titulado <i>Reflexiones sobre la Inteligencia</i>, en cuyas páginas caldeadas vi reflejada vivamente la orientación antirrelativista del sabio doctor, que anteriormente dejo retratada.",
+       "en": "Subsequently to the publication of this Chapter in the golden pages of <i>Divus Thomas</i> of Piacenza (Italy), there came into my hands the celebrated book of Professor Maritain entitled <i>Reflexiones sobre la Inteligencia</i> [Reflections on the Intelligence], in whose impassioned pages I saw vividly reflected the anti-relativistic orientation of the learned doctor that I have portrayed above.",
+       "pg": "64",
+       "k": "p"
+      },
+      {
+       "es": "El insigne filósofo tomista, cuando habla de Einstein, le tira a matar, como vulgarmente se dice. Fundándose en una frase ingenua y clara, dentro del sistema tomista, del Profesor Einstein, también cree que «su manera de pensar está dominada enteramente, si no por el sistema kantiano, al menos por los principios espirituales y las grandes concepciones del idealismo trascendental»<sup>27</sup>.",
+       "en": "The distinguished Thomist philosopher, when he speaks of Einstein, aims to kill, as the common saying goes. Grounding himself on an ingenuous and clear phrase of Professor Einstein, within the Thomistic system, he too believes that “his way of thinking is dominated entirely, if not by the Kantian system, at least by the spiritual principles and the grand conceptions of transcendental idealism”<sup>27</sup>.",
+       "pg": "64",
+       "k": "p"
+      },
+      {
+       "es": "27 Maritain, <i>Reflexions</i> [<i>sic</i>; prob. <i>Réflexions</i>] <i>sur l’Intelligence et sur sa vie propre</i>. Deux. édit. Paris, sin año.—Ch. VII, p. 203.",
+       "en": "27 Maritain, <i>Reflexions</i> [<i>sic</i>; prob. <i>Réflexions</i>] <i>sur l’Intelligence et sur sa vie propre</i> [Reflections on the Intelligence and on Its Proper Life]. 2nd ed. Paris, no date.—Ch. VII, p. 203.",
+       "pg": "64",
+       "k": "fn"
+      },
+      {
+       "es": "No quiere Maritain detenerse a discutir la teoría físico-matemática de Einstein, dejando a los especialistas la tarea de ponderarla. Lo que desea es destruir la <i>maravillosa presunción</i> con que los sabios (Einstein, en especial) se arrogan el derecho de revisar las nociones comunes de espacio, tiempo, simultaneidad, «cuya elucidación pertenece a una ciencia superior que traspasa por completo su competencia», cual es la filosofía (pág. 208).",
+       "en": "Maritain does not wish to pause to discuss Einstein’s physico-mathematical theory, leaving to the specialists the task of weighing it. What he desires is to destroy the <i>marvelous presumption</i> with which the savants (Einstein in particular) arrogate to themselves the right to revise the common notions of space, time, and simultaneity, “whose elucidation belongs to a higher science that completely transcends their competence,” namely philosophy (p. 208).",
+       "pg": "65",
+       "k": "p"
+      },
+      {
+       "es": "Einstein exige una definición de la simultaneidad que le dé la posibilidad de decidir experimentalmente si dos fenómenos son o no son simultáneos; esto es, en realidad una definición de la simultaneidad que no sea otra cosa <i>que un método de medida para comprobar la simultaneidad</i>. Apela para ello al ejemplo de los relámpagos o a la observación simultánea de los puntos A y B en el famoso tren.",
+       "en": "Einstein demands a definition of simultaneity that will give him the possibility of deciding experimentally whether or not two phenomena are simultaneous; that is, in reality a definition of simultaneity that is nothing other <i>than a method of measurement for verifying simultaneity</i>. He appeals for this to the example of the lightning flashes or to the simultaneous observation of points A and B on the famous train.",
+       "pg": "65",
+       "k": "p"
+      },
+      {
+       "es": "Pero, si bien se mira, replica Maritain, se verá que sólo pretende Einstein definir la relatividad a distancia, la simultaneidad de dos sucesos que se verifican en lugares distintos, dando por conocida la simultaneidad en el mismo lugar; y así demuestra que ya tiene en el espíritu la <i>idea</i> de simultaneidad (qu’il a dans l’esprit un <i>concept de simultanéité</i>, p. 210), y solamente desea un método de medida, un <i>criterio experimental</i> de la simultaneidad. Pero una vez que se halló este método, se declara que constituye la <i>misma definición</i> de la simultaneidad... «y se sustituye brutalmente por esta <i>definición</i>, hecha intangible, la noción del sentido común, que ella supone».",
+       "en": "Yet, if one looks closely, replies Maritain, one will see that Einstein only aims to define relativity at a distance—the simultaneity of two events occurring in different places—taking simultaneity at the same place as already known; and thus he demonstrates that he already has in mind the <i>idea</i> of simultaneity (qu’il a dans l’esprit un <i>concept de simultanéité</i>, p. 210), and desires only a method of measurement, an <i>experimental criterion</i> of simultaneity. Yet once this method has been found, it is declared to constitute the <i>very definition</i> of simultaneity... “and the notion of common sense which it presupposes is brutally replaced by this <i>definition</i>, rendered intangible.”",
+       "pg": "65",
+       "k": "p"
+      },
+      {
+       "es": "No se puede tolerar semejante audacia, y por consiguiente debe rechazarse la simultaneidad del filósofo israelita.",
+       "en": "Such audacity cannot be tolerated, and consequently the simultaneity of the Israelite philosopher must be rejected.",
+       "pg": "65",
+       "k": "p"
+      },
+      {
+       "es": "Así habla Maritain. El Rdmo. P. Gredt, O. S. B., no es tan categórico en sus afirmaciones ni tan cruel en sus ataques, como si la sangre sajona le apagase el fuego de la oposición. Siguiendo la exposición del <i>tiempo local</i> dada por Thirring, vindica el fundamento <i>real</i> de las relaciones de medida del <i>tiempo</i>, y señala el <i>cuándo</i>, el τὸ πότε de Aristóteles, como fundamento extrínseco y real de dichas mediciones. Este <i>cuándo</i> tiene un valor <i>absoluto</i>, o sea universal, y por lo tanto, se dan también relaciones de medida temporal que tienen carácter <i>absoluto</i>, o sea general<sup>28</sup>. Ambos <i>absolutos</i> torpedean el relativismo de Einstein, aplicado al concepto de <i>tiempo</i>.",
+       "en": "Thus speaks Maritain. The Most Reverend Fr. Gredt, O. S. B., is not so categorical in his affirmations nor so harsh in his attacks, as though his Saxon blood dampened the fire of opposition. Following the exposition of <i>local time</i> given by Thirring, he vindicates the <i>real</i> foundation of the relations of measurement of <i>time</i>, and points to the <i>when</i>, the τὸ πότε of Aristotle, as the extrinsic and real foundation of such measurements. This <i>when</i> has an <i>absolute</i>, that is, universal value, and therefore there also exist relations of temporal measurement that possess an <i>absolute</i>, that is, general character<sup>28</sup>. Both <i>absolutes</i> torpedo Einstein’s relativism as applied to the concept of <i>time</i>.",
+       "pg": "65",
+       "k": "p"
+      },
+      {
+       "es": "28 Attamen hae relationes rationis fundamentum habent reale in rebus. Hoc fundamentum, est «quando» (τὸ πότε) [Sr. [<i>sic</i>; prob. Cfr.] Aristot. <i>Categ.</i>, 4; I-b, 25 [<i>sic</i>; prob. 1b, 25].—S. Thomas., <i>In Phys.</i>, l. 3, lect. 5]... Datur independenter a consideratione mentis creatae in rebus ipsis motis et mobilibus «quando» absolutum i. e. universaliter valens. Et consequenter dantur relationes mensurae temporis quae generaliter (absolute) valent etiam si nulla mens creata eas cogitat. Fundamendaliter [<i>sic</i>; prob. Fundamentaliter], radicaliter continentur in fundamento suo. Et si a nulla mente creata cogitarentur, saltem a mente absoluta cognoscuntur...» P. Gredt, O. S. B.: <i>Teoria</i> [<i>sic</i>; prob. <i>Theoria</i>] <i>relativitatis Einstciniana</i> [<i>sic</i>; prob. <i>Einsteiniana</i>] <i>philosoplice</i> [<i>sic</i>; prob. <i>philosophice</i>] <i>excussa secundum principia aristotelico-thomistica</i>. Com. Cong. Thom. Romae, 1925, p. 113-114.",
+       "en": "28 Attamen hae relationes rationis fundamentum habent reale in rebus. Hoc fundamentum, est “quando” (τὸ πότε) [Sr. [<i>sic</i>; prob. Cfr.] Aristot. <i>Categ.</i>, 4; I-b, 25 [<i>sic</i>; prob. 1b, 25].—S. Thomas., <i>In Phys.</i>, l. 3, lect. 5]... Datur independenter a consideratione mentis creatae in rebus ipsis motis et mobilibus “quando” absolutum i. e. universaliter valens. Et consequenter dantur relationes mensurae temporis quae generaliter (absolute) valent etiam si nulla mens creata eas cogitat. Fundamendaliter [<i>sic</i>; prob. Fundamentaliter], radicaliter continentur in fundamento suo. Et si a nulla mente creata cogitarentur, saltem a mente absoluta cognoscuntur...” Fr. Gredt, O. S. B.: <i>Teoria</i> [<i>sic</i>; prob. <i>Theoria</i>] <i>relativitatis Einstciniana</i> [<i>sic</i>; prob. <i>Einsteiniana</i>] <i>philosoplice</i> [<i>sic</i>; prob. <i>philosophice</i>] <i>excussa secundum principia aristotelico-thomistica</i> [The Einsteinian Theory of Relativity Philosophically Examined According to Aristotelian-Thomistic Principles]. Com. Cong. Thom. Romae, 1925, pp. 113–114.",
+       "pg": "65",
+       "k": "fn"
+      },
+      {
+       "es": "* * *",
+       "en": "* * *",
+       "pg": "65",
+       "k": "h"
+      },
+      {
+       "es": "Creemos haber expuesto con toda lealtad las objeciones que se presentan por uno y otro lado contra las doctrinas relativistas. Algunas vienen del campo científico, pero con vestido filosófico; otras proceden del alcázar de la Filosofía, y llegan alarmadas como si el alcázar amenazara desplomarse, corroídos los cimientos metafísicos de <i>tiempo</i> y de <i>simultaneidad</i>, de <i>espacio</i> y de <i>infinito</i>, de <i>absoluto</i> y de <i>relativo</i>, de <i>efecto</i> y de <i>causa</i>...",
+       "en": "We believe we have set forth with complete fairness the objections that are raised from one side and the other against the relativistic doctrines. Some come from the scientific field, yet clad in philosophical garb; others proceed from the citadel of Philosophy, and arrive alarmed as though the citadel were threatening to collapse, the metaphysical foundations of <i>time</i> and <i>simultaneity</i>, of <i>space</i> and <i>the infinite</i>, of <i>the absolute</i> and <i>the relative</i>, of <i>effect</i> and <i>cause</i> having been corroded...",
+       "pg": "65",
+       "k": "p"
+      },
+      {
+       "es": "¿Pero es de veras que existe esa perenne tradición de conceptos metafísicos acerca del tiempo y de la simultaneidad? ¿Argüímos en nombre de principios legítimos tomistas o más bien influenciados por ciertas inyecciones newtonianas? ¿Hay, en realidad, esa formidable oposición de ideas?",
+       "en": "Yet does that perennial tradition of metaphysical concepts concerning time and simultaneity truly exist? Do we argue in the name of legitimate Thomistic principles, or rather under the influence of certain Newtonian injections? Is there, in reality, that formidable opposition of ideas?",
+       "pg": "66",
+       "k": "p"
+      },
+      {
+       "es": "Justo será que despacio lo veamos, concediendo primero la palabra al Dr. Einstein.",
+       "en": "It will be right that we examine it unhurriedly, granting the floor first to Dr. Einstein.",
+       "pg": "66",
+       "k": "p"
       }
      ]
     },
@@ -3732,64 +3900,196 @@
      "title": "Conclusiones harmónicas",
      "seq": [
       {
-       "k": "p",
-       "es": "las principales doctrinas, o sea las orientaciones fundamentales de las 131«Sed cum de hoc mundo dicitur non signatur quod sit aliquod tempus ante mundum,",
-       "pg": "150",
-       "en": "the principal doctrines, that is, the fundamental orientations of the 131'Sed cum de hoc mundo dicitur non signatur quod sit aliquod tempus ante mundum,"
+       "es": "Guardando fidelidad en la expresión del pensamiento, vamos a resumir las principales doctrinas, o sea las orientaciones fundamentales de las teorías relativistas y de las enseñanzas del Angélico Doctor. Es una labor delicada y comprometida: porque en los panoramas del espíritu, que son las doctrinas, sucede al revés de lo que pasa en las fotografías de paisajes, que, reducidas, ganan, así como ampliadas se difuminan, se descoyuntan, pierden... Cuando se quiere comprimir una doctrina, a veces se la estruja. Procurando fervientemente la concisión, no resulta el pensamiento bien redondeado, sino quizá confuso e incompleto.",
+       "en": "Keeping fidelity in the expression of thought, we are going to summarize the principal doctrines—that is, the fundamental orientations—of the relativistic theories and of the teachings of the Angelic Doctor. It is a delicate and demanding task: for in those panoramas of the spirit that doctrines are, the opposite occurs of what happens in landscape photographs, which gain when reduced, whereas when enlarged they blur, fall disjointed, and lose quality... When one wishes to compress a doctrine, one sometimes squeezes it too hard. In striving fervently for conciseness, the thought does not turn out well-rounded, but perhaps confused and incomplete.",
+       "pg": "107",
+       "k": "p"
       },
       {
-       "k": "p",
-       "es": "nec aliquis locus extra ipsum: sed significatur quod Deus potuit mensuram loci aut temporis mundi facere majorem. . . Si hoc quidem referatur ad potentiam facientis, manifestum est quod in infinitum ante facere potuit, Dei enim potentia est aeterna. . . Si vero referatur ad ipsum mundum, sic non potuit fieri ut esset semper, supposita catholicae fidei veritate, quae habet mundum quandoque non fuisse. . . Alio modo dicitur infinitum secundum potentiam; et sic potuit Deus in infinitum mundum facere antequam fecerit, quia quantumcumque ante detur eum fecisse, adhuc potuit eum prius facere; et sic non est dare primum instans in quo Deus potuit facere mundum; est autem dare primum instans in quo fecerit, sicut etiam est dare supremum ubi, usquequo Deus mundum fecerit. . . ». Santo Tomás: Quodl. V, q. I, a. 1",
-       "pg": "150",
-       "en": "nec aliquis locus extra ipsum: sed significatur quod Deus potuit mensuram loci aut temporis mundi facere majorem. . . Si hoc quidem referatur ad potentiam facientis, manifestum est quod in infinitum ante facere potuit, Dei enim potentia est aeterna. . . Si vero referatur ad ipsum mundum, sic non potuit fieri ut esset semper, supposita catholicae fidei veritate, quae habet mundum quandoque non fuisse. . . Alio modo dicitur infinitum secundum potentiam; et sic potuit Deus in infinitum mundum facere antequam fecerit, quia quantumcumque ante detur eum fecisse, adhuc potuit eum prius facere; et sic non est dare primum instans in quo Deus potuit facere mundum; est autem dare primum instans in quo fecerit, sicut etiam est dare supremum ubi, usquequo Deus mundum fecerit. . . '. St. Thomas: Quodl. V, q. I, a. 1."
+       "es": "Para nuestro caso, tenemos muy fácil remedio. Basta que nuestro amable y sufrido lector vuelva los ojos atrás y recuerde textos y expresiones y comentarios, que dejamos recogidos y seleccionados en el archivo de las páginas anteriores.",
+       "en": "For our case we have a very easy remedy. It suffices for our kind and patient reader to cast his eyes back and recall the texts, expressions, and commentaries that we have left gathered and selected in the archive of the preceding pages.",
+       "pg": "107",
+       "k": "p"
       },
       {
-       "k": "p",
-       "es": "teorías relativistas y de las enseñanzas del Angélico Doctor. Es una labor delicada y comprometida: porque en los panoramas del espíritu, que son las doctrinas, sucede al revés de lo que pasa en las fotografías de paisajes, que, reducidas, ganan, así como ampliadas se difuminan, se descoyuntan, pierden. . . Cuando se quiere comprimir una doctrina, a veces se la estruja. Procurando fervientemente la concisión, no resulta el pensamiento bien redondeado, sino quizá confuso e incompleto. Para nuestro caso, tenemos muy fácil remedio. Basta que nuestro amable y sufrido lector vuelva los ojos atrás y recuerde textos y expresiones y comentarios, que dejamos recogidos y seleccionados en el archivo de las páginas anteriores. Las principales orientaciones relativistas que al tiempo se refieren, pueden fácilmente reducirse a las siguientes:",
-       "pg": "150",
-       "en": "relativistic theories and the teachings of the Angelic Doctor. It is a delicate and compromising labour: because in the panoramas of the spirit, which are doctrines, the reverse of what happens with landscape photographs occurs—reduced, they gain, while enlarged they blur, become disjointed, lose. . . When one wishes to compress a doctrine, sometimes one crushes it. Fervently seeking conciseness, the thought does not come out well-rounded, but perhaps confused and incomplete. For our case, we have a very easy remedy. It suffices that our kind and patient reader look back and recall texts and expressions and commentaries, which we left collected and selected in the archive of the preceding pages. The principal relativistic orientations referring to time can easily be reduced to the following:"
+       "es": "Las principales orientaciones relativistas que al <i>tiempo</i> se refieren, pueden fácilmente reducirse a las siguientes:",
+       "en": "The principal relativistic orientations relating to <i>time</i> can easily be reduced to the following:",
+       "pg": "107",
+       "k": "p"
       },
       {
-       "k": "p",
-       "es": "Conclusiones de Einstein Primera. Para que la idea de tiempo sea beneficiosa para los sabios, es necesario aproximarla a la realidad, huyendo de las arbitrariedades del idealismo y compulsando siempre lo que pueda ser creación del espíritu con los datos y enseñanzas de la ciencia experimental. Segunda. El tiempo que estudian los filósofos tiene algo de psicológico y físico, a la vez. En el plano de la conciencia vienen a proyectarse los fenómenos dinámicos del mundo externo y del propio sujeto para su comparación y análisis. Tercera. Hay un tiempo local para cada fenómeno y para cada ser, que es su coordenada temporal: la que unida a sus tres coordenadas espaciales constituye la ecuación que lo define y caracteriza. Cuarta. La fórmula llamada mística, en que se une el espacio y el tiempo, nos proporciona un puente racional para estudiar las magnitudes equivalentes de espacio recorrido y tiempo que se tardó en recorrerlo. Quinta. El tiempo absoluto no tiene realidad física. Los datos de tiempo sólo tienen significación si se comparan con determinados sistemas de referencia. Sexta. Para que la medida de tiempo sea posible, es necesario homogeneizar las fórmulas por  √ el procedimiento analítico, que consiste en introducir un tiempo τ = ct −1 para obtener el intervalo de Universo, es decir, la expresión de la distancia entre los fenómenos, ora espacial, ora temporal. Séptima. La simultaneidad de dos fenómenos tiene significación relativa, porque para un observador pueden ser simultáneos fenómenos que no lo sean para otro. Además, pueden ser simultáneos en la percepción subjetiva fenómenos que dejan de serlo en la realidad física, y viceversa. Octava. Una indicación de tiempo no tiene sentido, si no se menciona el sistema de comparación utilizado para la medida del tiempo.",
-       "pg": "151",
-       "en": "Conclusions of Einstein. First: For the idea of time to be beneficial for the wise, it is necessary to bring it close to reality, fleeing from the arbitrariness of idealism and always checking what may be a creation of the spirit against the data and teachings of experimental science. Second: The time studied by philosophers has something psychological and physical about it at the same time. In the plane of consciousness, the dynamic phenomena of the external world and of the subject itself are projected for comparison and analysis. Third: There is a local time for each phenomenon and for each being, which is its temporal coordinate: that which, united with its three spatial coordinates, constitutes the equation that defines and characterises it. Fourth: The so-called mystical formula, in which space and time are united, provides us with a rational bridge for studying the equivalent magnitudes of space traversed and time taken to traverse it. Fifth: Absolute time has no physical reality. Time data have significance only if compared with determined reference systems. Sixth: For the measurement of time to be possible, it is necessary to homogenise the formulae by the analytical procedure, which consists in introducing a time τ = ct√−1 to obtain the interval of Universe, that is, the expression of the distance between phenomena, now spatial, now temporal. Seventh: The simultaneity of two phenomena has relative significance, because for one observer phenomena may be simultaneous that are not so for another. Moreover, phenomena may be simultaneous in subjective perception that cease to be so in physical reality, and vice versa. Eighth: An indication of time has no meaning if the system of comparison used for the measurement of time is not mentioned."
+       "es": "Conclusiones de Einstein",
+       "en": "Conclusions of Einstein",
+       "pg": "107",
+       "k": "sh"
       },
       {
-       "k": "p",
-       "es": "Novena. Son especialmente correlativos los conceptos de tiempo y espacio unidos por las ecuaciones de Lorentz y por las que se infieren de ellas. El movimiento espacial enlaza ambos conceptos en una misma realidad. Décima. La simultaneidad de dos o más fenómenos celestes comienza por la simultaneidad de percepción. La velocidad de propagación de la luz, que es grandísima, en comparación con las velocidades terrestres y aún fisiológicas, ha hecho fácil, por intuitivo, el paso de la simultaneidad de percepción a la simultaneidad objetiva. Undécima. Si se quiere representar gráficamente las regiones de lo pasado y de lo futuro, hay que suponer el observador colocado en el origen de los tiempos, para el cual constantemente t = 0, y los valores positivos son los pasados y los valores negativos son los futuros. Debe tenerse en cuenta que todo es representación gráfica de realidades físicas, como la curva de disolución de una sal en función de su temperatura, porque sólo se trata de simbolizar de alguna manera las soluciones que, en el caso más general, se obtienen por la ecuación del intervalo de Universo.",
-       "pg": "151",
-       "en": "Ninth: The concepts of time and space, united by the Lorentz equations and by those inferred from them, are especially correlative. Spatial movement links both concepts in a single reality. Tenth: The simultaneity of two or more celestial phenomena begins with the simultaneity of perception. The velocity of propagation of light, which is very great in comparison with terrestrial and even physiological velocities, has made easy, by being intuitive, the passage from the simultaneity of perception to objective simultaneity. Eleventh: If one wishes to represent graphically the regions of the past and the future, one must suppose the observer placed at the origin of times, for whom constantly t = 0, and the positive values are the past and the negative values are the future. It must be borne in mind that all this is a graphical representation of physical realities, like the dissolution curve of a salt as a function of its temperature, because it is only a matter of symbolising in some manner the solutions that, in the most general case, are obtained by the equation of the interval of Universe."
+       "es": "Primera. Para que la idea de tiempo sea beneficiosa para los sabios, es necesario aproximarla a la realidad, huyendo de las arbitrariedades del idealismo y compulsando siempre lo que pueda ser creación del espíritu con los datos y enseñanzas de la ciencia experimental.",
+       "en": "First. For the idea of time to be beneficial to scholars, it is necessary to bring it close to reality, fleeing from the arbitrariness of idealism and constantly testing whatever may be a creation of the mind against the data and teachings of experimental science.",
+       "pg": "107",
+       "k": "p"
       },
       {
-       "k": "p",
-       "es": "Conclusiones tomistas Aunque no sigamos un orden rigurosamente paralelo, procuraremos resumir los pensamientos metafísicos que brotaron en la mente del Angélico Doctor al contacto de las breves y cortantes reflexiones de Aristóteles, o cuando tenía que plantear y resolver una cuestión filosófica o teológica, relacionada con el tiempo. Podemos registrar las siguientes proposiciones importantísimas: Primera. La idea de tiempo la obtiene nuestro entendimiento de la misma naturaleza, extrayéndola de los constantes movimientos de que se compone el Universo. Es una idea universal y abstracta que la ciencia simboliza por la letra t, pero no es creación total del espíritu, sino consecuencia inmediata de un fenómeno real, tanto objetivo como subjetivo, que es el movimiento. Segunda. El tiempo no es movimiento ni se da sin movimiento. Nosotros sentimos a la par el movimiento y el tiempo, que es su medida. A las percepciones de movimientos extrasubjetivos se une la conciencia de movimientos interiores, provocados por la vida vegetativa, sensitiva o racional que tienen un solo principio formal, que es el alma humana. Tercera. Para conocer y determinar el tiempo, debemos distinguir claramente un antes y un después, separados por un ahora. Debemos numerar, es decir, medir aritméticamente esas tres fases fundamentales de las cosas que se mueven, cuya numeración, acto del entendimiento, constituye la esencia del tiempo. Cuarta. Entre los movimientos que se ofrecen para el estudio de su medida, o sea el tiempo, sobresale, por su poder intuitivo, el movimiento",
-       "pg": "151",
-       "en": "Thomistic conclusions. Although we do not follow a rigorously parallel order, we shall endeavour to summarise the metaphysical thoughts that sprang from the mind of the Angelic Doctor upon contact with the brief and incisive reflections of Aristotle, or when he had to pose and resolve a philosophical or theological question related to time. We can register the following most important propositions: First: Our understanding obtains the idea of time from nature itself, extracting it from the constant movements of which the Universe is composed. It is a universal and abstract idea that science symbolises by the letter t, but it is not a total creation of the spirit, but an immediate consequence of a real phenomenon, both objective and subjective, which is movement. Second: Time is not movement, nor does it occur without movement. We sense movement and time, which is its measure, together. To the perceptions of extra-subjective movements is united the consciousness of interior movements, provoked by the vegetative, sensitive or rational life that have a single formal principle, which is the human soul. Third: To know and determine time, we must clearly distinguish a before and an after, separated by a now. We must number, that is, arithmetically measure those three fundamental phases of things that move, whose numeration, an act of the understanding, constitutes the essence of time. Fourth: Among the movements that present themselves for the study of their measure, that is time, there stands out, for its intuitive power, the"
+       "es": "Segunda. El tiempo que estudian los filósofos tiene algo de psicológico y físico, a la vez. En el plano de la conciencia vienen a proyectarse los fenómenos dinámicos del mundo externo y del propio sujeto para su comparación y análisis.",
+       "en": "Second. The time studied by philosophers has something of the psychological and the physical at once. Upon the plane of consciousness are projected the dynamic phenomena of the external world and of the subject himself for their comparison and analysis.",
+       "pg": "108",
+       "k": "p"
       },
       {
-       "k": "p",
-       "es": "local, que se desarrolla a través de la extensión o del volumen. Puede ser que el móvil deje en la extensión o en el volumen huellas de su movimiento indicadoras de la fase prius, del antes que no volverá. Quizá se vea la trayectoria por donde irá después que haya pasado el ahora. Si la trayectoria es una vía férrea y el móvil es un tren, se ve por dónde va, por dónde fue y por dónde ha de ir. (Claro, que este ejemplo no pudo ponerlo Santo Tomás, pero en esencia es lo mismo). La extensión ayuda a numerar distintamente las partes del tiempo específicamente diversas, o sea el antes, el después y el ahora. Quinta. Para que el tiempo sea medida del movimiento, debe reducirse a algo homogéneo con el movimiento, porque así deben ser las medidas, comparadas con lo que han de medir. Por lo tanto, la unidad métrica será otro movimiento de duración siempre igual, y así se contará por una hora, por un minuto, por un segundo, haciendo siempre que t = 1 para los efectos de mediciones. Y como el movimiento local es el más visible y fecundo para el estudio, ese movimiento-medida vendrá a reducirse a un espacio recorrido en el tiempo unidad. . . Precisamente por esta razón se impone la rotación diurna del primer cielo, como tipo regulador y métrico de todos los movimientos. Sexta. El movimiento a través de la extensión, es un fenómeno que se realiza a través de lo continuo; el tiempo que lo mide es también una cantidad continua que no puede dividirse en partes indivisibles. El tiempo es un número inconmensurable que se calcula por aproximación. . . Séptima. A la pregunta complicada: Si no hubiera alma, ¿existiría el tiempo?, se debe responder haciendo una aplicación de la doctrina general acerca de los universales. El tiempo exige numeración, y la numeración exige quien numere. Precisamente la característica del tiempo está en el cambio constante; están las cosas en el tiempo, mientras cambian y se van actualizando. Fuera del alma, sólo existe el ahora, instante que fluye sin cesar; mejor dicho, sólo existen cosas que se mueven, de cuyos movimientos no es actual si no es el que se realiza en el ahora. Octava. Hay dos tiempos que pueden llamarse extrínseco e intrínseco a los seres. El intrínseco es su duración, su permanencia en el ser, el cual también se nos revela en la duración de aquellas operaciones específicas, que son medios para conocer las esencias de las cosas (operari sequitur esse). Este tiempo es particular, individual de cada ser, aunque sus tabiques móviles también (si se permite la frase) nos autorice a dilatar o encoger la duración interna de las cosas y de sus operaciones dentro de los límites máximos y mínimos, fijados por la naturaleza. Hay, además, un tiempo extrínseco, que es el que mide el movimiento uniforme, secularmente inalterable, del primer cielo, de la última esfera celeste, la cual, considerada como lugar, abarca todos los lugares, y moviéndose con sublime regularidad, mide todos los movimientos y sirve para comprobar la exactitud de todos los tiempos. Además, el movimiento del",
-       "pg": "152",
-       "en": "local movement, which unfolds through extension or volume. It may be that the mobile leaves in the extension or volume traces of its movement indicating the phase prius, the before that will not return. Perhaps the trajectory along which it will go after the now has passed can be seen. If the trajectory is a railway and the mobile is a train, one sees where it goes, where it went and where it is to go. (Of course, St. Thomas could not give this example, but in essence it is the same). Extension helps to number distinctly the specifically diverse parts of time, namely the before, the after and the now. Fifth: For time to be the measure of movement, it must reduce itself to something homogeneous with movement, because thus must measures be, compared with what they are to measure. Therefore, the metric unit will be another movement of always equal duration, and thus one will count by an hour, by a minute, by a second, always making t = 1 for measurement purposes. And since local movement is the most visible and fruitful for study, that movement-measure will come to be reduced to a space traversed in the unit of time. . . Precisely for this reason the diurnal rotation of the first heaven imposes itself as the regulatory and metric standard of all movements. Sixth: Movement through extension is a phenomenon that occurs through the continuous; the time that measures it is also a continuous quantity that cannot be divided into indivisible parts. Time is an incommensurable number that is calculated by approximation. . . Seventh: To the complicated question: If there were no soul, would time exist?, one must respond by making an application of the general doctrine concerning universals. Time demands numeration, and numeration demands someone who numbers. Precisely the characteristic of time lies in constant change; things are in time while they change and actualise themselves. Outside the soul, only the now exists, an instant that flows ceaselessly; or rather, only things that move exist, of whose movements nothing is actual except what occurs in the now. Eighth: There are two times that may be called extrinsic and intrinsic to beings. The intrinsic is their duration, their permanence in being, which also reveals itself to us in the duration of those specific operations that are means to knowing the essences of things (operari sequitur esse). This time is particular, individual to each being, although its mobile partitions also (if the phrase be permitted) authorise us to dilate or shrink the internal duration of things and their operations within the maximum and minimum limits fixed by nature. There is, moreover, an extrinsic time, which is that which measures the uniform, secularly unalterable movement of the first heaven, of the last celestial sphere, which, considered as place, encompasses all places, and moving with sublime regularity, measures all movements and serves to verify the exactness of all times. Moreover, the movement of the"
+       "es": "Tercera. Hay un tiempo local para cada fenómeno y para cada ser, que es su <i>coordenada temporal</i>: la que unida a sus tres coordenadas espaciales constituye la ecuación que lo define y caracteriza.",
+       "en": "Third. There is a local time for each phenomenon and for each being, which is its <i>temporal coordinate</i>: that which, joined to its three spatial coordinates, constitutes the equation that defines and characterizes it.",
+       "pg": "108",
+       "k": "p"
       },
       {
-       "k": "p",
-       "es": "primer cielo influye físicamente sobre todos los movimientos de los seres, y por tanto, su medida regula, en cierto modo, las medidas de todos los movimientos, o sea todos los tiempos. La esfera celeste va marcando un inmenso ahora, que se refleja objetivamente, por coincidencia del existir y del obrar, en todos los ahoras de los tiempos intrínsecos. Es la grandiosa y universal simultaneidad, que nace y muere en todos los momentos. En cierta manera se podría decir que tiene, en el inmenso ahora, su cuna y su sepulcro. Novena. Para que dos seres o dos operaciones sean simultáneas, deben coincidir las numeraciones, o sea los tiempos, que son operaciones del alma, con el ahora de la propia conciencia. Es decir, debe el alma en un instante actual ver coincidir las dos operaciones o los dos seres o las dos carencias de movimiento (los dos reposos). La influencia del entendimiento en la génesis del concepto de tiempo, debe multiplicarse por un número de tantas unidades, como sean las acciones o los seres que se juzguen simultáneos. Décima. Hay una diferencia esencial entre la eternidad y el tiempo, no porque la eternidad carezca de principio y de fin, que son los límites del tiempo, sino porque lo eterno es perpetuamente inmutable, tiene en un instante inalterable toda su perfección junta (tota simul). Absolutamente hablando, no es imposible tiempo sin principio; pero aún así no se confundiría con la eternidad. Undécima. Las razones que se dan para probar que el Universo, o sea el Cielo, comenzó, no tienen fuerza demostrativa; tampoco la tienen las que se aducen para demostrar que no comenzó. La razón pesa las razones y permanece en equilibrio. Que el Universo comenzó, es una verdad positiva que el hombre sabe porque Dios se la quiso revelar. Es de fe, no es de ciencia.",
-       "pg": "152",
-       "en": "first heaven physically influences all the movements of beings, and therefore its measure regulates, in a certain manner, the measures of all movements, that is, all times. The celestial sphere keeps marking an immense now, which is reflected objectively, by coincidence of existing and of acting, in all the nows of intrinsic times. It is the grandiose and universal simultaneity, which is born and dies in every moment. In a certain manner one could say that it has, in the immense now, its cradle and its tomb. Ninth: For two beings or two operations to be simultaneous, the numerations must coincide, that is the times, which are operations of the soul, with the now of one's own consciousness. That is, the soul must in an actual instant see the two operations or the two beings or the two absences of movement (the two states of rest) coincide. The influence of the understanding in the genesis of the concept of time must be multiplied by a number of as many units as there are actions or beings judged simultaneous. Tenth: There is an essential difference between eternity and time, not because eternity lacks beginning and end, which are the limits of time, but because the eternal is perpetually immutable, having in one unalterable instant all its perfection together (tota simul). Absolutely speaking, it is not impossible for time to be without beginning; but even so it would not be confused with eternity. Eleventh: The reasons given to prove that the Universe, that is the Heaven, began, have no demonstrative force; neither do those adduced to demonstrate that it did not begin. Reason weighs the reasons and remains in equilibrium. That the Universe began is a positive truth that man knows because God wished to reveal it to him. It is of faith, not of science."
+       "es": "Cuarta. La <i>fórmula</i> llamada <i>mística</i>, en que se une el espacio y el tiempo, nos proporciona un puente racional para estudiar las magnitudes equivalentes de espacio recorrido y tiempo que se tardó en recorrerlo.",
+       "en": "Fourth. The so-called <i>mystic formula</i>, in which space and time are united, provides us with a rational bridge for studying the equivalent magnitudes of space traversed and the time taken to traverse it.",
+       "pg": "108",
+       "k": "p"
       },
       {
-       "k": "h",
-       "es": "* *       *",
-       "pg": "152",
-       "en": "* *       *"
+       "es": "Quinta. El tiempo absoluto no tiene realidad física. Los datos de tiempo sólo tienen significación si se comparan con determinados sistemas de referencia.",
+       "en": "Fifth. Absolute time has no physical reality. Temporal data have meaning only when compared with determinate reference systems.",
+       "pg": "108",
+       "k": "p"
       },
       {
-       "k": "p",
-       "es": "No basta leer superficialmente estas conclusiones, resbalando las ideas por el alma, para que abracemos, convencidos, las semejanzas y armonías de ambas doctrinas, que vienen de tan lejanos cauces. Hay conclusión en que se dice más entre líneas que en palabras. Cada uno puede juzgar libremente acerca de cuanto llevamos dicho, siguiendo su leal saber y entender, y fiando en el refrán que ofrece aquí doble sentido: para verdades, el tiempo",
-       "pg": "153",
-       "en": "It is not enough to read these conclusions superficially, letting the ideas slide over the soul, for us to embrace, convinced, the resemblances and harmonies of both doctrines, which come from such distant channels. There are conclusions in which more is said between the lines than in words. Each person can judge freely about all we have said, following their loyal knowledge and understanding, and trusting in the proverb that here offers a double meaning: for truths, time."
+       "es": "Sexta. Para que la medida de tiempo sea posible, es necesario homogeneizar las fórmulas por el procedimiento analítico, que consiste en introducir un tiempo $t = ct\\sqrt{-1}$ [<i>sic</i>; prob. $\\tau = ct\\sqrt{-1}$] para obtener el <i>intervalo de Universo</i>, es decir, la expresión de la distancia entre los fenómenos, ora espacial, ora temporal.",
+       "en": "Sixth. For the measurement of time to be possible, it is necessary to make the formulae homogeneous by the analytical procedure, which consists in introducing a time $t = ct\\sqrt{-1}$ [<i>sic</i>; prob. $\\tau = ct\\sqrt{-1}$] in order to obtain the <i>interval of Universe</i>—that is, the expression of the distance between phenomena, whether spatial or temporal.",
+       "pg": "108",
+       "k": "p"
+      },
+      {
+       "es": "Séptima. La simultaneidad de dos fenómenos tiene significación relativa, porque para un observador pueden ser simultáneos fenómenos que no lo sean para otro. Además, pueden ser simultáneos en la percepción subjetiva fenómenos que dejan de serlo en la realidad física, y viceversa.",
+       "en": "Seventh. The simultaneity of two phenomena has relative significance, because phenomena that are simultaneous for one observer may not be so for another. Moreover, phenomena may be simultaneous in subjective perception while ceasing to be so in physical reality, and vice versa.",
+       "pg": "108",
+       "k": "p"
+      },
+      {
+       "es": "Octava. Una indicación de tiempo no tiene sentido, si no se menciona el sistema de comparación utilizado para la medida del tiempo.",
+       "en": "Eighth. An indication of time has no meaning unless the comparison system used for measuring time is mentioned.",
+       "pg": "108",
+       "k": "p"
+      },
+      {
+       "es": "Novena. Son especialmente correlativos los conceptos de tiempo y espacio unidos por las ecuaciones de Lorentz y por las que se infieren de ellas. El movimiento espacial enlaza ambos conceptos en una misma realidad.",
+       "en": "Ninth. The concepts of time and space, united by the Lorentz equations and by those inferred from them, are especially correlative. Spatial motion binds both concepts together into one and the same reality.",
+       "pg": "108",
+       "k": "p"
+      },
+      {
+       "es": "Décima. La simultaneidad de dos o más fenómenos celestes comienza por la simultaneidad de percepción. La velocidad de propagación de la luz, que es grandísima, en comparación con las velocidades terrestres y aún fisiológicas, ha hecho fácil, por intuitivo, el paso de la simultaneidad de percepción a la simultaneidad objetiva.",
+       "en": "Tenth. The simultaneity of two or more celestial phenomena begins with the simultaneity of perception. The velocity of propagation of light, which is exceedingly great in comparison with terrestrial and even physiological velocities, has made easy—because intuitive—the passage from simultaneity of perception to objective simultaneity.",
+       "pg": "108",
+       "k": "p"
+      },
+      {
+       "es": "Undécima. Si se quiere representar gráficamente las regiones de lo <i>pasado</i> y de lo <i>futuro</i>, hay que suponer el observador colocado en el origen de los tiempos, para el cual constantemente $t = 0$, y los valores positivos son los <i>pasados</i> y los valores negativos son los <i>futuros</i>. Debe tenerse en cuenta que todo es <i>representación gráfica</i> de realidades físicas, como la curva de disolución de una sal en función de su temperatura, porque sólo se trata de simbolizar de alguna manera las soluciones que, en el caso más general, se obtienen por la ecuación del <i>intervalo de Universo</i>.",
+       "en": "Eleventh. If one wishes to represent graphically the regions of the <i>past</i> and of the <i>future</i>, one must suppose the observer placed at the origin of times, for whom $t = 0$ constantly, while positive values are the <i>past</i> and negative values are the <i>future</i>. It must be borne in mind that all of this is a <i>graphical representation</i> of physical realities, like the solubility curve of a salt as a function of its temperature, since it is only a matter of symbolizing in some way the solutions which, in the most general case, are obtained from the equation of the <i>interval of Universe</i>.",
+       "pg": "108",
+       "k": "p"
+      },
+      {
+       "es": "Conclusiones tomistas",
+       "en": "Thomistic Conclusions",
+       "pg": "109",
+       "k": "sh"
+      },
+      {
+       "es": "Aunque no sigamos un orden rigurosamente paralelo, procuraremos resumir los pensamientos metafísicos que brotaron en la mente del Angélico Doctor al contacto de las breves y cortantes reflexiones de Aristóteles, o cuando tenía que plantear y resolver una cuestión filosófica o teológica, relacionada con el <i>tiempo</i>. Podemos registrar las siguientes proposiciones importantísimas:",
+       "en": "Although we do not follow a strictly parallel order, we shall strive to summarize the metaphysical thoughts that sprang up in the mind of the Angelic Doctor upon contact with the brief and incisive reflections of Aristotle, or whenever he had to state and resolve a philosophical or theological question connected with <i>time</i>. We may record the following most important propositions:",
+       "pg": "109",
+       "k": "p"
+      },
+      {
+       "es": "Primera. La idea de tiempo la obtiene nuestro entendimiento de la misma naturaleza, extrayéndola de los constantes movimientos de que se compone el Universo. Es una idea universal y abstracta que la ciencia simboliza por la letra $t$, pero no es creación total del espíritu, sino consecuencia inmediata de un fenómeno real, tanto objetivo como subjetivo, que es el <i>movimiento</i>.",
+       "en": "First. Our intellect obtains the idea of time from nature itself, extracting it from the constant motions of which the Universe is composed. It is a universal and abstract idea that science symbolizes by the letter $t$, yet it is not a wholly mental creation, but the immediate consequence of a real phenomenon, both objective and subjective, which is <i>motion</i>.",
+       "pg": "109",
+       "k": "p"
+      },
+      {
+       "es": "Segunda. El tiempo no es movimiento ni se da sin movimiento. Nosotros sentimos a la par el <i>movimiento</i> y el <i>tiempo</i>, que es su medida. A las percepciones de movimientos extrasubjetivos se une la conciencia de movimientos interiores, provocados por la vida vegetativa, sensitiva o racional que tienen un solo principio formal, que es el alma humana.",
+       "en": "Second. Time is not motion, nor does it occur without motion. We perceive together <i>motion</i> and <i>time</i>, which is its measure. To the perceptions of extrasubjective motions is joined the consciousness of inward motions aroused by vegetative, sensitive, or rational life, which have a single formal principle, namely the human soul.",
+       "pg": "109",
+       "k": "p"
+      },
+      {
+       "es": "Tercera. Para conocer y determinar el tiempo, debemos distinguir claramente un <i>antes</i> y un <i>después</i>, separados por un <i>ahora</i>. Debemos numerar, es decir, medir aritméticamente esas tres fases fundamentales de las cosas que se mueven, cuya numeración, acto del entendimiento, constituye la esencia del tiempo.",
+       "en": "Third. In order to know and determine time, we must clearly distinguish a <i>before</i> and an <i>after</i>, separated by a <i>now</i>. We must number—that is, measure arithmetically—those three fundamental phases of moving things, whose numbering, an act of the intellect, constitutes the essence of time.",
+       "pg": "109",
+       "k": "p"
+      },
+      {
+       "es": "Cuarta. Entre los movimientos que se ofrecen para el estudio de su medida, o sea el tiempo, sobresale, por su poder intuitivo, el movimiento local, que se desarrolla a través de la extensión o del volumen. Puede ser que el móvil deje en la extensión o en el volumen huellas de su movimiento indicadoras de la fase <i>prius</i>, del <i>antes</i> que no volverá. Quizá se vea la trayectoria por donde irá <i>después</i> que haya pasado el <i>ahora</i>. Si la trayectoria es una vía férrea y el móvil es un tren, <i>se ve</i> por <i>dónde</i> va, por <i>dónde</i> fué y por <i>dónde</i> ha de ir. (Claro, que este ejemplo no pudo ponerlo Santo Tomás, pero en esencia es lo mismo). La extensión ayuda a numerar distintamente las partes del tiempo específicamente diversas, o sea el <i>antes</i>, el <i>después</i> y el <i>ahora</i>.",
+       "en": "Fourth. Among the motions that offer themselves for the study of their measure—namely time—local motion stands out for its intuitive power, unfolding through extension or volume. It may be that the moving body leaves in extension or volume traces of its motion indicating the <i>prius</i> phase, the <i>before</i> that will not return. Perhaps one sees the trajectory along which it will travel <i>after</i> the <i>now</i> has passed. If the trajectory is a railway track and the moving body is a train, <i>one sees</i> <i>where</i> it is going, <i>where</i> it went, and <i>where</i> it is yet to go. (Naturally Saint Thomas could not give this example, yet in essence it is the same.) Extension helps us to number distinctly the specifically diverse parts of time—that is, the <i>before</i>, the <i>after</i>, and the <i>now</i>.",
+       "pg": "109",
+       "k": "p"
+      },
+      {
+       "es": "Quinta. Para que el tiempo sea <i>medida</i> del movimiento, debe reducirse a algo homogéneo con el movimiento, porque así deben ser las medidas, comparadas con lo que han de medir. Por lo tanto, la unidad métrica será otro movimiento de duración siempre igual, y así se contará por una hora, por un minuto, por un segundo, haciendo siempre que $t = 1$ para los efectos de mediciones. Y como el movimiento local es el más visible y fecundo para el estudio, ese movimiento-medida vendrá a reducirse a un espacio recorrido en el tiempo unidad... Precisamente por esta razón se impone la rotación diurna del primer cielo, como tipo regulador y métrico de todos los movimientos.",
+       "en": "Fifth. For time to be the <i>measure</i> of motion, it must be reduced to something homogeneous with motion, because that is what measures must be when compared with what they are to measure. Consequently, the metric unit will be another motion of ever-equal duration, and thus one will reckon by an hour, by a minute, by a second, always setting $t = 1$ for measurement purposes. And since local motion is the most visible and fruitful for study, that motion-measure will reduce to a space traversed in unit time... Precisely for this reason the diurnal rotation of the first heaven imposes itself as the regulating and metric standard of all motions.",
+       "pg": "109",
+       "k": "p"
+      },
+      {
+       "es": "Sexta. El movimiento a través de la extensión, es un fenómeno que se realiza a través de lo continuo; el tiempo que lo mide es también una cantidad continua que no puede dividirse en partes indivisibles. El tiempo es un número incommensurable que se calcula por aproximación...",
+       "en": "Sixth. Motion through extension is a phenomenon taking place through the continuum; the time that measures it is also a continuous quantity that cannot be divided into indivisible parts. Time is an incommensurable number calculated by approximation...",
+       "pg": "110",
+       "k": "p"
+      },
+      {
+       "es": "Séptima. A la pregunta complicada: <i>Si no hubiera alma, ¿existiría el tiempo?</i>, se debe responder haciendo una aplicación de la doctrina general acerca de los universales. El tiempo exige numeración, y la numeración exige quien numere. Precisamente la característica del <i>tiempo</i> está en el <i>cambio</i> constante; están las cosas en el tiempo, mientras cambian y se van actualizando. Fuera del alma, sólo existe el <i>ahora</i>, instante que fluye sin cesar; mejor dicho, sólo existen cosas que se mueven, de cuyos movimientos no es actual si no es el que se realiza en el <i>ahora</i>.",
+       "en": "Seventh. To the intricate question: <i>If there were no soul, would time exist?</i>, one must answer by making an application of the general doctrine concerning universals. Time requires numbering, and numbering requires one who numbers. Precisely the characteristic of <i>time</i> lies in constant <i>change</i>; things are in time while they change and are being actualized. Outside the soul there exists only the <i>now</i>, an instant flowing ceaselessly; or rather, there exist only moving things, of whose motions none is actual save that which takes place in the <i>now</i>.",
+       "pg": "110",
+       "k": "p"
+      },
+      {
+       "es": "Octava. Hay dos tiempos que pueden llamarse extrínseco e intrínseco a los seres. El <i>intrínseco</i> es su duración, su permanencia en el ser, el cual también se nos revela en la duración de aquellas operaciones específicas, que son medios para conocer las esencias de las cosas (<i>operari sequitur esse</i>). Este tiempo es particular, individual de cada ser, aunque sus tabiques móviles también (si se permite la frase) nos autorice a dilatar o encoger la duración interna de las cosas y de sus operaciones dentro de los límites máximos y mínimos, fijados por la naturaleza.",
+       "en": "Eighth. There are two times that may be called extrinsic and intrinsic to beings. The <i>intrinsic</i> time is their duration, their permanence in being, which is also revealed to us in the duration of those specific operations that are means for knowing the essences of things (<i>operari sequitur esse</i>). This time is particular, individual to each being, although its movable partitions too (if the phrase be allowed) authorize us to expand or contract the internal duration of things and of their operations within the maximum and minimum limits fixed by nature.",
+       "pg": "110",
+       "k": "p"
+      },
+      {
+       "es": "Hay, además, un tiempo <i>extrínseco</i>, que es el que mide el movimlento [<i>sic</i>; prob. movimiento] uniforme, secularmente inalterable, del primer cielo, de la última esfera celeste, la cual, considerada como lugar, abarca todos los lugares, y moviéndose con sublime regularidad, mide todos los movimientos y sirve para comprobar la exactitud de todos los tiempos. Además, el movimiento del primer cielo influye físicamente sobre todos los movimientos de los seres, y por tanto, su medida regula, en cierto modo, las medidas de todos los movimientos, o sea todos los tiempos.",
+       "en": "There is, moreover, an <i>extrinsic</i> time, which is that measuring the uniform, age-long unalterable motion of the first heaven, of the outermost celestial sphere, which—considered as place—encompasses all places, and moving with sublime regularity measures all motions and serves to verify the exactness of all times. Furthermore, the motion of the first heaven physically influences all the motions of beings, and therefore its measure regulates, in a certain way, the measures of all motions—that is, all times.",
+       "pg": "110",
+       "k": "p"
+      },
+      {
+       "es": "La esfera celeste va marcando un inmenso <i>ahora</i>, que se refleja objetivamente, por coincidencia del existir y del obrar, en todos los <i>ahoras</i> de los tiempos intrínsecos. Es la grandiosa y universal simultaneidad, que nace y muere en todos los momentos. En cierta manera se podría decir que tiene, en el inmenso <i>ahora</i>, su cuna y su sepulcro.",
+       "en": "The celestial sphere keeps marking an immense <i>now</i>, which is reflected objectively, by coincidence of existing and of acting, in all the <i>nows</i> of intrinsic times. It is the grandiose and universal simultaneity that is born and dies at every moment. In a certain manner one could say that it has, in the immense <i>now</i>, both its cradle and its tomb.",
+       "pg": "110",
+       "k": "p"
+      },
+      {
+       "es": "Novena. Para que dos seres o dos operaciones sean simultáneas, deben coincidir las numeraciones, o sea los tiempos, que son operaciones del alma, con el <i>ahora</i> de la propia conciencia. Es decir, debe el alma en un instante <i>actual</i> ver coincidir las dos operaciones o los dos seres o las dos carencias de movimiento (los dos reposos). La influencia del entendimiento en la génesis del concepto de tiempo, debe multiplicarse por un número de tantas unidades, como sean las acciones o los seres que se juzguen simultáneos.",
+       "en": "Ninth. For two beings or two operations to be simultaneous, the numberings—that is, the times, which are operations of the soul—must coincide with the <i>now</i> of one’s own consciousness. That is to say, the soul must at an <i>actual</i> instant see the two operations or the two beings or the two absences of motion (the two states of rest) coincide. The influence of the intellect in the genesis of the concept of time must be multiplied by a number of as many units as there are actions or beings judged to be simultaneous.",
+       "pg": "110",
+       "k": "p"
+      },
+      {
+       "es": "Décima. Hay una diferencia esencial entre la eternidad y el tiempo, no porque la eternidad carezca de principio y de fin, que son los límites del tiempo, sino porque lo eterno es perpetuamente inmutable, tiene en un instante inalterable toda su perfección junta (<i>tota simul</i>). Absolutamente hablando, no es imposible tiempo sin principio; pero aún así no se confundiría con la eternidad.",
+       "en": "Tenth. There is an essential difference between eternity and time—not because eternity lacks beginning and end, which are the limits of time, but because the eternal is perpetually immutable, possessing in an unalterable instant all its perfection together (<i>tota simul</i>). Absolutely speaking, time without a beginning is not impossible; yet even so it would not be confused with eternity.",
+       "pg": "111",
+       "k": "p"
+      },
+      {
+       "es": "Undécima. Las razones que se dan para probar que el Universo, o sea el Cielo, <i>comenzó</i>, no tienen fuerza demostrativa; tampoco la tienen las que se aducen para demostrar que no comenzó. La <i>razón</i> pesa las <i>razones</i> y permanece en equilibrio. Que el Universo comenzó, es una verdad positiva que el hombre sabe porque Dios se la quiso revelar. Es de fe, no es de ciencia.",
+       "en": "Eleventh. The reasons offered to prove that the Universe—that is, the Heavens—<i>began</i> have no demonstrative force; neither do those adduced to demonstrate that it did not begin. <i>Reason</i> weighs the <i>reasons</i> and remains in equilibrium. That the Universe had a beginning is a positive truth that man knows because God willed to reveal it to him. It belongs to faith, not to science.",
+       "pg": "111",
+       "k": "p"
+      },
+      {
+       "es": "* * *",
+       "en": "* * *",
+       "pg": "111",
+       "k": "h"
+      },
+      {
+       "es": "No basta leer superficialmente estas conclusiones, resbalando las ideas por el alma, para que abracemos, convencidos, las semejanzas y armonías de ambas doctrinas, que vienen de tan lejanos cauces. Hay conclusión en que se dice más entre líneas que en palabras. Cada uno puede juzgar libremente acerca de cuanto llevamos dicho, siguiendo su leal saber y entender, y fiando en el refrán que ofrece aquí doble sentido: <i>para verdades, el tiempo</i>.",
+       "en": "It is not enough to read these conclusions superficially, letting the ideas glide past the soul, for us to embrace with conviction the resemblances and harmonies of both doctrines, coming as they do from such distant channels. There is a conclusion in which more is said between the lines than in words. Everyone may judge freely concerning all that we have said, following his honest knowledge and understanding, and trusting in the proverb that offers a double meaning here: <i>for truths, time</i>.",
+       "pg": "111",
+       "k": "p"
       }
      ]
     },
