@@ -5,23 +5,21 @@
  "weighting": "Weights are thousands of Spanish words handled by each phase (book words where a phase covers both the book and the identical Divus Thomas text); U3, U17, U18, U21 have fixed weights. % complete of a pending phase = share of its baseline open items now closed (tools/urbano_ledger.py).",
  "total_phases": 22,
  "completed_phases": 4,
- "overall_complete_pct": 81.5,
+ "overall_complete_pct": 83.4,
  "next_phase": "U16: Hand check of the minor sections",
- "open_items_total": 1389,
+ "open_items_total": 1205,
  "open_by_kind": {
-  "TRUNCATED_OR_SPLIT_ES": 262,
-  "ABRUPT_OPEN_ES": 250,
-  "ABRUPT_OPEN_EN": 246,
-  "TRUNCATED_OR_SPLIT_EN": 233,
-  "ORPHAN_FRAGMENT": 210,
-  "TITLE_NO_BRACKET": 42,
+  "TRUNCATED_OR_SPLIT_ES": 227,
+  "ABRUPT_OPEN_ES": 216,
+  "ABRUPT_OPEN_EN": 214,
+  "TRUNCATED_OR_SPLIT_EN": 207,
+  "ORPHAN_FRAGMENT": 185,
   "INDEX_EN_MISSING": 41,
-  "HIGH_WC_RATIO": 33,
-  "MISALIGNED_EN": 33,
+  "HIGH_WC_RATIO": 36,
+  "MISALIGNED_EN": 32,
+  "TITLE_NO_BRACKET": 23,
   "WORD_SPLIT": 17,
-  "EMBEDDED_FN": 11,
-  "SHORT_JUNK": 7,
-  "LOW_WC_RATIO": 3,
+  "SHORT_JUNK": 6,
   "UNTRANSLATED": 1
  },
  "runs": [
@@ -231,8 +229,8 @@
    "work": "Cap. III, Art. 1",
    "part": "Libro, Cap. III",
    "weight": 8.2,
-   "complete": 0,
-   "status": "Planned",
+   "complete": 91,
+   "status": "In progress",
    "run": "",
    "claimed_by": "gemini",
    "branch": "recertify/U7-C3A1",
@@ -244,7 +242,7 @@
     ]
    },
    "baseline_open": 182,
-   "open": 182
+   "open": 17
   },
   {
    "phase": "U8",
@@ -510,7 +508,7 @@
    "work": "Bracketed translations of foreign titles",
    "part": "Apparatus",
    "weight": 1,
-   "complete": 11,
+   "complete": 51,
    "status": "In progress",
    "run": "",
    "claimed_by": "",
@@ -523,7 +521,7 @@
     "TITLE_NO_BRACKET"
    ],
    "baseline_open": 47,
-   "open": 42
+   "open": 23
   },
   {
    "phase": "U19",
