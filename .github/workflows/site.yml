@@ -20,7 +20,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Guard finished work (no deletion or replacement of finished chapters, site sections or data)
         run: python3 tools/guard_finished.py
       - name: Tools for the checks
@@ -45,7 +45,7 @@ jobs:
         run: python3 tools/urbano_ledger.py --check
       - name: Recertification analytics are current
         run: python3 tools/recert_analytics.py --check
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: mensura-pdfs
           path: |
@@ -68,10 +68,10 @@ jobs:
       cancel-in-progress: false
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
         with:
           name: mensura-pdfs
           path: _site/pdf
@@ -80,9 +80,28 @@ jobs:
           cp -r docs/. _site/
           mkdir -p _site/data && cp -r data/. _site/data/   # canonical data/ only; docs/ keeps no data copies
           touch _site/.nojekyll
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+          include-hidden-files: true   # keep .nojekyll, as v3 did
+      # deploy-pages looks the artifact up by name right after the upload, and that
+      # listing sometimes comes back empty ("No artifacts named github-pages were
+      # found"). Re-running the job cannot recover, because the old copy is then
+      # found as well ("Multiple artifacts"). So retry within the same attempt.
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Wait before the second deploy attempt
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 20
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Wait before the last deploy attempt
+        if: steps.deploy.outcome == 'failure' && steps.deploy2.outcome == 'failure'
+        run: sleep 60
+      - id: deploy3
+        if: steps.deploy.outcome == 'failure' && steps.deploy2.outcome == 'failure'
+        uses: actions/deploy-pages@v5
