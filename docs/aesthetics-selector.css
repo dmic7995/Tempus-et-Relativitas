@@ -1,0 +1,279 @@
+/* ============================================================================
+   Tempus et Relativitas — Pre-1955 Liturgical & Ambient Aesthetics Selector
+   Drop-in stylesheet: maps 33 pre-1955 palettes (60-30-10) and 16 additional
+   font pairings onto docs/styles.css semantic tokens without modifying defaults.
+   ============================================================================ */
+
+/* Floating, Collapsible 60-30-10 Aesthetics Bar (ter) */
+#ter-aes-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9990;
+  font-family: var(--aes-ui-font, "Cabin", "IBM Plex Sans", system-ui, -apple-system, sans-serif);
+  font-size: 13px;
+  color: var(--aes-bar-ink, #f2ece0);
+  background: var(--aes-bar-bg, rgba(24, 21, 17, 0.92));
+  border-bottom: 1px solid var(--aes-bar-border, rgba(220, 192, 130, 0.28));
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.28);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+#ter-aes-bar.is-collapsed {
+  left: auto;
+  right: 14px;
+  top: 12px;
+  width: auto;
+  border: 1px solid var(--aes-bar-border, rgba(220, 192, 130, 0.34));
+  border-radius: 999px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+#ter-aes-bar .aes-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 10px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#ter-aes-bar.is-collapsed .aes-inner {
+  padding: 5px 10px;
+  gap: 0;
+}
+
+#ter-aes-bar .aes-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#ter-aes-bar .aes-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--aes-bar-accent, #e0bd70);
+}
+
+#ter-aes-bar.is-collapsed .aes-brand-text,
+#ter-aes-bar.is-collapsed .aes-body,
+#ter-aes-bar.is-collapsed .aes-mode-group,
+#ter-aes-bar.is-collapsed .aes-reset-btn {
+  display: none !important;
+}
+
+#ter-aes-bar .aes-swatch-603010 {
+  display: inline-flex;
+  align-items: center;
+  width: 68px;
+  height: 10px;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid var(--aes-bar-border, rgba(220, 192, 130, 0.35));
+  background: var(--aes-bar-page, #181612);
+}
+
+#ter-aes-bar .aes-swatch-603010 span {
+  display: block;
+  height: 100%;
+}
+
+#ter-aes-bar .aes-sw-60 { width: 60%; background: var(--aes-sw-60, #181612); }
+#ter-aes-bar .aes-sw-30 { width: 30%; background: var(--aes-sw-30, #2b2720); }
+#ter-aes-bar .aes-sw-10 { width: 10%; background: var(--aes-sw-10, #d45a4c); }
+
+#ter-aes-bar .aes-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+#ter-aes-bar .aes-mode-group {
+  display: inline-flex;
+  border: 1px solid var(--aes-bar-border, rgba(220, 192, 130, 0.3));
+  border-radius: 999px;
+  padding: 2px;
+  background: rgba(128, 128, 128, 0.08);
+}
+
+#ter-aes-bar .aes-btn {
+  appearance: none;
+  border: 1px solid var(--aes-bar-border, rgba(220, 192, 130, 0.32));
+  background: transparent;
+  color: var(--aes-bar-ink, #f2ece0);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  line-height: 1.3;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+#ter-aes-bar .aes-btn:hover {
+  border-color: var(--aes-bar-accent, #e0bd70);
+}
+
+#ter-aes-bar .aes-mode-btn {
+  border: 0;
+  padding: 3px 10px;
+}
+
+#ter-aes-bar .aes-mode-btn.is-active {
+  background: var(--aes-bar-accent, #e0bd70);
+  color: var(--aes-bar-accent-ink, #181612);
+  font-weight: 600;
+}
+
+#ter-aes-bar .aes-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 6px;
+  border-top: 1px solid var(--aes-bar-border, rgba(220, 192, 130, 0.2));
+}
+
+#ter-aes-bar .aes-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 8px 12px;
+  align-items: end;
+}
+
+#ter-aes-bar .aes-row-fine {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+}
+
+#ter-aes-bar .aes-field {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+#ter-aes-bar .aes-field-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
+
+#ter-aes-bar label {
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.78;
+}
+
+#ter-aes-bar select {
+  width: 100%;
+  max-width: 100%;
+  font: inherit;
+  font-size: 12.5px;
+  color: var(--aes-bar-ink, #f2ece0);
+  background: var(--aes-bar-card, #26221c);
+  border: 1px solid var(--aes-bar-border, rgba(220, 192, 130, 0.3));
+  border-radius: 6px;
+  padding: 5px 8px;
+}
+
+#ter-aes-bar .aes-field-inline select {
+  width: auto;
+  max-width: 190px;
+  padding: 3px 7px;
+  font-size: 12px;
+}
+
+#ter-aes-bar input[type="range"] {
+  width: 78px;
+  accent-color: var(--aes-bar-accent, #e0bd70);
+}
+
+#ter-aes-bar .aes-note {
+  font-size: 11.5px;
+  opacity: 0.82;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 680px) {
+  #ter-aes-bar .aes-inner { padding: 8px 12px; }
+  #ter-aes-bar .aes-row { grid-template-columns: 1fr; }
+  #ter-aes-bar .aes-note { white-space: normal; }
+}
+
+/* Color overrides: active ONLY when a non-default palette is selected */
+:root[data-aes-palette] {
+  --paper: var(--aes-page);
+  --card: var(--aes-card);
+  --tint: var(--aes-panel);
+  --ink: var(--aes-ink);
+  --soft: var(--aes-ink2);
+  --grey: var(--aes-muted);
+  --red: var(--aes-rubric);
+  --red-hover: var(--aes-accent);
+  --gold: var(--aes-accent);
+  --hair: var(--aes-border-soft);
+  --shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
+}
+
+:root[data-aes-palette][data-aes-mode="dark"] {
+  --shadow: 0 10px 32px rgba(0, 0, 0, 0.45);
+}
+
+:root[data-aes-palette] body {
+  background-color: var(--paper) !important;
+  background-image: var(--aes-glow) !important;
+  color: var(--ink) !important;
+}
+
+/* Typography overrides: active ONLY when a non-default font pairing/face is selected */
+:root[data-aes-font] body,
+:root[data-aes-font] .mnp-chapter,
+:root[data-aes-font] .mnp-body,
+:root[data-aes-font] .reader-nav-title,
+:root[data-aes-font] .chapter-fab-tip {
+  font-family: var(--aes-font-body) !important;
+}
+
+:root[data-aes-font] .mnp-body {
+  font-size: var(--aes-body-size, 18px) !important;
+  line-height: var(--aes-body-lh, 1.72) !important;
+}
+
+:root[data-aes-font] .mnp-title,
+:root[data-aes-font] .mnp-body .mx-init,
+:root[data-aes-font] h1 {
+  font-family: var(--aes-font-display) !important;
+}
+
+:root[data-aes-font] .mnp-label,
+:root[data-aes-font] .mnp-body h3,
+:root[data-aes-font] .mnp-body h4,
+:root[data-aes-font] .mnp-body .mx-box-title,
+:root[data-aes-font] .mnp-body .mx-lbl,
+:root[data-aes-font] .mnp-body .mx-attr,
+:root[data-aes-font] .mnp-body .mx-tlab,
+:root[data-aes-font] .mnp-body .mx-tname,
+:root[data-aes-font] .mnp-body .mx-twho,
+:root[data-aes-font] .mnp-body .mx-syl,
+:root[data-aes-font] .mnp-body .mx-lab,
+:root[data-aes-font] .reader-nav-kicker {
+  font-family: var(--aes-font-ui) !important;
+}
