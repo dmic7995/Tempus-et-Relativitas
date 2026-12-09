@@ -381,6 +381,18 @@
 
     document.body.appendChild(bar);
 
+    // Keep the fixed bar from covering the page: reserve its height (the open
+    // bar, or the collapsed pill plus a small gap) at the top of the page.
+    function updateOffset() {
+      var r = bar.getBoundingClientRect();
+      var off = Math.ceil(r.bottom) + (bar.classList.contains("is-collapsed") ? 8 : 0);
+      document.documentElement.style.setProperty("--ter-aes-offset", Math.max(0, off) + "px");
+    }
+    if (typeof ResizeObserver === "function") {
+      new ResizeObserver(updateOffset).observe(bar);
+    }
+    window.addEventListener("resize", updateOffset);
+
     var palSel = document.getElementById("ter-aes-palette");
     var pairSel = document.getElementById("ter-aes-pairing");
     var dispSel = document.getElementById("ter-aes-disp");
@@ -426,6 +438,7 @@
       saveState(st);
       applyState(st);
       syncUI();
+      updateOffset();
     }
 
     palSel.addEventListener("change", function () { st.palette = palSel.value; commit(); });
@@ -466,6 +479,7 @@
 
     syncUI();
     applyState(st);
+    updateOffset();
   }
 
   function boot() {
