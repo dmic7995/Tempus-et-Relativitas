@@ -371,6 +371,22 @@
   display: block !important;
 }
 
+/* Tie Recertification Analytics chart series colors to the active palette mode
+   rather than the underlying Nocturne toggle when a custom palette is active. */
+:root[data-aes-palette][data-aes-mode="light"] .ra-root,
+:root[data-theme="nocturne"][data-aes-palette][data-aes-mode="light"] .ra-root {
+  --ra-fam-1: #A11A1E;
+  --ra-fam-2: #2F6DB5;
+  --ra-fam-3: #B07A1E;
+}
+
+:root[data-aes-palette][data-aes-mode="dark"] .ra-root,
+:root[data-theme="nocturne"][data-aes-palette][data-aes-mode="dark"] .ra-root {
+  --ra-fam-1: #4EA8DE;
+  --ra-fam-2: #E5677A;
+  --ra-fam-3: #B68A28;
+}
+
 /* Independent Typography Overrides (each slot applies ONLY when chosen) */
 :root[data-aes-font-display] .mnp-title,
 :root[data-aes-font-display] .mnp-body .mx-init,
