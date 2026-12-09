@@ -425,3 +425,8 @@
 :root[data-aes-lh] .mnp-body {
   line-height: var(--aes-body-lh) !important;
 }
+
+/* Reserve the bar's height at the top of the page so it never covers the
+   masthead, the topbar or the site's theme button (set by the script). */
+html { scroll-padding-top: var(--ter-aes-offset, 0px); }
+body { padding-top: var(--ter-aes-offset, 0px) !important; transition: padding-top 0.2s ease; }
