@@ -286,6 +286,13 @@ def emit(pending, model, run_id=""):
 VERIFY = REPO / "data" / "sandbox" / "restructure" / "verify"
 
 
+def verify_dir(ctl):
+    """Where this run's draft verdicts go. A second model is given its own folder (worker_control.json
+    "verify_dir", e.g. data/sandbox/restructure/verify_qwen36) so its verdicts never mix with the first's."""
+    d = ctl.get("verify_dir")
+    return (REPO / d) if d else VERIFY
+
+
 BRANCH_DRAFTS = REPO / "data" / "sandbox" / "restructure" / "from_branches"
 _branch_sync = {"at": 0.0}
 
@@ -367,9 +374,12 @@ def draft_next(ctl):
             stamp = max([h.get("at") or "" for h in draft.get("history") or []] or [""])
             if sid not in best or stamp > best[sid][0]:
                 best[sid] = (stamp, f, draft)
+    only = set(ctl.get("verify_sections") or [])       # optional: limit a run to these sections
     for sid in sorted(best):
+        if only and sid not in only:
+            continue
         _, f, draft = best[sid]
-        res = load(VERIFY / f"{sid}.json", {}).get("items", {})
+        res = load(verify_dir(ctl) / f"{sid}.json", {}).get("items", {})
         for it in draft.get("items") or []:
             if any(t.get("op") == "verify" for t in it.get("todo") or []) and (res.get(it["id"]) or {}).get("hash") != draft_hash(it):
                 return {"file": str(f), "section": sid, "item": it}
@@ -410,8 +420,9 @@ def verify_draft_item(dv, ctl, base):
                          "timing": {"wall_s": el, "s_per_est_token": round(el / max(1.0, est), 4)},
                          "usage": usage, "server": server_turn(), "prefix": prefix_hit(usage),
                          "load": round(os.getloadavg()[0], 2) if hasattr(os, "getloadavg") else None})
-    VERIFY.mkdir(parents=True, exist_ok=True)
-    rf = VERIFY / f"{sid}.json"
+    vd = verify_dir(ctl)
+    vd.mkdir(parents=True, exist_ok=True)
+    rf = vd / f"{sid}.json"
     res = load(rf, {}) or {"section": sid, "draft": dv["file"], "items": {}}
     res["items"][it["id"]] = {"verdict": v, "reason": reason, "by": by, "reply": reply[:200], "sec": el,
                               "hash": draft_hash(it), "pg": it.get("pg"), "at": now()}
