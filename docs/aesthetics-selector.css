@@ -219,8 +219,16 @@
   #ter-aes-bar .aes-note { white-space: normal; }
 }
 
+
+/* Keep the selector bar unaffected by page typography overrides */
+#ter-aes-bar {
+  font-size: 13px !important;
+  line-height: 1.35 !important;
+}
+
 /* Color overrides: active ONLY when a non-default palette is selected.
-   Takes precedence over :root[data-theme="nocturne"] without mutating data-theme. */
+   Takes precedence over :root[data-theme="nocturne"] without mutating data-theme.
+   NOTE: --shadow in docs/styles.css is a COLOR-ONLY token used inside box-shadow. */
 :root[data-aes-palette],
 :root[data-theme="nocturne"][data-aes-palette] {
   --paper: var(--aes-page);
@@ -233,34 +241,134 @@
   --red-hover: var(--aes-accent);
   --gold: var(--aes-accent);
   --hair: var(--aes-border-soft);
-  --shadow: 0 8px 28px rgba(0, 0, 0, 0.16);
+  --shadow: rgba(24, 18, 12, 0.14);
   color-scheme: light;
 }
 
 :root[data-aes-palette][data-aes-mode="dark"],
 :root[data-theme="nocturne"][data-aes-palette][data-aes-mode="dark"] {
-  --shadow: 0 10px 32px rgba(0, 0, 0, 0.45);
+  --shadow: rgba(0, 0, 0, 0.52);
   color-scheme: dark;
 }
 
-:root[data-aes-palette] body {
+:root[data-aes-palette] body,
+:root[data-theme="nocturne"][data-aes-palette] body {
   background-color: var(--paper) !important;
   background-image: var(--aes-glow) !important;
   color: var(--ink) !important;
 }
 
-/* Override fixed Nocturne border/accent colors when a custom palette is active */
-:root[data-aes-palette] .mnp-card,
-:root[data-aes-palette] .mx-box,
-:root[data-aes-palette] .reader-bottom-nav,
-:root[data-aes-palette] .chapter-fab {
+/* Override EVERY fixed Nocturne navy/gold rule in docs/styles.css so a light
+   Cloister Parchment scheme remains 100% readable even when Nocturne is toggled on. */
+:root[data-aes-palette] .page-frame,
+:root[data-theme="nocturne"][data-aes-palette] .page-frame {
+  background: var(--aes-page) !important;
+  background-image: var(--aes-glow) !important;
+  border-color: var(--aes-border-strong) !important;
+}
+
+:root[data-aes-palette] .page-frame::after,
+:root[data-theme="nocturne"][data-aes-palette] .page-frame::after {
   border-color: var(--aes-border-soft) !important;
 }
 
-/* Dim diagrams smoothly on Candlelit Night palettes without flipping data-theme */
+:root[data-aes-palette] .diamond,
+:root[data-theme="nocturne"][data-aes-palette] .diamond {
+  background: var(--aes-accent) !important;
+}
+
+:root[data-aes-palette] .kpi,
+:root[data-theme="nocturne"][data-aes-palette] .kpi {
+  border-top-color: var(--aes-accent) !important;
+}
+
+:root[data-aes-palette] .box,
+:root[data-theme="nocturne"][data-aes-palette] .box {
+  border-color: var(--aes-border-strong) !important;
+}
+
+:root[data-aes-palette] .exemplum,
+:root[data-theme="nocturne"][data-aes-palette] .exemplum {
+  background: var(--aes-panel) !important;
+  border-left-color: var(--aes-accent) !important;
+}
+
+:root[data-aes-palette] .subtabs,
+:root[data-theme="nocturne"][data-aes-palette] .subtabs {
+  background: var(--aes-panel) !important;
+  border-color: var(--aes-border-soft) !important;
+  border-left-color: var(--aes-accent) !important;
+}
+
+:root[data-aes-palette] .subtab[aria-selected="true"],
+:root[data-theme="nocturne"][data-aes-palette] .subtab[aria-selected="true"] {
+  background: var(--aes-accent) !important;
+  color: var(--aes-accent-ink) !important;
+  border-color: var(--aes-accent) !important;
+}
+
+:root[data-aes-palette] .phase-seg.done,
+:root[data-theme="nocturne"][data-aes-palette] .phase-seg.done {
+  background: var(--aes-accent) !important;
+}
+
+:root[data-aes-palette] .reader-status-card,
+:root[data-theme="nocturne"][data-aes-palette] .reader-status-card {
+  background: var(--aes-panel) !important;
+  border-color: var(--aes-border-soft) !important;
+  border-left-color: var(--aes-accent) !important;
+}
+
+:root[data-aes-palette] .mnp-body .mx-experimentum > .mx-box-title,
+:root[data-theme="nocturne"][data-aes-palette] .mnp-body .mx-experimentum > .mx-box-title {
+  background: var(--aes-panel) !important;
+  color: var(--aes-ink) !important;
+}
+
+:root[data-aes-palette] .ra-matrix td.ra-cell.hot,
+:root[data-theme="nocturne"][data-aes-palette] .ra-matrix td.ra-cell.hot {
+  color: var(--aes-accent-ink) !important;
+}
+
+:root[data-aes-palette] .mx-box,
+:root[data-theme="nocturne"][data-aes-palette] .mx-box,
+:root[data-aes-palette] .reader-bottom-nav,
+:root[data-theme="nocturne"][data-aes-palette] .reader-bottom-nav,
+:root[data-aes-palette] .chapter-fab,
+:root[data-theme="nocturne"][data-aes-palette] .chapter-fab {
+  border-color: var(--aes-border-soft) !important;
+}
+
+/* Tie diagram day/night variants and figure dimming to the active palette mode
+   rather than the underlying Nocturne toggle when a custom palette is active. */
+:root[data-aes-palette][data-aes-mode="light"] .mnp-body .mx-fig img,
+:root[data-theme="nocturne"][data-aes-palette][data-aes-mode="light"] .mnp-body .mx-fig img {
+  filter: none !important;
+}
+
 :root[data-aes-palette][data-aes-mode="dark"] .mnp-body .mx-fig img,
-:root[data-aes-palette][data-aes-mode="dark"] .mx-dia img {
-  filter: brightness(0.92);
+:root[data-theme="nocturne"][data-aes-palette][data-aes-mode="dark"] .mnp-body .mx-fig img {
+  filter: brightness(0.92) !important;
+}
+
+:root[data-aes-palette][data-aes-mode="light"] .mnp-body .mx-dia img.mx-day,
+:root[data-theme="nocturne"][data-aes-palette][data-aes-mode="light"] .mnp-body .mx-dia img.mx-day {
+  display: block !important;
+}
+
+:root[data-aes-palette][data-aes-mode="light"] .mnp-body .mx-dia img.mx-noct,
+:root[data-theme="nocturne"][data-aes-palette][data-aes-mode="light"] .mnp-body .mx-dia img.mx-noct {
+  display: none !important;
+}
+
+:root[data-aes-palette][data-aes-mode="dark"] .mnp-body .mx-dia img.mx-day,
+:root[data-theme="nocturne"][data-aes-palette][data-aes-mode="dark"] .mnp-body .mx-dia img.mx-day {
+  display: none !important;
+}
+
+:root[data-aes-palette][data-aes-mode="dark"] .mnp-body .mx-dia img.mx-noct,
+:root[data-theme="nocturne"][data-aes-palette][data-aes-mode="dark"] .mnp-body .mx-dia img.mx-noct {
+  display: block !important;
 }
 
 /* Independent Typography Overrides (each slot applies ONLY when chosen) */
