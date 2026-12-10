@@ -346,6 +346,10 @@
    "ebook-toc",
    "ebook-toc-body",
    "epigraph",
+   "float-next-chapter-btn",
+   "float-next-tip",
+   "float-prev-chapter-btn",
+   "float-prev-tip",
    "mensura-apparatus-host",
    "mensura-kpis",
    "next-chapter-btn",
@@ -374,6 +378,7 @@
    "ra-sort",
    "ra-source",
    "reader-article",
+   "reader-bottom-nav",
    "reader-division",
    "reader-host",
    "reader-lang",
@@ -417,6 +422,7 @@
    "renderOverview",
    "renderPlaceholders",
    "renderReader",
+   "renderReaderNav",
    "renderRecertAnalytics",
    "renderUrbano",
    "renderUrbanoLedger"
@@ -425,8 +431,8 @@
  "data": {
   "book": {
    "sections": 32,
-   "es_words": 116773,
-   "en_words": 119745
+   "es_words": 117253,
+   "en_words": 120267
   },
   "urbano_phases": 22,
   "mensura_phases": 27
