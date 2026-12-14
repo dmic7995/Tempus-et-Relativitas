@@ -1,4 +1,35 @@
 {
  "about": "Flags checked by hand and found not to be defects. key = SECTION|KIND|first 48 characters of the Spanish (tools/urbano_ledger.py item_key). Give a reason and who checked it.",
- "accepted": []
+ "accepted": [
+  {
+   "key": "C2A2|TITLE_NO_BRACKET|16 Confr. P. Mélizan, O. P. A propos de la 4e di",
+   "reason": "the English translation follows the printed '(suite)': '(suite) [Concerning the 4th Dimension (continued)]'",
+   "by": "claude",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "C2A3|TITLE_NO_BRACKET|33 Einstein: La Théorie de la Relativité..., 1e ",
+   "reason": "the English translation follows the printed ellipsis: '... [The Theory of Relativity]'",
+   "by": "claude",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "C3A1|TITLE_NO_BRACKET|31 Wundt: Die principien der mechanischen. Natur",
+   "reason": "the flagged italic is the probable reading inside a [sic; prob. ...] emendation; the English translation of the title follows it",
+   "by": "claude",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "C3A1|TITLE_NO_BRACKET|44 Weyl (H.): Temps, Space [sic; prob. Espace], ",
+   "reason": "the flagged italic is the probable reading inside a [sic; prob. ...] emendation; the title's English translation follows the full title",
+   "by": "claude",
+   "date": "2026-12-10"
+  },
+  {
+   "key": "C3A6|HIGH_WC_RATIO|3 M. Dubroca: L' erreur de M. Einstein. L' inacc",
+   "reason": "ratio raised by the required [English translation] of the long French title (U18); the note itself is complete",
+   "by": "claude",
+   "date": "2026-12-10"
+  }
+ ]
 }
