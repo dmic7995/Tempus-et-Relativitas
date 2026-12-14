@@ -1,7 +1,7 @@
 {
  "section": "C3A2",
  "phase": "U8",
- "status": "agent_done",
+ "status": "applied",
  "built_at": "2026-12-06T02:50:09Z",
  "base_hash": "af3e787303be1a37",
  "items_before": 53,
@@ -20,18 +20,7 @@
    "es": "Examinemos ahora las orientaciones dadas por Newton al problema del movimiento, con el cortejo brillantísimo de leyes y exposiciones y experiencias y figuras con que lo presentó a los ojos atónitos de los sabios. <i>Puente</i> llamo al conjunto de sus doctrinas, porque sirvieron de paso para que muchas generaciones de estudiosos cruzasen de la orilla escolástica a la positivista, abandonando los alcázares de la Metafísica por las arboledas de chopos de la experimentación. Añadimos el epíteto <i>colgante</i> para demostrar que el puente se cimbrea cuando se pasa, sin que pueda resistir el constante golpear de los escolásticos contemporáneos, que entre risas y burlas lo querían derrumbar.",
    "en": "Let us now examine the orientations given by Newton to the problem of motion, with the most brilliant retinue of laws, expositions, experiments, and figures with which he presented it before the astonished eyes of the learned. I call the body of his doctrines a <i>bridge</i>, because they served as a crossing by which many generations of scholars passed from the scholastic shore to the positivist shore, abandoning the citadels of Metaphysics for the poplar groves of experimentation. We add the epithet <i>suspension</i> to show that the bridge sways when one crosses it, unable to withstand the constant pounding of contemporary scholastics, who amid laughter and mockery sought to bring it down.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "restore_from_scan",
@@ -47,6 +36,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated restored opening paragraph afresh from printed pp. 144-145."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -61,18 +64,7 @@
    "es": "Vengamos a la descripción del famoso puente, recogiendo antes algunos esbozos, precursores a su erección. Con lo cual, nos convenceremos de que Newton llegó al cenit de la exposición mecánica opuesta al escolasticismo; y deduciremos, por tanto, que tenían razón los escolásticos cuando lo hicieron blanco preferente de sus furibundos ataques.",
    "en": "Let us come to the description of the famous bridge, first gathering a few sketches that preceded its erection. Thereby we shall convince ourselves that Newton reached the zenith of the mechanical exposition opposed to scholasticism; and we shall deduce, therefore, that the scholastics were right when they made him the preferred target of their furious attacks.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -87,6 +79,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 145."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -101,18 +107,7 @@
    "es": "Los precursores de Newton",
    "en": "Newton’s Precursors",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -127,6 +122,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated subheading afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -141,18 +150,7 @@
    "es": "Sería cándido quien creyera en la generación espontánea de la Mecánica de Newton. Las doctrinas trascendentales, como los grandes inventos de la ciencia, tienen su evolución más o menos visible, pero siempre eficacísima. La Mecánica de la Edad Media no pudo imprimir el carácter de personalidad a sus leyes y deducciones sobre los fenómenos de la naturaleza, sencillamente porque le faltó la escalera del cálculo matemático para poder subir donde subieron después. Pero las vistas metafísicas no las tomó nadie como ella, y por eso subsisten a través del ajetreo de teorías y fórmulas matemáticas, barajadas con más o menos acierto por hombres de ciencia y experimentación.",
    "en": "He would be naive who believed in the spontaneous generation of Newton’s Mechanics. Far-reaching doctrines, like the great inventions of science, have their evolution—more or less visible, yet always most effective. The Mechanics of the Middle Ages could not imprint a distinctive character upon its laws and deductions regarding the phenomena of nature, simply because it lacked the ladder of mathematical calculus to climb where later thinkers climbed. Yet no one grasped metaphysical perspectives as it did, and for that reason they endure across the bustle of theories and mathematical formulas, shuffled with greater or lesser success by men of science and experimentation.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -167,6 +165,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 145."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -182,18 +194,7 @@
    "es": "Limitándonos al aspecto matemático y trazando a grandes pinceladas el panorama científico anterior a Newton y el inmediatamente posterior, veremos que la idea física de la inercia tiene su germen en Kepler y Benedetti; la composición de movimientos para la explicación del parabólico, en Galileo, así como el <i>momento</i> de una fuerza (aunque la fuerza no tenga en Galileo un perfil claro), de donde se deriva el concepto de <i>trabajo virtual</i>. La Mecánica de los <i>choques</i>, expuesta con predilección por Descartes, aun después de afianzarla Huygens, cedía su puesto a la Física de las fuerzas centrales, esbozada por Roberval, quien con Huygens deben ser considerados como los verdaderos precursores de Newton, a mi humilde parecer. Porque Huygens, que permanecía en zona neutral contemplando la beligerancia de discípulos y enemigos de Descartes, podía utilizar y utilizaba lo bueno de los unos y de los otros; y así completó la idea de fuerza de Roberval, haciéndola <i>variable en función</i> del tiempo y formulando el famoso teorema de las fuerzas vivas. La sistematización de estas ideas, mediante la aplicación a la Mecánica del cálculo de las funciones primitivas y derivadas, fué obra personal de Newton; la cual, si no le dió tanta fama como las leyes de la atracción universal, le hizo, sin embargo, acreedor a la gratitud fervorosa de las ciencias físicas por las innumerables aplicaciones de sus teorías<sup>56</sup>.",
    "en": "Confining ourselves to the mathematical aspect and sketching in broad brushstrokes the scientific panorama prior to Newton and immediately following him, we shall see that the physical idea of inertia has its germ in Kepler and Benedetti; the composition of motions to explain parabolic motion, in Galileo, as well as the <i>moment</i> of a force (although force does not have a clear profile in Galileo), from which the concept of <i>virtual work</i> is derived. The Mechanics of <i>impacts</i>, set forth with predilection by Descartes, even after Huygens had reinforced it, gave way to the Physics of central forces, sketched by Roberval, who together with Huygens should be considered the true precursors of Newton, in my humble opinion. For Huygens, remaining in neutral territory while watching the belligerence of Descartes’s disciples and enemies, could use and did use what was good in both; and thus he completed Roberval’s idea of force, making it <i>variable as a function</i> of time and formulating the famous theorem of living forces. The systematization of these ideas, through the application to Mechanics of the calculus of primitive and derived functions, was Newton’s personal work; which, if it did not bring him as much fame as the laws of universal attraction, nevertheless made him worthy of the fervent gratitude of the physical sciences for the innumerable applications of his theories<sup>56</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -208,6 +209,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed pp. 145-146."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -222,18 +237,7 @@
    "es": "56 Véase, entre otras obras, P. Boutroux: <i>L'Histoire des Principes de la Dynamique avant Newton</i> (Art. en la <i>Revue de Met. et de Morale</i>, t. XXVIII, 1921, págs. 657-688).",
    "en": "56 See, among other works, P. Boutroux: <i>L'Histoire des Principes de la Dynamique avant Newton</i> [The History of the Principles of Dynamics Before Newton] (art. in <i>Revue de Met. et de Morale</i>, vol. XXVIII, 1921, pp. 657-688).",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -248,6 +252,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept French title verbatim with bracketed English translation."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -262,18 +280,7 @@
    "es": "Estela luminosa de Newton",
    "en": "Newton’s Luminous Wake",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -288,6 +295,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated subheading afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -302,18 +323,7 @@
    "es": "Boscovich y Laplace no fueron, en efecto, sino amplificadores de las teorías newtonianas, dándoles el primero elegante exposición en su <i>Theoria Philosophiae naturalis</i>, y deduciendo el segundo consecuencias luminosas de la doctrina de Newton, con las cuales fué adornando las páginas de su <i>Mecánica celeste</i>. Los trabajos de Young y Fresnel, que parecían destruir la óptica newtoniana de la emisión, se derivan, por las investigaciones de Poissons [<i>sic</i>; prob. Poisson] y Cauchy, hacia corrientes de armonía, y sobrenada lo fundamental de la doctrina newtoniana sobre las ondulaciones etéreas. Se aplican las teorías de Newton, por Block [<i>sic</i>; prob. Black] y Grawford [<i>sic</i>; prob. Crawford], a la explicación de los fenómenos calorimétricos; por Lavoisier y Berthellot [<i>sic</i>; prob. Berthollet], a la explicación científica de la fusión, de la volatilización, de la disolución, etc.; por el mismo Laplace y Poissons [<i>sic</i>; prob. Poisson], a la expansión de los gases y fenómenos caloríficos que la acompañan. Poissons [<i>sic</i>; prob. Poisson] demuestra la atracción y repulsión del flúido eléctrico por los axiomas de la Física newtoniana, y Ampère «conquista un nuevo imperio para la física de Newton, sometiendo a sus leyes las fuerzas electrodinámicas y electromagnéticas»<sup>57</sup>.",
    "en": "Boscovich and Laplace were, indeed, nothing other than amplifiers of Newtonian theories, the first giving them an elegant exposition in his <i>Theoria Philosophiae naturalis</i>, and the second deducing luminous consequences from Newton’s doctrine, with which he adorned the pages of his <i>Celestial Mechanics</i>. The works of Young and Fresnel, which seemed to destroy Newton’s emission optics, are channeled, through the investigations of Poissons [<i>sic</i>; prob. Poisson] and Cauchy, into currents of harmony, and what is fundamental in Newtonian doctrine floats above the ethereal undulations. Newton’s theories are applied by Block [<i>sic</i>; prob. Black] and Grawford [<i>sic</i>; prob. Crawford] to the explanation of calorimetric phenomena; by Lavoisier and Berthellot [<i>sic</i>; prob. Berthollet] to the scientific explanation of fusion, volatilization, dissolution, etc.; by Laplace himself and Poissons [<i>sic</i>; prob. Poisson] to the expansion of gases and the thermal phenomena that accompany it. Poissons [<i>sic</i>; prob. Poisson] demonstrates the attraction and repulsion of the electric fluid by the axioms of Newtonian Physics, and Ampère “conquers a new empire for the physics of Newton, subjecting electrodynamic and electromagnetic forces to its laws”<sup>57</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -334,6 +344,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 146."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -349,18 +373,7 @@
    "es": "57 Cfr. P. Duhem, <i>L'Evolution de la Mécanique</i>, ch. IV. <i>La Mécanique newtorienne</i> [<i>sic</i>; prob. <i>newtonienne</i>] (París, 1903).",
    "en": "57 Cf. P. Duhem, <i>L'Evolution de la Mécanique</i> [The Evolution of Mechanics], ch. IV, <i>La Mécanique newtorienne</i> [<i>sic</i>; prob. <i>newtonienne</i>] [Newtonian Mechanics] (Paris, 1903).",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -388,6 +401,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept French titles verbatim with bracketed English translations."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -403,18 +430,7 @@
    "es": "Con razón pudo escribir el Cardenal González hablando de Newton este juicio, de gran autoridad, supuesto que hablaba desde su trono filosófico: «Sus <i>Principia Mathematica Philosophiae naturalis</i> marcan una de las épocas y uno de los progresos más trascendentales en la historia de la Ciencia»<sup>58</sup>.",
    "en": "With reason could Cardinal González write, speaking of Newton, this judgment of great authority, since he spoke from his philosophical throne: “His <i>Principia Mathematica Philosophiae naturalis</i> mark one of the epochs and one of the most momentous advances in the history of Science”<sup>58</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -429,6 +445,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 146."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -443,18 +473,7 @@
    "es": "58 Card. González, O. P., <i>Historia de la Filosofía</i>, 2.ª edic., t. III, § 75, p. 360.",
    "en": "58 Card. González, O.P., <i>Historia de la Filosofía</i> [History of Philosophy], 2nd ed., vol. III, § 75, p. 360.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -469,6 +488,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Added bracketed English translation after Spanish title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -483,18 +516,7 @@
    "es": "Examinemos ahora la maravillosa construcción del físico inglés.",
    "en": "Let us now examine the marvelous construction of the English physicist.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -509,6 +531,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 146."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -523,18 +559,7 @@
    "es": "Emplazamiento del puente en el campo de las ideas",
    "en": "Setting the Bridge in the Field of Ideas",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -549,6 +574,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated subheading afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -564,18 +603,7 @@
    "es": "Firmaba Isaac Newton su <i>Prefación al Lector</i> el 8 de mayo de 1684 [<i>sic</i>; prob. 1686] en la ciudad de Cambridge, levantando en sus bellas páginas un pórtico hermoso a la primera edición de sus <i>Principios de Filosofía natural</i>. Sonriendo a los nuevos filósofos que abandonaban las formas substanciales y cualidades ocultas, para sujetar los fenómenos de la Naturaleza al estudio y dirección de las leyes matemáticas, acometía la empresa de levantar el edificio de la <i>Mecánica racional</i>, que siendo la ciencia de los movimientos que se originan de las fuerzas de la Naturaleza, y la ciencia también de esas fuerzas, que producen los movimientos, nos sirve para investigar por medio de los fenómenos las fuerzas de la Naturaleza y para deducir de estas fuerzas otros fenómenos de la Naturaleza. Fijábase Newton de especial manera en todo lo referente a la <i>gravedad y ligereza</i>, a la fuerza elástica y resistencia de los flúidos, con lo peculiar de estas fuerzas atractivas y repulsivas. En los fenómenos celestes veía Newton una manifestación espléndida de sus leyes de atracción, que desde el sol podía aplicar y aplicaba a los planetas (a la tierra en particular), a los cometas, a la luna y al mar. Lamentábase el ilustre matemático inglés de que no se pudieran aplicar los principios matemáticos y la misma manera de argumentar a otra clase de fenómenos; aunque abría su corazón a la esperanza de que esos mismos principios, aplicados al estudio profundo de las fuerzas productoras de otros fenómenos, que por entonces permanecían ocultos, habrían de dar mucha luz para conocerlos, describirlos y legislarlos<sup>59</sup>. Parece que vislumbraba la maravillosa fecundidad que habían de tener sus principios matemáticos. Si hoy abriera los ojos, vería infinitamente colmados sus fervientes anhelos: contemplaría a la Mecánica racional en el trono de las ciencias físicas.",
    "en": "Isaac Newton signed his <i>Preface to the Reader</i> on May 8, 1684 [<i>sic</i>; prob. 1686], in the city of Cambridge, erecting in its fine pages a handsome portico to the first edition of his <i>Principles of Natural Philosophy</i>. Smiling upon the new philosophers who were abandoning substantial forms and occult qualities in order to subject the phenomena of Nature to the study and guidance of mathematical laws, he undertook the enterprise of raising the edifice of <i>rational Mechanics</i>—which, being the science of the motions that arise from the forces of Nature, and also the science of those forces that produce motions, serves us to investigate the forces of Nature by means of phenomena and to deduce other phenomena of Nature from those forces. Newton focused in a special way on everything concerning <i>gravity and levity</i>, elastic force, and the resistance of fluids, with what is peculiar to these attractive and repulsive forces. In celestial phenomena Newton saw a splendid manifestation of his laws of attraction, which from the sun he could apply and did apply to the planets (to the earth in particular), to comets, to the moon, and to the sea. The illustrious English mathematician regretted that mathematical principles and the same manner of reasoning could not be applied to other classes of phenomena; yet he opened his heart to the hope that those same principles, applied to the deep study of the forces producing other phenomena that then remained hidden, would shed much light for knowing, describing, and formulating laws for them<sup>59</sup>. It seems he foresaw the marvelous fecundity his mathematical principles were to have. If he were to open his eyes today, he would see his fervent longings infinitely fulfilled: he would behold rational Mechanics upon the throne of the physical sciences.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -596,6 +624,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed pp. 146-147."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -610,18 +652,7 @@
    "es": "59 Recogeré las frases principales del Prólogo: «Nos autem non artibus sed philosophiae consulentes, deque potentiis non manualibus sed naturalibus scribentes, ea maxime tractamus quae ad gravitatem, levitatem, vim elasticam, resistentiam fluidorum et ejusmodi vires seu atractivas [<i>sic</i>; prob. attractivas] seu impulsivas expectant [<i>sic</i>; prob. spectant]... Omnis enim philosophiae dificultas [<i>sic</i>; prob. difficultas] in eo versari videtur, ut a phoenomenis motuum investigemus vires naturae, deinde ab his viribus demonstremus phoenomena reliqua. Ex phoenomenis coelestibus per propositiones mathematice demonstratas derivantur vires gravitatis, quibus corpora ad solem et planetas singulos tendunt. Deinde ex his viribus per propositiones etiam mathematicas, deducuntur motus planetarum, cometarum, lunae et maris. Utinam caetera naturae phenomena ex principiis mecanicis [<i>sic</i>; prob. mechanicis] eodem argumentandi genere derivare liceret... Spero autem quod vel huic philosophandi modo, vel veriori alicui, principia hic posita lucem aliquam praebebunt». <i>Philosophiae Naturalis Principia Matematica</i> [<i>sic</i>; prob. <i>Mathematica</i>], auctore Isaaco <i>Newton</i>.—Genevae. MDCCXXXIX. Praefatio, p. 12.",
    "en": "59 I shall gather the main sentences of the Preface: “Nos autem non artibus sed philosophiae consulentes, deque potentiis non manualibus sed naturalibus scribentes, ea maxime tractamus quae ad gravitatem, levitatem, vim elasticam, resistentiam fluidorum et ejusmodi vires seu atractivas [<i>sic</i>; prob. attractivas] seu impulsivas expectant [<i>sic</i>; prob. spectant]... Omnis enim philosophiae dificultas [<i>sic</i>; prob. difficultas] in eo versari videtur, ut a phoenomenis motuum investigemus vires naturae, deinde ab his viribus demonstremus phoenomena reliqua. Ex phoenomenis coelestibus per propositiones mathematice demonstratas derivantur vires gravitatis, quibus corpora ad solem et planetas singulos tendunt. Deinde ex his viribus per propositiones etiam mathematicas, deducuntur motus planetarum, cometarum, lunae et maris. Utinam caetera naturae phenomena ex principiis mecanicis [<i>sic</i>; prob. mechanicis] eodem argumentandi genere derivare liceret... Spero autem quod vel huic philosophandi modo, vel veriori alicui, principia hic posita lucem aliquam praebebunt.” <i>Philosophiae Naturalis Principia Matematica</i> [<i>sic</i>; prob. <i>Mathematica</i>] [Mathematical Principles of Natural Philosophy], by Isaac <i>Newton</i>.—Geneva, 1739 (MDCCXXXIX), Preface, p. 12.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -642,6 +673,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim; added bracketed English translation of Latin title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -656,18 +701,7 @@
    "es": "Y le llamaría poderosamente la atención el hecho de que rindan amoroso culto a sus principios, venidos para enterrar las formas substanciales y las cualidades ocultas, algunos descendientes y herederos doctrinales de aquellos filósofos eximios, que impugnaron briosamente los principios mecánicos y defendieron ardorosamente las formas substanciales y las cualidades ocultas.",
    "en": "And it would powerfully strike his attention that loving homage is paid to his principles—which came to bury substantial forms and occult qualities—by certain doctrinal descendants and heirs of those eminent philosophers who vigorously impugned mechanical principles and ardently defended substantial forms and occult qualities.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -682,6 +716,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 147."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -696,18 +744,7 @@
    "es": "Definiciones y principios",
    "en": "Definitions and Principles",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -722,6 +759,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated subheading afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -736,18 +787,7 @@
    "es": "Como para abrir sólidos cimientos en que apoyar las columnas del puente, comienza Newton dando unas <i>definiciones</i> claras, pero no tan claras que no les aplique la luz de un pequeño razonamiento teórico o experimental. Entre las cuales mencionaremos la <i>fuerza de inercia</i>, que es una fuerza (permitidme la repetición) de que se halla dotada la materia capaz de resistir, en cuya virtud un cuerpo cualquiera persevera de por sí en el estado en que se halla, de movimiento o de quietud, de una manera uniforme en línea recta<sup>60</sup>. De la propiedad que tiene la materia (<i>inertia</i>) se toma el nombre para expresar la fuerza, la cual puede ser <i>resistencia</i>, en cuanto que el mismo cuerpo consigue variar el estado dinámico del obstáculo que se opone.",
    "en": "As if to dig solid foundations upon which to rest the columns of the bridge, Newton begins by giving clear <i>definitions</i>—yet not so clear that he does not apply to them the light of a brief theoretical or experimental reasoning. Among these we shall mention the <i>force of inertia</i>, which is a force (forgive the repetition) with which matter capable of resisting is endowed, by virtue of which any body perseveres of itself in the state in which it is, of motion or of rest, uniformly in a straight line<sup>60</sup>. From the property that matter possesses (<i>inertia</i>) is taken the name to express the force, which may be <i>resistance</i>, insofar as the same body succeeds in varying the dynamic state of the opposing obstacle.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -762,6 +802,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed pp. 147-148."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -776,18 +830,7 @@
    "es": "60 «Materiae vis insita est potentia resistendi, qua corpus unumquodque, quantum in se est, perseverat in statu suo vel quiescendi vel movendi uniformiter in directum.» Newton, <i>Princ. Mathematica</i>, definitio III.",
    "en": "60 “Materiae vis insita est potentia resistendi, qua corpus unumquodque, quantum in se est, perseverat in statu suo vel quiescendi vel movendi uniformiter in directum.” Newton, <i>Princ. Mathematica</i> [Mathematical Principles], Definition III.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -802,6 +845,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim; added bracketed English translation of Latin title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -815,20 +872,9 @@
    "pg": "148",
    "pg_was": "147",
    "es": "Mencionaremos también la fuerza centrípeta, en cuya virtud los cuerpos son dirigidos e impelidos hacia un punto como a centro, al cual tienden de todas direcciones<sup>61</sup>. A este género de fuerzas pertenece la <i>Gravedad</i>, por la cual tienden los cuerpos al centro de la tierra; la <i>Magnética</i> (<i>vis magnetica</i>), que llama en torno del imán las limaduras de hierro, y esa otra fuerza, sea cual fuere (<i>vis illa quaequmque</i> [<i>sic</i>; prob. <i>quaecumque</i>] <i>sit</i>), que obliga a los planetas a abandonar la línea recta y a moverse en trayectorias curvas. Ejemplo de ella lo tenemos en la onda [<i>sic</i>; prob. honda], que sostiene girando a la piedra, y también en el proyectil, que no bajaría a la tierra si se quitase la acción de la gravedad, sino que seguiría moviéndose en línea recta, uniformemente. Otros ejemplos demuestran lo mismo. La fuerza que se ejerce sobre un punto y le hace cambiar su estado de movimiento y de reposo, se llama <i>vis impressa</i>. Esta fuerza es instantánea, pues a partir de su acción, la inercia se encarga de lo demás. La intensidad de la aceleración tiene por medida una cantidad proporcional a la velocidad que imprime al cuerpo en un tiempo dado; así se ve que la gravedad es mayor en los valles que en las altas cumbres, y todavía menor en más grandes distancias del globo terrestre; pero a igual distancia y prescindiendo de la resistencia del aire, es igual la gravedad, porque todos los cuerpos, ligeros y pesados, grandes y pequeños, caen con la misma velocidad<sup>62</sup>. También es proporcional al movimiento que imprime en un tiempo dado. Llamamos a esas fuerzas con los nombres de motrices, aceleratrices y absolutas, y suponemos que las motrices radican en los cuerpos que tienden al centro; las aceleratrices están en el lugar del cuerpo, como si desde el centro a que se dirige brotase una cierta eficacia extendida por doquier, capaz de mover los cuerpos que hay en esos lugares del contorno; y la <i>fuerza absoluta</i> la atribuímos al Centro, como foco de una virtud sin la cual no se propagan las fuerzas motrices en derredor; a veces esta fuerza es un cuerpo central, como el imán o la tierra, otras veces es algo que no aparece. «Yo—dice Newton—me coloco en un aspecto matemático; los centros son puntos matemáticos; las fuerzas son también algo matemático, mensurable, sin meterme a investigar su naturaleza física. <i>Unde caveat Lector</i>»<sup>63</sup>.",
-   "en": "We shall also mention centripetal force, by virtue of which bodies are directed and impelled toward a point as to a center, toward which they tend from all directions<sup>61</sup>. To this kind of force belongs <i>Gravity</i>, by which bodies tend toward the center of the earth; <i>Magnetic</i> force (<i>vis magnetica</i>), which draws iron filings around a magnet; and that other force, whatever it may be (<i>vis illa quaequmque</i> [<i>sic</i>; prob. <i>quaecumque</i>] <i>sit</i>), which compels the planets to abandon the straight line and move in curved trajectories. We have an example of it in the wave [<i>sic</i>; prob. sling], which holds the stone whirling around, and also in the projectile, which would not fall to earth if the action of gravity were removed, but would continue moving uniformly in a straight line. Other examples prove the same thing. The force exerted upon a point that causes it to change its state of motion or rest is called <i>vis impressa</i>. This force is instantaneous, for after its action inertia takes care of the rest. The intensity of acceleration has as its measure a quantity proportional to the velocity it imparts to the body in a given time; thus we see that gravity is greater in the valleys than on high peaks, and still smaller at greater distances from the terrestrial globe; yet at equal distance, and disregarding air resistance, gravity is equal, because all bodies—light and heavy, large and small—fall with the same velocity<sup>62</sup>. It is also proportional to the motion it imparts in a given time. We call these forces motive, accelerative, and absolute, and we suppose that motive forces reside in the bodies that tend toward the center; accelerative forces are in the place of the body, as if from the center toward which it is directed there issued a certain efficacy spread everywhere, capable of moving the bodies located in those surrounding places; and <i>absolute force</i> we attribute to the Center, as the focus of a power without which motive forces are not propagated round about; sometimes this force is a central body, like the magnet or the earth, and other times it is something that does not appear. “I,” says Newton, “place myself at a mathematical standpoint; centers are mathematical points; forces are also something mathematical, measurable, without entering into the investigation of their physical nature. <i>Unde caveat Lector</i>”<sup>63</sup>.",
+   "en": "We shall also mention centripetal force, by virtue of which bodies are directed and impelled toward a point as to a center, toward which they tend from all directions<sup>61</sup>. To this kind of force belongs <i>Gravity</i>, by which bodies tend toward the center of the earth; <i>Magnetic</i> force (<i>vis magnetica</i>), which draws iron filings around a magnet; and that other force, whatever it may be (<i>vis illa quaequmque</i> [<i>sic</i>; prob. <i>quaecumque</i>] <i>sit</i>), which compels the planets to abandon the straight line and move in curved trajectories. We have an example of it in the sling, which holds the stone whirling around, and also in the projectile, which would not fall to earth if the action of gravity were removed, but would continue moving uniformly in a straight line. Other examples prove the same thing. The force exerted upon a point that causes it to change its state of motion or rest is called <i>vis impressa</i>. This force is instantaneous, for after its action inertia takes care of the rest. The intensity of acceleration has as its measure a quantity proportional to the velocity it imparts to the body in a given time; thus we see that gravity is greater in the valleys than on high peaks, and still smaller at greater distances from the terrestrial globe; yet at equal distance, and disregarding air resistance, gravity is equal, because all bodies—light and heavy, large and small—fall with the same velocity<sup>62</sup>. It is also proportional to the motion it imparts in a given time. We call these forces motive, accelerative, and absolute, and we suppose that motive forces reside in the bodies that tend toward the center; accelerative forces are in the place of the body, as if from the center toward which it is directed there issued a certain efficacy spread everywhere, capable of moving the bodies located in those surrounding places; and <i>absolute force</i> we attribute to the Center, as the focus of a power without which motive forces are not propagated round about; sometimes this force is a central body, like the magnet or the earth, and other times it is something that does not appear. “I,” says Newton, “place myself at a mathematical standpoint; centers are mathematical points; forces are also something mathematical, measurable, without entering into the investigation of their physical nature. <i>Unde caveat Lector</i>”<sup>63</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -849,6 +895,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed pp. 148-149; kept Latin phrases verbatim."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -863,18 +923,7 @@
    "es": "61 «Vis centripeta est, quae corpora versus punctum aliquod tanquam ad centrum undique trahuntur, impelluntur, vel utcumque tendunt.» Newton, <i>ibid.</i>, def. V.",
    "en": "61 “Vis centripeta est, quae corpora versus punctum aliquod tanquam ad centrum undique trahuntur, impelluntur, vel utcumque tendunt.” Newton, <i>ibid.</i>, def. V.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -889,6 +938,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -904,18 +967,7 @@
    "es": "62 Vis centripeta [<i>sic</i>; prob. centripetae] Quantitas Aceleratrix [<i>sic</i>; prob. Acceleratrix] est ipsius mensura Velocitati proportionalis, quam dato tempore generat», Newton, <i>ibid.</i>, def. VII.—En la Exposición demostrativa, añade: «...vel vis Gravitans major in vallibus minor in cacuminibus altorum montium atque adhuc minor (ut posthac patebit) in majoribus distantiis a globo terrae, in aequalibus autem distantiis eadem undique, propterea quod corpora omnia cadentia (gravia an levia, magna an parva) sublata Aeris resistentia, aequaliter accelerat», <i>ibid.</i>",
    "en": "62 Vis centripeta [<i>sic</i>; prob. centripetae] Quantitas Aceleratrix [<i>sic</i>; prob. Acceleratrix] est ipsius mensura Velocitati proportionalis, quam dato tempore generat,” Newton, <i>ibid.</i>, def. VII.—In the demonstrative Exposition, he adds: “...vel vis Gravitans major in vallibus minor in cacuminibus altorum montium atque adhuc minor (ut posthac patebit) in majoribus distantiis a globo terrae, in aequalibus autem distantiis eadem undique, propterea quod corpora omnia cadentia (gravia an levia, magna an parva) sublata Aeris resistentia, aequaliter accelerat,” <i>ibid.</i>",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -936,6 +988,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotations verbatim."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -950,18 +1016,7 @@
    "es": "63 Copiemos algunas expresiones: «Hasce virium quantitates brevitatis gratia nominari licet vires motrices, acceleratrices et absolutas; et distinctionis gratia referre ad Corpora, centrum petentia ad Corporum Loca, et ad Centrum virium: nimirum vim motricem ad Corpus, tanquam conatum totius in centrum ex conatibus omnium partium compositum; et vim acceleratricem ad Locum corporis, tanquam eficatiam [<i>sic</i>; prob. efficaciam] quandam, de centro per loca singula in circuitu diffusam, ad movenda corpora quae in ipsis sunt: vim autem absolutam ad centrum, tanquam causa aliqua praeditum, sine qua vires motrices non propagantur per regiones in circuitu; sive causa iila [<i>sic</i>; prob. illa] sit corpus aliquod centrale (quale est Magnes in centro vis magneticae vel Terra in centro vis gravitatis) sive aliqua alia quae nos [<i>sic</i>; prob. non] apparet. Mathematicus duntaxat est hic conceptus... has vires non Phisice [<i>sic</i>; prob. Physice] sed Mathematice tantum considerando. Unde caveat lector, ne per hujusmodi voces cogitet me speciem vel modum actionis causamve aut rationem Physicam alicubi definire vel centris (quae sunt puncta Mathematica) vires vere et Physice tribuere; si forte aut centra trahere aut vires centrorum esse dixero», Newton, <i>Princ. Mathematica</i>, definitio VIII. Comentario.",
    "en": "63 Let us copy a few expressions: “Hasce virium quantitates brevitatis gratia nominari licet vires motrices, acceleratrices et absolutas; et distinctionis gratia referre ad Corpora, centrum petentia ad Corporum Loca, et ad Centrum virium: nimirum vim motricem ad Corpus, tanquam conatum totius in centrum ex conatibus omnium partium compositum; et vim acceleratricem ad Locum corporis, tanquam eficatiam [<i>sic</i>; prob. efficaciam] quandam, de centro per loca singula in circuitu diffusam, ad movenda corpora quae in ipsis sunt: vim autem absolutam ad centrum, tanquam causa aliqua praeditum, sine qua vires motrices non propagantur per regiones in circuitu; sive causa iila [<i>sic</i>; prob. illa] sit corpus aliquod centrale (quale est Magnes in centro vis magneticae vel Terra in centro vis gravitatis) sive aliqua alia quae nos [<i>sic</i>; prob. non] apparet. Mathematicus duntaxat est hic conceptus... has vires non Phisice [<i>sic</i>; prob. Physice] sed Mathematice tantum considerando. Unde caveat lector, ne per hujusmodi voces cogitet me speciem vel modum actionis causamve aut rationem Physicam alicubi definire vel centris (quae sunt puncta Mathematica) vires vere et Physice tribuere; si forte aut centra trahere aut vires centrorum esse dixero,” Newton, <i>Princ. Mathematica</i> [Mathematical Principles], Definition VIII, Commentary.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -982,6 +1037,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim; added bracketed English translation of Latin title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -996,18 +1065,7 @@
    "es": "El movimiento absoluto",
    "en": "Absolute Motion",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1022,6 +1080,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated subheading afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1036,18 +1108,7 @@
    "es": "Siempre que un cuerpo se traslada de un lugar absoluto a otro lugar también absoluto se mueve con movimiento absoluto. Lo contrario sucede si se trata de espacios relativos. Si la tierra estuviese quieta, una nave que se mueve en el agua y un cuerpo inmóvil dentro de la nave se moverían con movimiento absoluto, verdaderamente tal. Pero moviéndose la tierra como se mueve, en el <i>espacio inmóvil</i> (<i>in spatio inmoto</i> [<i>sic</i>; prob. <i>immoto</i>]) habría que componer los movimientos de la tierra, de la nave y del hombre que se mueve dentro de la nave. El resultado de esta composición de movimientos señalará el movimiento verdadero y absoluto del navegante, que no está en reposo<sup>64</sup>. Así, en lugar de utilizar movimientos absolutos, conocemos y aprovechamos solamente relativos, muy en armonía con las exigencias de la vida humana, y aun quizá no haya ningún cuerpo que esté en reposo, al cual todos los movimientos pudieran referirse. (<i>Fieri etenim potest ut nullum revera quiescat corpus, ad quod loca motusque referantur</i>).",
    "en": "Whenever a body transfers from one absolute place to another place also absolute, it moves with absolute motion. The contrary occurs if relative spaces are involved. If the earth were still, a ship moving in the water and a motionless body inside the ship would move with absolute motion, truly such. Yet since the earth moves as it does, in <i>immobile space</i> (<i>in spatio inmoto</i> [<i>sic</i>; prob. <i>immoto</i>]) one would have to compound the motions of the earth, of the ship, and of the man moving inside the ship. The result of this composition of motions will indicate the true and absolute motion of the sailor, who is not at rest<sup>64</sup>. Thus, instead of using absolute motions, we know and make use only of relative ones, very much in harmony with the demands of human life, and indeed perhaps there is no body at rest to which all motions could be referred. (<i>Fieri etenim potest ut nullum revera quiescat corpus, ad quod loca motusque referantur</i>.)",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1068,6 +1129,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 149; kept Latin verbatim."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1083,18 +1158,7 @@
    "es": "64 «Motus Absolutus est translatio corporis de loco absoluto in locum absolutum, Relativus de relativo in relativum...», Newton, <i>Ibid, Definitiones. Scholium</i>, n. IV. Después aduce y explica el mismo ejemplo del texto.",
    "en": "64 “Motus Absolutus est translatio corporis de loco absoluto in locum absolutum, Relativus de relativo in relativum...,” Newton, <i>ibid., Definitiones. Scholium</i> [Definitions, Scholium], no. IV. Afterward he adduces and explains the same example as in the text.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -1109,6 +1173,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin verbatim with bracketed English translation of heading."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1124,18 +1202,7 @@
    "es": "Es una propiedad del movimiento que las <i>partes</i> que guardan entre sí posiciones fijas en un cuerpo, que se mueve, participan ellas del movimiento del <i>todo</i>. Esta propiedad es intuitiva y tiene además una gran aplicación al <i>lugar</i>, porque cuando se mueve un <i>lugar</i> se mueve juntamente lo que contiene; y así, el cuerpo que se mueve de un lugar que también se mueve, participa del movimiento de su lugar, y como todos los lugares se mueven, resulta que todos los movimientos no son sino partes de movimientos integrales y absolutos que requieren lugares inmóviles<sup>65</sup>.",
    "en": "It is a property of motion that the <i>parts</i> preserving fixed positions relative to one another in a body that moves themselves share in the motion of the <i>whole</i>. This property is intuitive and also has a great application to <i>place</i>, because when a <i>place</i> moves, what it contains moves along with it; and thus a body moving from a place that also moves shares in the motion of its place, and since all places move, it turns out that all motions are nothing but parts of integral and absolute motions requiring immobile places<sup>65</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1150,6 +1217,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 149."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1165,18 +1246,7 @@
    "es": "65 «Motus proprietas est, quod partes, quae datas servant positiones ad tota, participant motus eorundem totorum.. Praecedenti proprietati affinis est, quod moto Loco movetur una Locatum: ideoque corpus, quod de loco moto movetur, participat etiam loci sui motum. Motus igitur omnes qui de locis motis fiunt, sunt partes solummodo motuum integrorum et absolutorum: et motus omnis integer componitur ex motu de loco suo primo, et motu loci hujus de loco suo, et sui [<i>sic</i>; prob. sic] deinceps usque dum perveniatur ad locum immotum...», Newton, <i>ibid.</i>, n. IV.",
    "en": "65 “Motus proprietas est, quod partes, quae datas servant positiones ad tota, participant motus eorundem totorum.. Praecedenti proprietati affinis est, quod moto Loco movetur una Locatum: ideoque corpus, quod de loco moto movetur, participat etiam loci sui motum. Motus igitur omnes qui de locis motis fiunt, sunt partes solummodo motuum integrorum et absolutorum: et motus omnis integer componitur ex motu de loco suo primo, et motu loci hujus de loco suo, et sui [<i>sic</i>; prob. sic] deinceps usque dum perveniatur ad locum immotum...,” Newton, <i>ibid.</i>, no. IV.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -1197,6 +1267,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1211,18 +1295,7 @@
    "es": "Ya se dejan entrever las dificultades con que se tropieza para llegar a conocer los verdaderos movimientos de cada uno de los cuerpos de la naturaleza separando el boscaje de los aparentes. Pero no hay que desesperar; intentaremos conocerlos por sus efectos, y para ello formularemos leyes.",
    "en": "One can already glimpse the difficulties encountered in coming to know the true motions of each of the bodies of nature by separating out the thicket of apparent ones. Yet we must not despair; we shall attempt to know them through their effects, and to that end we shall formulate laws.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1237,6 +1310,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 150."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1252,18 +1339,7 @@
    "es": "Sin necesidad de llamarles la atención, se habrán fijado mis queridos lectores en el concepto de <i>campos de fuerza</i>, tan bellamente delineado por Newton al definir las fuerzas <i>motrices</i>, las cuales impregnan de <i>cierta eficiencia o eficacia</i> (<i>tanquam quandam efficatiam</i> [<i>sic</i>; prob. <i>efficaciam</i>]) el ambiente en torno del centro de atracción, desde donde actúa una fuerza que se ve o que no aparece, pero que indudablemente es <i>algo</i>.",
    "en": "Without my needing to call their attention to it, my dear readers will have noticed the concept of <i>fields of force</i>, so beautifully outlined by Newton in defining <i>motive</i> forces, which impregnate with a <i>certain efficiency or efficacy</i> (<i>tanquam quandam efficatiam</i> [<i>sic</i>; prob. <i>efficaciam</i>]) the medium around the center of attraction, whence acts a force that is seen or does not appear, yet is undoubtedly <i>something</i>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1284,6 +1360,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 150; kept Latin phrase verbatim."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1298,18 +1388,7 @@
    "es": "Tras esta pequeña digresión, continuemos exponiendo el movimiento newtoniano.",
    "en": "After this brief digression, let us continue expounding Newtonian motion.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1324,6 +1403,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 150."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1338,18 +1431,7 @@
    "es": "Leyes generales del movimiento",
    "en": "General Laws of Motion",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1364,6 +1446,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated subheading afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1378,18 +1474,7 @@
    "es": "Tres son los axiomas o leyes en que apoya Newton toda su Mecánica racional. Tienen carácter de principios generales, y así han sido incorporados a la Mecánica física de siglos posteriores. Con llamarles <i>axiomas</i>, todavía Newton los demuestra por inducción experimental, y si no los demuestra rigurosamente, al menos los aclara.",
    "en": "Three are the axioms or laws upon which Newton rests his entire rational Mechanics. They have the character of general principles, and as such have been incorporated into the physical Mechanics of subsequent centuries. Even while calling them <i>axioms</i>, Newton still demonstrates them by experimental induction, and if he does not demonstrate them rigorously, at least he elucidates them.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1404,6 +1489,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 150."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1418,18 +1517,7 @@
    "es": "Ley primera. <i>Todo cuerpo persevera en su estado de reposo o de movimiento uniforme en línea recta, a no ser que fuerzas impresas le obliguen a cambiar aquel estado</i>. Si recordamos la definición de <i>fuerzas impresas</i>, veremos claramente que esta ley no es más que el principio de inercia de hoy, formulado según el estilo antiguo. También hemos oído de labios de Newton lo que entendía por fuerza de <i>inercia</i>, en cuya definición comenzaba a dibujarse el embrión de este axioma, ley o principio, que es el primero de los tres<sup>66</sup>.",
    "en": "First Law. <i>Every body perseveres in its state of rest or of uniform motion in a straight line, unless impressed forces compel it to change that state</i>. If we recall the definition of <i>impressed forces</i>, we shall clearly see that this law is nothing other than today’s principle of inertia, formulated in the older style. We have also heard from Newton’s own lips what he understood by force of <i>inertia</i>, in whose definition the embryo of this axiom, law, or principle—the first of the three—was already beginning to take shape<sup>66</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1444,6 +1532,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 150."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1458,18 +1560,7 @@
    "es": "66 «Lex prima. Corpus omne perseverare in statu suo quiescendi vel movendi uniformiter in directum nisi, quatenus a viribus impressis cogitur statum illum inmutare», Newton, <i>Phil. Nat. Principia Mathematica</i>, edit. cit., p. 20.",
    "en": "66 “Lex prima. Corpus omne perseverare in statu suo quiescendi vel movendi uniformiter in directum nisi, quatenus a viribus impressis cogitur statum illum inmutare,” Newton, <i>Phil. Nat. Principia Mathematica</i> [Mathematical Principles of Natural Philosophy], ed. cit., p. 20.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -1484,6 +1575,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim; added bracketed English translation of Latin title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1499,18 +1604,7 @@
    "es": "Ley segunda. <i>La mutación que experimenta el movimiento es proporcional a la fuerza motriz impresa, y se verifica según la línea recta que marca la dirección de la fuerza que se imprime</i>.—Axioma de doble tono porque señala una variación de intensidad, según cierta proporcionalidad a la fuerza exterior, causa de la alteración dinámica: esto en su primera parte; y en la segunda, impone un cambio de dirección en la trayectoria del móvil. A primera vista parece que la dirección de la fuerza <i>impresa</i> (usemos el tecnicismo de Newton) señala exclusivamente la nueva trayectoria del móvil. Sea el cuerpo $M$ que viene de $A$ con un cierto movimiento; al llegar al punto $B$ recibe el impulso de una fuerza motriz que obra en la dirección $BC$. Parece que ha de seguir esta misma dirección marchando por $BD$. Pero ya se comprende que debe haber aquí una composición de fuerzas o movimientos, y tiene buen cuidado de advertirlo Newton en su comentario a la ley, diciendo que al movimiento del cuerpo se le suma o se le resta o se le añade oblicuamente el de la fuerza, de manera que se <i>compongan</i> los dos y resulte uno<sup>67</sup>. Por eso, bajo este axioma, se ve con bastante claridad la ley del paralelogramo. Sin señalar intensidad a ninguno de ambos movimientos, dejando las rectas sin tomar segmentos, podemos asegurar que el cuerpo $M$ seguirá la dirección $BF$.",
    "en": "Second Law. <i>The change that motion undergoes is proportional to the motive force impressed, and takes place along the straight line that marks the direction of the impressed force</i>.—An axiom of twofold import, because it indicates a variation in intensity according to a certain proportionality to the external force, cause of the dynamic alteration—this in its first part; and in the second, it imposes a change of direction in the trajectory of the moving body. At first sight it seems that the direction of the <i>impressed</i> force (to use Newton’s technical term) exclusively determines the new trajectory of the moving body. Let body $M$ come from $A$ with a certain motion; upon reaching point $B$ it receives the impulse of a motive force acting in direction $BC$. It seems that it must follow this same direction, advancing along $BD$. Yet it is readily understood that there must be here a composition of forces or motions, and Newton takes good care to point this out in his commentary on the law, saying that to the motion of the body there is added, subtracted, or obliquely adjoined that of the force, so that the two are <i>compounded</i> and yield one<sup>67</sup>. Therefore, under this axiom, the parallelogram law is seen quite clearly. Without assigning an intensity to either motion, leaving the lines without marking off segments, we can assert that body $M$ will follow direction $BF$.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1525,6 +1619,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed pp. 150-151."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1539,18 +1647,7 @@
    "es": "67 «<i>Lex. II</i>. Mutationem motus proporcionalem [<i>sic</i>; prob. proportionalem] esse vi motrici impressae, et fieri secundum lineam rectam qua vis illa imprimitur».—En el comentario añade Newton: «Et hic motus (quoniam in eamdem semper plagam cum vi generatrice determinatur) si corpus antea movebatur, motui ejus vel conspiranti additur, vel contrario subducitur vel obliquo oblique adjicitur, et cum eo secundum utriusque determinationem componitur», Newton, <i>op. cit.</i>, p. 21.",
    "en": "67 “<i>Lex. II</i>. Mutationem motus proporcionalem [<i>sic</i>; prob. proportionalem] esse vi motrici impressae, et fieri secundum lineam rectam qua vis illa imprimitur.”—In the commentary Newton adds: “Et hic motus (quoniam in eamdem semper plagam cum vi generatrice determinatur) si corpus antea movebatur, motui ejus vel conspiranti additur, vel contrario subducitur vel obliquo oblique adjicitur, et cum eo secundum utriusque determinationem componitur,” Newton, <i>op. cit.</i>, p. 21.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -1571,6 +1668,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotations verbatim."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1586,18 +1697,7 @@
    "es": "Ley tercera. <i>A la acción siempre corresponde una reacción igual y contraria: O si son dos cuerpos que actúan el uno sobre el otro, sus acciones son contrarias y sus direcciones opuestas</i>.—Este es el famoso principio de la <i>acción y reacción</i>, el cual es demostrado por Newton de un modo experimental, tanto refiriéndose a cuerpos en movimiento como en reposo<sup>68</sup>.",
    "en": "Third Law. <i>To action there always corresponds an equal and contrary reaction: Or if there are two bodies acting upon one another, their actions are contrary and their directions opposite</i>.—This is the famous principle of <i>action and reaction</i>, which Newton demonstrates experimentally, referring both to bodies in motion and to bodies at rest<sup>68</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1612,6 +1712,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 151."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1626,18 +1740,7 @@
    "es": "68 «<i>Lex III</i>. Actioni contrariam semper et aequalem esse reactionem: sive corporum duorum actiones in se mutuo semper esse aequales et in partes contrarias dirigi», Newton, <i>op. cit.</i>, p. 23.",
    "en": "68 “<i>Lex III</i>. Actioni contrariam semper et aequalem esse reactionem: sive corporum duorum actiones in se mutuo semper esse aequales et in partes contrarias dirigi,” Newton, <i>op. cit.</i>, p. 23.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -1652,6 +1755,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1666,18 +1783,7 @@
    "es": "* * *",
    "en": "* * *",
    "en_state": "kept",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1685,6 +1791,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Verified three-asterisk section break on printed p. 151; corrected pg from 199 to 151."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1699,18 +1819,7 @@
    "es": "De las tres leyes axiomáticas deduce Newton varios corolarios, que a su vez pueden considerarse como leyes. En efecto: el primer corolario es el principio de paralelogramo a que nos hemos referido hace muy poco, del cual se infiere el teorema de la descomposición del movimiento resultante o de la fuerza resultante en dos oblicuos componentes: <i>Quae quidem compositio et resolutio abunde confirmatur ex Mechanica</i>, advierte Newton cuando acaba de formular el corolario segundo. Por cierto que lo demuestra con gran lujo de figuras y observaciones, así como los otros corolarios, que en su totalidad son seis, coronados por un Escolio: de modo, que más importancia parecen tener las consecuencias que los mismos principios de donde nacen.",
    "en": "From the three axiomatic laws Newton deduces several corollaries, which in turn may be regarded as laws. Indeed, the first corollary is the parallelogram principle to which we referred just a moment ago, from which is inferred the theorem of the resolution of the resultant motion or resultant force into two oblique components: <i>Quae quidem compositio et resolutio abunde confirmatur ex Mechanica</i>, Newton remarks right after formulating the second corollary. He certainly proves it with a great wealth of figures and observations, as well as the other corollaries—six in all—crowned by a Scholium: so that the consequences seem to carry even more weight than the very principles from which they spring.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1725,6 +1834,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed pp. 151-152; kept Latin verbatim."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1739,18 +1862,7 @@
    "es": "Recojamos los tres últimos, que son quizá los más interesantes. Dice el señalado con el número IV: «El centro de gravedad común a dos o más cuerpos no muda su estado de movimiento o de reposo a causa de las acciones que dichos cuerpos realicen entre sí y, por tanto, el centro de gravedad de todos los cuerpos, que obran unos sobre otros (excluyendo las acciones e impedimentos externos), o está en reposo, o se mueve con movimiento uniforme en línea recta».",
    "en": "Let us gather the last three, which are perhaps the most interesting. The one numbered IV says: “The common center of gravity of two or more bodies does not alter its state of motion or rest by reason of the actions that those bodies exert upon one another, and therefore the center of gravity of all bodies acting upon one another (excluding external actions and impediments) either is at rest or moves uniformly in a straight line.”",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1765,6 +1877,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 152."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1779,18 +1905,7 @@
    "es": "Y dice el V corolario: «Los movimientos de dos o más cuerpos encerrados en un espacio dado, son los mismos entre sí, ora el espacio esté en reposo, ora se mueva con movimiento uniforme en línea recta sin movimiento circular».",
    "en": "And Corollary V says: “The motions of two or more bodies enclosed in a given space are the same among themselves, whether that space is at rest or moves uniformly in a straight line without circular motion.”",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1805,6 +1920,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 152."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1819,18 +1948,7 @@
    "es": "Y añade el VI: «Si varios cuerpos se mueven de cualquier manera entre sí, y sobre ellos actúan fuerzas aceleratrices iguales, según líneas paralelas, seguirán moviéndose entre sí del mismo modo, como si no obrasen dichas fuerzas paralelas».",
    "en": "And Corollary VI adds: “If several bodies move in any way among themselves, and equal accelerative forces act upon them along parallel lines, they will continue moving among themselves in the same way as if those parallel forces were not acting.”",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1845,6 +1963,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 152."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1859,18 +1991,7 @@
    "es": "Tales son los principios aceptados por los matemáticos y confirmados por múltiples experiencias<sup>69</sup>.",
    "en": "Such are the principles accepted by mathematicians and confirmed by manifold experiments<sup>69</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1885,6 +2006,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 152."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1900,18 +2035,7 @@
    "es": "69 <i>Corollarium IV</i>. Commune Gravitatis <i>Centrum corporum duorum vel plurium ab actionibus</i> corporum inter se non mutat statum suum <i>notus</i> [<i>sic</i>; prob. <i>motus</i>] <i>vel quietis; et propterea corporum omnium in</i> se mutuo agentium (exclusis actionibus et impedimentis externis) commune Centrum Gravitatis vel quiescit vel movetur uniformiter in directum...» «<i>Corolarium V</i>. Corporum dato spatio inclosorum [<i>sic</i>; prob. inclusorum] Iidem motus inter se, sive spatium illud quiescat sive moveatur idem uniformiter in directum sine motu circulari...» <i>Corolarium VI</i>. Si corpora moveantur quomodocumque inter se, et a viribus acceleratricibus aequalibus secundum lineas parallelas urgeantur; pergent omnia eodem modo moveri inter se, ac si viribus illis non essent incitata». Y comienza el Escolio por estas palabras: «Hactenus principia tradidi a mathematicis recepta et experientia multiplici confirmata», Newton, <i>op. cit.</i>, páginas 36, 44 y 45.",
    "en": "69 <i>Corollarium IV</i>. Commune Gravitatis <i>Centrum corporum duorum vel plurium ab actionibus</i> corporum inter se non mutat statum suum <i>notus</i> [<i>sic</i>; prob. <i>motus</i>] <i>vel quietis; et propterea corporum omnium in</i> se mutuo agentium (exclusis actionibus et impedimentis externis) commune Centrum Gravitatis vel quiescit vel movetur uniformiter in directum...” “<i>Corolarium V</i>. Corporum dato spatio inclosorum [<i>sic</i>; prob. inclusorum] Iidem motus inter se, sive spatium illud quiescat sive moveatur idem uniformiter in directum sine motu circulari...” <i>Corolarium VI</i>. Si corpora moveantur quomodocumque inter se, et a viribus acceleratricibus aequalibus secundum lineas parallelas urgeantur; pergent omnia eodem modo moveri inter se, ac si viribus illis non essent incitata.” And the Scholium begins with these words: “Hactenus principia tradidi a mathematicis recepta et experientia multiplici confirmata,” Newton, <i>op. cit.</i>, pp. 36, 44, and 45.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -1932,6 +2056,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotations verbatim."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1946,18 +2084,7 @@
    "es": "Recojamos, finalmente, del cúmulo de lemas en que se desarrolla la teoría de los límites, el décimo que contiene una ley del movimiento que vamos a llamar",
    "en": "Let us gather, finally, from the host of lemmas in which the theory of limits is developed, the tenth, which contains a law of motion that we shall call",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -1972,6 +2099,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 152."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -1985,20 +2126,9 @@
    "pg": "152",
    "pg_was": "151",
    "es": "Ley cuarta. <i>Los espacios recorridos por un cuerpo movido por una fuerza finita, bien sea determinada e inmutable, o bien continuamente creciente o decreciente, son como los cuadrados de los tiempos a partir del principio mismo del movimiento</i><sup>70</sup>. Lo cual demuestra por medio de dos ejes de coordenadas rectangulares. Pero pasemos a detallar otro aspecto importantísimo de la Mecánica newtoniana.",
-   "en": "Fourth Law. <i>The spaces described by a body urged by any finite force—whether determinate and immutable, or continually increasing or decreasing—are as the squares of the times from the very beginning of the motion</i><sup>70</sup>. Which he demonstrates by means of two rectangular coordinate axes. Yet let us pass on to detail another most important aspect of Newtonian Mechanics.",
+   "en": "Fourth Law. <i>The spaces described by a body moved by a finite force—whether determinate and immutable, or continually increasing or decreasing—are as the squares of the times from the very beginning of the motion</i><sup>70</sup>. He demonstrates this by means of two rectangular coordinate axes. Yet let us pass on to detail another most important aspect of Newtonian Mechanics.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -2013,6 +2143,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 152."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2027,18 +2171,7 @@
    "es": "70 «<i>Lemma X</i>. Spatia quae corpus urgente quacumque vi finita describit, sive vis illa determinata et inmutabilis sit, sive eadem continuo augeatu. [<i>sic</i>; prob. augeatur] vel continuo diminuatur, sunt ipso motus nitio [<i>sic</i>; prob. initio] in duplicata ratione temporum», Newton, <i>op cit.</i>, p. 71.",
    "en": "70 “<i>Lemma X</i>. Spatia quae corpus urgente quacumque vi finita describit, sive vis illa determinata et inmutabilis sit, sive eadem continuo augeatu. [<i>sic</i>; prob. augeatur] vel continuo diminuatur, sunt ipso motus nitio [<i>sic</i>; prob. initio] in duplicata ratione temporum,” Newton, <i>op. cit.</i>, p. 71.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -2059,6 +2192,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2073,18 +2220,7 @@
    "es": "De la Geometría a la Física. La atracción y las fuerzas centrales",
    "en": "From Geometry to Physics: Attraction and Central Forces",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -2099,6 +2235,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated subheading afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2111,18 +2261,7 @@
    "es": "Justo será que comencemos esta exploración parcial de la región newtoniana delineando bien los campos y parcelando mejor las ideas.",
    "en": "It will be fitting to begin this partial exploration of the Newtonian territory by delineating the fields clearly and dividing the ideas better.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "restore_from_scan",
@@ -2137,6 +2276,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated restored paragraph afresh from printed p. 152."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2150,20 +2303,9 @@
    "pg": "153",
    "pg_was": "236",
    "es": "Porque hablando en verdad, fué Kepler quien de una manera muy notable y precisa inició la doctrina de la atracción corpórea, no solamente por señalar el fenómeno, sino por haberlo extendido a todos los cuerpos y porque formuló la ley métrica de la atracción en función de las masas y de las distancias. «Si se colocaran dos piedras iguales—dice Kepler textualmente—, una frente a otra, y ambas fuera de la influencia de otro cuerpo, se atraerían las dos como si fueran dos imanes y se juntarían en el punto medio de la distancia que las separa». Y continúa: «Si la tierra y la luna no se vieran sujetas en sus órbitas por una fuerza animal u otra equivalente, la tierra se acercaría a la luna recorriendo un espacio igual a la quincuagésima cuarta parte del intervalo que las separa, y la luna se acercaría a la tierra en un espacio medido por cincuenta y tres partes de dicho intervalo, y allí se juntarían (siendo igual, por supuesto, la densidad de la tierra y de la luna). Si la tierra cesara de atraer a sí misma las aguas de sus mares, se elevarían todas y llegarían a influir en la luna»<sup>71</sup>.",
-   "en": "For to speak truly, it was Kepler who in a very remarkable and precise manner initiated the doctrine of corporeal attraction—not only by pointing out the phenomenon, but by having extended it to all bodies and formulated the metric law of attraction as a function of masses and distances. “If two equal stones were placed,” Kepler says verbatim, “one opposite the other, and both outside the influence of any other body, the two would attract each other as if they were two magnets and would meet at the midpoint of the distance separating them.” And he continues: “If the earth and the moon were not held in their orbits by an animate force or some other equivalent one, the earth would approach the moon traversing a space equal to the fifty-fourth part of the interval separating them, and the moon would approach the earth across a space measured by fifty-three parts of that interval, and there they would unite (supposing, of course, that the density of the earth and of the moon were equal). If the earth ceased to draw the waters of its seas to itself, they would all rise up and flow onto the moon”<sup>71</sup>.",
+   "en": "For to speak truly, it was Kepler who in a very remarkable and precise manner initiated the doctrine of corporeal attraction—not only by pointing out the phenomenon, but by having extended it to all bodies and formulated the metric law of attraction as a function of masses and distances. “If two equal stones were placed,” Kepler says verbatim, “one opposite the other, and both outside the influence of any other body, the two would attract each other as if they were two magnets and would meet at the midpoint of the distance separating them.” And he continues: “If the earth and the moon were not held in their orbits by an animate force or some other equivalent one, the earth would approach the moon traversing a space equal to the fifty-fourth part of the interval separating them, and the moon would approach the earth across a space measured by fifty-three parts of that interval, and there they would unite (supposing, of course, that the density of the earth and of the moon were equal). If the earth ceased to draw the waters of its seas to itself, they would all rise up and come to influence [Lat. <i>influerent</i>, flow into] the moon”<sup>71</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -2178,6 +2320,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 153."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2192,18 +2348,7 @@
    "es": "71 Por su gran importancia me parece oportuno copiar el texto íntegro en su propia lengua: «Vera igitur doctrina de gravitate his innititur axiomatibus... Si duo lapides in aliquo loco mundi collocarentur, propinqui invicem extra orbem virtutis tertii cognati corporis; illi lapides, ad similitudinem duorum magneticorum corporum, coirent loco intermedio, <i>quilibet accedens tanto intervallo quanta est alterius moles in comparatione</i>. Si luna et Terra non retinerentur vi animali aut alia aequipollenti, quaelibet in suo circuitu, Terra ascenderet ad Lunam quinquagessima quarta parte intervalli, Luna descenderet ad Terram quinquaginta tribus partibus intervalli, ibique jungerentur, posito tamen quod substantia utriusque sit unius et ejusdem densitatis. Si Terra cessaret attraheret adtse [<i>sic</i>; prob. attrahere ad se] aquas suas, aquae marinae omnes elevarentur et in corpus lunae influerent», Kepler, <i>Nova Phys. cael.</i>, introd., p. 5. Cit. por La Lande, <i>Astronomie</i>, París, MDCCXCII, t. III, liv. XXII, n. 3521.",
    "en": "71 Given its great importance, it seems fitting to me to copy the entire text in its own language: “Vera igitur doctrina de gravitate his innititur axiomatibus... Si duo lapides in aliquo loco mundi collocarentur, propinqui invicem extra orbem virtutis tertii cognati corporis; illi lapides, ad similitudinem duorum magneticorum corporum, coirent loco intermedio, <i>quilibet accedens tanto intervallo quanta est alterius moles in comparatione</i>. Si luna et Terra non retinerentur vi animali aut alia aequipollenti, quaelibet in suo circuitu, Terra ascenderet ad Lunam quinquagessima quarta parte intervalli, Luna descenderet ad Terram quinquaginta tribus partibus intervalli, ibique jungerentur, posito tamen quod substantia utriusque sit unius et ejusdem densitatis. Si Terra cessaret attraheret adtse [<i>sic</i>; prob. attrahere ad se] aquas suas, aquae marinae omnes elevarentur et in corpus lunae influerent,” Kepler, <i>Nova Phys. cael.</i> [New Celestial Physics], intro., p. 5. Cited by La Lande, <i>Astronomie</i> [Astronomy], Paris, 1792 (MDCCXCII), vol. III, bk. XXII, no. 3521.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -2224,6 +2369,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim; added bracketed English translations of Latin/French titles."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2239,18 +2398,7 @@
    "es": "Aunque sea un poco desconocida, a nadie se le oculta que tiene una trascendencia singular esta manera kepleriana de contemplar el Universo. Ya tenemos la fuerza de atracción semejante a la magnética, pues la tierra es comparable a un imán enorme, según Kepler, quien menciona a Gilber [<i>sic</i>; prob. Gilbert]<sup>72</sup>; ya tenemos esbozada la doble ley de atracción, que otros contemporáneos vislumbraron (<i>Roberval, Fermat, Hooke...</i>). Newton debía sistematizar la doctrina, enlazar las sospechas y los atisbos científicos por medio de fórmulas demostradas para formar la cadena de oro de las leyes mecánicas. Eso hizo Newton: convertir en ciencia la sospecha, y en teoremas concretos las fórmulas vagas e imprecisas.",
    "en": "Although somewhat little known, no one can miss the singular significance of this Keplerian way of contemplating the Universe. Already we have the force of attraction akin to magnetic force, for the earth is comparable to an enormous magnet according to Kepler, who mentions Gilber [<i>sic</i>; prob. Gilbert]<sup>72</sup>; already we have sketched out the double law of attraction, which other contemporaries glimpsed (<i>Roberval, Fermat, Hooke...</i>). Newton was to systematize the doctrine, linking scientific suspicions and intimations by means of demonstrated formulas to forge the golden chain of mechanical laws. That is what Newton did: he turned suspicion into science, and vague, imprecise formulas into concrete theorems.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -2271,6 +2419,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 153."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2285,18 +2447,7 @@
    "es": "72 «Parbellum [<i>sic</i>; prob. Perbellum] equidem attigi exemplum magnetis, et omnino rei conveniens, ac parum abest quin res ipsa dici possit. Nam quid ergo de magnete tamquam de exemplo? Cum ipsa Tellus, Gulielmo Gilberto, Angelo [<i>sic</i>; prob. Anglo], demonstrante, magnus quidem sit magnes», Kepler, <i>ibid.</i>, c. XXXIV. Alude a la obra de Gilber [<i>sic</i>; prob. Gilbert], titulada <i>Tractatus de magnete et de magno magnete Tellure</i>, publicada en Londres en el año 1600.",
    "en": "72 “Parbellum [<i>sic</i>; prob. Perbellum] equidem attigi exemplum magnetis, et omnino rei conveniens, ac parum abest quin res ipsa dici possit. Nam quid ergo de magnete tamquam de exemplo? Cum ipsa Tellus, Gulielmo Gilberto, Angelo [<i>sic</i>; prob. Anglo], demonstrante, magnus quidem sit magnes,” Kepler, <i>ibid.</i>, ch. XXXIV. He alludes to the work of Gilber [<i>sic</i>; prob. Gilbert], entitled <i>Tractatus de magnete et de magno magnete Tellure</i> [Treatise on the Magnet and on the Great Magnet the Earth], published in London in the year 1600.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -2317,6 +2468,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim; added bracketed English translation of Latin title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2331,18 +2496,7 @@
    "es": "Labor propia de Newton",
    "en": "Newton’s Own Work",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -2357,6 +2511,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated subheading afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2371,18 +2539,7 @@
    "es": "Efectivamente, apoyándose en la fecunda y reciente <i>teoría de los límites</i>, demuestra Newton las propiedades de las fuerzas centrales para deducir después las leyes de la atracción.",
    "en": "Indeed, relying upon the fertile and recent <i>theory of limits</i>, Newton demonstrates the properties of central forces in order to deduce afterward the laws of attraction.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -2397,6 +2554,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 153."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2411,18 +2582,7 @@
    "es": "Bien sabido es que sin esta clase de fuerzas no puede explicarse el movimiento circular que resulta de la composición de una fuerza central constante y de una fuerza tangencial instantánea. Esta noción dinámica ha sido amplia y triunfalmente incorporada a la ciencia física, como todos saben, dando origen al <i>campo newtoniano</i>, en que rigen las famosas leyes de atracción y repulsión, código abreviado de los átomos y de los mundos.",
    "en": "It is well known that without this kind of force one cannot explain circular motion, which results from the composition of a constant central force and an instantaneous tangential force. This dynamic notion has been broadly and triumphantly incorporated into physical science, as everyone knows, giving rise to the <i>Newtonian field</i>, in which the famous laws of attraction and repulsion hold sway—an abridged code of atoms and of worlds.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -2437,6 +2597,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 154."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2451,18 +2625,7 @@
    "es": "Adviértase también que los teoremas formulados y demostrados por Newton acerca de las fuerzas centrales, se aplican a movimientos circulares en torno de centros que están inmóviles o de centros que se mueven en línea recta con movimiento uniforme, punto de vista que no conviene olvidar<sup>73</sup>.",
    "en": "Note also that the theorems formulated and proved by Newton concerning central forces apply to circular motions around centers that are motionless or centers that move in a straight line with uniform motion—a point of view that should not be forgotten<sup>73</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -2477,6 +2640,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 154."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2491,18 +2668,7 @@
    "es": "73 «Eadem omnia obtinent per legum corol. V, ubi plana, in quibus corpora moventur, una cum centris virium, quae in ipsis sita sunt, non quiescunt, sed moventur uniformiter in directum», Newton, <i>op. cit.</i> Sec. II, theor. II, corol. 6.",
    "en": "73 “Eadem omnia obtinent per legum corol. V, ubi plana, in quibus corpora moventur, una cum centris virium, quae in ipsis sita sunt, non quiescunt, sed moventur uniformiter in directum,” Newton, <i>op. cit.</i>, Sect. II, theor. II, corol. 6.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -2517,6 +2683,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2531,18 +2711,7 @@
    "es": "En ellos se cumple esta ley universal, que es la clave de la dinámica cualitativa, así como la ley de atracción es la clave de la dinámica cuantitativa en los campos newtonianos.",
    "en": "In them is fulfilled this universal law, which is the key to qualitative dynamics, just as the law of attraction is the key to quantitative dynamics in Newtonian fields.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -2557,6 +2726,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 154."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2571,18 +2754,7 @@
    "es": "<i>Todo cuerpo que se mueve trazando una línea curva descrita en un plano y unido por un radio con un punto inmóvil (o dotado de movimiento rectilíneo uniforme) y describe áreas alrededor del centro proporcionales a los tiempos, es atraído por una fuerza centrípeta que le hace tender a dicho centro</i><sup>74</sup>.",
    "en": "<i>Every body that moves tracing a curved line described in a plane and joined by a radius to a motionless point (or one endowed with uniform rectilinear motion), and describes areas around the center proportional to the times, is attracted by a centripetal force that causes it to tend toward that center</i><sup>74</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -2597,6 +2769,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 154."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2611,18 +2797,7 @@
    "es": "74 «Corpus omne quod movetur in linea aliqua curva in plano descripta, et radio ducto ad punctum vel immobile, vel motu rectilineo uniformiter progrediens, describit areas circa punctum illud temporibus proportionales, urgetur a vi centripeta tendente ad idem punctum», Newton, <i>ibid.</i> Sect. II, theor. II, p. 92",
    "en": "74 “Corpus omne quod movetur in linea aliqua curva in plano descripta, et radio ducto ad punctum vel immobile, vel motu rectilineo uniformiter progrediens, describit areas circa punctum illud temporibus proportionales, urgetur a vi centripeta tendente ad idem punctum,” Newton, <i>ibid.</i>, Sect. II, theor. II, p. 92.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -2637,6 +2812,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2651,18 +2840,7 @@
    "es": "Como se ve, esta ley viene a ser el teorema recíproco de la ley de las áreas descritas por los radios vectores y proporcionales a los cuadrados de los tiempos: tercera ley de Kepler, bien demostrada por Newton<sup>75</sup>.",
    "en": "As can be seen, this law turns out to be the converse theorem of the law of areas swept out by radius vectors and proportional to the squares of the times: Kepler’s third law, well demonstrated by Newton<sup>75</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -2677,6 +2855,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 154."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2691,18 +2883,7 @@
    "es": "75 «Areas quas corpora in gyros acta radiis ad immobile centrum virium ductis describunt, et in planis immobilibus consistere et esse temporibus proportionales», Newton, <i>op. cit. De Inventione virium centripetarum</i>, theor. I, p. 910 [<i>sic</i>; prob. 90].",
    "en": "75 “Areas quas corpora in gyros acta radiis ad immobile centrum virium ductis describunt, et in planis immobilibus consistere et esse temporibus proportionales,” Newton, <i>op. cit.</i>, <i>De Inventione virium centripetarum</i> [On the Finding of Centripetal Forces], theor. I, p. 910 [<i>sic</i>; prob. 90].",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -2723,6 +2904,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim; added bracketed English translation of Latin section title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2737,18 +2932,7 @@
    "es": "En los cursos de análisis matemático suele hacerse un ejercicio práctico muy curioso e interesante, que consiste en deducir de las leyes de Kepler las leyes de Newton, mediante procedimientos analíticos de diferenciación e integración.",
    "en": "In courses on mathematical analysis a very curious and interesting practical exercise is usually done, consisting in deducing Newton’s laws from Kepler’s laws by means of analytical procedures of differentiation and integration.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -2763,6 +2947,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 154."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2777,18 +2975,7 @@
    "es": "Comparando los movimientos de dos cuerpos en dos trayectorias curvas diferentes, que se mueven <i>en tiempos iguales</i>, demuestra Newton que las fuerzas centrípetas actuantes en los puntos de las curvas son proporcionales a las diagonales radiales del paralelogramo de composición, camino derecho para llegar a medirlas<sup>76</sup>.",
    "en": "Comparing the motions of two bodies on two different curved trajectories moving <i>in equal times</i>, Newton proves that the centripetal forces acting at the points of the curves are proportional to the radial diagonals of the parallelogram of composition—a direct path to measuring them<sup>76</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -2803,6 +2990,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 154."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2817,18 +3018,7 @@
    "es": "76 Cfr. Newton, <i>Principia Mathematica</i>, etc. Sect. II, theor. I, corol. 3, 4, p. 91.",
    "en": "76 Cf. Newton, <i>Principia Mathematica</i> [Mathematical Principles], etc., Sect. II, theor. I, corol. 3, 4, p. 91.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -2843,6 +3033,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Added bracketed English translation after Latin title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2857,18 +3061,7 @@
    "es": "El mismo procedimiento sigue al comparar dos cuerpos que se mueven con movimiento igual en idénticos tiempos, pero recorriendo círculos distintos (Propositio IV, theor. IV), y otros casos análogos donde vienen a desembocar los problemas de los astros (Ibid. Corol. <i>Scholium</i>, etc.). Basado en los mismos principios, estudia las posiciones de los móviles en un tiempo dado, los cuales tienen por trayectorias secciones cónicas, bien sean elípticas, parabólicas o hiperbólicas; todo lo cual es preparar el camino para los problemas astronómicos.",
    "en": "He follows the same procedure when comparing two bodies moving with equal motion in identical times, yet traversing distinct circles (Propositio IV, theor. IV), and other analogous cases into which the problems of the heavenly bodies converge (ibid., Corol., <i>Scholium</i>, etc.). Based on the same principles, he studies the positions of moving bodies at a given time, whose trajectories are conic sections—whether elliptical, parabolic, or hyperbolic; all of which prepares the way for astronomical problems.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -2883,6 +3076,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed pp. 154-155."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2898,18 +3105,7 @@
    "es": "Avanzando en el estudio del movimiento circular, supone Newton que las fuerzas de atracción o centrípetas se ejercen en los dos cuerpos, influyendo el uno sobre el otro. Suponer inmóvil el punto en que obra la fuerza centrípeta, es suponer un caso que apenas se da en la naturaleza. Las atracciones de los cuerpos son siempre mutuas. Es preciso buscar el centro de gravedad común al sistema, aunque no debe olvidarse que al investigar estas cuestiones nos movemos en un plano matemático, sin dar a las fuerzas centrípetas más que el carácter de <i>atracciones</i>, cuando físicamente hablando sería mejor llamarlos <i>impulsos</i>. Tampoco se da carácter físico al centro de gravedad de los sistemas, si por físico se entiende algo más de lo relativo a su función mecánica<sup>77</sup>.",
    "en": "Advancing in the study of circular motion, Newton supposes that attractive or centripetal forces are exerted in both bodies, each influencing the other. To suppose the point at which the centripetal force acts to be motionless is to suppose a case that scarcely occurs in nature. The attractions of bodies are always mutual. One must seek the common center of gravity of the system, although it must not be forgotten that in investigating these questions we move on a mathematical plane, giving centripetal forces no more than the character of <i>attractions</i>, when physically speaking it would be better to call them <i>impulses</i>. Nor is a physical character given to the center of gravity of systems, if by physical is understood anything more than what pertains to its mechanical function<sup>77</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -2924,6 +3120,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 155."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2938,18 +3148,7 @@
    "es": "77 «Hactenus exposui motus corporum attractorum ad centrum immobile, quale tamen vix extat in rerum natura. Attractiones enim fieri solent ad corpora; et corporum trahentium et attractorum actiones semper mutua [<i>sic</i>; prob. mutuae] sunt et aequales... Qua de causa jam pergo motum exponere corporum se mutuo trahentium, considerando vires centripetas tamquam attractiones, quamvis fortasse, si phisice [<i>sic</i>; prob. physice] loquamur, verius dicantur impulsus. In mathematicis enim jam versamur; et propterea, missis disputationibus phisicis [<i>sic</i>; prob. physicis], familiari utimur sermone, quo possimus a lectoribus mathematicis facilius intelligi», Newton, <i>Phil. Nat. Princ. Mathem.</i> Lec. [<i>sic</i>; prob. Sect.] XI.",
    "en": "77 “Hactenus exposui motus corporum attractorum ad centrum immobile, quale tamen vix extat in rerum natura. Attractiones enim fieri solent ad corpora; et corporum trahentium et attractorum actiones semper mutua [<i>sic</i>; prob. mutuae] sunt et aequales... Qua de causa jam pergo motum exponere corporum se mutuo trahentium, considerando vires centripetas tamquam attractiones, quamvis fortasse, si phisice [<i>sic</i>; prob. physice] loquamur, verius dicantur impulsus. In mathematicis enim jam versamur; et propterea, missis disputationibus phisicis [<i>sic</i>; prob. physicis], familiari utimur sermone, quo possimus a lectoribus mathematicis facilius intelligi,” Newton, <i>Phil. Nat. Princ. Mathem.</i> [Mathematical Principles of Natural Philosophy], Lec. [<i>sic</i>; prob. Sect.] XI.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -2970,6 +3169,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim; added bracketed English translation of Latin title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -2984,18 +3197,7 @@
    "es": "Fórmula newtoniana de las leyes de atracción",
    "en": "Newtonian Formulation of the Laws of Attraction",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -3010,6 +3212,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated subheading afresh."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3024,18 +3240,7 @@
    "es": "Después de sentar claramente los fenómenos astronómicos del sistema planetario, fija ya Newton las leyes axiomáticas de atracción, dándoles carácter de proposiciones y de teoremas. El libro tercero de sus <i>Principios matemáticos</i>, consagrado al estudio del sistema cósmico, por centro el Sol, es una aplicación de las doctrinas dinámicas expuestas en las anteriores, porque ya no es un cuerpo en abstracto el que se mueve, sino la tierra o los cuerpos que caen sobre la tierra. Son conocidísimas las leyes de la atracción formuladas por Newton, porque subsisten en los libros de ciencia con la misma lozanía del siglo XVII. Recordemos los precisos términos en que escribió las leyes, y antes guardemos como oro en paño esta <i>regla de filosofar</i> que pone Newton, con el número tres, en un ramillete de <i>reglas</i> muy hermosas con que abre el libro <i>De Sistemate</i> [<i>sic</i>; prob. <i>Systemate</i>] <i>Mundi</i>. Dice así: «Aquellas modalidades de los cuerpos que no pueden ponerse ni quitarse, y que se advierten en todos los cuerpos que quieran someterse a experimentación, se debe considerar como <i>cualidades generales de los cuerpos</i>». De donde podemos inferir que la física newtoniana también es <i>cualitativa</i>, sin que haya motivo para diatribar tan fuertemente a los defensores de las <i>cualidades ocultas</i>. Enumera Newton la <i>extensión, dureza, movilidad, impenetrabilidad e inercia</i><sup>78</sup> como cualidades generales de los cuerpos.",
    "en": "After clearly establishing the astronomical phenomena of the planetary system, Newton now fixes the axiomatic laws of attraction, giving them the character of propositions and theorems. The third book of his <i>Mathematical Principles</i>, devoted to the study of the cosmic system with the Sun as center, is an application of the dynamic doctrines expounded in the preceding books, for it is no longer a body in the abstract that moves, but the earth or bodies falling upon the earth. The laws of attraction formulated by Newton are very well known, because they survive in books of science with the same vigor as in the seventeenth century. Let us recall the exact terms in which he wrote the laws, and first let us treasure like gold this <i>rule of philosophizing</i> that Newton places, numbered three, in a bouquet of very fine <i>rules</i> with which he opens the book <i>De Sistemate</i> [<i>sic</i>; prob. <i>Systemate</i>] <i>Mundi</i>. It reads thus: “Those qualities of bodies that can neither be increased nor diminished, and that are found to belong to all bodies within the reach of our experiments, are to be esteemed the <i>universal qualities of all bodies</i>.” Whence we may infer that Newtonian physics is also <i>qualitative</i>, without there being any reason to rail so fiercely against the defenders of <i>occult qualities</i>. Newton enumerates <i>extension, hardness, mobility, impenetrability, and inertia</i><sup>78</sup> as general qualities of bodies.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -3056,6 +3261,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed pp. 155-156."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3070,18 +3289,7 @@
    "es": "78 «Qualitates corporum quae intendi et remitti nequeunt, quaeque corporibus omnibus competunt in quibus experimenta instituere licet, pro qualitatibus corporum universorum habendae sunt», Newton, <i>Princip. Mathem.</i>, t. III, lib. III. <i>Regulae Philosophandi</i>, III.",
    "en": "78 “Qualitates corporum quae intendi et remitti nequeunt, quaeque corporibus omnibus competunt in quibus experimenta instituere licet, pro qualitatibus corporum universorum habendae sunt,” Newton, <i>Princip. Mathem.</i> [Mathematical Principles], vol. III, bk. III, <i>Regulae Philosophandi</i> [Rules of Reasoning in Philosophy], III.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -3096,6 +3304,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim; added bracketed English translations of Latin titles."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3110,18 +3332,7 @@
    "es": "Formularemos las leyes en el orden conocido, y agrupando bajo una expresión general los diferentes casos particulares:",
    "en": "We shall formulate the laws in the familiar order, grouping the different particular cases under a general expression:",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -3136,6 +3347,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 156."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3150,18 +3375,7 @@
    "es": "Ley primera.—Las fuerzas en cuya virtud los planetas, moviéndose en torno del sol, la luna en torno de la tierra y los demás satélites alrededor de sus planetas, son apartados constantemente de la trayectoria recta y obligados a seguir la curva, son inversamente proporcionales a los cuadrados de las distancias de los astros al centro<sup>79</sup>.",
    "en": "First Law.—The forces by virtue of which the planets moving around the sun, the moon around the earth, and the other satellites around their planets are continually drawn off from rectilinear trajectories and compelled to follow curved paths are inversely proportional to the squares of the distances of those heavenly bodies from the center<sup>79</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -3176,6 +3390,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 156."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3190,18 +3418,7 @@
    "es": "79 «Vires quibus planetae circumjoviales perpetuo retrahuntur a motibus rectilineis et in orbibus suis retinentur, respicere centrum Jovis, et esse reciproce ut quadrata distantiarum locorum ab eodem centro», Newton, <i>ibid.</i> Theor. I. Esta misma proposición la aplica a los planetas primarios (Teorema II) a la luna y la tierra (Teoremas III y IV), etc., etc.",
    "en": "79 “Vires quibus planetae circumjoviales perpetuo retrahuntur a motibus rectilineis et in orbibus suis retinentur, respicere centrum Jovis, et esse reciproce ut quadrata distantiarum locorum ab eodem centro,” Newton, <i>ibid.</i>, Theor. I. He applies this same proposition to the primary planets (Theorem II), to the moon and the earth (Theorems III and IV), etc., etc.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -3216,6 +3433,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim; translated Urbano's Spanish commentary."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3230,18 +3461,7 @@
    "es": "La demostración es empírica y racional; consiste en explicar los fenómenos observados por las leyes generales del movimiento. Más adelante amplía el círculo del teorema para que dentro quepan todos los cuerpos. Sean dos de ellos cualesquiera que mutuamente se atraigan en un ambiente homogéneo: su atracción se verifica en razón inversa del cuadrado de la distancia que une los centros<sup>80</sup>. De donde se infiere la densidad de los planetas y la cantidad de materia que hay en ellos, etc.",
    "en": "The demonstration is empirical and rational; it consists in explaining the observed phenomena by the general laws of motion. Further on he widens the scope of the theorem so that all bodies fit within it. Let any two bodies mutually attract one another in a homogeneous medium: their attraction takes place in the inverse ratio of the square of the distance joining their centers<sup>80</sup>. Whence are inferred the density of the planets and the quantity of matter contained in them, etc.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -3256,6 +3476,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 156."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3270,18 +3504,7 @@
    "es": "80 «Si globorum duorum in se mutuo gravitantium sit materia undique in regionibus quae a centris aequaliter distant, homogenea: et erit pondus globi alterutrius in alterum reciproce ut quadratum distantiae inter centra», Newton, <i>ibid.</i> Theor. VIII.",
    "en": "80 “Si globorum duorum in se mutuo gravitantium sit materia undique in regionibus quae a centris aequaliter distant, homogenea: et erit pondus globi alterutrius in alterum reciproce ut quadratum distantiae inter centra,” Newton, <i>ibid.</i>, Theor. VIII.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -3296,6 +3519,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3310,18 +3547,7 @@
    "es": "Ley segunda.—La atracción que se ejerce sobre los cuerpos en la superficie de los planetas es proporcional a la cantidad de materia que hay en dichos cuerpos, siempre que las distancias a los centros de los planetas sean las mismas<sup>81</sup>.",
    "en": "Second Law.—The attraction exerted upon bodies at the surface of the planets is proportional to the quantity of matter contained in those bodies, provided that the distances from the centers of the planets are the same<sup>81</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -3336,6 +3562,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 156."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3350,18 +3590,7 @@
    "es": "81 «Corpora omnia in planetas singulos gravitare, et pondera eorum in eumdem quemvis planetam, paribus distantiis a centro planetae proporcionalia [<i>sic</i>; prob. proportionalia] esse quantitati materiae in singulis», Newton, <i>ibid.</i> Theor. VI.",
    "en": "81 “Corpora omnia in planetas singulos gravitare, et pondera eorum in eumdem quemvis planetam, paribus distantiis a centro planetae proporcionalia [<i>sic</i>; prob. proportionalia] esse quantitati materiae in singulis,” Newton, <i>ibid.</i>, Theor. VI.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -3382,6 +3611,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3396,18 +3639,7 @@
    "es": "Apóyase en un hecho que las Físicas modernas formulan como una ley de la caída de los cuerpos demostrada por el tubo de Newton: la aceleración producida en los cuerpos al caer en virtud de la gravedad es igual para todos, si se exceptúa la pequeña resistencia del aire; pero el peso es diferente, según sea la densidad de materia o sea la cantidad de materia, y en ese <i>peso</i> se revela la <i>atracción</i><sup>82</sup>.",
    "en": "It rests upon a fact that modern textbooks of Physics formulate as a law of falling bodies demonstrated by Newton’s tube: the acceleration produced in falling bodies by virtue of gravity is equal for all, excepting the slight resistance of the air; yet weight is different according to the density of matter, that is, the quantity of matter, and in that <i>weight</i> is revealed <i>attraction</i><sup>82</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -3422,6 +3654,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 156."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3437,18 +3683,7 @@
    "es": "82 «Descensus gravium omnium in terram (dempta saltem inaequali retardatione quae ex aeris per exigua resistentia oritur) aequalibus temporibus fieri jandudum [<i>sic</i>; prob. jamdudum] observarunt alii; et accuratissime quidem notare licet aequalitatem temporis in pendulo. Rem tentavi in auro, argento, plumbo, vitro, arena, sale communi, ligno, aqua, tritico, etc, etc.» .. Se detiene mucho en la demostración, aduciendo y depurando sus experiencias personales; y llega a esta conclusión interesantísima del corolario II: «Corpora universa, quae circa terram sunt, gravia sunt in terram; et pondera omnium quae aequaliter a centro terrae distant, sunt ut quantitates materiae in iisdem...», Newton, <i>ibid.</i> Theor. VI y corol. II.",
    "en": "82 “Descensus gravium omnium in terram (dempta saltem inaequali retardatione quae ex aeris per exigua resistentia oritur) aequalibus temporibus fieri jandudum [<i>sic</i>; prob. jamdudum] observarunt alii; et accuratissime quidem notare licet aequalitatem temporis in pendulo. Rem tentavi in auro, argento, plumbo, vitro, arena, sale communi, ligno, aqua, tritico, etc, etc.” .. He dwells at length on the demonstration, adducing and refining his personal experiments; and he reaches this most interesting conclusion of Corollary II: “Corpora universa, quae circa terram sunt, gravia sunt in terram; et pondera omnium quae aequaliter a centro terrae distant, sunt ut quantitates materiae in iisdem...,” Newton, <i>ibid.</i>, Theor. VI and corol. II.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -3469,6 +3704,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotations verbatim; translated Urbano's Spanish commentary."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3484,18 +3733,7 @@
    "es": "Lo mismo que en la tierra debe suceder en todos los planetas, con cuya sentencia verdadera se ensancha el horizonte de la ley hasta llegar a los confines de todo el Universo. Y demuestra dicha ley hermosamente por medio de las oscilaciones sincrónicas del péndulo.",
    "en": "The same thing that happens on earth must happen on all the planets, by which true maxim the horizon of the law widens until it reaches the confines of the entire Universe. And he demonstrates this law beautifully by means of the synchronous oscillations of the pendulum.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -3510,6 +3748,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed pp. 156-157."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3524,18 +3776,7 @@
    "es": "La comparación de los efectos que produce la atracción de la tierra y la atracción del imán le llevan a demostrar la diferencia fundamental de ambas fuerzas<sup>83</sup>. Si bien es cierto que nada pudo decir Newton acerca de la naturaleza intrínseca de la atracción: sus leyes se salvan, cualquiera que sea la causa a que se atribuya semejante fuerza<sup>84</sup>.",
    "en": "The comparison of the effects produced by the earth’s attraction and the magnet’s attraction leads him to demonstrate the fundamental difference between the two forces<sup>83</sup>. Although it is true that Newton could say nothing about the intrinsic nature of attraction, his laws stand, whatever the cause to which such a force may be attributed<sup>84</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -3550,6 +3791,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 157."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3564,18 +3819,7 @@
    "es": "83 «Vis gravitatis diversi est generis a vi magnetica», Newton, <i>ibid.</i> corol. V.",
    "en": "83 “Vis gravitatis diversi est generis a vi magnetica,” Newton, <i>ibid.</i>, corol. V.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -3590,6 +3834,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3605,18 +3863,7 @@
    "es": "84 «Hanc vocem Attractionis ita hic accipi velim, ut in universum solummodo vim aliquam significare intelligatur, qua corpora ad se mutuo tendant: cuicumque demum causae attribuenda sit illa vis», Newton, <i>Optica</i>. Cuest. XXIII, cit. por Roselli. Cuestión XIV, art. 1.°, nota.",
    "en": "84 “Hanc vocem Attractionis ita hic accipi velim, ut in universum solummodo vim aliquam significare intelligatur, qua corpora ad se mutuo tendant: cuicumque demum causae attribuenda sit illa vis,” Newton, <i>Optica</i> [Opticks], Query XXIII, cited by Roselli, Question XIV, art. 1, note.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -3631,6 +3878,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim; added bracketed English translation of Latin title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3645,18 +3906,7 @@
    "es": "Uniendo las dos consideraciones, es decir, la atracción de los astros sobre los cuerpos y su universalidad, formula Newton la ley en términos generales, diciendo: «La gravedad se ejerce en todos los cuerpos, y es proporcional a la cantidad de materia en ellos, o está en razón directa de las masas»<sup>85</sup>.",
    "en": "Uniting the two considerations—namely, the attraction of the heavenly bodies upon bodies and its universality—Newton formulates the law in general terms, saying: “Gravity is exerted in all bodies, and is proportional to the quantity of matter in them, or is in direct ratio to the masses”<sup>85</sup>.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -3671,6 +3921,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 157."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3686,18 +3950,7 @@
    "es": "85 «Gravitatem in corpora universa fieri, eamque proportionalem esse quantitati materiae in singulis», Newton, <i>Princip. Mathem.</i> t. III, l. III, theor. VII.",
    "en": "85 “Gravitatem in corpora universa fieri, eamque proportionalem esse quantitati materiae in singulis,” Newton, <i>Princip. Mathem.</i> [Mathematical Principles], vol. III, bk. III, theor. VII.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -3712,6 +3965,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim; added bracketed English translation of Latin title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3726,18 +3993,7 @@
    "es": "Ley tercera.—El centro común de gravedad de la tierra, del sol y de todos los planetas, está quieto.",
    "en": "Third Law.—The common center of gravity of the earth, the sun, and all the planets is at rest.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -3752,6 +4008,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 157."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3765,20 +4035,9 @@
    "pg": "157",
    "pg_was": "155",
    "es": "Consecuencia es esta ley de la <i>hipótesis</i>, admitida por todos, según Newton, de que el centro del sistema del mundo está quieto, bien sea la tierra, bien sea el sol<sup>86</sup>. Antes había dicho nuestro filósofo que el movimiento de los planetas duraría en los cielos muchísimo (<i>diutissime</i>), y después de este teorema XI, dice en el XII que el sol está perfectamente <i>agitado</i>, aunque sin apartarse del centro de gravedad común a todos los planetas, el cual debe ser considerado como <i>centro del mundo</i><sup>87</sup>. Pero éste no coincide absolutamente con el sol, sino que está muy próximo a él (<i>cum autem sol moveatur, eligendum erit punctum quiescens, a quo centrum solis quam minime discedit...</i>) Ocupa el sol uno de los focos de las elipses planetarias, como Kepler había previsto y demostrado. Con lo cual, queda completo el sistema dinámico de Newton; el Universo es la plena realización de sus leyes del movimiento uniforme y acelerado, de la existencia y actuación de la fuerza centrípeta y, finalmente, de las leyes de atracción.",
-   "en": "This law is a consequence of the <i>hypothesis</i>, admitted by all according to Newton, that the center of the system of the world is at rest, whether it be the earth or the sun<sup>86</sup>. Earlier our philosopher had said that the motion of the planets would last in the heavens for a very long time (<i>diutissime</i>), and after this Theorem XI he says in XII that the sun is perpetually <i>agitated</i>, yet without departing from the center of gravity common to all the planets, which must be regarded as the <i>center of the world</i><sup>87</sup>. Yet this does not coincide absolutely with the sun, but lies very close to it (<i>cum autem sol moveatur, eligendum erit punctum quiescens, a quo centrum solis quam minime discedit...</i>). The sun occupies one of the foci of the planetary ellipses, as Kepler had foreseen and demonstrated. With this, Newton’s dynamic system is complete: the Universe is the full realization of his laws of uniform and accelerated motion, of the existence and action of centripetal force, and finally of the laws of attraction.",
+   "en": "This law is a consequence of the <i>hypothesis</i>, admitted by all according to Newton, that the center of the system of the world is at rest, whether it be the earth or the sun<sup>86</sup>. Earlier our philosopher had said that the motion of the planets would last in the heavens for a very long time (<i>diutissime</i>), and after this Theorem XI he says in XII that the sun is completely <i>agitated</i>, yet without departing from the center of gravity common to all the planets, which must be regarded as the <i>center of the world</i><sup>87</sup>. Yet this does not coincide absolutely with the sun, but lies very close to it (<i>cum autem sol moveatur, eligendum erit punctum quiescens, a quo centrum solis quam minime discedit...</i>). The sun occupies one of the foci of the planetary ellipses, as Kepler had foreseen and demonstrated. With this, Newton’s dynamic system is complete: the Universe is the full realization of his laws of uniform and accelerated motion, of the existence and action of centripetal force, and finally of the laws of attraction.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "check_by_eye",
@@ -3793,6 +4052,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Translated afresh from printed p. 157; kept Latin verbatim."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3808,18 +4081,7 @@
    "es": "86 «Commune centrum gravitatis terrae, solis ei [<i>sic</i>; prob. et] planetarum omnium quiescere». Newton, <i>Princip. Mathem.</i>, ibid., theor. XI.—Solem motu perpetuo agitari sed numquam longe recedere a communi gravitatis centro planetarum omnium», id., theor. XII.—«Motus planetarum in coelis diutissime conservari posse», id., theor. X.",
    "en": "86 “Commune centrum gravitatis terrae, solis ei [<i>sic</i>; prob. et] planetarum omnium quiescere.” Newton, <i>Princip. Mathem.</i> [Mathematical Principles], ibid., theor. XI.—“Solem motu perpetuo agitari sed numquam longe recedere a communi gravitatis centro planetarum omnium,” id., theor. XII.—“Motus planetarum in coelis diutissime conservari posse,” id., theor. X.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "restore_from_scan",
@@ -3840,6 +4102,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotations verbatim; added bracketed English translation of Latin title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   },
@@ -3855,18 +4131,7 @@
    "es": "87 «Hinc commune gravitatis centrum terrae, solis et planetarum omnium pro centro mundi habendum est», Newton, <i>Princip. Mathem.</i>, ibid., theor. XII, corol.",
    "en": "87 “Hinc commune gravitatis centrum terrae, solis et planetarum omnium pro centro mundi habendum est,” Newton, <i>Princip. Mathem.</i> [Mathematical Principles], ibid., theor. XII, corol.",
    "en_state": "retranslated",
-   "todo": [
-    {
-     "op": "verify",
-     "who": "local",
-     "why": "overnight OK/FLAG pass with the code checks, after the repair"
-    },
-    {
-     "op": "certify",
-     "who": "claude",
-     "why": "checked against the page image before the section is marked Done"
-    }
-   ],
+   "todo": [],
    "done": [
     {
      "op": "extract_note",
@@ -3881,6 +4146,20 @@
      "by": "gemini",
      "at": "2026-12-07T03:05:53Z",
      "note": "Kept Latin quotation verbatim; added bracketed English translation of Latin title."
+    },
+    {
+     "op": "verify",
+     "who": "local",
+     "why": "overnight OK/FLAG pass with the code checks, after the repair",
+     "by": "worker",
+     "at": "2026-12-14T19:45:41Z"
+    },
+    {
+     "op": "certify",
+     "who": "claude",
+     "why": "checked against the page image before the section is marked Done",
+     "by": "gemini-pro",
+     "at": "2026-12-14T19:45:41Z"
     }
    ]
   }
@@ -3902,6 +4181,29 @@
    "by": "gemini",
    "at": "2026-12-07T03:05:53Z",
    "note": "Repaired and retranslated C3A2 (Cap. III, Art. 2, pp. 144-157) against the 1926 scan images: 93 items (9 sh, 51 p, 1 h, 32 fn notes 56-87). Restored missing p. 144 opening ('Examinemos ahora las orientaciones dadas por Newton al problema '), missing p. 152 opening paragraph under 'De la Geometría a la Física' ('Justo será que comencemos...'), and missing second half of note 86 on p. 157 ('—Solem motu perpetuo agitari ... id., theor. X.'). Separated all 9 subheadings, 51 paragraphs, 1 asterisk break, and 32 footnotes; corrected misassigned page numbers (186-236 -> 144-157); reunited orphan d5 into note 57; marked printed 1926 misprints with [sic] across 22 items. 0 code_flags; direct draft-vs-scan check (pp. 144-157, min=6) verified."
+  },
+  {
+   "status": "agent_done",
+   "by": "gemini-pro-review",
+   "at": "2026-12-14T19:45:31Z",
+   "note": "Independent Pro review of all 19 Pass 1 + Qwen3.6 Pass 2 flags (15 false positives, 3 true issues fixed: d8b, d14a, d17l; 1 minor polish fixed: d13g; verified p. 157 scan directly)."
+  },
+  {
+   "status": "certified",
+   "by": "gemini-pro",
+   "at": "2026-12-14T19:45:41Z",
+   "checked_against": "1926 scan pp. 144-157 + Pass 1 & Qwen3.6 Pass 2 + independent Pro review",
+   "note": "Pass 1 (93/93) + Qwen3.6 Pass 2 (93/93) + independent Pro review of all 19 flags; fixed d8b, d13g, d14a, d17l",
+   "accepted_over_worker_flag": [
+    "d13f"
+   ],
+   "accept_reason": "Pass 1 contradicted its own flag mid-reason ('actually it keeps it'); 'that we shall call' faithfully renders 'que vamos a llamar'"
+  },
+  {
+   "status": "applied",
+   "by": "gemini-pro",
+   "at": "2026-12-14T19:45:41Z"
   }
- ]
+ ],
+ "applied_hash": "d703d788d5426240"
 }
