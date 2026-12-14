@@ -391,9 +391,7 @@ def verify_draft_item(dv, ctl, base):
     es, en = plain(it.get("es")), plain(it.get("en"))
     est = (len(es) + len(en)) / 3.5 + 150
     key = f"{sid}/{it['id']}"
-    save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "asking", "asking_id": None, "asking_draft": key,
-                    "asking_since": now(), "pid": os.getpid()})
-    by, reply, usage, el = "model", "", {}, 0.0
+    by, reply, usage, el, model = "model", "", {}, 0.0, ""
     cf = translation_checks.code_flags(it.get("es"), it.get("en"))
     if cf:
         v, reason, by = "FLAG", "code: " + cf, "code"
@@ -402,12 +400,21 @@ def verify_draft_item(dv, ctl, base):
     elif est > ctl["max_prompt_tokens"]:
         v, reason = "LONG", f"~{int(est)} tokens, over the local limit: Claude reads it"
     else:
-        model = server_model(ctl.get("model") or "")
+        try:
+            model = server_model(ctl.get("model") or "")
+        except Exception as e:
+            save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "waiting_for_server",
+                            "asking_draft": None, "error": str(e)[:200], "pid": os.getpid()})
+            time.sleep(60)
+            return
+        prev = {k: val for k, val in load(PROGRESS, {}).items() if k != "error"}
+        save(PROGRESS, {**prev, **base, "status": "asking", "asking_id": None, "asking_draft": key,
+                        "asking_since": now(), "active_model": model, "pid": os.getpid()})
         t0 = time.time()
         try:
             reply, usage = ask(model, es, en, ctl.get("reply") or "word", est)
         except Exception as e:
-            save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "error", "error": str(e)[:200]})
+            save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "error", "error": str(e)[:200], "pid": os.getpid()})
             time.sleep(60)
             return
         el = round(time.time() - t0, 1)
@@ -424,12 +431,21 @@ def verify_draft_item(dv, ctl, base):
     vd.mkdir(parents=True, exist_ok=True)
     rf = vd / f"{sid}.json"
     res = load(rf, {}) or {"section": sid, "draft": dv["file"], "items": {}}
-    res["items"][it["id"]] = {"verdict": v, "reason": reason, "by": by, "reply": reply[:200], "sec": el,
-                              "hash": draft_hash(it), "pg": it.get("pg"), "at": now()}
+    rec = {"verdict": v, "reason": reason, "by": by, "reply": reply[:200], "sec": el,
+           "hash": draft_hash(it), "pg": it.get("pg"), "at": now()}
+    if model:
+        rec["model"] = model
+    res["items"][it["id"]] = rec
     res["updated_at"] = now()
     save(rf, res)
-    save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "running", "asking_draft": None, "last_draft": key,
-                    "last_draft_verdict": v})
+    prev = {k: val for k, val in load(PROGRESS, {}).items() if k != "error"}
+    prog = {**prev, **base, "status": "running", "asking_id": None, "asking_draft": None,
+            "last_draft": key, "last_draft_verdict": v, "pid": os.getpid()}
+    if model:
+        prog["active_model"] = model
+        prog["last_elapsed_sec"] = el
+    save(PROGRESS, prog)
+    print(f"[{now()}] [draft] {key} {v} {reason} [{el}s]", flush=True)
 
 
 LOCK = RECERT / "worker.lock"
@@ -536,7 +552,9 @@ def main():
                 if args.once:
                     return 0
                 continue
-            save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "complete", "local_cursor_index": total, "queue_position": len(queue)})
+            prev = {k: val for k, val in load(PROGRESS, {}).items() if k != "error"}
+            save(PROGRESS, {**prev, **base, "status": "complete", "asking_id": None, "asking_draft": None,
+                            "local_cursor_index": total, "queue_position": len(queue), "pid": os.getpid()})
             if args.once:
                 return 0
             time.sleep(300)
@@ -554,8 +572,9 @@ def main():
             continue
         t0 = time.time()
         # say what we are on before the (slow) model call, so a watcher can tell working from stopped
-        save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "asking", "asking_id": key, "asking_index": idx,
-                        "asking_since": now(), "active_model": model, "pid": os.getpid()})
+        prev = {k: val for k, val in load(PROGRESS, {}).items() if k != "error"}
+        save(PROGRESS, {**prev, **base, "status": "asking", "asking_id": key, "asking_draft": None,
+                        "asking_index": idx, "asking_since": now(), "active_model": model, "pid": os.getpid()})
         by = "model"
         checks = ctl.get("code_checks", True)
         cf = translation_checks.code_flags(it.get("es"), it.get("en")) if checks else ""
