@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="mensura">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Fig 2 — Thermal Cavity &amp; Quantum Action Rig (3D Reassembly)</title>
+  <style>
+    :root {
+      --bg: #F6F0E2;
+      --bg-grad: radial-gradient(circle at 50% 0%, #FFFBF0 0%, #F6F0E2 72%);
+      --panel: rgba(255, 253, 248, 0.9);
+      --panel-solid: #FFFDF8;
+      --ink: #1B1612;
+      --muted: #52483E;
+      --accent: #9B1C20;
+      --gold: #A67C2E;
+      --hairline: rgba(27, 22, 18, 0.16);
+      --rim-top: rgba(255, 255, 255, 0.85);
+      --sh-lo: #CFC3AB;
+      --sh-mid: #B5A586;
+      --sh-hi: #8E7B5A;
+      --sh-lit: #1B1612;
+      --lg-x: 50%;
+      --lg-y: 0%;
+    }
+
+    html[data-theme="nocturne"] {
+      --bg: #0B1528;
+      --bg-grad: radial-gradient(circle at 50% 0%, #182D52 0%, #0B1528 70%);
+      --panel: rgba(18, 33, 61, 0.88);
+      --panel-solid: #12213D;
+      --ink: #EEF4FC;
+      --muted: #B6C9E2;
+      --accent: #56A8DC;
+      --gold: #DFB668;
+      --hairline: rgba(238, 244, 252, 0.16);
+      --rim-top: rgba(238, 244, 252, 0.28);
+      --sh-lo: #172A4D;
+      --sh-mid: #233F70;
+      --sh-hi: #3962A6;
+      --sh-lit: #EEF4FC;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+      background: var(--bg-grad);
+      color: var(--ink);
+      font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+      display: grid;
+      place-items: center;
+    }
+
+    .shell {
+      width: min(100%, 820px);
+      display: grid;
+      gap: 12px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    button, input[type="range"] {
+      font-family: inherit;
+    }
+
+    button.ctrl-btn {
+      min-height: 36px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--hairline);
+      background: var(--panel);
+      color: var(--ink);
+      font-size: 0.9rem;
+      font-variant-numeric: tabular-nums lining-nums;
+      cursor: pointer;
+      box-shadow: inset 0 1px 0 var(--rim-top);
+    }
+
+    button.ctrl-btn[aria-pressed="true"] {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    button.ctrl-btn:focus-visible,
+    input[type="range"]:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    .slider-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 36px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--hairline);
+      background: var(--panel);
+      font-size: 0.88rem;
+      font-variant-numeric: tabular-nums lining-nums;
+    }
+
+    .plate-card {
+      position: relative;
+      border-radius: 14px;
+      border: 1px solid var(--hairline);
+      background:
+        radial-gradient(280px 180px at var(--lg-x) var(--lg-y), rgba(223, 182, 104, 0.14), transparent 70%),
+        var(--panel);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow:
+        inset 0 1px 0 var(--rim-top),
+        0 14px 36px rgba(0, 0, 0, 0.14);
+      padding: 14px 16px;
+    }
+
+    .scene-3d-stage {
+      display: none;
+      width: 100%;
+      height: 440px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--hairline);
+      background: var(--panel-solid);
+      position: relative;
+    }
+
+    .scene-3d-stage.active {
+      display: block;
+    }
+
+    .scene-3d-stage canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .scene-3d-overlay {
+      position: absolute;
+      left: 10px;
+      bottom: 10px;
+      padding: 5px 9px;
+      border-radius: 7px;
+      background: var(--panel);
+      border: 1px solid var(--hairline);
+      font-size: 0.8rem;
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    @media (prefers-reduced-transparency: reduce) {
+      .plate-card, button.ctrl-btn, .slider-wrap, .scene-3d-overlay {
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        background: var(--panel-solid);
+      }
+    }
+
+    .frame-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      font-size: 0.85rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 8px;
+      font-variant-numeric: tabular-nums lining-nums;
+    }
+
+    .frame-title {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    svg.rig {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 440px;
+    }
+
+    svg.rig.hidden {
+      display: none;
+    }
+
+    .frame-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-top: 8px;
+      font-size: 0.86rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums lining-nums;
+    }
+
+    .readout {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .caption {
+      font-size: 0.9rem;
+      line-height: 1.55;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    @media (pointer: coarse) {
+      button.ctrl-btn, .slider-wrap {
+        min-height: 44px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell" aria-label="Thermal Cavity and Quantum Action 3D Apparatus">
+    <div class="toolbar">
+      <div class="controls">
+        <button id="theme-toggle" class="ctrl-btn" type="button" aria-pressed="false">Palette: Mensura</button>
+        <button id="view-toggle" class="ctrl-btn" type="button" aria-pressed="false">View: Isometric SVG</button>
+        <button id="assembly-toggle" class="ctrl-btn" type="button" aria-pressed="false">Assembly: Assembled</button>
+      </div>
+      <div class="slider-wrap">
+        <label for="temp-slider">Cavity Temp</label>
+        <input id="temp-slider" type="range" min="1000" max="6000" step="100" value="3200" />
+        <span id="temp-val">3200 K</span>
+      </div>
+      <div class="slider-wrap">
+        <label for="explode-slider">Dismantle</label>
+        <input id="explode-slider" type="range" min="0" max="100" value="0" />
+        <span id="explode-val">0%</span>
+      </div>
+    </div>
+
+    <section class="plate-card" aria-label="Thermal Cavity Apparatus">
+      <div class="frame-top">
+        <span>Fig 2 · Apparatus</span>
+        <span class="frame-title">Cavity Enclosure &amp; Aperture Assembly</span>
+      </div>
+
+      <svg id="iso-rig" class="rig" viewBox="0 0 720 420" role="img" aria-label="Isometric thermal cavity with aperture collar, core mantle, and sensor housing">
+        <g id="cav-base" stroke="var(--sh-lit)" stroke-width="1.35" stroke-linejoin="round">
+          <polygon points="360,340 160,240 360,140 560,240" fill="var(--sh-lo)" />
+          <polygon points="160,240 360,340 360,360 160,260" fill="var(--sh-mid)" />
+          <polygon points="360,340 560,240 560,260 360,360" fill="var(--sh-hi)" />
+        </g>
+        <g id="cav-mantle" stroke="var(--sh-lit)" stroke-width="1.35" stroke-linejoin="round">
+          <polygon points="360,256 230,191 360,126 490,191" fill="var(--sh-mid)" />
+          <polygon points="230,191 360,256 360,296 230,231" fill="var(--sh-lo)" />
+          <polygon points="360,256 490,191 490,231 360,296" fill="var(--sh-hi)" />
+          <ellipse cx="360" cy="212" rx="34" ry="22" fill="var(--accent)" />
+        </g>
+        <g id="cav-aperture" stroke="var(--sh-lit)" stroke-width="1.35" stroke-linejoin="round">
+          <circle cx="520" cy="220" r="22" fill="var(--sh-hi)" />
+          <circle cx="520" cy="220" r="10" fill="var(--gold)" />
+        </g>
+      </svg>
+
+      <div id="scene-3d" class="scene-3d-stage" aria-label="Interactive 3D Thermal Cavity Viewport">
+        <canvas id="canvas-3d"></canvas>
+        <div class="scene-3d-overlay">Drag to orbit · Scroll to zoom · Toggle Dismantle / Reassemble</div>
+      </div>
+
+      <div class="frame-bottom">
+        <span>Switch Isometric / 3D, slide Dismantle to explode or rebuild</span>
+        <span id="status-readout" class="readout">Temp: 3200 K · Dismantle: 0% · Peak λ: 0.91 µm</span>
+      </div>
+    </section>
+
+    <p class="caption">
+      Dual-view thermal cavity model showing outer mantle, inner radiant core, and aperture collar across Mensura and Nocturne themes.
+    </p>
+  </main>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const card = document.querySelector(".plate-card");
+      const themeBtn = document.getElementById("theme-toggle");
+      const viewBtn = document.getElementById("view-toggle");
+      const assemblyBtn = document.getElementById("assembly-toggle");
+      const tempSlider = document.getElementById("temp-slider");
+      const tempVal = document.getElementById("temp-val");
+      const explodeSlider = document.getElementById("explode-slider");
+      const explodeVal = document.getElementById("explode-val");
+      const statusReadout = document.getElementById("status-readout");
+      const isoRig = document.getElementById("iso-rig");
+      const scene3d = document.getElementById("scene-3d");
+      const canvas3d = document.getElementById("canvas-3d");
+      const ctx3d = canvas3d.getContext("2d");
+
+      const cavBase = document.getElementById("cav-base");
+      const cavMantle = document.getElementById("cav-mantle");
+      const cavAperture = document.getElementById("cav-aperture");
+
+      let view3d = false;
+      let dismantled = false;
+      let yaw = 0.62;
+      let pitch = 0.42;
+      let zoom = 1.0;
+      let dragging = false;
+      let lastX = 0, lastY = 0;
+
+      function getPalette() {
+        const isNocturne = root.getAttribute("data-theme") === "nocturne";
+        return isNocturne ? {
+          bg: "#12213D", lo: "#172A4D", mid: "#233F70", hi: "#3962A6",
+          lit: "#EEF4FC", gold: "#DFB668", accent: "#56A8DC"
+        } : {
+          bg: "#FFFDF8", lo: "#CFC3AB", mid: "#B5A586", hi: "#8E7B5A",
+          lit: "#1B1612", gold: "#A67C2E", accent: "#9B1C20"
+        };
+      }
+
+      function applyState() {
+        const tempK = Number(tempSlider.value);
+        const expPct = Number(explodeSlider.value);
+        const e = expPct / 100;
+        const peakUm = (2897.77 / tempK).toFixed(2);
+
+        cavBase.setAttribute("transform", `translate(0, ${(e * 26).toFixed(1)})`);
+        cavMantle.setAttribute("transform", `translate(${(-e * 32).toFixed(1)}, ${(-e * 34).toFixed(1)})`);
+        cavAperture.setAttribute("transform", `translate(${(e * 52).toFixed(1)}, ${(-e * 18).toFixed(1)})`);
+
+        tempVal.textContent = `${tempK} K`;
+        explodeVal.textContent = `${Math.round(expPct)}%`;
+        statusReadout.textContent = `Temp: ${tempK} K · Dismantle: ${Math.round(expPct)}% · Peak λ: ${peakUm} µm`;
+
+        if (view3d) render3D();
+      }
+
+      function project3D(x, y, z, w, h) {
+        const cosY = Math.cos(yaw), sinY = Math.sin(yaw);
+        const cosP = Math.cos(pitch), sinP = Math.sin(pitch);
+        const rx = x * cosY - z * sinY;
+        const rz0 = x * sinY + z * cosY;
+        const ry = y * cosP - rz0 * sinP;
+        const rz = y * sinP + rz0 * cosP;
+        const scale = (540 * zoom) / Math.max(120, 420 - rz);
+        return { sx: w * 0.5 + rx * scale, sy: h * 0.54 - ry * scale, depth: rz };
+      }
+
+      function drawBox3D(cx, cy, cz, sx, sy, sz, fillMain, fillSide, strokeCol, w, h) {
+        const hx = sx * 0.5, hy = sy * 0.5, hz = sz * 0.5;
+        const pts = [
+          [-hx, -hy, -hz], [hx, -hy, -hz], [hx, hy, -hz], [-hx, hy, -hz],
+          [-hx, -hy, hz], [hx, -hy, hz], [hx, hy, hz], [-hx, hy, hz]
+        ].map(([px, py, pz]) => project3D(cx + px, cy + py, cz + pz, w, h));
+
+        const faces = [
+          { idx: [4, 5, 6, 7], col: fillMain },
+          { idx: [1, 0, 3, 2], col: fillSide },
+          { idx: [5, 1, 2, 6], col: fillSide },
+          { idx: [0, 4, 7, 3], col: fillMain },
+          { idx: [3, 2, 6, 7], col: fillMain },
+          { idx: [0, 1, 5, 4], col: fillSide }
+        ];
+        faces.forEach((f) => { f.avgZ = f.idx.reduce((a, i) => a + pts[i].depth, 0) / 4; });
+        faces.sort((a, b) => a.avgZ - b.avgZ);
+
+        ctx3d.save();
+        ctx3d.strokeStyle = strokeCol;
+        ctx3d.lineWidth = 1.25;
+        faces.forEach((f) => {
+          ctx3d.beginPath();
+          f.idx.forEach((idx, k) => {
+            const p = pts[idx];
+            if (k === 0) ctx3d.moveTo(p.sx, p.sy);
+            else ctx3d.lineTo(p.sx, p.sy);
+          });
+          ctx3d.closePath();
+          ctx3d.fillStyle = f.col;
+          ctx3d.fill();
+          ctx3d.stroke();
+        });
+        ctx3d.restore();
+      }
+
+      function render3D() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const w = scene3d.clientWidth || 720;
+        const h = scene3d.clientHeight || 440;
+        if (canvas3d.width !== Math.floor(w * dpr) || canvas3d.height !== Math.floor(h * dpr)) {
+          canvas3d.width = Math.floor(w * dpr);
+          canvas3d.height = Math.floor(h * dpr);
+        }
+        ctx3d.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const pal = getPalette();
+        const e = Number(explodeSlider.value) / 100;
+
+        ctx3d.clearRect(0, 0, w, h);
+        ctx3d.fillStyle = pal.bg;
+        ctx3d.fillRect(0, 0, w, h);
+
+        const parts = [
+          { d: -150, draw: () => drawBox3D(0, -32 - e * 24, 0, 180, 14, 150, pal.lo, pal.mid, pal.lit, w, h) },
+          { d: -20 - e * 30, draw: () => drawBox3D(-25 - e * 36, 4 + e * 36, -12 - e * 26, 92, 66, 92, pal.mid, pal.hi, pal.lit, w, h) },
+          { d: 10, draw: () => drawBox3D(-25 - e * 36, 4 + e * 36, -12 - e * 26, 46, 34, 46, pal.accent, pal.gold, pal.lit, w, h) },
+          { d: 60 + e * 50, draw: () => drawBox3D(68 + e * 54, 6 + e * 22, 10 + e * 24, 34, 42, 34, pal.gold, pal.hi, pal.lit, w, h) }
+        ];
+        parts.sort((a, b) => a.d - b.d).forEach((p) => p.draw());
+      }
+
+      tempSlider.addEventListener("input", applyState);
+      explodeSlider.addEventListener("input", (e) => {
+        const val = Number(e.target.value);
+        dismantled = val >= 50;
+        assemblyBtn.setAttribute("aria-pressed", String(dismantled));
+        assemblyBtn.textContent = dismantled ? "Assembly: Dismantled" : "Assembly: Assembled";
+        applyState();
+      });
+
+      assemblyBtn.addEventListener("click", () => {
+        dismantled = !dismantled;
+        explodeSlider.value = dismantled ? "100" : "0";
+        assemblyBtn.setAttribute("aria-pressed", String(dismantled));
+        assemblyBtn.textContent = dismantled ? "Assembly: Dismantled" : "Assembly: Assembled";
+        applyState();
+      });
+
+      viewBtn.addEventListener("click", () => {
+        view3d = !view3d;
+        viewBtn.setAttribute("aria-pressed", String(view3d));
+        viewBtn.textContent = view3d ? "View: 3D Reassembly" : "View: Isometric SVG";
+        isoRig.classList.toggle("hidden", view3d);
+        scene3d.classList.toggle("active", view3d);
+        if (view3d) render3D();
+      });
+
+      themeBtn.addEventListener("click", () => {
+        const isNocturne = root.getAttribute("data-theme") === "nocturne";
+        const next = isNocturne ? "mensura" : "nocturne";
+        root.setAttribute("data-theme", next);
+        themeBtn.setAttribute("aria-pressed", String(!isNocturne));
+        themeBtn.textContent = isNocturne ? "Palette: Mensura" : "Palette: Nocturne";
+        if (view3d) render3D();
+      });
+
+      canvas3d.addEventListener("pointerdown", (e) => { dragging = true; lastX = e.clientX; lastY = e.clientY; });
+      window.addEventListener("pointerup", () => { dragging = false; });
+      window.addEventListener("pointermove", (e) => {
+        if (!dragging || !view3d) return;
+        yaw += (e.clientX - lastX) * 0.01;
+        pitch = Math.max(-1.2, Math.min(1.2, pitch + (e.clientY - lastY) * 0.01));
+        lastX = e.clientX; lastY = e.clientY;
+        render3D();
+      });
+      canvas3d.addEventListener("wheel", (e) => {
+        if (!view3d) return;
+        e.preventDefault();
+        zoom = Math.max(0.65, Math.min(1.75, zoom - e.deltaY * 0.0008));
+        render3D();
+      }, { passive: false });
+
+      if (card) {
+        card.addEventListener("pointermove", (e) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty("--lg-x", `${(((e.clientX - rect.left) / rect.width) * 100).toFixed(1)}%`);
+          card.style.setProperty("--lg-y", `${(((e.clientY - rect.top) / rect.height) * 100).toFixed(1)}%`);
+        });
+      }
+
+      applyState();
+    })();
+  </script>
+</body>
+</html>
