@@ -1,6 +1,6 @@
 # Tempus et Relativitas — Design System & Architecture (`DESIGN.md`)
 
-**Status:** Drafted on branch `gemini/tempus-revamp-aesthetics-anatomy` for `dmic7995/Tempus-et-Relativitas`.  
+**Status:** Updated on branch `gemini/tempus-revamp-aesthetics-anatomy` for `dmic7995/Tempus-et-Relativitas`.  
 **Scope:** Pre-1955 Catholic/Scholastic natural philosophy (*Mensura, Numerus, Pondus* and Fr. Luis Urbano, O.P., *Einstein y Santo Tomás*, 1926). Zero study questions; zero commercial/buy-sell language.
 
 ---
@@ -25,7 +25,12 @@ Two coherent modes honor the repository's dual-mode aesthetic while keeping stro
 ---
 
 ## 3. Liquid-Glass Modular Housing & Accessibility Guardrails
-* **Targeted Specular Housing:** Augment existing cards, drawers, and panels with subtle top-edge specular catch, hairline inner border, and optional pointer-reactive illumination (`--lg-x`, `--lg-y`) without obscuring underlying text or altering existing status semantics.
+* **Liquid-Glass Module Access & Metric Displays:**
+  * Module access triggers, section/chapter selectors, and action pills use targeted Liquid-Glass housing (`backdrop-filter: blur(12px) saturate(140%)`, subtle top-edge specular highlight `inset 0 1px 0 var(--rim-top)`, hairline border, and pointer-reactive illumination `--lg-x` / `--lg-y`) while keeping underlying text crisp and readable.
+  * Metric data displays, ratio/completion readouts, and recertification counters use `font-variant-numeric: tabular-nums lining-nums`, clear label-to-value hierarchy, and distinct status indicators without relying on color alone.
+* **Smoother Chart & Data Displays (Impeccable & Anatomy):**
+  * Apply calm, purposeful easing (`cubic-bezier(0.32, 0.72, 0, 1)` on enters/drawers; `cubic-bezier(0.2, 0, 0, 1)` on exits; `>= 32px` desktop and `>= 44px` coarse-pointer hit targets) with scoped updates so metrics and views transition smoothly without jitter or full-page layout thrashing.
+  * Keep physical instruments and measurement rigs in **Anatomy** isometric SVG/3D views with four-tone shading (`lo`, `mid`, `hi`, `lit`) and back-to-front ordering, while keeping data/metric panels focused on clean numerical clarity rather than decorative 3D noise.
 * **Platform & Accessibility Floors:**
   * Honor `prefers-reduced-motion: reduce` (freeze ambient drift/sweeps and use non-animated transitions).
   * Honor `prefers-reduced-transparency: reduce` (fall back to solid surface colors with zero blur).
