@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="mensura">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Mensura Liquid-Glass Module &amp; Metric View</title>
+  <style>
+    :root {
+      --bg: #F6F0E2;
+      --bg-grad: radial-gradient(circle at 50% 0%, #FFFBF0 0%, #F6F0E2 72%);
+      --glass-surface: rgba(255, 253, 248, 0.78);
+      --glass-surface-hover: rgba(255, 253, 248, 0.92);
+      --glass-solid: #FFFDF8;
+      --ink: #1B1612;
+      --muted: #52483E;
+      --accent: #9B1C20;
+      --gold: #A67C2E;
+      --ok: #256B47;
+      --warn: #A67C2E;
+      --hairline: rgba(27, 22, 18, 0.16);
+      --rim-top: rgba(255, 255, 255, 0.88);
+      --shadow-glass: 0 12px 30px rgba(27, 22, 18, 0.10);
+      --lg-blur: 12px;
+      --lg-x: 50%;
+      --lg-y: 0%;
+      --ease-out: cubic-bezier(0.32, 0.72, 0, 1);
+    }
+
+    html[data-theme="nocturne"] {
+      --bg: #0B1528;
+      --bg-grad: radial-gradient(circle at 50% 0%, #182D52 0%, #0B1528 70%);
+      --glass-surface: rgba(18, 33, 61, 0.78);
+      --glass-surface-hover: rgba(24, 45, 82, 0.92);
+      --glass-solid: #12213D;
+      --ink: #EEF4FC;
+      --muted: #B6C9E2;
+      --accent: #56A8DC;
+      --gold: #DFB668;
+      --ok: #5FD394;
+      --warn: #DFB668;
+      --hairline: rgba(238, 244, 252, 0.18);
+      --rim-top: rgba(238, 244, 252, 0.28);
+      --shadow-glass: 0 14px 34px rgba(4, 10, 22, 0.42);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+      background: var(--bg-grad);
+      color: var(--ink);
+      font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+      display: grid;
+      place-items: center;
+    }
+
+    .lg-shell {
+      width: min(100%, 860px);
+      display: grid;
+      gap: 14px;
+    }
+
+    .lg-glass {
+      position: relative;
+      border-radius: 14px;
+      border: 1px solid var(--hairline);
+      background:
+        radial-gradient(260px 160px at var(--lg-x) var(--lg-y), rgba(223, 182, 104, 0.16), transparent 72%),
+        var(--glass-surface);
+      backdrop-filter: blur(var(--lg-blur)) saturate(135%);
+      -webkit-backdrop-filter: blur(var(--lg-blur)) saturate(135%);
+      box-shadow: inset 0 1px 0 var(--rim-top), var(--shadow-glass);
+      transition: background-color 220ms var(--ease-out), border-color 220ms var(--ease-out);
+    }
+
+    .lg-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+    }
+
+    .lg-btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .lg-mod-btn {
+      min-height: 34px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--hairline);
+      background: var(--glass-surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-variant-numeric: tabular-nums lining-nums;
+      cursor: pointer;
+      box-shadow: inset 0 1px 0 var(--rim-top);
+      transition: transform 180ms var(--ease-out), background-color 180ms var(--ease-out), border-color 180ms var(--ease-out), color 180ms var(--ease-out);
+    }
+
+    .lg-mod-btn:hover {
+      background: var(--glass-surface-hover);
+      border-color: var(--gold);
+    }
+
+    .lg-mod-btn[aria-selected="true"],
+    .lg-mod-btn[aria-pressed="true"] {
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .lg-mod-btn:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    .lg-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      padding: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .lg-metrics {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .lg-metric-tile {
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--hairline);
+      background: var(--glass-surface);
+      box-shadow: inset 0 1px 0 var(--rim-top);
+      font-variant-numeric: tabular-nums lining-nums;
+    }
+
+    .lg-metric-label {
+      font-size: 0.8rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .lg-metric-value {
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+
+    .lg-metric-sub {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .lg-chart-card {
+      padding: 14px 16px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .lg-chart-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      font-variant-numeric: tabular-nums lining-nums;
+    }
+
+    .lg-chart-title {
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    .lg-chart-meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .lg-series-row {
+      display: grid;
+      gap: 8px;
+    }
+
+    .lg-bar-item {
+      display: grid;
+      grid-template-columns: 128px 1fr 56px;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.88rem;
+      font-variant-numeric: tabular-nums lining-nums;
+    }
+
+    .lg-track {
+      height: 10px;
+      border-radius: 999px;
+      background: var(--hairline);
+      overflow: hidden;
+    }
+
+    .lg-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: var(--accent);
+      transition: width 360ms var(--ease-out);
+    }
+
+    .lg-fill.gold { background: var(--gold); }
+    .lg-fill.ok { background: var(--ok); }
+
+    @media (pointer: coarse) {
+      .lg-mod-btn {
+        min-height: 44px;
+        padding: 10px 16px;
+      }
+    }
+
+    @media (prefers-reduced-transparency: reduce) {
+      .lg-glass, .lg-mod-btn, .lg-metric-tile {
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        background: var(--glass-solid);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .lg-glass, .lg-mod-btn, .lg-fill {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="lg-shell" aria-label="Liquid Glass Module Access and Metric Data View">
+    <div class="lg-glass lg-bar" role="region" aria-label="Module Access Controls">
+      <div class="lg-btn-group" role="tablist" aria-label="Treatise Modules">
+        <button class="lg-mod-btn" type="button" role="tab" aria-selected="true" data-mod="kinematics">Cap. IV · Kinematics</button>
+        <button class="lg-mod-btn" type="button" role="tab" aria-selected="false" data-mod="spacetime">Cap. V · Spacetime</button>
+        <button class="lg-mod-btn" type="button" role="tab" aria-selected="false" data-mod="gravitation">Cap. VI · Gravitation</button>
+      </div>
+      <button id="lg-theme-btn" class="lg-mod-btn" type="button" aria-pressed="false">Palette: Mensura</button>
+    </div>
+
+    <section class="lg-glass lg-metrics" aria-label="Module Metric Readouts">
+      <div class="lg-metric-tile">
+        <div class="lg-metric-label">Recertification Coverage</div>
+        <div id="m-cov" class="lg-metric-value">92.4%</div>
+        <div id="m-cov-sub" class="lg-metric-sub">Verified pre-1955 notes</div>
+      </div>
+      <div class="lg-metric-tile">
+        <div class="lg-metric-label">Open Source Checks</div>
+        <div id="m-open" class="lg-metric-value">6</div>
+        <div id="m-open-sub" class="lg-metric-sub">Urbano &amp; Latin loci queued</div>
+      </div>
+      <div class="lg-metric-tile">
+        <div class="lg-metric-label">Readiness Index</div>
+        <div id="m-ready" class="lg-metric-value">0.88</div>
+        <div id="m-ready-sub" class="lg-metric-sub">Tabular lining telemetry</div>
+      </div>
+    </section>
+
+    <section class="lg-glass lg-chart-card" aria-label="Smooth Metric Distribution">
+      <div class="lg-chart-head">
+        <span id="c-title" class="lg-chart-title">Cap. IV · Kinematics — Alignment &amp; Verification Breakdown</span>
+        <span id="c-meta" class="lg-chart-meta">Smooth eased bars · Zero layout shift</span>
+      </div>
+      <div class="lg-series-row">
+        <div class="lg-bar-item">
+          <span>Source Fidelity</span>
+          <div class="lg-track"><div id="b-fid" class="lg-fill ok"></div></div>
+          <span id="v-fid">94%</span>
+        </div>
+        <div class="lg-bar-item">
+          <span>Scholion Parity</span>
+          <div class="lg-track"><div id="b-par" class="lg-fill gold"></div></div>
+          <span id="v-par">89%</span>
+        </div>
+        <div class="lg-bar-item">
+          <span>Check Pass</span>
+          <div class="lg-track"><div id="b-chk" class="lg-fill"></div></div>
+          <span id="v-chk">96%</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const MODULES = {
+        kinematics: {
+          cov: "92.4%", covSub: "Verified pre-1955 kinematics notes",
+          open: "6", openSub: "Urbano & Latin loci in queue",
+          ready: "0.88", readySub: "Cap. IV readiness index",
+          title: "Cap. IV · Kinematics — Alignment & Verification Breakdown",
+          fid: 94, par: 89, chk: 96
+        },
+        spacetime: {
+          cov: "87.0%", covSub: "Interval & duration scholia checked",
+          open: "9", openSub: "Metric & scholion items in queue",
+          ready: "0.84", readySub: "Cap. V readiness index",
+          title: "Cap. V · Spacetime — Alignment & Verification Breakdown",
+          fid: 88, par: 85, chk: 91
+        },
+        gravitation: {
+          cov: "81.5%", covSub: "Gravitation & cosmology sources mapped",
+          open: "12", openSub: "Pending Claude review items",
+          ready: "0.79", readySub: "Cap. VI readiness index",
+          title: "Cap. VI · Gravitation — Alignment & Verification Breakdown",
+          fid: 82, par: 80, chk: 86
+        }
+      };
+
+      const root = document.documentElement;
+      const shell = document.querySelector(".lg-shell");
+      const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+      const themeBtn = document.getElementById("lg-theme-btn");
+
+      function setBar(idBar, idVal, pct) {
+        document.getElementById(idBar).style.width = `${pct}%`;
+        document.getElementById(idVal).textContent = `${pct}%`;
+      }
+
+      function selectModule(key) {
+        const m = MODULES[key] || MODULES.kinematics;
+        tabs.forEach((t) => t.setAttribute("aria-selected", String(t.dataset.mod === key)));
+        document.getElementById("m-cov").textContent = m.cov;
+        document.getElementById("m-cov-sub").textContent = m.covSub;
+        document.getElementById("m-open").textContent = m.open;
+        document.getElementById("m-open-sub").textContent = m.openSub;
+        document.getElementById("m-ready").textContent = m.ready;
+        document.getElementById("m-ready-sub").textContent = m.readySub;
+        document.getElementById("c-title").textContent = m.title;
+        setBar("b-fid", "v-fid", m.fid);
+        setBar("b-par", "v-par", m.par);
+        setBar("b-chk", "v-chk", m.chk);
+      }
+
+      tabs.forEach((btn) => btn.addEventListener("click", () => selectModule(btn.dataset.mod)));
+
+      themeBtn.addEventListener("click", () => {
+        const isNocturne = root.getAttribute("data-theme") === "nocturne";
+        const next = isNocturne ? "mensura" : "nocturne";
+        root.setAttribute("data-theme", next);
+        themeBtn.setAttribute("aria-pressed", String(!isNocturne));
+        themeBtn.textContent = isNocturne ? "Palette: Mensura" : "Palette: Nocturne";
+      });
+
+      const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!reducedMotion && shell) {
+        shell.addEventListener("pointermove", (e) => {
+          const rect = shell.getBoundingClientRect();
+          const x = Math.max(0, Math.min(100, ((e.clientX - rect.left) / rect.width) * 100));
+          const y = Math.max(0, Math.min(100, ((e.clientY - rect.top) / rect.height) * 100));
+          shell.style.setProperty("--lg-x", `${x.toFixed(1)}%`);
+          shell.style.setProperty("--lg-y", `${y.toFixed(1)}%`);
+        });
+      }
+
+      selectModule("kinematics");
+    })();
+  </script>
+</body>
+</html>

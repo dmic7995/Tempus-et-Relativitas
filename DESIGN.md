@@ -1,0 +1,38 @@
+# Tempus et Relativitas — Design System & Architecture (`DESIGN.md`)
+
+**Status:** Updated on branch `gemini/tempus-revamp-aesthetics-anatomy` for `dmic7995/Tempus-et-Relativitas`.  
+**Scope:** Pre-1955 Catholic/Scholastic natural philosophy (*Mensura, Numerus, Pondus* and Fr. Luis Urbano, O.P., *Einstein y Santo Tomás*, 1926). Zero study questions; zero commercial/buy-sell language.
+
+---
+
+## 1. Design Thesis & Aesthetic Identity
+*Tempus et Relativitas* pairs **Scholastic Treatises & Illuminated Folios** with **Precision Horological & Physical Apparatus** so readers can move between bilingual primary-source texts, treatise chapters, tracking views, and interactive isometric physical instruments without visual clutter or generic dashboard templates.
+
+Two coherent modes honor the repository's dual-mode aesthetic while keeping strong contrast and legibility across desktop, tablet (`iPadOS`), and mobile (`iOS`):
+
+* **Mensura (Light Mode):** Warm parchment ground (`#F6F0E2`), recessed vellum/ivory surface (`#FFFDF8`), primary deep ink (`#1B1612`), secondary slate-umber ink (`#4B4239`), rubricated crimson accent (`#9B1C20`), and burnished gilt rule (`#A67C2E`), with tabular lining figures (`font-variant-numeric: tabular-nums lining-nums`) across metrics, tables, and instrument readouts.
+* **Nocturne (Dark Mode):** Marian night-sky ground (`#0B1528` with `#182D52` upper sanctuary vignette), sanctuary card surface (`#12213D`), crisp ivory ink (`#EEF4FC`), secondary mist ink (`#BDD0E8`), sky-azure accents (`#56A8DC`), and burnished gold borders/accents (`#DFB668`), paired with restrained semantic contrast accents (`#5FD394` emerald and `#F08277` coral).
+
+---
+
+## 2. Surface Modes & Optical Budget
+| Surface Context | Role | Optical & Layout Rules |
+| :--- | :--- | :--- |
+| **Treatise & Bilingual Reader** (`docs/`) | **Read** | Comfortable reading measure (`58ch–68ch`), generous line height, clear Latin/Spanish/English hierarchy, and minimal chrome during active reading. |
+| **Phase & Recertification Analytics** | **Operate** | Scannable hierarchy, explicit counts and status indicators, `>= 32px` desktop / `>= 44px` coarse-pointer hit targets, visible `:focus-visible` outlines, and reversible bulk actions where applicable. |
+| **Isometric Apparatus & Physical Rigs** (`assets/anatomy/`) | **Experience** | Crafted physical instruments on a bench or optical table with four-tone shading (`lo`, `mid`, `hi`, `lit`), back-to-front painter's order, framed card metadata (`Fig n` top-left, title top-right, hint bottom-left, live readout bottom-right), and DOM-direct eased motion. |
+
+---
+
+## 3. Liquid-Glass Modular Housing & Accessibility Guardrails
+* **Liquid-Glass Module Access & Metric Displays:**
+  * Module access triggers, section/chapter selectors, and action pills use targeted Liquid-Glass housing (`backdrop-filter: blur(12px) saturate(140%)`, subtle top-edge specular highlight `inset 0 1px 0 var(--rim-top)`, hairline border, and pointer-reactive illumination `--lg-x` / `--lg-y`) while keeping underlying text crisp and readable.
+  * Metric data displays, ratio/completion readouts, and recertification counters use `font-variant-numeric: tabular-nums lining-nums`, clear label-to-value hierarchy, and distinct status indicators without relying on color alone.
+* **Smoother Chart & Data Displays (Impeccable & Anatomy):**
+  * Apply calm, purposeful easing (`cubic-bezier(0.32, 0.72, 0, 1)` on enters/drawers; `cubic-bezier(0.2, 0, 0, 1)` on exits; `>= 32px` desktop and `>= 44px` coarse-pointer hit targets) with scoped updates so metrics and views transition smoothly without jitter or full-page layout thrashing.
+  * Keep physical instruments and measurement rigs in **Anatomy** isometric SVG/3D views with four-tone shading (`lo`, `mid`, `hi`, `lit`) and back-to-front ordering, while keeping data/metric panels focused on clean numerical clarity rather than decorative 3D noise.
+* **Platform & Accessibility Floors:**
+  * Honor `prefers-reduced-motion: reduce` (freeze ambient drift/sweeps and use non-animated transitions).
+  * Honor `prefers-reduced-transparency: reduce` (fall back to solid surface colors with zero blur).
+  * Respect `env(safe-area-inset-*)` on iOS/iPadOS viewports and maintain keyboard focus rings (`:focus-visible`).
+  * Keep heavy WebGL/3D canvases out of full-screen blur stacks to protect frame pacing on mobile and tablet devices.
