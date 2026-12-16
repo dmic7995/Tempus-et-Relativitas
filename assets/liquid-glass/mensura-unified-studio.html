@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="mensura">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Mensura — Tempus et Relativitas Studio &amp; Atlas</title>
+  <style>
+    :root {
+      --bg: #F6F0E2;
+      --bg-grad: radial-gradient(circle at 50% 0%, #FFFBF0 0%, #F6F0E2 72%);
+      --glass: rgba(255, 253, 248, 0.84);
+      --glass-strong: rgba(255, 253, 248, 0.94);
+      --solid: #FFFDF8;
+      --ink: #1B1612;
+      --muted: #52483E;
+      --accent: #9B1C20;
+      --gold: #A67C2E;
+      --warm: #B85D3B;
+      --ok: #256B47;
+      --hairline: rgba(27, 22, 18, 0.16);
+      --rim-top: rgba(255, 255, 255, 0.88);
+      --sh-lo: #CFC3AB;
+      --sh-mid: #B5A586;
+      --sh-hi: #8E7B5A;
+      --sh-lit: #1B1612;
+      --lg-blur: 12px;
+      --lg-x: 50%;
+      --lg-y: 0%;
+      --screen-scale: 1;
+      --ease-out: cubic-bezier(0.32, 0.72, 0, 1);
+    }
+
+    html[data-theme="nocturne"] {
+      --bg: #0B1528;
+      --bg-grad: radial-gradient(circle at 50% 0%, #182D52 0%, #0B1528 72%);
+      --glass: rgba(18, 33, 61, 0.84);
+      --glass-strong: rgba(24, 45, 82, 0.94);
+      --solid: #12213D;
+      --ink: #EEF4FC;
+      --muted: #B6C9E2;
+      --accent: #56A8DC;
+      --gold: #DFB668;
+      --warm: #E58C6A;
+      --ok: #5FD394;
+      --hairline: rgba(238, 244, 252, 0.18);
+      --rim-top: rgba(238, 244, 252, 0.28);
+      --sh-lo: #172A4D;
+      --sh-mid: #233F70;
+      --sh-hi: #3962A6;
+      --sh-lit: #EEF4FC;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      width: 100%;
+      padding: max(16px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right)) max(22px, env(safe-area-inset-bottom)) max(18px, env(safe-area-inset-left));
+      background: var(--bg-grad);
+      color: var(--ink);
+      font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+      font-size: calc(clamp(16px, 0.95rem + 0.28vw, 22px) * var(--screen-scale));
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .studio-shell {
+      width: 100%;
+      max-width: 100%;
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .lg-panel {
+      position: relative;
+      border-radius: 14px;
+      border: 1px solid var(--hairline);
+      background:
+        radial-gradient(280px 160px at var(--lg-x) var(--lg-y), rgba(223, 182, 104, 0.14), transparent 72%),
+        var(--glass);
+      backdrop-filter: blur(var(--lg-blur)) saturate(135%);
+      -webkit-backdrop-filter: blur(var(--lg-blur)) saturate(135%);
+      box-shadow: inset 0 1px 0 var(--rim-top), 0 12px 32px rgba(0, 0, 0, 0.14);
+      transition: background-color 200ms var(--ease-out), border-color 200ms var(--ease-out);
+    }
+
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 16px;
+    }
+
+    .nav-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    button, input[type="range"] { font-family: inherit; }
+
+    .lg-btn {
+      min-height: 34px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--hairline);
+      background: var(--glass);
+      color: var(--ink);
+      font-size: 0.88em;
+      font-variant-numeric: tabular-nums lining-nums;
+      cursor: pointer;
+      box-shadow: inset 0 1px 0 var(--rim-top);
+      transition: transform 160ms var(--ease-out), border-color 180ms var(--ease-out), color 180ms var(--ease-out), background-color 180ms var(--ease-out);
+    }
+
+    .lg-btn:hover {
+      background: var(--glass-strong);
+      border-color: var(--gold);
+    }
+
+    .lg-btn[aria-pressed="true"],
+    .lg-btn[aria-selected="true"] {
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .lg-btn:focus-visible,
+    input[type="range"]:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    .slider-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 34px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--hairline);
+      background: var(--glass);
+      font-size: 0.86em;
+      font-variant-numeric: tabular-nums lining-nums;
+    }
+
+    .workspace-card {
+      width: 100%;
+      flex: 1 1 auto;
+      padding: clamp(18px, 2.5vw, 36px);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    /* Distinct typographic hierarchy across heading tiers and running prose */
+    .h-title {
+      margin: 0;
+      font-size: 1.85em;
+      line-height: 1.18;
+      font-weight: 700;
+      color: var(--ink);
+      border-bottom: 1px solid var(--hairline);
+      padding-bottom: 0.35em;
+    }
+
+    .h-sub {
+      margin: 0.6em 0 0.2em 0;
+      font-size: 1.38em;
+      line-height: 1.26;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .h-subsub {
+      margin: 0.45em 0 0.15em 0;
+      font-size: 1.12em;
+      line-height: 1.34;
+      font-weight: 600;
+      font-style: italic;
+      color: var(--gold);
+    }
+
+    .p-body {
+      margin: 0;
+      font-size: 1em;
+      line-height: 1.62;
+      color: var(--ink);
+      width: 100%;
+    }
+
+    .p-meta {
+      margin: 0;
+      font-size: 0.85em;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums lining-nums;
+    }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    @media (max-width: 680px) {
+      .metric-grid { grid-template-columns: 1fr; }
+    }
+
+    .metric-box {
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--hairline);
+      background: var(--glass);
+      font-variant-numeric: tabular-nums lining-nums;
+    }
+
+    .metric-k {
+      font-size: 0.78em;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .metric-v {
+      font-size: 1.4em;
+      font-weight: 700;
+      color: var(--ink);
+      margin-top: 2px;
+    }
+
+    .rig-wrap {
+      width: 100%;
+      min-height: clamp(270px, 46dvh, 520px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      border: 1px solid var(--hairline);
+      background: var(--solid);
+      padding: 10px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    svg.rig {
+      display: block;
+      width: 100%;
+      height: 100%;
+      max-height: 48dvh;
+    }
+    svg.rig.hidden { display: none; }
+
+    .stage-3d {
+      display: none;
+      width: 100%;
+      height: clamp(270px, 46dvh, 520px);
+    }
+    .stage-3d.active { display: block; }
+    .stage-3d canvas { display: block; width: 100%; height: 100%; }
+
+    .view-panel[hidden] { display: none; }
+
+    @media (pointer: coarse) {
+      .lg-btn, .slider-pill { min-height: 44px; }
+      body { font-size: calc(clamp(17px, 1.02rem + 0.35vw, 23px) * var(--screen-scale)); }
+    }
+
+    @media (prefers-reduced-transparency: reduce) {
+      .lg-panel, .lg-btn, .slider-pill, .metric-box, .rig-wrap {
+        backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--solid);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .lg-btn, .lg-panel { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="studio-shell" aria-label="Mensura Unified Studio">
+    <div class="lg-panel top-bar">
+      <div class="nav-group" role="tablist" aria-label="Mensura Workspaces">
+        <button class="lg-btn" type="button" role="tab" aria-selected="true" data-tab="apparatus">I · 3D &amp; Isometric Apparatus</button>
+        <button class="lg-btn" type="button" role="tab" aria-selected="false" data-tab="treatise">II · Book &amp; Articles Reader</button>
+        <button class="lg-btn" type="button" role="tab" aria-selected="false" data-tab="telemetry">III · Phases &amp; Metrics</button>
+      </div>
+      <div class="nav-group">
+        <button id="theme-toggle" class="lg-btn" type="button" aria-pressed="false">Palette: Mensura</button>
+      </div>
+    </div>
+
+    <section id="panel-apparatus" class="lg-panel workspace-card view-panel" aria-label="3D and Isometric Apparatus">
+      <h1 class="h-title">Mensura Apparatus — 3D Reassembly &amp; Isometric Rig</h1>
+      <p class="p-meta">Switch apparatus, toggle 3D / Isometric view, and dismantle or rebuild components across Mensura and Nocturne themes.</p>
+
+      <div class="nav-group">
+        <button class="lg-btn rig-pick" type="button" aria-pressed="true" data-rig="interferometer">Interferometer</button>
+        <button class="lg-btn rig-pick" type="button" aria-pressed="false" data-rig="shell">Shell Cancellation</button>
+        <button class="lg-btn rig-pick" type="button" aria-pressed="false" data-rig="spheres">Concentric Spheres</button>
+        <button class="lg-btn rig-pick" type="button" aria-pressed="false" data-rig="torsion">Torsion Balance</button>
+        <button id="view-mode-btn" class="lg-btn" type="button" aria-pressed="false">View: Isometric SVG</button>
+        <button id="assemble-btn" class="lg-btn" type="button" aria-pressed="false">Assembly: Assembled</button>
+        <span class="slider-pill">
+          <label for="dismantle-range">Dismantle</label>
+          <input id="dismantle-range" type="range" min="0" max="100" value="0" />
+          <span id="dismantle-readout">0%</span>
+        </span>
+      </div>
+
+      <h2 id="rig-sub" class="h-sub">Mechanism &amp; Depth Assembly</h2>
+      <div class="rig-wrap">
+        <svg id="iso-svg" class="rig" viewBox="0 0 720 400" role="img" aria-label="Isometric Mensura physical apparatus">
+          <g id="rig-base" stroke="var(--sh-lit)" stroke-width="1.35" stroke-linejoin="round">
+            <polygon points="360,330 155,228 360,126 565,228" fill="var(--sh-lo)" />
+            <polygon points="155,228 360,330 360,348 155,246" fill="var(--sh-mid)" />
+            <polygon points="360,330 565,228 565,246 360,348" fill="var(--sh-hi)" />
+          </g>
+          <g id="rig-frame" stroke="var(--sh-lit)" stroke-width="1.35" stroke-linejoin="round">
+            <rect x="255" y="150" width="12" height="70" fill="var(--sh-mid)" />
+            <rect x="453" y="150" width="12" height="70" fill="var(--sh-mid)" />
+            <line x1="261" y1="162" x2="459" y2="162" stroke="var(--gold)" stroke-width="4" />
+          </g>
+          <g id="rig-core" stroke="var(--sh-lit)" stroke-width="1.35" stroke-linejoin="round">
+            <polygon points="360,244 300,214 360,184 420,214" fill="var(--sh-hi)" />
+            <circle cx="360" cy="214" r="9" fill="var(--accent)" />
+            <circle cx="360" cy="214" r="3.5" fill="var(--sh-lit)" />
+          </g>
+        </svg>
+        <div id="rig-3d" class="stage-3d" aria-label="3D Reassembly Viewport">
+          <canvas id="rig-canvas"></canvas>
+        </div>
+      </div>
+
+      <h3 class="h-subsub">Live Readout &amp; Bench Notes</h3>
+      <p id="rig-status" class="p-body">Active instrument: Interferometer · Dismantle: 0% · Drag in 3D view to orbit.</p>
+    </section>
+
+    <section id="panel-treatise" class="lg-panel workspace-card view-panel" hidden aria-label="Book and Articles Reader">
+      <h1 class="h-title">Mensura, Numerus, Pondus — Book &amp; Articles</h1>
+      <p class="p-meta">Typographic hierarchy: H1 (1.85em) · H2 (1.38em) · H3 (1.12em) · Body (1.00em) scaled to viewport.</p>
+
+      <h2 class="h-sub">Section Sub-Heading — Measure, Succession &amp; Causality</h2>
+      <p class="p-body">
+        Full-width prose flows cleanly across desktop, tablet, and mobile viewports without narrow trapped sidebars, keeping clear visual separation between primary titles, sub-headings, sub-section headings, and body paragraphs.
+      </p>
+
+      <h3 class="h-subsub">Subsection Heading — Pre-1955 Scholastic &amp; Bilingual Alignment</h3>
+      <p class="p-body">
+        Text scales smoothly with screen dimensions and touch settings while preserving high contrast under both Mensura parchment and Nocturne dark palettes.
+      </p>
+    </section>
+
+    <section id="panel-telemetry" class="lg-panel workspace-card view-panel" hidden aria-label="Phases and Metrics">
+      <h1 class="h-title">Treatise Phases &amp; Verification Status</h1>
+      <p class="p-meta">Tabular lining figures across phase tracking, review checks, and apparatus integration.</p>
+
+      <h2 class="h-sub">Current Phase &amp; Verification Summary</h2>
+      <div class="metric-grid">
+        <div class="metric-box">
+          <div class="metric-k">Treatise Scope</div>
+          <div class="metric-v">Ch. I–VII</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-k">Pending Review</div>
+          <div class="metric-v">Phases 9–11</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-k">Interactive Rigs</div>
+          <div class="metric-v">4 Instruments</div>
+        </div>
+      </div>
+
+      <h3 class="h-subsub">Verification Notes</h3>
+      <p class="p-body">
+        All numeric readouts use tabular lining figures and smooth transitions while honoring reduced-motion and reduced-transparency preferences.
+      </p>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const RIG_LABELS = {
+        interferometer: "Interferometer",
+        shell: "Shell Cancellation",
+        spheres: "Concentric Spheres",
+        torsion: "Torsion Balance"
+      };
+
+      const root = document.documentElement;
+      const shell = document.querySelector(".studio-shell");
+      const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+      const panels = {
+        apparatus: document.getElementById("panel-apparatus"),
+        treatise: document.getElementById("panel-treatise"),
+        telemetry: document.getElementById("panel-telemetry")
+      };
+      const themeBtn = document.getElementById("theme-toggle");
+      const rigPicks = Array.from(document.querySelectorAll(".rig-pick"));
+      const viewModeBtn = document.getElementById("view-mode-btn");
+      const assembleBtn = document.getElementById("assemble-btn");
+      const dismantleRange = document.getElementById("dismantle-range");
+      const dismantleReadout = document.getElementById("dismantle-readout");
+      const rigStatus = document.getElementById("rig-status");
+      const isoSvg = document.getElementById("iso-svg");
+      const rig3d = document.getElementById("rig-3d");
+      const canvas = document.getElementById("rig-canvas");
+      const ctx = canvas.getContext("2d");
+
+      const gBase = document.getElementById("rig-base");
+      const gFrame = document.getElementById("rig-frame");
+      const gCore = document.getElementById("rig-core");
+
+      let activeRig = "interferometer";
+      let is3D = false;
+      let dismantled = false;
+      let yaw = 0.65, pitch = 0.42, zoom = 1.0;
+      let dragging = false, lastX = 0, lastY = 0;
+
+      function syncScale() {
+        const w = window.innerWidth || 1024;
+        const h = window.innerHeight || 768;
+        const f = Math.max(0.9, Math.min(1.22, Math.sqrt((w * h) / (1280 * 800))));
+        root.style.setProperty("--screen-scale", f.toFixed(3));
+      }
+
+      function palette() {
+        const dark = root.getAttribute("data-theme") === "nocturne";
+        return dark ? {
+          bg: "#12213D", lo: "#172A4D", mid: "#233F70", hi: "#3962A6",
+          lit: "#EEF4FC", gold: "#DFB668", accent: "#56A8DC", warm: "#E58C6A"
+        } : {
+          bg: "#FFFDF8", lo: "#CFC3AB", mid: "#B5A586", hi: "#8E7B5A",
+          lit: "#1B1612", gold: "#A67C2E", accent: "#9B1C20", warm: "#B85D3B"
+        };
+      }
+
+      function project(x, y, z, w, h) {
+        const cy = Math.cos(yaw), sy = Math.sin(yaw);
+        const cp = Math.cos(pitch), sp = Math.sin(pitch);
+        const rx = x * cy - z * sy;
+        const rz0 = x * sy + z * cy;
+        const ry = y * cp - rz0 * sp;
+        const rz = y * sp + rz0 * cp;
+        const s = (540 * zoom) / Math.max(120, 420 - rz);
+        return { sx: w * 0.5 + rx * s, sy: h * 0.54 - ry * s, d: rz };
+      }
+
+      function box3d(cx, cy, cz, sx, sy, sz, f1, f2, strokeCol, w, h) {
+        const hx = sx * 0.5, hy = sy * 0.5, hz = sz * 0.5;
+        const pts = [
+          [-hx, -hy, -hz], [hx, -hy, -hz], [hx, hy, -hz], [-hx, hy, -hz],
+          [-hx, -hy, hz], [hx, -hy, hz], [hx, hy, hz], [-hx, hy, hz]
+        ].map(([px, py, pz]) => project(cx + px, cy + py, cz + pz, w, h));
+        const faces = [
+          { idx: [4, 5, 6, 7], col: f1 }, { idx: [1, 0, 3, 2], col: f2 },
+          { idx: [5, 1, 2, 6], col: f2 }, { idx: [0, 4, 7, 3], col: f1 },
+          { idx: [3, 2, 6, 7], col: f1 }, { idx: [0, 1, 5, 4], col: f2 }
+        ];
+        faces.forEach((f) => { f.z = f.idx.reduce((a, i) => a + pts[i].d, 0) / 4; });
+        faces.sort((a, b) => a.z - b.z);
+        ctx.save();
+        ctx.strokeStyle = strokeCol;
+        ctx.lineWidth = 1.25;
+        faces.forEach((f) => {
+          ctx.beginPath();
+          f.idx.forEach((idx, i) => {
+            const p = pts[idx];
+            if (i === 0) ctx.moveTo(p.sx, p.sy);
+            else ctx.lineTo(p.sx, p.sy);
+          });
+          ctx.closePath();
+          ctx.fillStyle = f.col;
+          ctx.fill();
+          ctx.stroke();
+        });
+        ctx.restore();
+      }
+
+      function draw3D() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const w = rig3d.clientWidth || 720;
+        const h = rig3d.clientHeight || 400;
+        if (canvas.width !== Math.floor(w * dpr) || canvas.height !== Math.floor(h * dpr)) {
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+        }
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const pal = palette();
+        const e = Number(dismantleRange.value) / 100;
+        ctx.clearRect(0, 0, w, h);
+        ctx.fillStyle = pal.bg;
+        ctx.fillRect(0, 0, w, h);
+        const parts = [
+          { d: -150, fn: () => box3d(0, -32 - e * 22, 0, 185, 14, 150, pal.lo, pal.mid, pal.lit, w, h) },
+          { d: -40 - e * 30, fn: () => box3d(-55 - e * 35, 8 + e * 22, -25 - e * 25, 18, 46, 18, pal.mid, pal.hi, pal.lit, w, h) },
+          { d: 0, fn: () => box3d(0, 12 + e * 36, 0, 42, 24, 42, pal.accent, pal.gold, pal.lit, w, h) },
+          { d: 45 + e * 35, fn: () => box3d(55 + e * 35, 8 + e * 22, 25 + e * 25, 18, 46, 18, pal.gold, pal.hi, pal.lit, w, h) }
+        ];
+        parts.sort((a, b) => a.d - b.d).forEach((p) => p.fn());
+      }
+
+      function updateRig() {
+        const ePct = Number(dismantleRange.value);
+        const e = ePct / 100;
+        gBase.setAttribute("transform", `translate(0, ${(e * 24).toFixed(1)})`);
+        gFrame.setAttribute("transform", `translate(${(-e * 28).toFixed(1)}, ${(-e * 22).toFixed(1)})`);
+        gCore.setAttribute("transform", `translate(${(e * 26).toFixed(1)}, ${(-e * 36).toFixed(1)})`);
+        dismantleReadout.textContent = `${Math.round(ePct)}%`;
+        rigStatus.textContent = `Active instrument: ${RIG_LABELS[activeRig] || "Interferometer"} · Dismantle: ${Math.round(ePct)}% · ${is3D ? "Drag in 3D view to orbit." : "Switch to 3D Reassembly for depth rotation."}`;
+        if (is3D) draw3D();
+      }
+
+      tabs.forEach((btn) => btn.addEventListener("click", () => {
+        const key = btn.dataset.tab;
+        tabs.forEach((t) => t.setAttribute("aria-selected", String(t.dataset.tab === key)));
+        Object.entries(panels).forEach(([k, el]) => { if (el) el.hidden = (k !== key); });
+        if (key === "apparatus" && is3D) draw3D();
+      }));
+
+      rigPicks.forEach((btn) => btn.addEventListener("click", () => {
+        activeRig = btn.dataset.rig;
+        rigPicks.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.rig === activeRig)));
+        updateRig();
+      }));
+
+      themeBtn.addEventListener("click", () => {
+        const dark = root.getAttribute("data-theme") === "nocturne";
+        const next = dark ? "mensura" : "nocturne";
+        root.setAttribute("data-theme", next);
+        themeBtn.setAttribute("aria-pressed", String(!dark));
+        themeBtn.textContent = dark ? "Palette: Mensura" : "Palette: Nocturne";
+        if (is3D) draw3D();
+      });
+
+      viewModeBtn.addEventListener("click", () => {
+        is3D = !is3D;
+        viewModeBtn.setAttribute("aria-pressed", String(is3D));
+        viewModeBtn.textContent = is3D ? "View: 3D Reassembly" : "View: Isometric SVG";
+        isoSvg.classList.toggle("hidden", is3D);
+        rig3d.classList.toggle("active", is3D);
+        updateRig();
+      });
+
+      assembleBtn.addEventListener("click", () => {
+        dismantled = !dismantled;
+        dismantleRange.value = dismantled ? "100" : "0";
+        assembleBtn.setAttribute("aria-pressed", String(dismantled));
+        assembleBtn.textContent = dismantled ? "Assembly: Dismantled" : "Assembly: Assembled";
+        updateRig();
+      });
+
+      dismantleRange.addEventListener("input", (e) => {
+        const v = Number(e.target.value);
+        dismantled = v >= 50;
+        assembleBtn.setAttribute("aria-pressed", String(dismantled));
+        assembleBtn.textContent = dismantled ? "Assembly: Dismantled" : "Assembly: Assembled";
+        updateRig();
+      });
+
+      canvas.addEventListener("pointerdown", (e) => { dragging = true; lastX = e.clientX; lastY = e.clientY; });
+      window.addEventListener("pointerup", () => { dragging = false; });
+      window.addEventListener("pointermove", (e) => {
+        if (!dragging || !is3D) return;
+        yaw += (e.clientX - lastX) * 0.01;
+        pitch = Math.max(-1.2, Math.min(1.2, pitch + (e.clientY - lastY) * 0.01));
+        lastX = e.clientX; lastY = e.clientY;
+        draw3D();
+      });
+      canvas.addEventListener("wheel", (e) => {
+        if (!is3D) return;
+        e.preventDefault();
+        zoom = Math.max(0.65, Math.min(1.75, zoom - e.deltaY * 0.0008));
+        draw3D();
+      }, { passive: false });
+
+      const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!reducedMotion && shell) {
+        shell.addEventListener("pointermove", (e) => {
+          const rect = shell.getBoundingClientRect();
+          shell.style.setProperty("--lg-x", `${(((e.clientX - rect.left) / rect.width) * 100).toFixed(1)}%`);
+          shell.style.setProperty("--lg-y", `${(((e.clientY - rect.top) / rect.height) * 100).toFixed(1)}%`);
+        });
+      }
+
+      window.addEventListener("resize", () => { syncScale(); if (is3D) draw3D(); });
+      syncScale();
+      updateRig();
+    })();
+  </script>
+</body>
+</html>
