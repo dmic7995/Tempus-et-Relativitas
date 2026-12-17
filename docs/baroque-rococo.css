@@ -1,0 +1,125 @@
+/* Baroque–Rococo Chiaroscuro & Cartouche Layer
+ * Preserves existing font & color presets while adding scroll-driven depth,
+ * asymmetrical margin/cartouche treatments, and accessible reduced-motion support.
+ */
+
+:root {
+  --br-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --br-scroll-y: 0px;
+  --br-scroll-progress: 0;
+  --br-cartouche-border: color-mix(in srgb, var(--accent, #8b1e24) 38%, currentColor 18%);
+  --br-cartouche-tint: color-mix(in srgb, var(--surface, var(--bg, #f7f2e6)) 88%, var(--accent, #8b1e24) 12%);
+  --br-shadow-deep: 0 22px 54px rgba(10, 12, 18, 0.16);
+}
+
+/* Gentle Baroque scroll-linked entrance & subtle ornament drift */
+@keyframes brCartoucheReveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.br-revamp-active .chapter-header,
+.br-revamp-active .treatise-header,
+.br-revamp-active .proem-header {
+  position: relative;
+  transform: translate3d(0, calc(var(--br-scroll-progress, 0) * -8px), 0);
+  transition: transform 180ms var(--br-ease);
+}
+
+.br-revamp-active .br-ornament-rule {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin: 1.75rem 0;
+  color: var(--br-cartouche-border);
+  opacity: 0.85;
+}
+
+.br-revamp-active .br-ornament-rule::before,
+.br-revamp-active .br-ornament-rule::after {
+  content: "";
+  flex: 1 1 auto;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--br-cartouche-border) 22%,
+    var(--br-cartouche-border) 78%,
+    transparent
+  );
+}
+
+/* Rococo cartouche framing for Notanda, Exemplum, and side commentary */
+.br-revamp-active .notanda,
+.br-revamp-active .notanda-box,
+.br-revamp-active .exemplum,
+.br-revamp-active .exemplum-box,
+.br-revamp-active .br-cartouche {
+  position: relative;
+  background: var(--br-cartouche-tint);
+  border: 1px solid var(--br-cartouche-border);
+  border-inline-start: 3px solid var(--accent, #8b1e24);
+  border-radius: 2px 14px 4px 12px;
+  box-shadow: var(--br-shadow-deep);
+  animation: brCartoucheReveal 240ms var(--br-ease) both;
+}
+
+/* Keep floating navigation / glass chrome crisp and outside body copy */
+.br-revamp-active .floating-nav,
+.br-revamp-active .glass-bar,
+.br-revamp-active .liquid-glass-pill,
+.br-revamp-active [data-floating-chrome] {
+  backdrop-filter: blur(16px) saturate(1.15);
+  -webkit-backdrop-filter: blur(16px) saturate(1.15);
+}
+
+/* Ensure legible minimum sizes, focus visibility, and safe-area framing */
+.br-revamp-active :is(button, a, select, input, [role="button"]):focus-visible {
+  outline: 2px solid var(--accent, #8b1e24);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  .br-revamp-active {
+    padding-bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+  .br-revamp-active :is(button, .nav-btn, .aesthetic-btn) {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Respect reduced motion and reduced transparency */
+@media (prefers-reduced-motion: reduce) {
+  .br-revamp-active,
+  .br-revamp-active *,
+  .br-revamp-active *::before,
+  .br-revamp-active *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .br-revamp-active .chapter-header,
+  .br-revamp-active .treatise-header,
+  .br-revamp-active .proem-header {
+    transform: none !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .br-revamp-active .floating-nav,
+  .br-revamp-active .glass-bar,
+  .br-revamp-active .liquid-glass-pill,
+  .br-revamp-active [data-floating-chrome] {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+}

@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="mensura">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Fig 1 — Relativistic Light-Clock &amp; Interferometer Rig</title>
+  <style>
+    :root {
+      /* Mensura warm vellum & rubric light default */
+      --bg-page: #f4ede0;
+      --bg-card: #fbf7ef;
+      --bg-inset: #efe6d5;
+      --ink-primary: #1f1a16;
+      --ink-secondary: #584d42;
+      --ink-muted: #7a6d5f;
+      --accent: #8b1e24;
+      --accent-soft: rgba(139, 30, 36, 0.12);
+      --hairline: rgba(31, 26, 22, 0.18);
+      --shadow-card: 0 18px 42px rgba(31, 26, 22, 0.12);
+
+      /* Isometric four-tone palette + lighter top */
+      --tone-top: #f7f1e5;
+      --tone-hi: #dfd3be;
+      --tone-mid: #bda98c;
+      --tone-lo: #8d7960;
+      --tone-lit: #181411;
+      --stroke-ink: #241e19;
+      --stroke-subtle: rgba(36, 30, 25, 0.35);
+      --beam-color: #8b1e24;
+    }
+
+    html[data-theme="nocturne"] {
+      /* Nocturne deep night & warm brass/ivory */
+      --bg-page: #0d121a;
+      --bg-card: #131b26;
+      --bg-inset: #192433;
+      --ink-primary: #ece7dc;
+      --ink-secondary: #b6c0ce;
+      --ink-muted: #8491a3;
+      --accent: #c98a4b;
+      --accent-soft: rgba(201, 138, 75, 0.16);
+      --hairline: rgba(236, 231, 220, 0.16);
+      --shadow-card: 0 22px 54px rgba(3, 6, 12, 0.55);
+
+      --tone-top: #38495e;
+      --tone-hi: #283648;
+      --tone-mid: #1d2736;
+      --tone-lo: #121924;
+      --tone-lit: #f6f1e7;
+      --stroke-ink: #e5dfd2;
+      --stroke-subtle: rgba(229, 223, 210, 0.28);
+      --beam-color: #e39b52;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg-page);
+      color: var(--ink-primary);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.5;
+      padding: clamp(1rem, 3vw, 2.5rem);
+      padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .toolbar {
+      width: 100%;
+      max-width: 920px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.9rem;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    button,
+    label.slider-wrap {
+      min-height: 44px;
+      border-radius: 2px 10px 3px 10px;
+      border: 1px solid var(--hairline);
+      background: var(--bg-card);
+      color: var(--ink-primary);
+      font-family: inherit;
+      font-size: 0.88rem;
+      padding: 0.45rem 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      cursor: pointer;
+    }
+
+    button:focus-visible,
+    input:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .rig-card {
+      width: 100%;
+      max-width: 920px;
+      background: var(--bg-card);
+      border: 1px solid var(--hairline);
+      border-radius: 3px 18px 4px 16px;
+      box-shadow: var(--shadow-card);
+      padding: 1rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .card-top,
+    .card-bottom {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.86rem;
+      color: var(--ink-secondary);
+    }
+
+    .card-fig {
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+    }
+
+    .card-title {
+      font-style: italic;
+      text-align: right;
+    }
+
+    .card-readout {
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+      color: var(--ink-primary);
+      font-weight: 600;
+    }
+
+    .stage-wrap {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 0.25rem 0;
+    }
+
+    svg#light-clock-svg {
+      width: 100%;
+      max-width: 780px;
+      height: auto;
+      aspect-ratio: 780 / 460;
+      display: block;
+      overflow: visible;
+    }
+
+    .below-card {
+      width: 100%;
+      max-width: 920px;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      font-size: 0.92rem;
+      color: var(--ink-secondary);
+    }
+
+    .legend-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.84rem;
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .swatch {
+      width: 12px;
+      height: 12px;
+      border: 1px solid var(--stroke-ink);
+      display: inline-block;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar" role="region" aria-label="Instrument Controls">
+    <div class="controls">
+      <label class="slider-wrap" for="beta-slider">
+        <span>Velocity &beta; = v/c:</span>
+        <input id="beta-slider" type="range" min="0" max="0.88" step="0.02" value="0.60" />
+        <span id="beta-value">0.60</span>
+      </label>
+      <button id="toggle-pause" type="button" aria-pressed="false">Pause Motion</button>
+    </div>
+    <button id="toggle-theme" type="button" aria-pressed="false">Switch to Nocturne</button>
+  </div>
+
+  <article class="rig-card" aria-label="Isometric Relativistic Light-Clock Rig">
+    <header class="card-top">
+      <span class="card-fig">Fig 1</span>
+      <span class="card-title">Isometric Light-Clock &amp; Time-Dilation Rig</span>
+    </header>
+
+    <div class="stage-wrap">
+      <svg id="light-clock-svg" viewBox="0 0 780 460" role="img" aria-labelledby="svg-title svg-desc">
+        <title id="svg-title">Isometric Light-Clock Apparatus Showing Proper and Dilated Intervals</title>
+        <desc id="svg-desc">A physical benchtop light-clock rig with base plate, corner feet, ruler strip, twin guide rails, moving carrier sled, and folded photon trajectory.</desc>
+        <g id="layer-base"></g>
+        <g id="layer-structure-back"></g>
+        <g id="layer-mechanism"></g>
+        <g id="layer-structure-front"></g>
+        <g id="layer-focal"></g>
+      </svg>
+    </div>
+
+    <footer class="card-bottom">
+      <span class="card-hint">Drag &beta; slider to vary boost; tab or click controls</span>
+      <span class="card-readout" id="live-readout">&gamma; = 1.250 | &Delta;t/&Delta;&tau; = 1.250</span>
+    </footer>
+  </article>
+
+  <section class="below-card" aria-label="Legend and Caption">
+    <div class="legend-row">
+      <span class="legend-item"><span class="swatch" style="background: var(--tone-lo);"></span> Base &amp; feet (lo)</span>
+      <span class="legend-item"><span class="swatch" style="background: var(--tone-mid);"></span> Frame &amp; rails (mid)</span>
+      <span class="legend-item"><span class="swatch" style="background: var(--tone-hi);"></span> Sled &amp; mounts (hi)</span>
+      <span class="legend-item"><span class="swatch" style="background: var(--beam-color);"></span> Photon trajectory (focal)</span>
+    </div>
+    <p id="figure-caption">
+      As relative speed &beta; = v/c increases, the transverse photon path across the moving sled lengthens diagonally by the Lorentz factor &gamma; = 1/&radic;(1 &minus; &beta;&sup2;), stretching observed coordinate interval &Delta;t relative to proper tick &Delta;&tau;.
+    </p>
+  </section>
+
+  <script>
+    (function () {
+      const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      // Pure model module driving numbers, geometry, and readouts consistently
+      const LightClockModel = {
+        compute(beta, phase) {
+          const clamped = Math.max(0, Math.min(0.88, Number(beta) || 0));
+          const gamma = 1 / Math.sqrt(1 - clamped * clamped);
+          const sledShiftX = clamped * 96;
+          const mirrorGap = 116;
+          const cycle = reducedMotion ? 0.25 : (phase % 1);
+          const halfCycle = cycle < 0.5 ? cycle * 2 : (1 - cycle) * 2;
+          const photonZ = halfCycle * mirrorGap;
+          const photonOffsetX = (cycle < 0.5 ? cycle : 1 - cycle) * sledShiftX * 1.4;
+          return {
+            beta: clamped,
+            gamma,
+            sledShiftX,
+            mirrorGap,
+            photonZ,
+            photonOffsetX
+          };
+        }
+      };
+
+      // Isometric projection helper: x right-down, y left-down, z straight up
+      const COS30 = 0.8660254;
+      const SIN30 = 0.5;
+      const ORIGIN_X = 390;
+      const ORIGIN_Y = 315;
+
+      function iso(x, y, z) {
+        return {
+          x: ORIGIN_X + (x - y) * COS30,
+          y: ORIGIN_Y + (x + y) * SIN30 - z
+        };
+      }
+
+      function polyPoints(pts) {
+        return pts.map((p) => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(" ");
+      }
+
+      function addPoly(parent, pts, fill, stroke, strokeWidth) {
+        const el = document.createElementNS("http://www.w3.org/2000/svg", "polygon");
+        el.setAttribute("points", polyPoints(pts));
+        el.setAttribute("fill", fill);
+        el.setAttribute("stroke", stroke || "var(--stroke-ink)");
+        el.setAttribute("stroke-width", strokeWidth || "1.2");
+        el.setAttribute("stroke-linejoin", "round");
+        parent.appendChild(el);
+        return el;
+      }
+
+      function addLine(parent, a, b, stroke, strokeWidth, dash) {
+        const el = document.createElementNS("http://www.w3.org/2000/svg", "line");
+        el.setAttribute("x1", a.x.toFixed(1));
+        el.setAttribute("y1", a.y.toFixed(1));
+        el.setAttribute("x2", b.x.toFixed(1));
+        el.setAttribute("y2", b.y.toFixed(1));
+        el.setAttribute("stroke", stroke || "var(--stroke-ink)");
+        el.setAttribute("stroke-width", strokeWidth || "1.1");
+        el.setAttribute("stroke-linecap", "round");
+        if (dash) el.setAttribute("stroke-dasharray", dash);
+        parent.appendChild(el);
+        return el;
+      }
+
+      function addDot(parent, p, r, fill) {
+        const el = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+        el.setAttribute("cx", p.x.toFixed(1));
+        el.setAttribute("cy", p.y.toFixed(1));
+        el.setAttribute("r", r || "3.2");
+        el.setAttribute("fill", fill || "var(--beam-color)");
+        parent.appendChild(el);
+        return el;
+      }
+
+      function drawBox(parent, x0, x1, y0, y1, z0, z1, tones, strokeWidth) {
+        const p000 = iso(x0, y0, z0);
+        const p100 = iso(x1, y0, z0);
+        const p110 = iso(x1, y1, z0);
+        const p010 = iso(x0, y1, z0);
+        const p001 = iso(x0, y0, z1);
+        const p101 = iso(x1, y0, z1);
+        const p111 = iso(x1, y1, z1);
+        const p011 = iso(x0, y1, z1);
+
+        // Back-to-front faces in standard isometric (+x right-front, +y left-front)
+        addPoly(parent, [p010, p110, p111, p011], tones.left, "var(--stroke-ink)", strokeWidth);
+        addPoly(parent, [p100, p110, p111, p101], tones.right, "var(--stroke-ink)", strokeWidth);
+        addPoly(parent, [p001, p101, p111, p011], tones.top, "var(--stroke-ink)", strokeWidth);
+      }
+
+      const layerBase = document.getElementById("layer-base");
+      const layerStructBack = document.getElementById("layer-structure-back");
+      const layerMech = document.getElementById("layer-mechanism");
+      const layerStructFront = document.getElementById("layer-structure-front");
+      const layerFocal = document.getElementById("layer-focal");
+
+      function buildStaticParts() {
+        layerBase.innerHTML = "";
+        layerStructBack.innerHTML = "";
+        layerStructFront.innerHTML = "";
+
+        const loTones = {
+          top: "var(--tone-hi)",
+          left: "var(--tone-mid)",
+          right: "var(--tone-lo)"
+        };
+        const midTones = {
+          top: "var(--tone-top)",
+          left: "var(--tone-hi)",
+          right: "var(--tone-mid)"
+        };
+
+        // 4 corner feet (lo)
+        const feetCoords = [
+          [-155, -75],
+          [155, -75],
+          [-155, 75],
+          [155, 75]
+        ];
+        feetCoords.forEach(([fx, fy]) => {
+          drawBox(layerBase, fx - 12, fx + 12, fy - 12, fy + 12, -12, 0, loTones, "1.1");
+        });
+
+        // Main bench base plate (lo) + single engraved label plate
+        drawBox(layerBase, -170, 170, -90, 90, 0, 14, loTones, "1.3");
+
+        const badgeTop = [iso(-145, 58, 14.4), iso(-85, 58, 14.4), iso(-85, 80, 14.4), iso(-145, 80, 14.4)];
+        addPoly(layerBase, badgeTop, "var(--tone-top)", "var(--stroke-subtle)", "0.9");
+        const badgeCenter = iso(-115, 69, 14.4);
+        const labelEl = document.createElementNS("http://www.w3.org/2000/svg", "text");
+        labelEl.setAttribute("x", badgeCenter.x.toFixed(1));
+        labelEl.setAttribute("y", (badgeCenter.y + 3).toFixed(1));
+        labelEl.setAttribute("text-anchor", "middle");
+        labelEl.setAttribute("font-size", "7.5");
+        labelEl.setAttribute("letter-spacing", "1.1");
+        labelEl.setAttribute("fill", "var(--tone-lit)");
+        labelEl.textContent = "LIGHT RIG";
+        layerBase.appendChild(labelEl);
+
+        // Scale ticks along front-right edge (resolved cleanly on plate edge)
+        for (let i = -140; i <= 140; i += 20) {
+          const a = iso(i, 90, 14);
+          const b = iso(i, 90, i % 40 === 0 ? 8 : 10.5);
+          addLine(layerBase, a, b, "var(--stroke-ink)", "1");
+        }
+
+        // Back pillars & rear rail (structure-back)
+        drawBox(layerStructBack, -145, -133, -66, -54, 14, 152, midTones, "1.15");
+        drawBox(layerStructBack, 133, 145, -66, -54, 14, 152, midTones, "1.15");
+        drawBox(layerStructBack, -145, 145, -64, -56, 136, 148, midTones, "1.15");
+
+        // Front pillars & front lower/upper guide rails (structure-front)
+        drawBox(layerStructFront, -145, -133, 54, 66, 14, 152, midTones, "1.15");
+        drawBox(layerStructFront, 133, 145, 54, 66, 14, 152, midTones, "1.15");
+        drawBox(layerStructFront, -145, 145, 56, 64, 24, 34, midTones, "1.15");
+        drawBox(layerStructFront, -145, 145, 56, 64, 136, 148, midTones, "1.15");
+      }
+
+      function renderDynamic(modelState) {
+        layerMech.innerHTML = "";
+        layerFocal.innerHTML = "";
+
+        const hiTones = {
+          top: "var(--tone-top)",
+          left: "var(--tone-hi)",
+          right: "var(--tone-mid)"
+        };
+
+        const sx = modelState.sledShiftX;
+        const baseZ = 34;
+        const topMirrorZ = 126;
+
+        // Moving carrier sled + bushings + lower & upper mirror mounts (mechanism)
+        drawBox(layerMech, -54 + sx, 54 + sx, -38, 38, baseZ, baseZ + 10, hiTones, "1.2");
+        drawBox(layerMech, -46 + sx, -34 + sx, 54, 66, baseZ - 4, baseZ + 12, hiTones, "1.1");
+        drawBox(layerMech, 34 + sx, 46 + sx, 54, 66, baseZ - 4, baseZ + 12, hiTones, "1.1");
+
+        // Lower emitter mirror & upper reflector mirror
+        drawBox(layerMech, -28 + sx, 28 + sx, -24, 24, baseZ + 10, baseZ + 16, hiTones, "1.15");
+        drawBox(layerMech, -28 + sx, 28 + sx, -24, 24, topMirrorZ, topMirrorZ + 6, hiTones, "1.15");
+
+        // Vertical guide struts connecting sled to upper mirror
+        drawBox(layerMech, -26 + sx, -20 + sx, -22, -16, baseZ + 16, topMirrorZ, hiTones, "1.0");
+        drawBox(layerMech, 20 + sx, 26 + sx, -22, -16, baseZ + 16, topMirrorZ, hiTones, "1.0");
+
+        // Focal photon trajectory (proper vertical reference vs boosted diagonal path)
+        const pStart = iso(0, 0, baseZ + 16);
+        const pTop = iso(0, 0, topMirrorZ);
+        const pCurrent = iso(modelState.photonOffsetX, 0, baseZ + 16 + modelState.photonZ);
+
+        addLine(layerFocal, pStart, pTop, "var(--stroke-subtle)", "1.1", "4 4");
+        addLine(layerFocal, pStart, pCurrent, "var(--beam-color)", "2.2");
+        addDot(layerFocal, pCurrent, "4.2", "var(--tone-lit)");
+
+        const readout = document.getElementById("live-readout");
+        if (readout) {
+          const gStr = modelState.gamma.toFixed(3);
+          readout.textContent = `\u03b3 = ${gStr} | \u0394t/\u0394\u03c4 = ${gStr}`;
+        }
+      }
+
+      buildStaticParts();
+
+      const slider = document.getElementById("beta-slider");
+      const betaVal = document.getElementById("beta-value");
+      const pauseBtn = document.getElementById("toggle-pause");
+      const themeBtn = document.getElementById("toggle-theme");
+
+      let paused = reducedMotion;
+      let phase = 0.25;
+      let lastTs = null;
+      let rafId = null;
+
+      function syncFrame(ts) {
+        if (!paused && lastTs !== null) {
+          const dt = (ts - lastTs) / 1000;
+          phase = (phase + dt * 0.35) % 1;
+        }
+        lastTs = ts;
+        const beta = parseFloat(slider.value) || 0;
+        renderDynamic(LightClockModel.compute(beta, phase));
+        if (!paused) {
+          rafId = window.requestAnimationFrame(syncFrame);
+        }
+      }
+
+      slider.addEventListener("input", () => {
+        betaVal.textContent = (parseFloat(slider.value) || 0).toFixed(2);
+        renderDynamic(LightClockModel.compute(parseFloat(slider.value), phase));
+      });
+
+      pauseBtn.addEventListener("click", () => {
+        paused = !paused;
+        pauseBtn.setAttribute("aria-pressed", String(paused));
+        pauseBtn.textContent = paused ? "Resume Motion" : "Pause Motion";
+        lastTs = null;
+        if (!paused) {
+          rafId = window.requestAnimationFrame(syncFrame);
+        } else if (rafId) {
+          window.cancelAnimationFrame(rafId);
+        }
+      });
+
+      themeBtn.addEventListener("click", () => {
+        const html = document.documentElement;
+        const next = html.getAttribute("data-theme") === "nocturne" ? "mensura" : "nocturne";
+        html.setAttribute("data-theme", next);
+        const isNocturne = next === "nocturne";
+        themeBtn.setAttribute("aria-pressed", String(isNocturne));
+        themeBtn.textContent = isNocturne ? "Switch to Mensura" : "Switch to Nocturne";
+      });
+
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden && rafId) {
+          window.cancelAnimationFrame(rafId);
+          rafId = null;
+          lastTs = null;
+        } else if (!document.hidden && !paused) {
+          lastTs = null;
+          rafId = window.requestAnimationFrame(syncFrame);
+        }
+      });
+
+      // Initial render
+      renderDynamic(LightClockModel.compute(parseFloat(slider.value), phase));
+      if (!paused) {
+        rafId = window.requestAnimationFrame(syncFrame);
+      }
+    })();
+  </script>
+</body>
+</html>
