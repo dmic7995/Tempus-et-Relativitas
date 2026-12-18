@@ -27,3 +27,28 @@ Shared dual-model contract for `dmic7995/Tempus-et-Relativitas` (co-maintained w
 - `main` accepts only pull requests that pass the *Treatise and site* check; its first step is `python3 tools/guard_finished.py`, which fails if finished treatise files, site elements or Urbano data are removed or replaced.
 - When a phase is marked `Done`, or a reviewed change deliberately removes finished text, run `python3 tools/guard_finished.py --update` in the same pull request so the new state is protected, and say so in the description.
 - Review Gemini pull requests for whole-file rewrites (`create_or_update_file` replaces entire files) before merging.
+
+<!-- skills:start (generated from .agents/skills/manifest.yml) -->
+## Skills
+
+This repo's skills are listed in `.agents/skills/manifest.yml`; Claude Code loads them from `.claude/skills/`, which points at `.agents/skills/`. Shared skills come from `dmic7995/ai-skills-library` and are installed by its `sync-to-mac.sh`.
+
+**This repo's skills.** Use the one whose job matches; each says what it is not for.
+
+- `urbano-recertify` _(not written yet)_: Translate, certify, or apply Urbano 1926 phases via urbano_scan.py, restructure_apply.py, and translation_checks.py. Do not use for Hugon Cursus mapping or PDF builds.
+- `scan-to-classical-pdf` _(not written yet)_: Run OCR (run_ocr.sh) and format LaTeX treatise builds, classical pagination, or bilingual PDFs. Do not use for phase recertification checks, web CSS, or Breve PDFs.
+- `tempus-anatomy-3d` _(not written yet)_: Build or adjust Nocturne/Mensura 3D apparatus and isometric Anatomy figures in Tempus docs. Do not use for energy charts, Cursus UI bugs, or general SVG icons. **Claude: only when Daniel names it.**
+- `tempus-worker-check` _(not written yet)_: Operate coli_background_worker.py, guard_finished.py, and second-model verify_dir/verify_sections runs. Do not use for drafting prose or GitHub Pages CI retries.
+
+**Shared skills named for this repo:** `chicago-ish`.
+
+**Order for website and drawing work:**
+1. This repo's own skill comes first when its job matches, and the repo's `DESIGN.md` (if any) overrides every skill on palette, fonts and tone.
+2. For anything it doesn't cover, run `skill-router`, which picks one shared design or drawing skill (for example `impeccable`, `anatomy`, `seecode`) to work under the local skill.
+3. Finish page changes with `axe-accessibility`.
+
+**Limit:** load at most 5 skills in one session.
+
+_After writing a skill or editing the manifest, regenerate this section and the Claude Code entries with `python3 ~/ai-skills-library/tools/wire_repo_skills.py .` from the repo root._
+
+<!-- skills:end -->
