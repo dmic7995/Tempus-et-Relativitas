@@ -1,0 +1,53 @@
+repo: dmic7995/Tempus-et-Relativitas
+default_session_cap: 5
+shared_from_hub:
+  - name: chicago-ish
+    source: dmic7995/ai-skills-library/.agents/skills/chicago-ish/SKILL.md
+    models: [claude, gemini, colibri]
+
+skills:
+  - name: urbano-recertify
+    source: local # migrate from skills/search-identify-translate.md
+    models: [claude, gemini]
+    triggers_files:
+      - tools/urbano_scan.py
+      - tools/urbano_ledger.py
+      - tools/restructure_apply.py
+      - tools/restructure_drafts.py
+      - tools/restructure_markers.py
+      - tools/translation_checks.py
+    description: "Translate, certify, or apply Urbano 1926 phases via urbano_scan.py, restructure_apply.py, and translation_checks.py. Do not use for Hugon Cursus mapping or PDF builds."
+    char_count: 167
+
+  - name: scan-to-classical-pdf
+    source: local # migrate from skills/scan-to-classical-pdf.md
+    models: [claude, gemini]
+    triggers_files:
+      - tools/run_ocr.sh
+      - tools/scan_recertify.py
+      - treatise/
+    description: "Run OCR (run_ocr.sh) and format LaTeX treatise builds, classical pagination, or bilingual PDFs. Do not use for phase recertification checks, web CSS, or Breve PDFs."
+    char_count: 164
+
+  - name: tempus-anatomy-3d
+    source: local
+    models: [gemini] # manual-only on Claude
+    manual_only_for: [claude]
+    triggers_files:
+      - DESIGN.md
+      - docs/
+      - assets/
+    description: "Build or adjust Nocturne/Mensura 3D apparatus and isometric Anatomy figures in Tempus docs. Do not use for energy charts, Cursus UI bugs, or general SVG icons."
+    char_count: 159
+
+  - name: tempus-worker-check
+    source: local
+    models: [claude, colibri]
+    triggers_files:
+      - tools/coli_background_worker.py
+      - tools/colibri_tempus.py
+      - tools/guard_finished.py
+      - tools/guard_manifest.json
+      - tools/worker_runs.py
+    description: "Operate coli_background_worker.py, guard_finished.py, and second-model verify_dir/verify_sections runs. Do not use for drafting prose or GitHub Pages CI retries."
+    char_count: 161
