@@ -39,3 +39,28 @@ This repository hosts the modular **Tempus et Relativitas** project (*Mensura, N
 ## Local models (agy)
 
 agy can call the `local-models` MCP server: GLM-OCR (`ocr`), Qwen3-Embedding (`semantic_rank`, `embed_file`) and FinBERT (`sentiment`), running locally on the Mac's CPU. Read **docs/local-models.md** before using them; its rules apply here.
+
+<!-- skills:start (generated from .agents/skills/manifest.yml) -->
+## Skills
+
+This repo's skills are listed in `.agents/skills/manifest.yml`; agy and Gemini load them from `.agents/skills/`. Shared skills come from `dmic7995/ai-skills-library` and are installed by its `sync-to-mac.sh`.
+
+**This repo's skills.** Use the one whose job matches; each says what it is not for.
+
+- `urbano-recertify` _(not written yet)_: Translate, certify, or apply Urbano 1926 phases via urbano_scan.py, restructure_apply.py, and translation_checks.py. Do not use for Hugon Cursus mapping or PDF builds.
+- `scan-to-classical-pdf` _(not written yet)_: Run OCR (run_ocr.sh) and format LaTeX treatise builds, classical pagination, or bilingual PDFs. Do not use for phase recertification checks, web CSS, or Breve PDFs.
+- `tempus-anatomy-3d` _(not written yet)_: Build or adjust Nocturne/Mensura 3D apparatus and isometric Anatomy figures in Tempus docs. Do not use for energy charts, Cursus UI bugs, or general SVG icons.
+- `tempus-worker-check` _(not written yet)_: Operate coli_background_worker.py, guard_finished.py, and second-model verify_dir/verify_sections runs. Do not use for drafting prose or GitHub Pages CI retries. **Not for Gemini/agy; leave it to Claude.**
+
+**Shared skills named for this repo:** `chicago-ish`.
+
+**Order for website and drawing work:**
+1. This repo's own skill comes first when its job matches, and the repo's `DESIGN.md` (if any) overrides every skill on palette, fonts and tone.
+2. For anything it doesn't cover, run `skill-router`, which picks one shared design or drawing skill (for example `impeccable`, `anatomy`, `seecode`) to work under the local skill.
+3. Finish page changes with `axe-accessibility`.
+
+**Limit:** load at most 5 skills in one session.
+
+_After writing a skill or editing the manifest, regenerate this section and the Claude Code entries with `python3 ~/ai-skills-library/tools/wire_repo_skills.py .` from the repo root._
+
+<!-- skills:end -->
