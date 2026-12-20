@@ -38,11 +38,16 @@ Server: start the model with colibri first (it serves an OpenAI API on 127.0.0.1
 """
 import argparse
 import hashlib
+import http.client
 import json
 import os
 import re
+import signal
+import socket
 import sys
+import threading
 import time
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -88,6 +93,78 @@ TAG = re.compile(r"<[^>]+>")
 
 def now():
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+class WorkerPaused(Exception):
+    pass
+
+
+class WorkerStopped(Exception):
+    pass
+
+
+_wake_event = threading.Event()
+_stop_requested = threading.Event()
+_active_conn_lock = threading.Lock()
+_active_conn = None
+
+
+def is_paused():
+    return bool(load(CONTROL, {}).get("paused"))
+
+
+def _abort_active_conn():
+    with _active_conn_lock:
+        conn = _active_conn
+    if conn is not None:
+        try:
+            if conn.sock is not None:
+                conn.sock.shutdown(socket.SHUT_RDWR)
+        except Exception:
+            pass
+        try:
+            conn.close()
+        except Exception:
+            pass
+
+
+def _handle_sigusr1(_signum, _frame):
+    _wake_event.set()
+
+
+def _handle_sigterm(_signum, _frame):
+    _stop_requested.set()
+    _wake_event.set()
+
+
+def _control_watcher():
+    last_mtime = None
+    while not _stop_requested.is_set():
+        _wake_event.wait(0.25)
+        try:
+            mtime = CONTROL.stat().st_mtime_ns
+        except OSError:
+            mtime = None
+        if mtime != last_mtime or _wake_event.is_set() or _stop_requested.is_set():
+            last_mtime = mtime
+            if _stop_requested.is_set() or is_paused():
+                _abort_active_conn()
+        _wake_event.clear()
+
+
+def interruptible_sleep(seconds, break_when_paused=True):
+    deadline = time.monotonic() + seconds
+    while not _stop_requested.is_set():
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            break
+        _wake_event.wait(min(0.25, remaining))
+        _wake_event.clear()
+        cur_paused = is_paused()
+        if break_when_paused and cur_paused:
+            break
+        if not break_when_paused and not cur_paused:
+            break
 
 
 def load(path, default):
@@ -166,7 +243,7 @@ def plain(t):
 
 
 def server_model(wanted):
-    with urllib.request.urlopen(API + "/v1/models", timeout=5) as r:
+    with urllib.request.urlopen(API + "/v1/models", timeout=15) as r:
         ids = [m.get("id") for m in json.loads(r.read().decode()).get("data", []) if m.get("id")]
     if not ids:
         raise RuntimeError("no model loaded")
@@ -179,6 +256,11 @@ def server_model(wanted):
 
 
 def ask(model, es, en, reply="word", est_tokens=0):
+    global _active_conn
+    if _stop_requested.is_set():
+        raise WorkerStopped()
+    if is_paused():
+        raise WorkerPaused()
     body = json.dumps({
         "model": model,
         "messages": [{"role": "system", "content": SYSTEM if reply == "reason" else SYSTEM_WORD},
@@ -186,11 +268,36 @@ def ask(model, es, en, reply="word", est_tokens=0):
         "max_tokens": 24 if reply == "reason" else 3,
         "temperature": 0,
     }).encode()
-    req = urllib.request.Request(API + "/v1/chat/completions", data=body, headers={"Content-Type": "application/json"})
-    # about 0.6 s per prompt token on the CPU model; allow double that, never less than 30 minutes
-    with urllib.request.urlopen(req, timeout=max(1800, int(est_tokens * 1.2))) as r:
-        body = json.loads(r.read().decode())
-    return body["choices"][0]["message"]["content"].strip(), body.get("usage") or {}
+    parsed = urllib.parse.urlparse(API)
+    timeout = max(1800, int(est_tokens * 1.2))
+    conn_cls = http.client.HTTPSConnection if parsed.scheme == "https" else http.client.HTTPConnection
+    port = parsed.port or (443 if parsed.scheme == "https" else 80)
+    conn = conn_cls(parsed.hostname, port, timeout=timeout)
+    with _active_conn_lock:
+        _active_conn = conn
+    try:
+        base_path = parsed.path.rstrip("/")
+        conn.request("POST", base_path + "/v1/chat/completions", body=body, headers={"Content-Type": "application/json"})
+        resp = conn.getresponse()
+        raw = resp.read().decode()
+        if resp.status >= 400:
+            raise urllib.error.HTTPError(API + "/v1/chat/completions", resp.status, resp.reason, resp.headers, None)
+        data = json.loads(raw)
+        return data["choices"][0]["message"]["content"].strip(), data.get("usage") or {}
+    except Exception:
+        if _stop_requested.is_set():
+            raise WorkerStopped()
+        if is_paused():
+            raise WorkerPaused()
+        raise
+    finally:
+        with _active_conn_lock:
+            if _active_conn is conn:
+                _active_conn = None
+        try:
+            conn.close()
+        except Exception:
+            pass
 
 
 def run_config(model, ctl, reply):
@@ -402,13 +509,23 @@ def verify_draft_item(dv, ctl, base):
     elif est > ctl["max_prompt_tokens"]:
         v, reason = "LONG", f"~{int(est)} tokens, over the local limit: Claude reads it"
     else:
-        model = server_model(ctl.get("model") or "")
+        try:
+            model = server_model(ctl.get("model") or "")
+        except Exception as e:
+            save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "waiting_for_server", "asking_id": None, "asking_draft": None, "error": str(e)[:200], "pid": os.getpid()})
+            interruptible_sleep(60)
+            return
         t0 = time.time()
         try:
             reply, usage = ask(model, es, en, ctl.get("reply") or "word", est)
+        except WorkerPaused:
+            save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "paused", "asking_id": None, "asking_draft": None, "updated_at": now()})
+            return
+        except WorkerStopped:
+            raise
         except Exception as e:
             save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "error", "error": str(e)[:200]})
-            time.sleep(60)
+            interruptible_sleep(60)
             return
         el = round(time.time() - t0, 1)
         v, reason = verdict(reply)
@@ -429,7 +546,7 @@ def verify_draft_item(dv, ctl, base):
     res["updated_at"] = now()
     save(rf, res)
     save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "running", "asking_draft": None, "last_draft": key,
-                    "last_draft_verdict": v})
+                    "last_draft_verdict": v, "pid": os.getpid(), "error": None})
 
 
 LOCK = RECERT / "worker.lock"
@@ -454,162 +571,184 @@ def main():
     ap.add_argument("--once", action="store_true", help="triage one item and stop")
     args = ap.parse_args()
     _lock = single_instance()
+    signal.signal(signal.SIGUSR1, _handle_sigusr1)
+    signal.signal(signal.SIGTERM, _handle_sigterm)
+    signal.signal(signal.SIGINT, _handle_sigterm)
+    threading.Thread(target=_control_watcher, daemon=True).start()
     if not CONTROL.exists():
         save(CONTROL, DEFAULT_CONTROL)
     state = load(STATE, {})
     durations, pending = [], []
-    while True:
-        ctl = {**DEFAULT_CONTROL, **load(CONTROL, {})}
-        if ctl.get("paused"):
-            if pending:
-                emit(pending, pending[-1]["model"], pending[-1].get("run", "")); pending = []
-            save(PROGRESS, {**load(PROGRESS, {}), "status": "paused", "updated_at": now()})
-            if args.once:
-                return 0
-            time.sleep(30)
-            continue
-        book = load(BOOK, None)
-        if book is None:
-            time.sleep(30)
-            continue
-        backfill_rates(book, state)
-        elig, held = build_plan(book, ctl)
-        by_sec = {}
-        for idx, key, sid, i, it in items(book):
-            by_sec.setdefault(sid, []).append((idx, key, sid, i, it))
-        total = sum(len(v) for v in by_sec.values())
-        todo, counts, queue, qdone = None, {}, [], 0
-        re_set, re_tag, re_todo, re_left = set(ctl.get("recheck") or []), ctl.get("recheck_tag") or "", None, 0
-        run_keys, run_counts = [], {}
-        for g in elig:
-            g["items"] = g["triaged"] = 0
-            for idx, key, sid, i, it in by_sec.get(g["section"], []):
-                if not ((it.get("es") or "").strip() and (it.get("en") or "").strip()) or it.get("claimed_by") == "claude-cloud":
-                    continue
-                g["items"] += 1
-                queue.append(key)
-                rec = state.get(key)
-                if rec and re_tag and rec.get("recheck_tag") == re_tag:
-                    run_keys.append(key)
-                    run_counts[rec["verdict"]] = run_counts.get(rec["verdict"], 0) + 1
-                if rec and re_tag and rec.get("verdict") in re_set and rec.get("recheck_tag") != re_tag:
-                    run_keys.append(key)
-                    re_left += 1
-                    if re_todo is None:
-                        re_todo = (idx, key, sid, i, it)
-                if rec and rec.get("hash") in (None, text_hash(it)):
-                    g["triaged"] += 1
-                    qdone += 1
-                    counts[rec["verdict"]] = counts.get(rec["verdict"], 0) + 1
-                elif todo is None:
-                    todo = (idx, key, sid, i, it)
-        main_todo = todo
-        if re_todo is not None:
-            todo = re_todo
-        run_id = re_tag if run_keys else ""
-        if run_id and (RECERT / "archive" / "runs" / run_id).exists():
-            run_id, re_todo, re_left, todo = "", None, 0, main_todo   # archived: finished, do not reopen
-        if run_id:
-            rf = RUNS / run_id / "run.json"
-            run = load(rf, {}) or {"id": run_id, "kind": "recheck", "recheck": sorted(re_set),
-                                   "started_at": now(), "control": ctl}
-            if ctl.get("run_title"):
-                run["title"] = ctl["run_title"]
-            run.update({"keys": run_keys, "total": len(run_keys), "done": len(run_keys) - re_left,
-                        "counts": run_counts, "updated_at": now()})
-            if re_left == 0 and not run.get("finished_at"):
-                run["finished_at"] = now()
-            rf.parent.mkdir(parents=True, exist_ok=True)
-            save(rf, run)
-        save(PLAN, {"updated_at": now(), "segments": elig, "held_back": held, "queue": queue})
-        base = {"total_items": total, "queue_total": len(queue), "queue_done": qdone,
-                "triaged": sum(counts.values()), "counts": counts,
-                "segments": [g["section"] for g in elig], "writes_book_data": False, "updated_at": now(),
-                "recheck_left": re_left, "recheck_tag": re_tag,
-                "run_id": run_id, "run_total": len(run_keys), "run_done": len(run_keys) - re_left}
-        if todo is None:
-            if pending:
-                emit(pending, pending[-1]["model"], pending[-1].get("run", "")); pending = []
-            dv = draft_next(ctl)                      # repaired drafts waiting to be verified (restructure)
-            if dv and not ctl.get("paused"):
-                verify_draft_item(dv, ctl, base)
+    try:
+        while not _stop_requested.is_set():
+            ctl = {**DEFAULT_CONTROL, **load(CONTROL, {})}
+            if ctl.get("paused"):
+                if pending:
+                    emit(pending, pending[-1]["model"], pending[-1].get("run", "")); pending = []
+                save(PROGRESS, {**load(PROGRESS, {}), "status": "paused", "asking_id": None, "asking_draft": None, "updated_at": now(), "pid": os.getpid()})
                 if args.once:
                     return 0
+                interruptible_sleep(30, break_when_paused=False)
                 continue
-            save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "complete", "local_cursor_index": total, "queue_position": len(queue)})
-            if args.once:
-                return 0
-            time.sleep(300)
-            continue
-        idx, key, sid, i, it = todo
-        es, en = plain(it.get("es")), plain(it.get("en"))
-        est_tokens = (len(es) + len(en)) / 3.5 + 150
-        try:
-            model = server_model(ctl.get("model") or "")
-        except Exception as e:
-            save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "waiting_for_server", "error": str(e)[:200]})
-            if args.once:
-                return 1
-            time.sleep(60)
-            continue
-        t0 = time.time()
-        # say what we are on before the (slow) model call, so a watcher can tell working from stopped
-        save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "asking", "asking_id": key, "asking_index": idx,
-                        "asking_since": now(), "active_model": model, "pid": os.getpid()})
-        by = "model"
-        checks = ctl.get("code_checks", True)
-        cf = translation_checks.code_flags(it.get("es"), it.get("en")) if checks else ""
-        in_run = bool(run_id) and key in run_keys
-        if cf:
-            v, reason, reply, el, by = "FLAG", "code: " + cf, "", 0.0, "code"
-        elif checks and not in_run and translation_checks.code_only(it, ctl):
-            v, reason, reply, el, by = "OK", "code checks (no model needed)", "", 0.0, "code"
-        elif est_tokens > ctl["max_prompt_tokens"]:
-            v, reason, reply, el = "LONG", f"~{int(est_tokens)} tokens, over the local limit: cloud review", "", 0.0
-        else:
+            book = load(BOOK, None)
+            if book is None:
+                interruptible_sleep(30)
+                continue
+            backfill_rates(book, state)
+            elig, held = build_plan(book, ctl)
+            by_sec = {}
+            for idx, key, sid, i, it in items(book):
+                by_sec.setdefault(sid, []).append((idx, key, sid, i, it))
+            total = sum(len(v) for v in by_sec.values())
+            todo, counts, queue, qdone = None, {}, [], 0
+            re_set, re_tag, re_todo, re_left = set(ctl.get("recheck") or []), ctl.get("recheck_tag") or "", None, 0
+            run_keys, run_counts = [], {}
+            for g in elig:
+                g["items"] = g["triaged"] = 0
+                for idx, key, sid, i, it in by_sec.get(g["section"], []):
+                    if not ((it.get("es") or "").strip() and (it.get("en") or "").strip()) or it.get("claimed_by") == "claude-cloud":
+                        continue
+                    g["items"] += 1
+                    queue.append(key)
+                    rec = state.get(key)
+                    if rec and re_tag and rec.get("recheck_tag") == re_tag:
+                        run_keys.append(key)
+                        run_counts[rec["verdict"]] = run_counts.get(rec["verdict"], 0) + 1
+                    if rec and re_tag and rec.get("verdict") in re_set and rec.get("recheck_tag") != re_tag:
+                        run_keys.append(key)
+                        re_left += 1
+                        if re_todo is None:
+                            re_todo = (idx, key, sid, i, it)
+                    if rec and rec.get("hash") in (None, text_hash(it)):
+                        g["triaged"] += 1
+                        qdone += 1
+                        counts[rec["verdict"]] = counts.get(rec["verdict"], 0) + 1
+                    elif todo is None:
+                        todo = (idx, key, sid, i, it)
+            main_todo = todo
+            if re_todo is not None:
+                todo = re_todo
+            run_id = re_tag if run_keys else ""
+            if run_id and (RECERT / "archive" / "runs" / run_id).exists():
+                run_id, re_todo, re_left, todo = "", None, 0, main_todo   # archived: finished, do not reopen
+            if run_id:
+                rf = RUNS / run_id / "run.json"
+                run = load(rf, {}) or {"id": run_id, "kind": "recheck", "recheck": sorted(re_set),
+                                       "started_at": now(), "control": ctl}
+                if ctl.get("run_title"):
+                    run["title"] = ctl["run_title"]
+                run.update({"keys": run_keys, "total": len(run_keys), "done": len(run_keys) - re_left,
+                            "counts": run_counts, "updated_at": now()})
+                if re_left == 0 and not run.get("finished_at"):
+                    run["finished_at"] = now()
+                rf.parent.mkdir(parents=True, exist_ok=True)
+                save(rf, run)
+            save(PLAN, {"updated_at": now(), "segments": elig, "held_back": held, "queue": queue})
+            base = {"total_items": total, "queue_total": len(queue), "queue_done": qdone,
+                    "triaged": sum(counts.values()), "counts": counts,
+                    "segments": [g["section"] for g in elig], "writes_book_data": False, "updated_at": now(),
+                    "recheck_left": re_left, "recheck_tag": re_tag,
+                    "run_id": run_id, "run_total": len(run_keys), "run_done": len(run_keys) - re_left}
+            if todo is None:
+                if pending:
+                    emit(pending, pending[-1]["model"], pending[-1].get("run", "")); pending = []
+                dv = draft_next(ctl)                      # repaired drafts waiting to be verified (restructure)
+                if dv and not ctl.get("paused") and not is_paused():
+                    verify_draft_item(dv, ctl, base)
+                    if args.once:
+                        return 0
+                    continue
+                if is_paused():
+                    continue
+                save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "complete", "asking_id": None, "asking_draft": None,
+                                "local_cursor_index": total, "queue_position": len(queue), "pid": os.getpid(), "error": None})
+                if args.once:
+                    return 0
+                interruptible_sleep(300)
+                continue
+            idx, key, sid, i, it = todo
+            es, en = plain(it.get("es")), plain(it.get("en"))
+            est_tokens = (len(es) + len(en)) / 3.5 + 150
             try:
-                reply, usage = ask(model, es, en, ctl.get("reply") or "word", est_tokens)
+                model = server_model(ctl.get("model") or "")
             except Exception as e:
-                save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "error", "error": str(e)[:200]})
+                save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "waiting_for_server", "asking_id": None, "asking_draft": None, "error": str(e)[:200], "pid": os.getpid()})
                 if args.once:
                     return 1
-                time.sleep(60)
+                interruptible_sleep(60)
                 continue
-            el = round(time.time() - t0, 1)
-            v, reason = verdict(reply)
-            text, tags = rate_log.features(es, en, est_tokens)
-            cfg = run_config(model, ctl, ctl.get("reply") or "word")
-            rate_log.append({"source": "worker", "task": "recheck" if run_id else "triage", "run": run_id, "config": cfg, "config_id": rate_log.config_id(cfg),
-                             "item": {"key": key, "section": sid, "seq": i, "kind": it.get("k"), "pg": it.get("pg")},
-                             "text": text, "tags": tags, "result": {"verdict": v, "reply_chars": len(reply)},
-                             "timing": {"wall_s": el, "s_per_est_token": round(el / max(1.0, est_tokens), 4)},
-                             "usage": usage, "server": server_turn(), "prefix": prefix_hit(usage),
-                             "load": round(os.getloadavg()[0], 2) if hasattr(os, "getloadavg") else None})
-            durations = (durations + [el])[-20:]
-        rec = {"key": key, "section": sid, "seq": i, "pg": it.get("pg"), "verdict": v, "reason": reason, "hash": text_hash(it),
-               "reply": reply[:200], "sec": el, "model": model, "at": now(), "by": by}
-        old = state.get(key)
-        if old and re_tag and old.get("verdict") in re_set and old.get("recheck_tag") != re_tag:
-            rec["recheck_tag"] = re_tag
-            rec["run"] = re_tag
-            rec["previous"] = {k: old.get(k) for k in ("verdict", "reason", "reply", "model", "at")}
-        state[key] = rec
-        save(STATE, state)
-        counts[v] = counts.get(v, 0) + 1
-        avg = round(sum(durations) / len(durations), 1) if durations else None
-        save(PROGRESS, {**base, "status": "running", "triaged": sum(counts.values()), "counts": counts,
-                        "queue_done": qdone + 1, "queue_position": qdone + 1,
-                        "local_cursor_index": idx, "local_cursor_id": key, "active_model": model,
-                        "last_elapsed_sec": el, "rolling_avg_sec_per_para": avg,
-                        "est_paras_per_hour": round(3600 / avg, 1) if avg else None})
-        print(f"[{now()}] {key} (#{idx}/{total}) {v} {reason} [{el}s]", flush=True)
-        pending.append(rec)
-        if len(pending) >= int(ctl.get("emit_every_n") or 25) or (pending and pending[-1].get("run", "") != (pending[0].get("run", ""))):
-            emit(pending, model, pending[0].get("run", "")); pending = []
-        if args.once:
-            if pending:
-                emit(pending, model, pending[0].get("run", ""))
-            return 0
+            t0 = time.time()
+            # say what we are on before the (slow) model call, so a watcher can tell working from stopped
+            save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "asking", "asking_id": key, "asking_index": idx,
+                            "asking_since": now(), "active_model": model, "pid": os.getpid()})
+            by = "model"
+            checks = ctl.get("code_checks", True)
+            cf = translation_checks.code_flags(it.get("es"), it.get("en")) if checks else ""
+            in_run = bool(run_id) and key in run_keys
+            if cf:
+                v, reason, reply, el, by = "FLAG", "code: " + cf, "", 0.0, "code"
+            elif checks and not in_run and translation_checks.code_only(it, ctl):
+                v, reason, reply, el, by = "OK", "code checks (no model needed)", "", 0.0, "code"
+            elif est_tokens > ctl["max_prompt_tokens"]:
+                v, reason, reply, el = "LONG", f"~{int(est_tokens)} tokens, over the local limit: cloud review", "", 0.0
+            else:
+                try:
+                    reply, usage = ask(model, es, en, ctl.get("reply") or "word", est_tokens)
+                except WorkerPaused:
+                    save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "paused", "asking_id": None, "asking_draft": None, "updated_at": now()})
+                    continue
+                except WorkerStopped:
+                    raise
+                except Exception as e:
+                    save(PROGRESS, {**load(PROGRESS, {}), **base, "status": "error", "error": str(e)[:200]})
+                    if args.once:
+                        return 1
+                    interruptible_sleep(60)
+                    continue
+                el = round(time.time() - t0, 1)
+                v, reason = verdict(reply)
+                text, tags = rate_log.features(es, en, est_tokens)
+                cfg = run_config(model, ctl, ctl.get("reply") or "word")
+                rate_log.append({"source": "worker", "task": "recheck" if run_id else "triage", "run": run_id, "config": cfg, "config_id": rate_log.config_id(cfg),
+                                 "item": {"key": key, "section": sid, "seq": i, "kind": it.get("k"), "pg": it.get("pg")},
+                                 "text": text, "tags": tags, "result": {"verdict": v, "reply_chars": len(reply)},
+                                 "timing": {"wall_s": el, "s_per_est_token": round(el / max(1.0, est_tokens), 4)},
+                                 "usage": usage, "server": server_turn(), "prefix": prefix_hit(usage),
+                                 "load": round(os.getloadavg()[0], 2) if hasattr(os, "getloadavg") else None})
+                durations = (durations + [el])[-20:]
+            rec = {"key": key, "section": sid, "seq": i, "pg": it.get("pg"), "verdict": v, "reason": reason, "hash": text_hash(it),
+                   "reply": reply[:200], "sec": el, "model": model, "at": now(), "by": by}
+            old = state.get(key)
+            if old and re_tag and old.get("verdict") in re_set and old.get("recheck_tag") != re_tag:
+                rec["recheck_tag"] = re_tag
+                rec["run"] = re_tag
+                rec["previous"] = {k: old.get(k) for k in ("verdict", "reason", "reply", "model", "at")}
+            state[key] = rec
+            save(STATE, state)
+            counts[v] = counts.get(v, 0) + 1
+            avg = round(sum(durations) / len(durations), 1) if durations else None
+            save(PROGRESS, {**base, "status": "running", "triaged": sum(counts.values()), "counts": counts,
+                            "queue_done": qdone + 1, "queue_position": qdone + 1,
+                            "local_cursor_index": idx, "local_cursor_id": key, "active_model": model,
+                            "last_elapsed_sec": el, "rolling_avg_sec_per_para": avg,
+                            "est_paras_per_hour": round(3600 / avg, 1) if avg else None})
+            print(f"[{now()}] {key} (#{idx}/{total}) {v} {reason} [{el}s]", flush=True)
+            pending.append(rec)
+            if len(pending) >= int(ctl.get("emit_every_n") or 25) or (pending and pending[-1].get("run", "") != (pending[0].get("run", ""))):
+                emit(pending, model, pending[0].get("run", "")); pending = []
+            if args.once:
+                if pending:
+                    emit(pending, model, pending[0].get("run", ""))
+                return 0
+    except WorkerStopped:
+        pass
+    if pending:
+        try:
+            emit(pending, pending[-1]["model"], pending[-1].get("run", ""))
+        except Exception:
+            pass
+    save(PROGRESS, {**load(PROGRESS, {}), "status": "stopped", "asking_id": None, "asking_draft": None, "updated_at": now(), "pid": os.getpid()})
+    return 0
 
 
 if __name__ == "__main__":
