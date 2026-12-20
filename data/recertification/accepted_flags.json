@@ -30,6 +30,12 @@
    "reason": "ratio raised by the required [English translation] of the long French title (U18); the note itself is complete",
    "by": "claude",
    "date": "2026-12-10"
+  },
+  {
+   "key": "INTRO|HIGH_WC_RATIO|23 P. Duhem: Le Système du Monde, Histoire des D",
+   "reason": "ratio raised by the required [English translation] of two long French book titles (Duhem, Höffding) in notes 23–24; both notes are complete",
+   "by": "gemini",
+   "date": "2026-12-20"
   }
  ]
 }
