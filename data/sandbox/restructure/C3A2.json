@@ -4070,7 +4070,7 @@
     {
      "op": "mark_emendation",
      "at": "2026-12-20T15:53:46Z",
-     "note": "annotated confirmed 1926 print misprint p. 192 (perfectamente -> perpetuamente)"
+     "note": "annotated probable 1926 print misprint on printed p. 157 (print reads 'perfectamente'; prob. 'perpetuamente')"
     }
    ]
   },
@@ -4212,7 +4212,7 @@
   {
    "at": "2026-12-20T15:53:46Z",
    "by": "audit",
-   "note": "Pass-2 audit fix C3A2/d17l: annotated confirmed 1926 print misprint p. 192 (perfectamente -> perpetuamente)"
+   "note": "Pass-2 audit fix C3A2/d17l: annotated probable 1926 print misprint on printed p. 157 (print reads 'perfectamente'; prob. 'perpetuamente')"
   },
   {
    "at": "2026-12-20T16:02:54Z",
@@ -4220,5 +4220,5 @@
    "note": "Updated C3A2/d17l EN 'completely' -> 'perpetually' to match ES '[sic; prob. perpetuamente]' and Newton's 'motu perpetuo agitari' (Principia III, Prop. XII)."
   }
  ],
- "applied_hash": "d703d788d5426240"
+ "applied_hash": "30cffe5372f2c2cc"
 }

@@ -5233,7 +5233,7 @@
     {
      "op": "mark_emendation",
      "at": "2026-12-20T15:53:46Z",
-     "note": "annotated confirmed 1926 print misprint p. 218 (a -> u)"
+     "note": "annotated probable 1926 print misprint on printed p. 183 (print reads 'a'; prob. 'u')"
     },
     {
      "op": "verify",
@@ -6574,14 +6574,14 @@
   {
    "at": "2026-12-20T15:53:46Z",
    "by": "audit",
-   "note": "Pass-2 audit fix C3A4/d25c: annotated confirmed 1926 print misprint p. 218 (a -> u)"
+   "note": "Pass-2 audit fix C3A4/d25c: annotated probable 1926 print misprint on printed p. 183 (print reads 'a'; prob. 'u')"
   },
   {
    "status": "certified",
    "by": "gemini",
    "at": "2026-12-20T15:53:53Z",
-   "checked_against": "Pass 1 (145/145 OK) + Pass 2 Qwen3.6-35B (145/145 audited, d25c print misprint annotated against 1926 scan p. 218)",
-   "note": "All 51 Pass-2 flags audited word-for-word; 50 false positives, 1 confirmed 1926 print misprint (d25c) emended."
+   "checked_against": "Pass 1 (145/145 OK) + Pass 2 Qwen3.6-35B (145/145 audited, d25c print reading annotated on printed p. 183)",
+   "note": "All 51 Pass-2 flags audited word-for-word; 50 false positives, 1 probable 1926 print misprint (d25c, printed p. 183) annotated [sic; prob. u]."
   },
   {
    "status": "applied",
