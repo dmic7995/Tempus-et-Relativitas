@@ -1154,13 +1154,13 @@
   },
   "d25c": {
    "verdict": "OK",
-   "reason": "",
-   "by": "model",
-   "reply": "OK",
-   "sec": 100.2,
+   "reason": "reviewed after Pass-2 edit: annotated 1926 print misprint p. 218 (a -> u)",
+   "by": "review",
+   "reply": "",
+   "sec": 0.0,
    "hash": "3384ab93e589a88c",
    "pg": "183",
-   "at": "2026-12-20T15:53:46Z"
+   "at": "2026-12-20T16:02:54Z"
   },
   "d25d": {
    "verdict": "OK",
@@ -1453,5 +1453,5 @@
    "at": "2026-12-08T16:58:14Z"
   }
  },
- "updated_at": "2026-12-20T15:53:46Z"
+ "updated_at": "2026-12-20T16:02:54Z"
 }

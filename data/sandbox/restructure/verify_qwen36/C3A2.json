@@ -920,13 +920,13 @@
   },
   "d17l": {
    "verdict": "OK",
-   "reason": "fixed in pass-2 audit: annotated confirmed 1926 print misprint p. 192 (perfectamente -> perpetuamente)",
+   "reason": "reviewed after Pass-2 edit: annotated 1926 print misprint p. 192 (perfectamente -> perpetuamente) and aligned EN to perpetually (Principia III, Prop. XII)",
    "by": "review",
    "reply": "FLAG: \"perpetually\" wrongly renders \"muchísimo (diutissime)\"",
    "sec": 597.2,
-   "hash": "0516920352f26991",
+   "hash": "33c392750031da36",
    "pg": "157",
-   "at": "2026-12-20T15:53:46Z",
+   "at": "2026-12-20T16:02:54Z",
    "qwen36_flag": "\"perpetually\" wrongly renders \"muchísimo (diutissime)\""
   },
   "d18fn86": {
@@ -950,5 +950,5 @@
    "at": "2026-12-09T22:11:57Z"
   }
  },
- "updated_at": "2026-12-20T15:53:46Z"
+ "updated_at": "2026-12-20T16:02:54Z"
 }

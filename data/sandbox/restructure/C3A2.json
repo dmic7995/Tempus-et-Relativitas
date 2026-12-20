@@ -4035,7 +4035,7 @@
    "pg": "157",
    "pg_was": "155",
    "es": "Consecuencia es esta ley de la <i>hipótesis</i>, admitida por todos, según Newton, de que el centro del sistema del mundo está quieto, bien sea la tierra, bien sea el sol<sup>86</sup>. Antes había dicho nuestro filósofo que el movimiento de los planetas duraría en los cielos muchísimo (<i>diutissime</i>), y después de este teorema XI, dice en el XII que el sol está perfectamente [<i>sic</i>; prob. perpetuamente] <i>agitado</i>, aunque sin apartarse del centro de gravedad común a todos los planetas, el cual debe ser considerado como <i>centro del mundo</i><sup>87</sup>. Pero éste no coincide absolutamente con el sol, sino que está muy próximo a él (<i>cum autem sol moveatur, eligendum erit punctum quiescens, a quo centrum solis quam minime discedit...</i>) Ocupa el sol uno de los focos de las elipses planetarias, como Kepler había previsto y demostrado. Con lo cual, queda completo el sistema dinámico de Newton; el Universo es la plena realización de sus leyes del movimiento uniforme y acelerado, de la existencia y actuación de la fuerza centrípeta y, finalmente, de las leyes de atracción.",
-   "en": "This law is a consequence of the <i>hypothesis</i>, admitted by all according to Newton, that the center of the system of the world is at rest, whether it be the earth or the sun<sup>86</sup>. Earlier our philosopher had said that the motion of the planets would last in the heavens for a very long time (<i>diutissime</i>), and after this Theorem XI he says in XII that the sun is completely <i>agitated</i>, yet without departing from the center of gravity common to all the planets, which must be regarded as the <i>center of the world</i><sup>87</sup>. Yet this does not coincide absolutely with the sun, but lies very close to it (<i>cum autem sol moveatur, eligendum erit punctum quiescens, a quo centrum solis quam minime discedit...</i>). The sun occupies one of the foci of the planetary ellipses, as Kepler had foreseen and demonstrated. With this, Newton’s dynamic system is complete: the Universe is the full realization of his laws of uniform and accelerated motion, of the existence and action of centripetal force, and finally of the laws of attraction.",
+   "en": "This law is a consequence of the <i>hypothesis</i>, admitted by all according to Newton, that the center of the system of the world is at rest, whether it be the earth or the sun<sup>86</sup>. Earlier our philosopher had said that the motion of the planets would last in the heavens for a very long time (<i>diutissime</i>), and after this Theorem XI he says in XII that the sun is perpetually <i>agitated</i>, yet without departing from the center of gravity common to all the planets, which must be regarded as the <i>center of the world</i><sup>87</sup>. Yet this does not coincide absolutely with the sun, but lies very close to it (<i>cum autem sol moveatur, eligendum erit punctum quiescens, a quo centrum solis quam minime discedit...</i>). The sun occupies one of the foci of the planetary ellipses, as Kepler had foreseen and demonstrated. With this, Newton’s dynamic system is complete: the Universe is the full realization of his laws of uniform and accelerated motion, of the existence and action of centripetal force, and finally of the laws of attraction.",
    "en_state": "retranslated",
    "todo": [],
    "done": [
@@ -4213,6 +4213,11 @@
    "at": "2026-12-20T15:53:46Z",
    "by": "audit",
    "note": "Pass-2 audit fix C3A2/d17l: annotated confirmed 1926 print misprint p. 192 (perfectamente -> perpetuamente)"
+  },
+  {
+   "at": "2026-12-20T16:02:54Z",
+   "by": "review",
+   "note": "Updated C3A2/d17l EN 'completely' -> 'perpetually' to match ES '[sic; prob. perpetuamente]' and Newton's 'motu perpetuo agitari' (Principia III, Prop. XII)."
   }
  ],
  "applied_hash": "d703d788d5426240"

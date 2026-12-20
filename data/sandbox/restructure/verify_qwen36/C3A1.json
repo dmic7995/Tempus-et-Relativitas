@@ -134,13 +134,13 @@
   },
   "d6c": {
    "verdict": "OK",
-   "reason": "fixed in pass-2 audit: fixed relative-clause antecedent (Lorentz group)",
+   "reason": "reviewed after Pass-2 edit: fixed relative-clause antecedent (Lorentz transformation group)",
    "by": "review",
    "reply": "FLAG: Retains untranslated Spanish phrase 'la alteza de probanza'.",
    "sec": 694.5,
    "hash": "010eaf063a1f877f",
    "pg": "127",
-   "at": "2026-12-20T15:53:46Z",
+   "at": "2026-12-20T16:02:54Z",
    "qwen36_flag": "Retains untranslated Spanish phrase 'la alteza de probanza'."
   },
   "d7fn7": {
@@ -1289,5 +1289,5 @@
    "at": "2026-12-19T11:32:12Z"
   }
  },
- "updated_at": "2026-12-20T15:53:46Z"
+ "updated_at": "2026-12-20T16:02:54Z"
 }

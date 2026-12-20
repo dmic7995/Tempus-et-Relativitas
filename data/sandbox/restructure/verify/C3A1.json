@@ -134,13 +134,13 @@
   },
   "d6c": {
    "verdict": "OK",
-   "reason": "",
-   "by": "model",
-   "reply": "OK",
-   "sec": 360.0,
+   "reason": "reviewed after Pass-2 edit: fixed relative-clause antecedent (Lorentz transformation group)",
+   "by": "review",
+   "reply": "",
+   "sec": 0.0,
    "hash": "010eaf063a1f877f",
    "pg": "127",
-   "at": "2026-12-20T15:53:46Z"
+   "at": "2026-12-20T16:02:54Z"
   },
   "d7fn7": {
    "verdict": "OK",
@@ -1273,5 +1273,5 @@
    "at": "2026-12-08T01:14:27Z"
   }
  },
- "updated_at": "2026-12-20T15:53:46Z"
+ "updated_at": "2026-12-20T16:02:54Z"
 }
