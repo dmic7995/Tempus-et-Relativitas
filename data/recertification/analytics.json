@@ -28,23 +28,23 @@
   ]
  },
  "totals": {
-  "open": 545,
+  "open": 542,
   "units": 76,
   "book": {
    "units": 33,
    "items": 1430,
-   "es_words": 117429,
+   "es_words": 117514,
    "en_words": 120723,
-   "open": 97,
-   "flagged_items": 60,
-   "clean_word_pct": 95.5,
+   "open": 94,
+   "flagged_items": 57,
+   "clean_word_pct": 95.8,
    "grades": {
-    "minor": 13,
-    "clean": 20
+    "clean": 21,
+    "minor": 12
    },
    "by_family": {
-    "Continuity": 76,
-    "Translation": 21,
+    "Continuity": 75,
+    "Translation": 19,
     "Apparatus": 0
    }
   },
@@ -71,28 +71,28 @@
    "ABRUPT_OPEN_ES": 86,
    "ABRUPT_OPEN_EN": 84,
    "TRUNCATED_OR_SPLIT_ES": 103,
-   "TRUNCATED_OR_SPLIT_EN": 90,
+   "TRUNCATED_OR_SPLIT_EN": 89,
    "ORPHAN_FRAGMENT": 64,
    "WORD_SPLIT": 9,
    "SHORT_JUNK": 4,
    "MISALIGNED_EN": 27,
-   "HIGH_WC_RATIO": 36,
+   "HIGH_WC_RATIO": 34,
    "UNTRANSLATED": 1,
    "INDEX_EN_MISSING": 41
   },
   "by_family": {
-   "Continuity": 440,
-   "Translation": 64,
+   "Continuity": 439,
+   "Translation": 62,
    "Apparatus": 41
   },
   "pareto_80_units": 13,
   "baseline_scan": {
    "date": "2026-11-28",
    "flags": 1516,
-   "now": 98
+   "now": 96
   },
   "ledger": {
-   "overall_complete_pct": 89.0,
+   "overall_complete_pct": 89.1,
    "completed_phases": 5,
    "total_phases": 22,
    "next_phase": "U16: Hand check of the minor sections"
@@ -103,17 +103,17 @@
    "chapter": "Introducción",
    "units": 1,
    "items": 60,
-   "es_words": 9861,
+   "es_words": 9946,
    "en_words": 10169,
-   "open": 3,
-   "flagged_items": 3,
-   "clean_word_pct": 96.5,
+   "open": 0,
+   "flagged_items": 0,
+   "clean_word_pct": 100.0,
    "grades": {
-    "minor": 1
+    "clean": 1
    },
    "by_family": {
-    "Continuity": 1,
-    "Translation": 2,
+    "Continuity": 0,
+    "Translation": 0,
     "Apparatus": 0
    }
   },
@@ -273,18 +273,18 @@
    "source": "book",
    "units": 33,
    "items": 1430,
-   "es_words": 117429,
+   "es_words": 117514,
    "en_words": 120723,
-   "open": 97,
-   "flagged_items": 60,
-   "clean_word_pct": 95.5,
+   "open": 94,
+   "flagged_items": 57,
+   "clean_word_pct": 95.8,
    "grades": {
-    "minor": 13,
-    "clean": 20
+    "clean": 21,
+    "minor": 12
    },
    "by_family": {
-    "Continuity": 76,
-    "Translation": 21,
+    "Continuity": 75,
+    "Translation": 19,
     "Apparatus": 0
    }
   },
@@ -372,26 +372,21 @@
    "title": "Introducción General",
    "pages": "ix–xxix",
    "phase": "U16",
-   "phases": {
-    "U16": 3
-   },
+   "phases": {},
    "items": 60,
-   "es_words": 9861,
+   "es_words": 9946,
    "en_words": 10169,
-   "en_es_ratio": 1.031,
-   "open": 3,
-   "flagged_items": 3,
-   "flagged_share": 0.05,
-   "clean_word_pct": 96.5,
-   "per_kwords": 0.3,
-   "grade": "minor",
-   "by_kind": {
-    "TRUNCATED_OR_SPLIT_EN": 1,
-    "HIGH_WC_RATIO": 2
-   },
+   "en_es_ratio": 1.022,
+   "open": 0,
+   "flagged_items": 0,
+   "flagged_share": 0.0,
+   "clean_word_pct": 100.0,
+   "per_kwords": 0.0,
+   "grade": "clean",
+   "by_kind": {},
    "by_family": {
-    "Continuity": 1,
-    "Translation": 2,
+    "Continuity": 0,
+    "Translation": 0,
     "Apparatus": 0
    },
    "bands": [
@@ -399,10 +394,10 @@
     0,
     0,
     0,
-    1,
-    1,
     0,
-    1,
+    0,
+    0,
+    0,
     0,
     0
    ]
@@ -3407,122 +3402,117 @@
   {
    "id": "B11",
    "open": 70,
-   "cum_pct": 12.8
+   "cum_pct": 12.9
   },
   {
    "id": "B09",
    "open": 53,
-   "cum_pct": 22.6
+   "cum_pct": 22.7
   },
   {
    "id": "B08",
    "open": 44,
-   "cum_pct": 30.6
+   "cum_pct": 30.8
   },
   {
    "id": "INDEX",
    "open": 41,
-   "cum_pct": 38.2
+   "cum_pct": 38.4
   },
   {
    "id": "B10",
    "open": 39,
-   "cum_pct": 45.3
+   "cum_pct": 45.6
   },
   {
    "id": "B07",
    "open": 36,
-   "cum_pct": 51.9
+   "cum_pct": 52.2
   },
   {
    "id": "C1A3",
    "open": 30,
-   "cum_pct": 57.4
+   "cum_pct": 57.7
   },
   {
    "id": "B05",
    "open": 29,
-   "cum_pct": 62.8
+   "cum_pct": 63.1
   },
   {
    "id": "C2A3",
    "open": 22,
-   "cum_pct": 66.8
+   "cum_pct": 67.2
   },
   {
    "id": "B06",
    "open": 22,
-   "cum_pct": 70.8
+   "cum_pct": 71.2
   },
   {
    "id": "B12",
    "open": 22,
-   "cum_pct": 74.9
+   "cum_pct": 75.3
   },
   {
    "id": "B13",
    "open": 19,
-   "cum_pct": 78.3
+   "cum_pct": 78.8
   },
   {
    "id": "A19",
    "open": 18,
-   "cum_pct": 81.7
+   "cum_pct": 82.1
   },
   {
    "id": "C3A1",
    "open": 17,
-   "cum_pct": 84.8
+   "cum_pct": 85.2
   },
   {
    "id": "A17",
    "open": 13,
-   "cum_pct": 87.2
+   "cum_pct": 87.6
   },
   {
    "id": "B14",
    "open": 13,
-   "cum_pct": 89.5
+   "cum_pct": 90.0
   },
   {
    "id": "C1A4",
    "open": 7,
-   "cum_pct": 90.8
+   "cum_pct": 91.3
   },
   {
    "id": "A18",
    "open": 6,
-   "cum_pct": 91.9
+   "cum_pct": 92.4
   },
   {
    "id": "C2A4",
    "open": 4,
-   "cum_pct": 92.7
+   "cum_pct": 93.2
   },
   {
    "id": "A14",
    "open": 4,
-   "cum_pct": 93.4
+   "cum_pct": 93.9
   },
   {
    "id": "B02",
    "open": 4,
-   "cum_pct": 94.1
+   "cum_pct": 94.6
   },
   {
    "id": "B04",
    "open": 4,
-   "cum_pct": 94.9
-  },
-  {
-   "id": "INTRO",
-   "open": 3,
    "cum_pct": 95.4
   },
   {
    "id": "C2A2",
    "open": 3,
-   "cum_pct": 96.0
+   "cum_pct": 95.9
   },
   {
    "id": "C3A5b",
@@ -3532,7 +3522,7 @@
   {
    "id": "A15",
    "open": 3,
-   "cum_pct": 97.1
+   "cum_pct": 97.0
   },
   {
    "id": "B03",
@@ -3585,10 +3575,10 @@
   12,
   12,
   9,
-  19,
-  12,
+  18,
+  11,
   6,
-  5,
+  4,
   7,
   8
  ],
@@ -3596,7 +3586,7 @@
   {
    "id": "INTRO",
    "baseline": 6,
-   "now": 3,
+   "now": 1,
    "state_baseline": "minor"
   },
   {

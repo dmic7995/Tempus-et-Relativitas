@@ -4740,47 +4740,17 @@
    "work": "Hand check of the minor sections",
    "status": "In progress",
    "claimed_by": "",
-   "open": 46,
+   "open": 43,
    "by_kind": {
-    "HIGH_WC_RATIO": 10,
+    "HIGH_WC_RATIO": 8,
     "ORPHAN_FRAGMENT": 8,
     "ABRUPT_OPEN_ES": 8,
     "ABRUPT_OPEN_EN": 8,
     "TRUNCATED_OR_SPLIT_ES": 6,
-    "TRUNCATED_OR_SPLIT_EN": 5,
+    "TRUNCATED_OR_SPLIT_EN": 4,
     "SHORT_JUNK": 1
    },
    "items": [
-    {
-     "section": "INTRO",
-     "source": "book",
-     "index": 27,
-     "pg": "xviii",
-     "k": "p",
-     "kind": "TRUNCATED_OR_SPLIT_EN",
-     "detail": "EN lacks terminal punctuation: \"... for orientation, asked themselves: Domine, ad quem ibimus?'\"",
-     "es": "Brillante confirmación de esta ansiedad mundial se dió en la riente ciudad de Nápoles durante el Congreso cele"
-    },
-    {
-     "section": "INTRO",
-     "source": "book",
-     "index": 35,
-     "pg": "xx",
-     "k": "fn",
-     "kind": "HIGH_WC_RATIO",
-     "detail": "EN/ES ratio 1.46 (51/35)",
-     "es": "23 P. Duhem: Le Système du Monde, Histoire des Doctrines Cosmologiques de Platon à Copernic, t. V, ps. 468 y s"
-    },
-    {
-     "section": "INTRO",
-     "source": "book",
-     "index": 42,
-     "pg": "xxiii",
-     "k": "fn",
-     "kind": "HIGH_WC_RATIO",
-     "detail": "EN/ES ratio 2.35 (148/63)",
-     "es": "28«Illorum tamen suppositiones quas adinvenerunt, non est necessarium esse veras. Licet enim, talibus supposit"
-    },
     {
      "section": "C1P",
      "source": "book",
