@@ -595,7 +595,7 @@
    "pg": "127",
    "pg_was": "169",
    "es": "Ahora bien: sustituyendo el grupo de Galileo por el grupo de transformación de Lorentz, cuya legitimidad está probadísima para los que saben entender <i>la alteza de probanza</i>, como diría un ilustre clásico español, tendremos lo siguiente<sup>7</sup>. Recordemos, para comodidad del cálculo, las fórmulas de transformación de Lorentz: $$\\left.\\begin{aligned} x &= \\frac{1}{\\beta}(x' + vt') \\\\ y &= y' \\\\ z &= z' \\\\ t &= \\frac{1}{\\beta}\\left(t - \\frac{vx'}{c^2}\\right) \\\\ \\beta &= \\sqrt{1 - \\frac{v^2}{c^2}} \\end{aligned}\\right\\}\\; (a_5)$$ [<i>sic</i>; prob. $t = \\frac{1}{\\beta}\\left(t' + \\frac{vx'}{c^2}\\right)$]",
-   "en": "Now then: substituting the Lorentz transformation group for the Galilean group—whose legitimacy is thoroughly proved for those who know how to appreciate <i>la alteza de probanza</i> [height of proof], as an illustrious Spanish classic would say—we shall have the following<sup>7</sup>. Let us recall, for convenience of calculation, the Lorentz transformation formulas: $$\\left.\\begin{aligned} x &= \\frac{1}{\\beta}(x' + vt') \\\\ y &= y' \\\\ z &= z' \\\\ t &= \\frac{1}{\\beta}\\left(t - \\frac{vx'}{c^2}\\right) \\\\ \\beta &= \\sqrt{1 - \\frac{v^2}{c^2}} \\end{aligned}\\right\\}\\; (a_5)$$ [<i>sic</i>; prob. $t = \\frac{1}{\\beta}\\left(t' + \\frac{vx'}{c^2}\\right)$]",
+   "en": "Now then: replacing the Galilean group with the Lorentz transformation group—whose legitimacy is thoroughly proved for those who know how to appreciate <i>la alteza de probanza</i> [height of proof], as an illustrious Spanish classic would say—we shall have the following<sup>7</sup>. Let us recall, for convenience of calculation, the Lorentz transformation formulas: $$\\left.\\begin{aligned} x &= \\frac{1}{\\beta}(x' + vt') \\\\ y &= y' \\\\ z &= z' \\\\ t &= \\frac{1}{\\beta}\\left(t - \\frac{vx'}{c^2}\\right) \\\\ \\beta &= \\sqrt{1 - \\frac{v^2}{c^2}} \\end{aligned}\\right\\}\\; (a_5)$$ [<i>sic</i>; prob. $t = \\frac{1}{\\beta}\\left(t' + \\frac{vx'}{c^2}\\right)$]",
    "en_state": "retranslated",
    "todo": [],
    "done": [
@@ -5787,6 +5787,11 @@
    "status": "applied",
    "by": "gemini",
    "at": "2026-12-08T01:39:15Z"
+  },
+  {
+   "at": "2026-12-20T15:53:46Z",
+   "by": "audit",
+   "note": "Pass-2 audit fix C3A1/d6c: fixed relative-clause antecedent (Lorentz group)"
   }
  ],
  "applied_hash": "5295111e457cc77b"
