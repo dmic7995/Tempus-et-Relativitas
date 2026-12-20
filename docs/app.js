@@ -1,6 +1,12 @@
 (async function () {
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const renderInlineHtml = (s) => esc(s)
+    .replace(/&lt;(\/?)(i|em|b|strong|sup|sub|u|small)&gt;/gi, '<$1$2>')
+    .replace(/&lt;br\s*\/?&gt;/gi, '<br>')
+    .replace(/&lt;sup\s+class=&quot;(fn)&quot;&gt;/gi, '<sup class="$1">')
+    .replace(/&lt;span(?:\s+class=&quot;(eq|sc)&quot;)?&gt;/gi, (_, cls) => (cls ? `<span class="${cls}">` : '<span>'))
+    .replace(/&lt;\/span&gt;/gi, '</span>');
 
   // Theme toggle (Mensura light / Marian Blue Nocturne dark mode)
   const themeBtn = $('#theme-toggle');
@@ -923,7 +929,7 @@
     const secAnchors = [];
     body.forEach((x, sIdx) => {
       if (x.k === 'sh') {
-        const lbl = mode === 'es' ? (x.es || x.en) : (x.en || x.es);
+        const lbl = String(mode === 'es' ? (x.es || x.en) : (x.en || x.es) || '').replace(/<[^>]+>/g, '');
         secAnchors.push(`<li><button type="button" class="toc-link" data-jump-anchor="sec-anchor-${sIdx}">§ ${esc(lbl)}</button></li>`);
       }
     });
@@ -942,7 +948,7 @@
     const colHtml = (lang) => body.map((x, sIdx) => {
       const txt = x[lang] || (lang === 'en' ? '[Translation pending]' : '');
       const anchorAttr = x.k === 'sh' ? ` id="sec-anchor-${sIdx}"` : '';
-      return x.k === 'sh' ? `<h4${anchorAttr}>${esc(txt)}</h4>` : `<p>${esc(txt)}</p>`;
+      return x.k === 'sh' ? `<h4${anchorAttr}>${renderInlineHtml(txt)}</h4>` : `<p>${renderInlineHtml(txt)}</p>`;
     }).join('');
 
     const eqHtml = eqs.length
@@ -959,7 +965,7 @@
 
     if (fns.length) {
       host.innerHTML += `<div class="exemplum"><strong>${mode === 'en' ? 'Notes' : 'Notas'} (${fns.length}):</strong>` +
-        fns.map((f) => `<p style="font-size:0.9rem;margin:6px 0;">${esc(mode === 'en' ? (f.en || f.es) : f.es)}</p>`).join('') + '</div>';
+        fns.map((f) => `<p style="font-size:0.9rem;margin:6px 0;">${renderInlineHtml(mode === 'en' ? (f.en || f.es) : f.es)}</p>`).join('') + '</div>';
     }
 
     renderPlaceholders(a.id);
