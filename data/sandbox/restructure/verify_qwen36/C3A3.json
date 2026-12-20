@@ -1,0 +1,407 @@
+{
+  "section": "C3A3",
+  "draft": "/Users/danielmichael/Tempus-et-Relativitas/data/sandbox/restructure/from_branches/C3A3.json",
+  "items": {
+    "d0a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 676.8,
+      "hash": "2fd845dc40a802fe",
+      "pg": "158",
+      "at": "2026-12-09T22:23:14Z"
+    },
+    "d0fn88": {
+      "verdict": "FLAG",
+      "reason": "Adds English translations of Latin titles not in original.",
+      "by": "model",
+      "reply": "FLAG: Adds English translations of Latin titles not in original.",
+      "sec": 446.3,
+      "hash": "fdf271589d5f64b6",
+      "pg": "158",
+      "at": "2026-12-09T22:30:42Z"
+    },
+    "d0fn89": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "685c84a00ba8b6db",
+      "pg": "158",
+      "at": "2026-12-09T22:30:42Z"
+    },
+    "d1fn90": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "5b145b3cb120ba40",
+      "pg": "158",
+      "at": "2026-12-09T22:30:42Z"
+    },
+    "d0b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 341.7,
+      "hash": "6509014fb414b925",
+      "pg": "158",
+      "at": "2026-12-09T22:36:24Z"
+    },
+    "d1h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "b9bc66287afe6daf",
+      "pg": "159",
+      "at": "2026-12-09T22:36:25Z"
+    },
+    "d1a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 391.8,
+      "hash": "d1eeb13977c76346",
+      "pg": "159",
+      "at": "2026-12-09T22:42:57Z"
+    },
+    "d1b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 413.4,
+      "hash": "fc47b41a7aee290a",
+      "pg": "159",
+      "at": "2026-12-09T22:49:50Z"
+    },
+    "d1fn91": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "10b28e58cf4d10de",
+      "pg": "159",
+      "at": "2026-12-09T22:49:51Z"
+    },
+    "d1c": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 366.3,
+      "hash": "475047e6e1075bfd",
+      "pg": "159",
+      "at": "2026-12-09T22:55:58Z"
+    },
+    "d1fn92": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "a290cb84a991ea57",
+      "pg": "159",
+      "at": "2026-12-09T22:55:58Z"
+    },
+    "d1d": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 380.9,
+      "hash": "1bfd6cfc57a4c4f7",
+      "pg": "159",
+      "at": "2026-12-09T23:02:19Z"
+    },
+    "d1fn93": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "80c7009159dbafb5",
+      "pg": "159",
+      "at": "2026-12-09T23:02:20Z"
+    },
+    "d2h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "d51efb5d96df3c7e",
+      "pg": "159",
+      "at": "2026-12-09T23:02:20Z"
+    },
+    "d2a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 376.5,
+      "hash": "d221bf56710531e5",
+      "pg": "159",
+      "at": "2026-12-09T23:08:37Z"
+    },
+    "d2fn94": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 482.2,
+      "hash": "86640ddccd9529e0",
+      "pg": "159",
+      "at": "2026-12-09T23:16:39Z"
+    },
+    "d2b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 413.8,
+      "hash": "b691b523afda552f",
+      "pg": "160",
+      "at": "2026-12-09T23:23:34Z"
+    },
+    "d2fn95": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "41e03f9f305b3e3e",
+      "pg": "160",
+      "at": "2026-12-09T23:23:34Z"
+    },
+    "d2c": {
+      "verdict": "FLAG",
+      "reason": "Adds clause \"is greater\" not in Spanish.",
+      "by": "model",
+      "reply": "FLAG: Adds clause \"is greater\" not in Spanish.",
+      "sec": 432.0,
+      "hash": "aa856fc8dafe0cf7",
+      "pg": "160",
+      "at": "2026-12-09T23:30:46Z"
+    },
+    "d2fn96": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "f3e7f8a829c19722",
+      "pg": "160",
+      "at": "2026-12-09T23:30:47Z"
+    },
+    "d2d": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 404.2,
+      "hash": "7db1f3679afd94e5",
+      "pg": "160",
+      "at": "2026-12-09T23:37:31Z"
+    },
+    "d2fn97": {
+      "verdict": "FLAG",
+      "reason": "Footnote number format changed from n. to no.",
+      "by": "model",
+      "reply": "FLAG: Footnote number format changed from n. to no.",
+      "sec": 608.5,
+      "hash": "f1b220c23a6acdd5",
+      "pg": "160",
+      "at": "2026-12-09T23:47:40Z"
+    },
+    "d3h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "638573251eaf0650",
+      "pg": "160",
+      "at": "2026-12-09T23:47:41Z"
+    },
+    "d3a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 391.7,
+      "hash": "ee6871e64e3bf055",
+      "pg": "160",
+      "at": "2026-12-09T23:54:13Z"
+    },
+    "d3fn98": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "6712acfc52ead409",
+      "pg": "161",
+      "at": "2026-12-09T23:54:13Z"
+    },
+    "d3b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 371.4,
+      "hash": "aff3860bc8c07def",
+      "pg": "161",
+      "at": "2026-12-10T00:00:25Z"
+    },
+    "d3fn99": {
+      "verdict": "FLAG",
+      "reason": "Adds '[Philosophical Summa]' not in original",
+      "by": "model",
+      "reply": "FLAG: Adds '[Philosophical Summa]' not in original",
+      "sec": 411.2,
+      "hash": "2fdf1208455014d5",
+      "pg": "161",
+      "at": "2026-12-10T00:07:17Z"
+    },
+    "d3c": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 481.4,
+      "hash": "033fc54dcf92d846",
+      "pg": "161",
+      "at": "2026-12-10T00:15:18Z"
+    },
+    "d4fn100": {
+      "verdict": "FLAG",
+      "reason": "Drops footnote number [n] from original text",
+      "by": "model",
+      "reply": "FLAG: Drops footnote number [n] from original text",
+      "sec": 395.2,
+      "hash": "b0c3967900346426",
+      "pg": "161",
+      "at": "2026-12-10T00:21:55Z"
+    },
+    "d4fn101": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 346.7,
+      "hash": "778cf3053ccd2f2d",
+      "pg": "161",
+      "at": "2026-12-10T00:27:42Z"
+    },
+    "d5fn102": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 361.5,
+      "hash": "41e21361bd4b60a4",
+      "pg": "161",
+      "at": "2026-12-10T00:33:44Z"
+    },
+    "d4a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 399.6,
+      "hash": "6b548a28373cec38",
+      "pg": "161",
+      "at": "2026-12-10T00:40:24Z"
+    },
+    "d6fn103": {
+      "verdict": "FLAG",
+      "reason": "Changed footnote number from 'núm.' to 'no.'",
+      "by": "model",
+      "reply": "FLAG: Changed footnote number from 'núm.' to 'no.'",
+      "sec": 438.5,
+      "hash": "b394e66fbee87ff8",
+      "pg": "162",
+      "at": "2026-12-10T00:47:43Z"
+    },
+    "d5h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "f3376016a279760f",
+      "pg": "162",
+      "at": "2026-12-10T00:47:43Z"
+    },
+    "d5a": {
+      "verdict": "FLAG",
+      "reason": "Adds English title for book not in original.",
+      "by": "model",
+      "reply": "FLAG: Adds English title for book not in original.",
+      "sec": 603.2,
+      "hash": "a17c029311f77e0e",
+      "pg": "162",
+      "at": "2026-12-10T00:57:47Z"
+    },
+    "d6fn104": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "682b3754437564d7",
+      "pg": "162",
+      "at": "2026-12-10T00:57:48Z"
+    },
+    "d6a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 451.7,
+      "hash": "e3d3138b716d0b16",
+      "pg": "162",
+      "at": "2026-12-10T01:05:20Z"
+    },
+    "d7fn105": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "8286ab3e34641ea7",
+      "pg": "163",
+      "at": "2026-12-10T01:05:20Z"
+    },
+    "d6b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 459.0,
+      "hash": "52ffeed32ac05a2b",
+      "pg": "163",
+      "at": "2026-12-10T01:12:59Z"
+    },
+    "d6c": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 333.4,
+      "hash": "44156a50a84785ba",
+      "pg": "163",
+      "at": "2026-12-10T01:18:33Z"
+    }
+  },
+  "updated_at": "2026-12-10T01:18:33Z"
+}

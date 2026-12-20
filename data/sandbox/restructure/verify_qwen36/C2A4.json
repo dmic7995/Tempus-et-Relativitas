@@ -1,0 +1,1417 @@
+{
+  "section": "C2A4",
+  "draft": "/Users/danielmichael/Tempus-et-Relativitas/data/sandbox/restructure/from_branches/C2A4.json",
+  "items": {
+    "d0a": {
+      "verdict": "FLAG",
+      "reason": "\"gather together\" mistranslates \"se remansan\" (calm/settle).",
+      "by": "model",
+      "reply": "FLAG: \"gather together\" mistranslates \"se remansan\" (calm/settle).",
+      "sec": 592.0,
+      "hash": "f9cbc437c0e52512",
+      "pg": "84",
+      "at": "2026-12-18T00:56:32Z"
+    },
+    "d0fn65": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "c916fbbb39700ebd",
+      "pg": "84",
+      "at": "2026-12-18T00:56:33Z"
+    },
+    "d0b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 476.4,
+      "hash": "65756422cf1952f0",
+      "pg": "84",
+      "at": "2026-12-18T01:04:29Z"
+    },
+    "d1h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "f979acdbb602e36f",
+      "pg": "84",
+      "at": "2026-12-18T01:04:29Z"
+    },
+    "d1a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 376.9,
+      "hash": "83fb9941395423ec",
+      "pg": "84",
+      "at": "2026-12-18T01:10:46Z"
+    },
+    "d1b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 473.5,
+      "hash": "bd60034b7254250b",
+      "pg": "84",
+      "at": "2026-12-18T01:18:40Z"
+    },
+    "d1c": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 626.4,
+      "hash": "4e2d9b341f6708e3",
+      "pg": "84",
+      "at": "2026-12-18T01:29:07Z"
+    },
+    "d1fn66": {
+      "verdict": "FLAG",
+      "reason": "Adds \"[Commentary on the Physics]\" not in source",
+      "by": "model",
+      "reply": "FLAG: Adds \"[Commentary on the Physics]\" not in source",
+      "sec": 558.9,
+      "hash": "619d1e815f25f548",
+      "pg": "85",
+      "at": "2026-12-18T01:38:27Z"
+    },
+    "d1d": {
+      "verdict": "FLAG",
+      "reason": "Latin phrases translated incorrectly, reversing their meaning.",
+      "by": "model",
+      "reply": "FLAG: Latin phrases translated incorrectly, reversing their meaning.",
+      "sec": 485.0,
+      "hash": "fe506f6dbc7c9839",
+      "pg": "85",
+      "at": "2026-12-18T01:46:32Z"
+    },
+    "d1e": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 392.7,
+      "hash": "9f331e2d2350d270",
+      "pg": "85",
+      "at": "2026-12-18T01:53:05Z"
+    },
+    "d1f": {
+      "verdict": "FLAG",
+      "reason": "\"contrary to what has been demonstrated\" omits \"de que no puede haber dos movimientos\"",
+      "by": "model",
+      "reply": "FLAG: \"contrary to what has been demonstrated\" omits \"de que no puede haber dos movimientos\"",
+      "sec": 801.5,
+      "hash": "a664261af5b04d33",
+      "pg": "85",
+      "at": "2026-12-18T02:06:27Z"
+    },
+    "d1fn67": {
+      "verdict": "FLAG",
+      "reason": "Adds \"[Commentary on the Physics]\" not in original.",
+      "by": "model",
+      "reply": "FLAG: Adds \"[Commentary on the Physics]\" not in original.",
+      "sec": 649.3,
+      "hash": "cb867bed7b856f76",
+      "pg": "85",
+      "at": "2026-12-18T02:17:17Z"
+    },
+    "d1g": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 517.8,
+      "hash": "ddee9e269440d6cc",
+      "pg": "86",
+      "at": "2026-12-18T02:25:55Z"
+    },
+    "d1fn68": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "064b7bb41448c82f",
+      "pg": "86",
+      "at": "2026-12-18T02:25:55Z"
+    },
+    "d1fn69": {
+      "verdict": "FLAG",
+      "reason": "Adds \"[Commentary on the Physics]\" not in source.",
+      "by": "model",
+      "reply": "FLAG: Adds \"[Commentary on the Physics]\" not in source.",
+      "sec": 587.8,
+      "hash": "bf984d80a9ea912d",
+      "pg": "86",
+      "at": "2026-12-18T02:35:43Z"
+    },
+    "d1i": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 662.7,
+      "hash": "1d08723d860e0809",
+      "pg": "86",
+      "at": "2026-12-18T02:46:47Z"
+    },
+    "d1fn70": {
+      "verdict": "FLAG",
+      "reason": "Adds \"[Commentary on the Physics]\" not in source.",
+      "by": "model",
+      "reply": "FLAG: Adds \"[Commentary on the Physics]\" not in source.",
+      "sec": 571.9,
+      "hash": "82518caedfad9544",
+      "pg": "86",
+      "at": "2026-12-18T02:56:19Z"
+    },
+    "d1j": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 435.7,
+      "hash": "e3e14ba53ba382a6",
+      "pg": "87",
+      "at": "2026-12-18T03:03:35Z"
+    },
+    "d1fn71": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 508.4,
+      "hash": "bb8f9b76b8e759c8",
+      "pg": "87",
+      "at": "2026-12-18T03:12:06Z"
+    },
+    "d2h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "6ca27b8b8a01e67b",
+      "pg": "87",
+      "at": "2026-12-18T03:12:06Z"
+    },
+    "d2a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 473.6,
+      "hash": "c8ebebf828bb16e1",
+      "pg": "87",
+      "at": "2026-12-18T03:20:00Z"
+    },
+    "d2fn72": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "1e04b37331b46afd",
+      "pg": "87",
+      "at": "2026-12-18T03:20:01Z"
+    },
+    "d2fn73": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "984e45eb44e5afb1",
+      "pg": "87",
+      "at": "2026-12-18T03:20:01Z"
+    },
+    "d3a": {
+      "verdict": "FLAG",
+      "reason": "Adds \"and\" to \"Commentary\"",
+      "by": "model",
+      "reply": "FLAG: Adds \"and\" to \"Commentary\"",
+      "sec": 488.1,
+      "hash": "fa27e53fc1699cc4",
+      "pg": "88",
+      "at": "2026-12-18T03:28:09Z"
+    },
+    "d3b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 604.1,
+      "hash": "b0ae464ea43b4094",
+      "pg": "88",
+      "at": "2026-12-18T03:38:13Z"
+    },
+    "d6a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 473.9,
+      "hash": "ae2a7f4670832e0d",
+      "pg": "88",
+      "at": "2026-12-18T03:46:08Z"
+    },
+    "d6b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 298.5,
+      "hash": "1a38d3b413b50094",
+      "pg": "89",
+      "at": "2026-12-18T03:51:06Z"
+    },
+    "d6fn74": {
+      "verdict": "FLAG",
+      "reason": "Adds English glosses not in original.",
+      "by": "model",
+      "reply": "FLAG: Adds English glosses not in original.",
+      "sec": 650.1,
+      "hash": "6308124b02ae67c4",
+      "pg": "89",
+      "at": "2026-12-18T04:01:57Z"
+    },
+    "d7h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "3712c1c43e4921cb",
+      "pg": "89",
+      "at": "2026-12-18T04:01:58Z"
+    },
+    "d7a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 424.5,
+      "hash": "9155cbce9ad3cdbb",
+      "pg": "89",
+      "at": "2026-12-18T04:09:02Z"
+    },
+    "d7fn75": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "cb121f4899ed1255",
+      "pg": "89",
+      "at": "2026-12-18T04:09:02Z"
+    },
+    "d7fn76": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "318305582cdf3c09",
+      "pg": "89",
+      "at": "2026-12-18T04:09:02Z"
+    },
+    "d7b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 396.7,
+      "hash": "b74c3ab96ab329ac",
+      "pg": "89",
+      "at": "2026-12-18T04:15:39Z"
+    },
+    "d7c": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 474.6,
+      "hash": "321fcd29939067c8",
+      "pg": "89",
+      "at": "2026-12-18T04:23:34Z"
+    },
+    "d7fn77": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "d328ecbcf2ffa05f",
+      "pg": "89",
+      "at": "2026-12-18T04:23:35Z"
+    },
+    "d8a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 341.8,
+      "hash": "ad1fe6bbb6e82c80",
+      "pg": "90",
+      "at": "2026-12-18T04:29:16Z"
+    },
+    "d8b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 487.3,
+      "hash": "e17e59da579df052",
+      "pg": "90",
+      "at": "2026-12-18T04:37:24Z"
+    },
+    "d8fn78": {
+      "verdict": "FLAG",
+      "reason": "Adds \"[Commentary on the Physics]\" not in source",
+      "by": "model",
+      "reply": "FLAG: Adds \"[Commentary on the Physics]\" not in source",
+      "sec": 619.6,
+      "hash": "ff87ab2be1ca928f",
+      "pg": "90",
+      "at": "2026-12-18T04:47:44Z"
+    },
+    "d9h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "71d4daf2f44a3347",
+      "pg": "90",
+      "at": "2026-12-18T04:47:45Z"
+    },
+    "d9a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 497.3,
+      "hash": "ad87c2aae0a4ed26",
+      "pg": "90",
+      "at": "2026-12-18T04:56:02Z"
+    },
+    "d9fn79": {
+      "verdict": "FLAG",
+      "reason": "Adds \"[On the Heavens and the Earth]\" not in original.",
+      "by": "model",
+      "reply": "FLAG: Adds \"[On the Heavens and the Earth]\" not in original.",
+      "sec": 507.3,
+      "hash": "d72a41c8301185d4",
+      "pg": "90",
+      "at": "2026-12-18T05:04:30Z"
+    },
+    "d9fn80": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 411.5,
+      "hash": "bbaddecfcf67af36",
+      "pg": "90",
+      "at": "2026-12-18T05:11:22Z"
+    },
+    "d9b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 419.3,
+      "hash": "0410bebf73acbf13",
+      "pg": "91",
+      "at": "2026-12-18T05:18:21Z"
+    },
+    "d9fn81": {
+      "verdict": "FLAG",
+      "reason": "Adds \"[Commentary on the Physics]\" not in original.",
+      "by": "model",
+      "reply": "FLAG: Adds \"[Commentary on the Physics]\" not in original.",
+      "sec": 516.7,
+      "hash": "4e089afe4ea24f57",
+      "pg": "91",
+      "at": "2026-12-18T05:26:59Z"
+    },
+    "d9c": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 406.2,
+      "hash": "d387ae7c8217894f",
+      "pg": "91",
+      "at": "2026-12-18T05:33:45Z"
+    },
+    "d9fn82": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "dc5e0ae8cd123d68",
+      "pg": "91",
+      "at": "2026-12-18T05:33:46Z"
+    },
+    "d9d": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 422.2,
+      "hash": "7847fa475f1c4731",
+      "pg": "91",
+      "at": "2026-12-18T05:40:48Z"
+    },
+    "d9fn83": {
+      "verdict": "FLAG",
+      "reason": "Adds translation of title not in original",
+      "by": "model",
+      "reply": "FLAG: Adds translation of title not in original",
+      "sec": 505.2,
+      "hash": "e9f8b3326dfbd986",
+      "pg": "91",
+      "at": "2026-12-18T05:49:13Z"
+    },
+    "d9e": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 394.8,
+      "hash": "9efd3cc4405843f0",
+      "pg": "91",
+      "at": "2026-12-18T05:55:49Z"
+    },
+    "d9fn84": {
+      "verdict": "FLAG",
+      "reason": "Adds English title not in original.",
+      "by": "model",
+      "reply": "FLAG: Adds English title not in original.",
+      "sec": 499.9,
+      "hash": "0e86f17a226524db",
+      "pg": "91",
+      "at": "2026-12-18T06:04:09Z"
+    },
+    "d10h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "72eceb296e3c205a",
+      "pg": "91",
+      "at": "2026-12-18T06:04:10Z"
+    },
+    "d10a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 548.8,
+      "hash": "8d3a7fd5400d8071",
+      "pg": "91",
+      "at": "2026-12-18T06:13:18Z"
+    },
+    "d10fn85": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 495.9,
+      "hash": "c887332031aaf176",
+      "pg": "92",
+      "at": "2026-12-18T06:21:35Z"
+    },
+    "d11": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "853a73a115b68a52",
+      "pg": "92",
+      "at": "2026-12-18T06:21:35Z"
+    },
+    "d12a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 464.1,
+      "hash": "404fae73012a0e61",
+      "pg": "92",
+      "at": "2026-12-18T06:29:19Z"
+    },
+    "d12fn86": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 406.9,
+      "hash": "b618661a34bf8e94",
+      "pg": "92",
+      "at": "2026-12-18T06:36:06Z"
+    },
+    "d12fn87": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "574714a5f5fc83c0",
+      "pg": "92",
+      "at": "2026-12-18T06:36:07Z"
+    },
+    "d12b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 505.6,
+      "hash": "d00919c6e6398945",
+      "pg": "92",
+      "at": "2026-12-18T06:44:33Z"
+    },
+    "d12fn88": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "a12a72a462aafd18",
+      "pg": "93",
+      "at": "2026-12-18T06:44:33Z"
+    },
+    "d12fn89": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "8962cdc7dd987517",
+      "pg": "93",
+      "at": "2026-12-18T06:44:33Z"
+    },
+    "d12c": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 433.3,
+      "hash": "9fcacab51b11211d",
+      "pg": "93",
+      "at": "2026-12-18T06:51:46Z"
+    },
+    "d12fn90": {
+      "verdict": "FLAG",
+      "reason": "Adds \"[Quodlibetal Questions]\" not in original.",
+      "by": "model",
+      "reply": "FLAG: Adds \"[Quodlibetal Questions]\" not in original.",
+      "sec": 579.5,
+      "hash": "06564e3745e09573",
+      "pg": "93",
+      "at": "2026-12-18T07:01:27Z"
+    },
+    "d15": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "853a73a115b68a52",
+      "pg": "93",
+      "at": "2026-12-18T07:01:27Z"
+    },
+    "d16a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 469.3,
+      "hash": "9ae5d4c103d502ec",
+      "pg": "93",
+      "at": "2026-12-18T07:09:16Z"
+    },
+    "d16fn91": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 396.0,
+      "hash": "2613804ce261e71d",
+      "pg": "93",
+      "at": "2026-12-18T07:15:53Z"
+    },
+    "d16fn92": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 561.2,
+      "hash": "73006e4551873ac0",
+      "pg": "94",
+      "at": "2026-12-18T07:25:14Z"
+    },
+    "d16b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 384.3,
+      "hash": "9230b142240f934e",
+      "pg": "94",
+      "at": "2026-12-18T07:31:39Z"
+    },
+    "d16c": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 308.9,
+      "hash": "d1fc1c2ad7729d28",
+      "pg": "94",
+      "at": "2026-12-18T07:36:48Z"
+    },
+    "d16d": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 368.5,
+      "hash": "fd99ce684c4da5eb",
+      "pg": "94",
+      "at": "2026-12-18T07:42:57Z"
+    },
+    "d16fn93": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 468.5,
+      "hash": "cedfae21d3bb7a46",
+      "pg": "94",
+      "at": "2026-12-18T07:50:46Z"
+    },
+    "d17h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "d7ebd29f591c67a6",
+      "pg": "94",
+      "at": "2026-12-18T07:50:47Z"
+    },
+    "d17a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 423.4,
+      "hash": "b795a060e0f814b8",
+      "pg": "94",
+      "at": "2026-12-18T07:57:50Z"
+    },
+    "d17fn94": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 450.8,
+      "hash": "a59b486529a74366",
+      "pg": "94",
+      "at": "2026-12-18T08:05:21Z"
+    },
+    "d17b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 417.6,
+      "hash": "fcc6522deabe1be1",
+      "pg": "95",
+      "at": "2026-12-18T08:12:19Z"
+    },
+    "d17c": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 426.1,
+      "hash": "96e5aea9b192503a",
+      "pg": "95",
+      "at": "2026-12-18T08:19:26Z"
+    },
+    "d17fn95": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 402.8,
+      "hash": "75040b20b00ce390",
+      "pg": "95",
+      "at": "2026-12-18T08:26:09Z"
+    },
+    "d17fn96": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 413.9,
+      "hash": "139630b4edd5d76e",
+      "pg": "95",
+      "at": "2026-12-18T08:33:03Z"
+    },
+    "d17fn97": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 508.2,
+      "hash": "fe88196217128683",
+      "pg": "95",
+      "at": "2026-12-18T08:41:32Z"
+    },
+    "d18a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 491.2,
+      "hash": "8522c358122e6ac4",
+      "pg": "95",
+      "at": "2026-12-18T08:49:43Z"
+    },
+    "d18b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 335.5,
+      "hash": "80c6b24cef85b98c",
+      "pg": "95",
+      "at": "2026-12-18T08:55:20Z"
+    },
+    "d18fn98": {
+      "verdict": "FLAG",
+      "reason": "Adds \"[Commentary on the Physics]\" not in original.",
+      "by": "model",
+      "reply": "FLAG: Adds \"[Commentary on the Physics]\" not in original.",
+      "sec": 542.9,
+      "hash": "58f8833973086c7e",
+      "pg": "96",
+      "at": "2026-12-18T09:04:23Z"
+    },
+    "d18c": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 409.0,
+      "hash": "20365bf6e98eeb0f",
+      "pg": "96",
+      "at": "2026-12-18T09:11:12Z"
+    },
+    "d18fn99": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "a07396800ef67da6",
+      "pg": "96",
+      "at": "2026-12-18T09:11:12Z"
+    },
+    "d19h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "e6a98b491663b4e5",
+      "pg": "96",
+      "at": "2026-12-18T09:11:12Z"
+    },
+    "d19a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 398.1,
+      "hash": "c01137ac10bb76c7",
+      "pg": "96",
+      "at": "2026-12-18T09:17:51Z"
+    },
+    "d19fn100": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "5e1ef957f1154f8e",
+      "pg": "96",
+      "at": "2026-12-18T09:17:51Z"
+    },
+    "d19b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 712.8,
+      "hash": "5c375dace819e8b3",
+      "pg": "96",
+      "at": "2026-12-18T09:29:44Z"
+    },
+    "d19fn101": {
+      "verdict": "FLAG",
+      "reason": "Adds \"[Commentary on the Physics]\" not in original.",
+      "by": "model",
+      "reply": "FLAG: Adds \"[Commentary on the Physics]\" not in original.",
+      "sec": 504.6,
+      "hash": "903e9f0388509792",
+      "pg": "96",
+      "at": "2026-12-18T09:38:09Z"
+    },
+    "d19fn102": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "c80fc9174b0ca78d",
+      "pg": "96",
+      "at": "2026-12-18T09:38:10Z"
+    },
+    "d19fn103": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 400.1,
+      "hash": "e8e0e38d4d896659",
+      "pg": "97",
+      "at": "2026-12-18T09:44:50Z"
+    },
+    "d19fn104": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 411.2,
+      "hash": "8d7bb6545f67e1ef",
+      "pg": "97",
+      "at": "2026-12-18T09:51:42Z"
+    },
+    "d23a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 525.7,
+      "hash": "345b2a25145e4f4d",
+      "pg": "97",
+      "at": "2026-12-18T10:00:27Z"
+    },
+    "d23fn105": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 464.2,
+      "hash": "3c5a3c46f1342441",
+      "pg": "97",
+      "at": "2026-12-18T10:08:12Z"
+    },
+    "d23fn106": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 418.8,
+      "hash": "1498099e10b033a9",
+      "pg": "98",
+      "at": "2026-12-18T10:15:11Z"
+    },
+    "d23fn107": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "b0341d41bcd1b2d9",
+      "pg": "98",
+      "at": "2026-12-18T10:15:12Z"
+    },
+    "d23fn108": {
+      "verdict": "FLAG",
+      "reason": "Drops footnote number [n] from original text.",
+      "by": "model",
+      "reply": "FLAG: Drops footnote number [n] from original text.",
+      "sec": 590.3,
+      "hash": "02dd9a9341049732",
+      "pg": "98",
+      "at": "2026-12-18T10:25:02Z"
+    },
+    "d25a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 490.2,
+      "hash": "f0f97fa164c29023",
+      "pg": "98",
+      "at": "2026-12-18T10:33:12Z"
+    },
+    "d25fn109": {
+      "verdict": "FLAG",
+      "reason": "Adds \"[Commentary on the Physics]\" not in source.",
+      "by": "model",
+      "reply": "FLAG: Adds \"[Commentary on the Physics]\" not in source.",
+      "sec": 569.0,
+      "hash": "5873224025dd03bd",
+      "pg": "99",
+      "at": "2026-12-18T10:42:42Z"
+    },
+    "d26a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 514.4,
+      "hash": "93b2cc8d5866f598",
+      "pg": "99",
+      "at": "2026-12-18T10:51:17Z"
+    },
+    "d26fn110": {
+      "verdict": "FLAG",
+      "reason": "Adds translation of book title not in original.",
+      "by": "model",
+      "reply": "FLAG: Adds translation of book title not in original.",
+      "sec": 517.7,
+      "hash": "9a43fa03ea457429",
+      "pg": "99",
+      "at": "2026-12-18T10:59:55Z"
+    },
+    "d27h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "baa10451319c6dd2",
+      "pg": "99",
+      "at": "2026-12-18T10:59:55Z"
+    },
+    "d27a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 655.8,
+      "hash": "b832c32eb3a3c5da",
+      "pg": "99",
+      "at": "2026-12-18T11:10:51Z"
+    },
+    "d27fn111": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 431.7,
+      "hash": "599ace98a9e80745",
+      "pg": "100",
+      "at": "2026-12-18T11:18:03Z"
+    },
+    "d27fn112": {
+      "verdict": "FLAG",
+      "reason": "Adds English titles not in original.",
+      "by": "model",
+      "reply": "FLAG: Adds English titles not in original.",
+      "sec": 600.2,
+      "hash": "841ce78b9248bab4",
+      "pg": "100",
+      "at": "2026-12-18T11:28:04Z"
+    },
+    "d29a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 400.1,
+      "hash": "2d5fb567e8628491",
+      "pg": "100",
+      "at": "2026-12-18T11:34:44Z"
+    },
+    "d29fn113": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 416.2,
+      "hash": "7e7caa27a61bce03",
+      "pg": "100",
+      "at": "2026-12-18T11:41:41Z"
+    },
+    "d29b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 484.2,
+      "hash": "edc50baeea39d3a2",
+      "pg": "101",
+      "at": "2026-12-18T11:49:46Z"
+    },
+    "d29fn114": {
+      "verdict": "FLAG",
+      "reason": "Drops footnote number [n] from original.",
+      "by": "model",
+      "reply": "FLAG: Drops footnote number [n] from original.",
+      "sec": 531.4,
+      "hash": "8df715cd08d07dfc",
+      "pg": "101",
+      "at": "2026-12-18T11:58:37Z"
+    },
+    "d30a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 654.4,
+      "hash": "bb0e1b24b73e363b",
+      "pg": "101",
+      "at": "2026-12-18T12:09:32Z"
+    },
+    "d30fn115": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 481.5,
+      "hash": "f6ba044274c8d1cb",
+      "pg": "102",
+      "at": "2026-12-18T12:17:35Z"
+    },
+    "d30fn116": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "7d4e86d2e01a7f7e",
+      "pg": "102",
+      "at": "2026-12-18T12:17:35Z"
+    },
+    "d31h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "38c79596efbff901",
+      "pg": "102",
+      "at": "2026-12-18T12:17:35Z"
+    },
+    "d31a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 530.3,
+      "hash": "1ecdc7310e6d0c86",
+      "pg": "102",
+      "at": "2026-12-18T12:26:25Z"
+    },
+    "d31fn117": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 406.2,
+      "hash": "bc3fd023a5362a2e",
+      "pg": "102",
+      "at": "2026-12-18T12:33:12Z"
+    },
+    "d31fn118": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "99a4ce103976bc52",
+      "pg": "102",
+      "at": "2026-12-18T12:33:12Z"
+    },
+    "d32a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 403.5,
+      "hash": "da0b86b2c76100df",
+      "pg": "102",
+      "at": "2026-12-18T12:39:56Z"
+    },
+    "d32b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 452.9,
+      "hash": "215f2814ceed1e44",
+      "pg": "103",
+      "at": "2026-12-18T12:47:29Z"
+    },
+    "d32fn119": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "104b00fbfa128b3f",
+      "pg": "103",
+      "at": "2026-12-18T12:47:29Z"
+    },
+    "d32c": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 396.5,
+      "hash": "8b0c5560621e885a",
+      "pg": "103",
+      "at": "2026-12-18T12:54:06Z"
+    },
+    "d32d": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 357.2,
+      "hash": "fea792cb8396b647",
+      "pg": "103",
+      "at": "2026-12-18T13:00:04Z"
+    },
+    "d32fn120": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 413.2,
+      "hash": "2b99de11ebeb2521",
+      "pg": "103",
+      "at": "2026-12-18T13:06:57Z"
+    },
+    "d33a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 454.1,
+      "hash": "452b9ca8d78c4bff",
+      "pg": "103",
+      "at": "2026-12-18T13:14:32Z"
+    },
+    "d33fn121": {
+      "verdict": "FLAG",
+      "reason": "Adds \"[Summa Contra Gentiles]\" not in original.",
+      "by": "model",
+      "reply": "FLAG: Adds \"[Summa Contra Gentiles]\" not in original.",
+      "sec": 528.8,
+      "hash": "8051655847d11213",
+      "pg": "103",
+      "at": "2026-12-18T13:23:21Z"
+    },
+    "d33fn122": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "9dd6b2207b3040ce",
+      "pg": "103",
+      "at": "2026-12-18T13:23:22Z"
+    },
+    "d33b": {
+      "verdict": "FLAG",
+      "reason": "Adds clause \"having no need of creatures\" not in original.",
+      "by": "model",
+      "reply": "FLAG: Adds clause \"having no need of creatures\" not in original.",
+      "sec": 427.4,
+      "hash": "d1eaddf521c57aef",
+      "pg": "104",
+      "at": "2026-12-18T13:30:29Z"
+    },
+    "d33fn123": {
+      "verdict": "FLAG",
+      "reason": "Footnote number [n] dropped.",
+      "by": "model",
+      "reply": "FLAG: Footnote number [n] dropped.",
+      "sec": 471.2,
+      "hash": "5b4dc97f5e76bda4",
+      "pg": "104",
+      "at": "2026-12-18T13:38:21Z"
+    },
+    "d33c": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 539.6,
+      "hash": "4b0a57d67a6f0977",
+      "pg": "104",
+      "at": "2026-12-18T13:47:21Z"
+    },
+    "d33fn124": {
+      "verdict": "FLAG",
+      "reason": "Adds bracketed expansion of Quodl.",
+      "by": "model",
+      "reply": "FLAG: Adds bracketed expansion of Quodl.",
+      "sec": 488.1,
+      "hash": "3ba7393c07ab54c7",
+      "pg": "104",
+      "at": "2026-12-18T13:55:29Z"
+    },
+    "d33fn125": {
+      "verdict": "FLAG",
+      "reason": "Drops footnote number [am]",
+      "by": "model",
+      "reply": "FLAG: Drops footnote number [am]",
+      "sec": 466.6,
+      "hash": "2a6bf956bf76556f",
+      "pg": "104",
+      "at": "2026-12-18T14:03:17Z"
+    },
+    "d33fn126": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "9d4bbcbde003cd5c",
+      "pg": "104",
+      "at": "2026-12-18T14:03:17Z"
+    },
+    "d33d": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 668.0,
+      "hash": "d6b976a8e9c4329d",
+      "pg": "104",
+      "at": "2026-12-18T14:14:25Z"
+    },
+    "d33fn127": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 439.8,
+      "hash": "ea9677291b5163b3",
+      "pg": "104",
+      "at": "2026-12-18T14:21:45Z"
+    },
+    "d33fn128": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 461.6,
+      "hash": "aee0887e076e6407",
+      "pg": "105",
+      "at": "2026-12-18T14:29:27Z"
+    },
+    "d33fn129": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "2ab297da8e236a1b",
+      "pg": "105",
+      "at": "2026-12-18T14:29:28Z"
+    },
+    "d33e": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 567.1,
+      "hash": "d5f11411438569b4",
+      "pg": "105",
+      "at": "2026-12-18T14:38:55Z"
+    },
+    "d33fn130": {
+      "verdict": "FLAG",
+      "reason": "Adds English translation of footnote citation.",
+      "by": "model",
+      "reply": "FLAG: Adds English translation of footnote citation.",
+      "sec": 548.8,
+      "hash": "030c7a21d728f54d",
+      "pg": "106",
+      "at": "2026-12-18T14:48:04Z"
+    },
+    "d34h": {
+      "verdict": "OK",
+      "reason": "code checks (no model needed)",
+      "by": "code",
+      "reply": "",
+      "sec": 0.0,
+      "hash": "3a8fabe8ed75c8f8",
+      "pg": "106",
+      "at": "2026-12-18T14:48:04Z"
+    },
+    "d34a": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 562.7,
+      "hash": "3a3acf4531860b26",
+      "pg": "106",
+      "at": "2026-12-18T14:57:27Z"
+    },
+    "d34fn131": {
+      "verdict": "FLAG",
+      "reason": "Adds bracketed text \"[Quodlibetal Questions]\" not in original.",
+      "by": "model",
+      "reply": "FLAG: Adds bracketed text \"[Quodlibetal Questions]\" not in original.",
+      "sec": 774.7,
+      "hash": "318c38d46ef303ea",
+      "pg": "106",
+      "at": "2026-12-18T15:57:28Z"
+    },
+    "d34b": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 457.4,
+      "hash": "5dbf4d3f7753c6d9",
+      "pg": "107",
+      "at": "2026-12-18T16:05:06Z"
+    },
+    "d34c": {
+      "verdict": "OK",
+      "reason": "",
+      "by": "model",
+      "reply": "OK",
+      "sec": 417.5,
+      "hash": "8f97505bd7361400",
+      "pg": "107",
+      "at": "2026-12-18T16:12:04Z"
+    }
+  },
+  "updated_at": "2026-12-18T16:12:04Z"
+}
