@@ -1,0 +1,28 @@
+{
+ "key": "INTRO:55",
+ "pg": "xxix",
+ "status": "applied",
+ "verdict": "keep",
+ "es": "40«Qua in re et illud monere juvat nonnisi per summam injuriam eidem philosophiae (scholasticae) vitio verti, quod naturalium scientiarum profectui et incremento adversetur. Cum enim Scholastici, sanctorum Patrum sententiam secuti, in anthropologia passim tradiderint, humanam intelligentiam nonnisi ex rebus sensibilibus ad noscendas res corpore materiaque carentes evehi, sponte sua intellexerunt nihil philosopho esse utilius quam naturae arcana diligenter investigare et in rerum physicarum studio diu multumque versari. Quod et facto suo confirmarunt; nam S. Thomas, B. Albertus Magnus, aliique Scholasticorum principes, non ita se contemplationi philosophiae dediderunt ut non multum operae in cognitione rerum naturalium collocarint; imo non pauca sunt in ejusmodi rebus ab eis dicta et tradita, quae hodierni scientiarum physicarum doctores palam aperteque testantur, inter certas ratasque recentioris physicae conclusiones, et philosophica Scholae principia, nullam veri nominis pugnam existere». León XIII, Aeterni Patris, 4 agosto 1879. 41 Les llamaron idealis mundi monstrum; pene inter Ens et non Ens amphibium, etc. Véase Bortolotti: Origine e primo inizio del calcolo degli immaginari, art. en Scientia, 1-VI-1923, ps. 385–394.",
+ "en_current": "40«Qua in re et illud monere juvat nonnisi per summam injuriam eidem philosophiae (scholasticae) vitio verti, quod naturalium scientiarum profectui et incremento adversetur. Cum enim Scholastici, sanctorum Patrum sententiam secuti, in anthropologia passim tradiderint, humanam intelligentiam nonnisi ex rebus sensibilibus ad noscendas res corpore materiaque carentes evehi, sponte sua intellexerunt nihil philosopho esse utilius quam naturae arcana diligenter investigare et in rerum physicarum studio diu multumque versari. Quod et facto suo confirmarunt; nam S. Thomas, B. Albertus Magnus, aliique Scholasticorum principes, non ita se contemplationi philosophiae dediderunt ut non multum operae in cognitione rerum naturalium collocarint; imo non pauca sunt in ejusmodi rebus ab eis dicta et tradita, quae hodierni scientiarum physicarum doctores palam aperteque testantur, inter certas ratasque recentioris physicae conclusiones, et philosophica Scholae principia, nullam veri nominis pugnam existere». Leo XIII, Aeterni Patris, 4 August 1879. 41 They were called idealis mundi monstrum; pene inter Ens et non Ens amphibium, etc. See Bortolotti: Origine e primo inizio del calcolo degli immaginari [Origin and First Beginnings of the Calculus of Imaginaries], article in Scientia, 1 June 1923, pp. 385–394.",
+ "en_current_hash": "43dddf877fb72611",
+ "en_proposed": "40«Qua in re et illud monere juvat nonnisi per summam injuriam eidem philosophiae (scholasticae) vitio verti, quod naturalium scientiarum profectui et incremento adversetur. Cum enim Scholastici, sanctorum Patrum sententiam secuti, in anthropologia passim tradiderint, humanam intelligentiam nonnisi ex rebus sensibilibus ad noscendas res corpore materiaque carentes evehi, sponte sua intellexerunt nihil philosopho esse utilius quam naturae arcana diligenter investigare et in rerum physicarum studio diu multumque versari. Quod et facto suo confirmarunt; nam S. Thomas, B. Albertus Magnus, aliique Scholasticorum principes, non ita se contemplationi philosophiae dediderunt ut non multum operae in cognitione rerum naturalium collocarint; imo non pauca sunt in ejusmodi rebus ab eis dicta et tradita, quae hodierni scientiarum physicarum doctores palam aperteque testantur, inter certas ratasque recentioris physicae conclusiones, et philosophica Scholae principia, nullam veri nominis pugnam existere». Leo XIII, Aeterni Patris, 4 August 1879. 41 They were called idealis mundi monstrum; pene inter Ens et non Ens amphibium, etc. See Bortolotti: Origine e primo inizio del calcolo degli immaginari [Origin and First Beginnings of the Calculus of Imaginaries], article in Scientia, 1 June 1923, pp. 385–394.",
+ "note": "False positive: both footnote numbers 40 and 41 are present in English.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:19Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:10Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:10Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

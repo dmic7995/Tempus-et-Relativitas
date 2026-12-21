@@ -1,0 +1,28 @@
+{
+ "key": "C3A6:30",
+ "pg": 213,
+ "status": "applied",
+ "verdict": "keep",
+ "es": "3 <i>Ether ou Relativité</i>, al principio.",
+ "en_current": "3 <i>Ether ou Relativité</i>, at the beginning.",
+ "en_current_hash": "8a99c446fb4e002d",
+ "en_proposed": "3 <i>Ether ou Relativité</i>, at the beginning.",
+ "note": "False positive: 'al principio' -> 'at the beginning' is exact.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:20Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:08Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:08Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

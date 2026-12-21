@@ -1,0 +1,28 @@
+{
+ "key": "C3A6:6",
+ "pg": 209,
+ "status": "applied",
+ "verdict": "keep",
+ "es": "<b>Exposición.</b> El movimiento local no es algo meramente relativo y mutuo, porque es cambio sucesivo de lugares, del <i>ubi</i> con relación a otros cuerpos; pero no es necesario que éstos cambien de lugar. Con cambiar el primero se inicia el movimiento. Si hay un observador en el sistema móvil y otro en el sistema fijo, no podrán decirse mutuamente: yo me muevo, tú estás quieto; porque en realidad, en absoluto <i>uno</i> se mueve y el <i>otro</i> está quieto <sup>1</sup>.",
+ "en_current": "<b>Exposition.</b> Local motion is not something merely relative and mutual, because it is the successive change of places, of the <i>ubi</i> in relation to other bodies; but it is not necessary that these change their place. With the first one changing, the motion begins. If there is an observer in the mobile system and another in the fixed system, they cannot say to each other: I am moving, you are at rest; because in reality, in the absolute sense, <i>one</i> moves and the <i>other</i> is at rest <sup>1</sup>.",
+ "en_current_hash": "ad93e9c6d03e9324",
+ "en_proposed": "<b>Exposition.</b> Local motion is not something merely relative and mutual, because it is the successive change of places, of the <i>ubi</i> in relation to other bodies; but it is not necessary that these change their place. With the first one changing, the motion begins. If there is an observer in the mobile system and another in the fixed system, they cannot say to each other: I am moving, you are at rest; because in reality, in the absolute sense, <i>one</i> moves and the <i>other</i> is at rest <sup>1</sup>.",
+ "note": "False positive: 'en absoluto' -> 'in the absolute sense' is faithful idiomatic English.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:19Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:08Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:08Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

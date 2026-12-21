@@ -1,0 +1,28 @@
+{
+ "key": "C3A6:45",
+ "pg": 215,
+ "status": "applied",
+ "verdict": "keep",
+ "es": "5 Angeli enim sunt quaedam pars Universi, non enim constituunt per se unum Universum sed tam ipsi quam creatura corporea in constitutionem unius Universi conveniunt…» Santo Tomás, <i>Sum. Theol.</i>, I, p., q. LXI, a. 3, c.",
+ "en_current": "5 \"Angeli enim sunt quaedam pars Universi, non enim constituunt per se unum Universum sed tam ipsi quam creatura corporea in constitutionem unius Universi conveniunt…\" St. Thomas, <i>Sum. Theol.</i>, I, q. LXI, a. 3, c.",
+ "en_current_hash": "38799a5c7cb9d536",
+ "en_proposed": "5 \"Angeli enim sunt quaedam pars Universi, non enim constituunt per se unum Universum sed tam ipsi quam creatura corporea in constitutionem unius Universi conveniunt…\" St. Thomas, <i>Sum. Theol.</i>, I, q. LXI, a. 3, c.",
+ "note": "False positive: footnote number 5 is present at the start of the English note.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:20Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:08Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:08Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

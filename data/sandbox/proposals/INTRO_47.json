@@ -1,0 +1,28 @@
+{
+ "key": "INTRO:47",
+ "pg": "xxvii",
+ "status": "applied",
+ "verdict": "keep",
+ "es": "35«Hoc enim dicit (Aristóteles) esse considerandum hominibus qui tentant facere quod aliquis de quibusdam difficilibus et occultis velit attente enuntiare, assignando causam eorum, et quod de omnibus velit inquirere et nihil praetermittere, forte videbitur esse signum vel multae stultitiae, ex qua provenit quod nescit discernere inter facilia et difficilia; aut est signum multae promptitudinis, idest magnae praesumptionis, ex qua contingit quod homo non cognoscit mensuram suae facultatis circa inquisitionem veritatis. Et quamvis quidam super hoc sunt increpandi, non tamen justum est quod omnes similiter reprehendantur, sed ad duo oportet attendere. Primo quidem ad causam quae movet hominem ad loquendum de talibus: utrum scilicet hoc faciat ex amore veritatis, an ad ostentationem sapientiae. Secundo oportet considerare quomodo se habeat aliquis in credendo ea quae asserit: utrum scilicet habeat de eis debilem certitudinem, secundum communem hominum modum, aut etiam firmius ea cognoscat, scilicet supra communem hominum modum. Quando igitur aliquis potest attingere ad hoc quod cognoscat necessarias causas certius quam secundum communem hominum modum, tunc oportet reddere gratias his qui tales necessitates inveniunt magis quam eos increpare». Lib. II, De Coelo et Mundo, lect. VI, n. 4 (E. L.)",
+ "en_current": "35«Hoc enim dicit (Aristóteles) esse considerandum hominibus qui tentant facere quod aliquis de quibusdam difficilibus et occultis velit attente enuntiare, assignando causam eorum, et quod de omnibus velit inquirere et nihil praetermittere, forte videbitur esse signum vel multae stultitiae, ex qua provenit quod nescit discernere inter facilia et difficilia; aut est signum multae promptitudinis, idest magnae praesumptionis, ex qua contingit quod homo non cognoscit mensuram suae facultatis circa inquisitionem veritatis. Et quamvis quidam super hoc sunt increpandi, non tamen justum est quod omnes similiter reprehendantur, sed ad duo oportet attendere. Primo quidem ad causam quae movet hominem ad loquendum de talibus: utrum scilicet hoc faciat ex amore veritatis, an ad ostentationem sapientiae. Secundo oportet considerare quomodo se habeat aliquis in credendo ea quae asserit: utrum scilicet habeat de eis debilem certitudinem, secundum communem hominum modum, aut etiam firmius ea cognoscat, scilicet supra communem hominum modum. Quando igitur aliquis potest attingere ad hoc quod cognoscat necessarias causas certius quam secundum communem hominum modum, tunc oportet reddere gratias his qui tales necessitates inveniunt magis quam eos increpare.» Bk. II, De Coelo et Mundo, lect. VI, n. 4 (Leonine ed.)",
+ "en_current_hash": "176a76546d3957bf",
+ "en_proposed": "35«Hoc enim dicit (Aristóteles) esse considerandum hominibus qui tentant facere quod aliquis de quibusdam difficilibus et occultis velit attente enuntiare, assignando causam eorum, et quod de omnibus velit inquirere et nihil praetermittere, forte videbitur esse signum vel multae stultitiae, ex qua provenit quod nescit discernere inter facilia et difficilia; aut est signum multae promptitudinis, idest magnae praesumptionis, ex qua contingit quod homo non cognoscit mensuram suae facultatis circa inquisitionem veritatis. Et quamvis quidam super hoc sunt increpandi, non tamen justum est quod omnes similiter reprehendantur, sed ad duo oportet attendere. Primo quidem ad causam quae movet hominem ad loquendum de talibus: utrum scilicet hoc faciat ex amore veritatis, an ad ostentationem sapientiae. Secundo oportet considerare quomodo se habeat aliquis in credendo ea quae asserit: utrum scilicet habeat de eis debilem certitudinem, secundum communem hominum modum, aut etiam firmius ea cognoscat, scilicet supra communem hominum modum. Quando igitur aliquis potest attingere ad hoc quod cognoscat necessarias causas certius quam secundum communem hominum modum, tunc oportet reddere gratias his qui tales necessitates inveniunt magis quam eos increpare.» Bk. II, De Coelo et Mundo, lect. VI, n. 4 (Leonine ed.)",
+ "note": "False positive: '(E. L.)' -> '(Leonine ed.)' is an accurate expansion of Edición Leonina.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:19Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:10Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:10Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

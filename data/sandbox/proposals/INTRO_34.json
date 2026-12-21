@@ -1,0 +1,28 @@
+{
+ "key": "INTRO:34",
+ "pg": "xix",
+ "status": "applied",
+ "verdict": "keep",
+ "es": "21 Véase el volumen Acta Primi Congressus Thomistici Internationalis. . . Romae, 1925. En el transcurso de nuestra obra nos referiremos a varios trabajos de este Congreso. 22 Véase Maritain: Saint Thomas, Apôtre des temps modernes, Conferencia publicada en Xenia Thomistica, Romae, MCMXXV, p. 85.",
+ "en_current": "21 See the volume Acta Primi Congressus Thomistici Internationalis... Rome, 1925. In the course of our work we shall refer to various papers of this Congress. 22 See Maritain: Saint Thomas, Apôtre des temps modernes, Lecture published in Xenia Thomistica, Romae, MCMXXV, p. 85.",
+ "en_current_hash": "ec5f5b8007875375",
+ "en_proposed": "21 See the volume Acta Primi Congressus Thomistici Internationalis... Rome, 1925. In the course of our work we shall refer to various papers of this Congress. 22 See Maritain: Saint Thomas, Apôtre des temps modernes, Lecture published in Xenia Thomistica, Romae, MCMXXV, p. 85.",
+ "note": "False positive: both footnote numbers 21 and 22 are present in English.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:18Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:10Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:10Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

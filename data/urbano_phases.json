@@ -1,7 +1,7 @@
 {
  "title": "Einstein y Santo Tomás (1926) and the Divus Thomas articles (1925–1927)",
  "subtitle": "Urbano edition: transcription, translation and recertification ledger",
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "weighting": "Weights are thousands of Spanish words handled by each phase (book words where a phase covers both the book and the identical Divus Thomas text); U3, U17, U18, U21 have fixed weights. % complete of a pending phase = share of its baseline open items now closed (tools/urbano_ledger.py).",
  "total_phases": 22,
  "completed_phases": 5,

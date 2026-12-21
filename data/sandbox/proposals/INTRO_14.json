@@ -1,0 +1,28 @@
+{
+ "key": "INTRO:14",
+ "pg": "xiii",
+ "status": "applied",
+ "verdict": "keep",
+ "es": "5 Véase Einstein: La Théorie de la Relativité restreinte et généralisée. (Trad. Rouvière). París, 1921.—Prem. partie, ch. V; ch. XIV; Deux. Partie, ch. XVIII, XXI, etc.",
+ "en_current": "5 See Einstein: La Théorie de la Relativité restreinte et généralisée [The Theory of Restricted and Generalized Relativity] (trans. Rouvière). Paris, 1921.—Part I, ch. V; ch. XIV; Part II, ch. XVIII, XXI, etc.",
+ "en_current_hash": "f1bde116d37b478d",
+ "en_proposed": "5 See Einstein: La Théorie de la Relativité restreinte et généralisée [The Theory of Restricted and Generalized Relativity] (trans. Rouvière). Paris, 1921.—Part I, ch. V; ch. XIV; Part II, ch. XVIII, XXI, etc.",
+ "note": "False positive: bracketed English title follows house bilingual style.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:18Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:08Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:08Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

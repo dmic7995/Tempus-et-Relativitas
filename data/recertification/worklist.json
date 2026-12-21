@@ -1,6 +1,6 @@
 {
  "generated_by": "tools/urbano_ledger.py",
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "how_to_use": "One phase per pull request. Fix the items listed for the phase in data/book_data.json (and data/divus_thomas.json where listed), re-run the tool, commit both files. Procedure: data/recertification/WORKPLAN.md.",
  "phases": [
   {

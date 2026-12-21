@@ -1,0 +1,28 @@
+{
+ "key": "C3A5:7",
+ "pg": 190,
+ "status": "applied",
+ "verdict": "change",
+ "es": "Como hay en el tiempo un antes y un después, los hay en el movimiento, y en cuanto que pueden numerarse, como dijimos, constituyen el número y la medida del movimiento, según la bien comentada definición del tiempo. Recordemos algo de lo que entonces dijimos. Si el movimiento tuviese un ser fijo independiente, individual como los seres de la naturaleza, una piedra, un caballo, etc., entonces podría decirse de una manera rotunda y absoluta que, sin existir el alma, habría esa medida del movimiento, que es el tiempo, como sin contar con mi alma para nada, tienen las piedras su medida y los caballos y todos los seres corpóreos. Pero no es así, sino muy al contrario; el movimiento no tiene existencia individual y fija, no es un ser fijo en las cosas de la naturaleza, ni aún en esas cosas hay nada del movimiento, salvo eso indivisible que corresponde al ahora, sino que la totalidad del movimiento, su ser íntegro y completo se toma de la consideración del alma, quien compara la disposición anterior del móvil con la que tiene después. . . Por eso llegó a decir el filósofo que, no existiendo el alma, el tiempo, y por lo tanto el movimiento, no existirían sino de un modo imperfectísimo. Dentro del alma, y por la consideración del alma, aparece el movimiento con su idea perfecta y acabada, deducida y contrastada con la impresión simultánea de la fase actual del cuerpo que se mueve con el ahora de la propia conciencia, donde tenemos el reloj de esfera luminosa para nuestro mundo interior181 .",
+ "en_current": "As there is in time a before and an after, so are there in movement, and insofar as they can be numbered, as we said, they constitute the number and the measure of movement, according to the well-commented definition of time. Let us recall something of what we then said. If movement had a fixed, independent being, individual like the beings of nature, a stone, a horse, etc., then it could be said in a categorical and absolute manner that, without the soul existing, there would be that measure of movement which is time, just as without counting on my soul for anything, stones have their measure and horses and all corporeal beings. But it is not so, but very much to the contrary; movement does not have individual and fixed existence, it is not a fixed being in the things of nature, nor even in those things is there anything of movement, save that indivisible which corresponds to the now, but rather the totality of movement, its integral and complete being is taken from the consideration of the soul, which compares the previous disposition of the mobile body with the one it has afterwards. . . For this reason the Philosopher came to say that, the soul not existing, time, and therefore movement, would not exist save in the most imperfect manner. Within the soul, and through the consideration of the soul, movement appears with its perfect and finished idea, deduced and contrasted with the simultaneous impression of the present phase of the body that moves together with the now of one’s own consciousness, where we have the clock with a luminous dial for our interior world.¹⁸¹",
+ "en_current_hash": "ff7f225f4acbc71c",
+ "en_proposed": "As there is in time a before and an after, so are there in movement, and insofar as they can be numbered, as we said, they constitute the number and the measure of movement, according to the well-commented definition of time. Let us recall something of what we then said. If movement had a fixed, independent being, individual like the beings of nature, a stone, a horse, etc., then it could be said in a categorical and absolute manner that, without the soul existing, there would be that measure of movement which is time, just as without counting on my soul for anything, stones have their measure and horses and all corporeal beings. But it is not so, but very much to the contrary; movement does not have individual and fixed existence, it is not a fixed being in the things of nature, nor even in those things is there anything of movement, save that indivisible which corresponds to the now, but rather the totality of movement, its integral and complete being is taken from the consideration of the soul, which compares the previous disposition of the mobile body with the one it has afterwards. . . For this reason the Philosopher came to say that, the soul not existing, time, and therefore movement, would not exist save in the most imperfect manner. Within the soul, and through the consideration of the soul, movement appears with its perfect and finished idea, deduced and contrasted with the simultaneous impression of the present phase of the body that moves together with the now of one’s own consciousness, where we have the clock with a luminous dial for our interior world.<sup>181</sup>",
+ "note": "Convert Unicode superscript footnote calls to HTML <sup> tags so code checks and reader match book style.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:17Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:07Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:07Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}
