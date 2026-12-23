@@ -36,6 +36,18 @@
    "reason": "ratio raised by the required [English translation] of two long French book titles (Duhem, Höffding) in notes 23–24; both notes are complete",
    "by": "gemini",
    "date": "2026-12-20"
+  },
+  {
+   "key": "C1A6|HIGH_WC_RATIO|122 Warrain: Critique de la théorie de la relati",
+   "reason": "note 122 is complete; the ratio comes from the required [English translation] of Warrain's French title (32 EN / 21 ES words), checked against the 1926 print p. 49",
+   "by": "claude",
+   "date": "2026-12-23"
+  },
+  {
+   "key": "C1A6|HIGH_WC_RATIO|125 Poppovich (N. M.), Die Lehre vom diskreten R",
+   "reason": "note 125 is complete; the ratio comes from the required [English translation] of Poppovich's German title (25 EN / 17 ES words), checked against the 1926 print p. 51",
+   "by": "claude",
+   "date": "2026-12-23"
   }
  ]
 }
