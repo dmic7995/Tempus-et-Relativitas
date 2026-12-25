@@ -54,7 +54,8 @@ This repo's skills are listed in `.agents/skills/manifest.yml`; agy and Gemini l
 
 **Shared skills named for this repo:** `chicago-ish`.
 
-**Order for website and drawing work:**
+**Order for every request except quick questions:**
+0. Resolve the 3-layer Matryoshka packet first (see `~/ai-skills-library/AGENTS.md`): `python3 ~/ai-skills-library/tools/resolve_chain.py --repo . --model gemini --task "<task>"`. It logs the route for the probe, so do it even when you expect no skill to fit. Skip it for quick questions. Say in one line which skill you use; if none fits, run `python3 ~/ai-skills-library/tools/route_log.py used <route id> none`. If the library isn't on this machine, say so and carry on.
 1. This repo's own skill comes first when its job matches, and the repo's `DESIGN.md` (if any) overrides every skill on palette, fonts and tone.
 2. For anything it doesn't cover, run `skill-router`, which picks one shared design or drawing skill (for example `impeccable`, `anatomy`, `seecode`) to work under the local skill.
 3. Finish page changes with `axe-accessibility`.
