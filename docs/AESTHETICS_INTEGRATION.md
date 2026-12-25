@@ -4,7 +4,7 @@ This branch (`feat/pre55-aesthetics-selector`) adds a self-contained, drop-in Ae
 
 ## What Was Added
 - `docs/aesthetics-selector.css` — Floating, collapsible 60-30-10 control bar plus scoped overrides mapped directly onto `docs/styles.css` semantic tokens (`--paper`, `--card`, `--ink`, `--soft`, `--red`, `--red-hover`, `--gold`, `--hair`, `--tint`, `--grey`, `--shadow`) and treatise selectors.
-- `docs/aesthetics-selector.js` — All **33 pre-1955 color schemas** (WCAG AA `>= 4.65:1` contrast verified on every light & dark scheme), **16 non-duplicate curated font pairings** (6 Modern Low-Strain + 10 Pre-1955 Historical Presses & Revivals), independent Heading/Body/UI overrides, and independent Size/Line-Height sliders.
+- `docs/aesthetics-selector.js` — All **33 pre-1955 color schemas** plus the **Cabinet of Instruments** palette (Cognac Noir `#1A120D`, Burnt Copper `#E08A52`, Amber Flame `#F2AE3D`, with a parchment light variant), WCAG AA `>= 4.65:1` contrast verified on every light & dark scheme, **16 non-duplicate curated font pairings** (6 Modern Low-Strain + 10 Pre-1955 Historical Presses & Revivals), independent Heading/Body/UI overrides, and independent Size/Line-Height sliders.
 
 ## Key Design & Compatibility Notes
 - **Independent Font, Size & Line Controls:** Heading, Body, UI, Size, and Line-Height each use their own `data-aes-*` attribute, so changing one font never alters the others, and Size/Line-Height work even when using the native treatise fonts. Manual combinations display **Custom Selection** in the pairing menu.

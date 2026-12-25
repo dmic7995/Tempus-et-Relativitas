@@ -13,6 +13,8 @@ Two coherent modes honor the repository's dual-mode aesthetic while keeping stro
 * **Mensura (Light Mode):** Warm parchment ground (`#F6F0E2`), recessed vellum/ivory surface (`#FFFDF8`), primary deep ink (`#1B1612`), secondary slate-umber ink (`#4B4239`), rubricated crimson accent (`#9B1C20`), and burnished gilt rule (`#A67C2E`), with tabular lining figures (`font-variant-numeric: tabular-nums lining-nums`) across metrics, tables, and instrument readouts.
 * **Nocturne (Dark Mode):** Marian night-sky ground (`#0B1528` with `#182D52` upper sanctuary vignette), sanctuary card surface (`#12213D`), crisp ivory ink (`#EEF4FC`), secondary mist ink (`#BDD0E8`), sky-azure accents (`#56A8DC`), and burnished gold borders/accents (`#DFB668`), paired with restrained semantic contrast accents (`#5FD394` emerald and `#F08277` coral).
 
+* **Cabinet of Instruments (selector palette, opt-in):** Cognac Noir ground (`#1A120D`, cards `#2D1F16`), Burnt Copper rubric (`#E08A52`) and Amber Flame accent (`#F2AE3D`), with ivory ink (`#F6ECDF`); the light variant keeps parchment (`#F5ECE1`) with copper `#9A4A1E` and amber `#8A5410`. Chosen in the Aesthetics Selector (*Natural-Philosophy Cabinet*), it suits the brass-and-leather register of the apparatus figures. It never changes `data-theme`; every text colour clears 4.65:1 on page, panel and card.
+
 ---
 
 ## 2. Surface Modes & Optical Budget
