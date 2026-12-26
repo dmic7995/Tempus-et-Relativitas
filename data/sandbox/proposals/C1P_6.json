@@ -1,0 +1,28 @@
+{
+ "key": "C1P:6",
+ "pg": "2",
+ "status": "applied",
+ "verdict": "keep",
+ "es": "No cerraremos este preámbulo sin registrar la buena impresión que produjo el estudio sobre el espacio cuando se publicó en Miscel·lania. El Dr. Carner, llamado con razón el príncipe de los literatos catalanes y hombre de vastísima cultura, rubricó su juicio con las siguientes palabras: «Homenatge escaientíssim i d'alt preu al Sant filòsof medieval és l'estudi <i>Einstein y Santo Tomás</i>, de Fr. Lluís Urbano, Director de la «Biblioteca de Tomistas Españoles», on son retretes amb una penetració i una força extraordinàries les semblances i harmonies entre la teoria einsteniana i els conceptes del Sant d'Aquino; si l'adjectiu no fos massa profà, diríem que es tracta de una tesi sensacional, servida, però, per una austera argumentació impecable»<sup>1</sup>.",
+ "en_current": "We shall not close this preamble without recording the good impression made by the study on space when it was published in the Miscel·lania. Dr. Carner, rightly called the prince of Catalan men of letters and a man of the vastest culture, set his seal on his judgement with the following words: «Homenatge escaientíssim i d'alt preu al Sant filòsof medieval és l'estudi <i>Einstein y Santo Tomás</i>, de Fr. Lluís Urbano, Director de la «Biblioteca de Tomistas Españoles», on son retretes amb una penetració i una força extraordinàries les semblances i harmonies entre la teoria einsteniana i els conceptes del Sant d'Aquino; si l'adjectiu no fos massa profà, diríem que es tracta de una tesi sensacional, servida, però, per una austera argumentació impecable»<sup>1</sup>. [A most fitting and precious homage to the holy medieval philosopher is the study <i>Einstein y Santo Tomás</i>, by Fr. Lluís Urbano, Director of the “Library of Spanish Thomists,” in which the resemblances and harmonies between Einsteinian theory and the concepts of the Saint of Aquino are set forth with extraordinary penetration and force; if the adjective were not too profane, we would say that it is a sensational thesis, served, however, by an austere and impeccable argumentation.]",
+ "en_current_hash": "c46724f7b331be2c",
+ "en_proposed": "We shall not close this preamble without recording the good impression made by the study on space when it was published in the Miscel·lania. Dr. Carner, rightly called the prince of Catalan men of letters and a man of the vastest culture, set his seal on his judgement with the following words: «Homenatge escaientíssim i d'alt preu al Sant filòsof medieval és l'estudi <i>Einstein y Santo Tomás</i>, de Fr. Lluís Urbano, Director de la «Biblioteca de Tomistas Españoles», on son retretes amb una penetració i una força extraordinàries les semblances i harmonies entre la teoria einsteniana i els conceptes del Sant d'Aquino; si l'adjectiu no fos massa profà, diríem que es tracta de una tesi sensacional, servida, però, per una austera argumentació impecable»<sup>1</sup>. [A most fitting and precious homage to the holy medieval philosopher is the study <i>Einstein y Santo Tomás</i>, by Fr. Lluís Urbano, Director of the “Library of Spanish Thomists,” in which the resemblances and harmonies between Einsteinian theory and the concepts of the Saint of Aquino are set forth with extraordinary penetration and force; if the adjective were not too profane, we would say that it is a sensational thesis, served, however, by an austere and impeccable argumentation.]",
+ "note": "False positive: bracketed text translates Dr. Carner's Catalan quotation faithfully while keeping Catalan verbatim.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:19Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:07Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:07Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

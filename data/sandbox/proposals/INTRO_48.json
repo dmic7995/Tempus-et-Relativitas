@@ -1,0 +1,28 @@
+{
+ "key": "INTRO:48",
+ "pg": "xxvi",
+ "status": "applied",
+ "verdict": "keep",
+ "es": "36«Rerum naturalium plurimas proprietates ignoramus; earumque proprietatum, quas sensu apprehendimus, rationem perfecte in pluribus invenire non possumus» (Santo Tomás: Summa contra Gentes, l. I, c. III, n. 3). «In quibusdam naturalibus corporibus quaedam naturales actiones apparent, quarum principia maxime apprehendi non possunt» (Santo Tomás, Opusc. XXXIV). 37 Bordoy-Torrents: Intorno alla restaurazione della Filosofia di S. Tommaso d'Aquino, publicado en Xenia Thomistica, Roma, 1925, vol. I, ps. 102–103.",
+ "en_current": "36«Rerum naturalium plurimas proprietates ignoramus; earumque proprietatum, quas sensu apprehendimus, rationem perfecte in pluribus invenire non possumus» (St. Thomas: Summa contra Gentes, bk. I, ch. III, n. 3). «In quibusdam naturalibus corporibus quaedam naturales actiones apparent, quarum principia maxime apprehendi non possunt» (St. Thomas, Opusc. XXXIV). 37 Bordoy-Torrents: Intorno alla restaurazione della Filosofia di S. Tommaso d'Aquino [On the Restoration of the Philosophy of St. Thomas Aquinas], published in Xenia Thomistica, Rome, 1925, vol. I, pp. 102–103.",
+ "en_current_hash": "a78d1213741fbac8",
+ "en_proposed": "36«Rerum naturalium plurimas proprietates ignoramus; earumque proprietatum, quas sensu apprehendimus, rationem perfecte in pluribus invenire non possumus» (St. Thomas: Summa contra Gentes, bk. I, ch. III, n. 3). «In quibusdam naturalibus corporibus quaedam naturales actiones apparent, quarum principia maxime apprehendi non possunt» (St. Thomas, Opusc. XXXIV). 37 Bordoy-Torrents: Intorno alla restaurazione della Filosofia di S. Tommaso d'Aquino [On the Restoration of the Philosophy of St. Thomas Aquinas], published in Xenia Thomistica, Rome, 1925, vol. I, pp. 102–103.",
+ "note": "False positive: 'ps.' -> 'pp.' is standard English pagination abbreviation.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:19Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:10Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:10Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

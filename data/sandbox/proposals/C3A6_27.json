@@ -1,0 +1,28 @@
+{
+ "key": "C3A6:27",
+ "pg": 212,
+ "status": "applied",
+ "verdict": "keep",
+ "es": "4 Général Chapel: <i>Ether, Electricité, Relativisme</i>. (Conferencia dada el 2 de marzo de 1922.) Paris, 1922.",
+ "en_current": "4 General Chapel, <i>Ether, Electricité, Relativisme</i>. (Lecture given on 2 March 1922.) Paris, 1922.",
+ "en_current_hash": "962e7e094aed8d15",
+ "en_proposed": "4 General Chapel, <i>Ether, Electricité, Relativisme</i>. (Lecture given on 2 March 1922.) Paris, 1922.",
+ "note": "False positive: footnote number 4 is present at the start of the English note.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:19Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:08Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:08Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

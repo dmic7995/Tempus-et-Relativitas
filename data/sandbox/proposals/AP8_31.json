@@ -1,0 +1,28 @@
+{
+ "key": "AP8:31",
+ "pg": 231,
+ "status": "applied",
+ "verdict": "keep",
+ "es": "(4) <i>Idem</i>, <i>Ibid.</i>, n. 7.",
+ "en_current": "(4) <i>Ibid.</i>, <i>ibid.</i>, no. 7.",
+ "en_current_hash": "602eae87f3c11287",
+ "en_proposed": "(4) <i>Ibid.</i>, <i>ibid.</i>, no. 7.",
+ "note": "False positive: 'n. 7' -> 'no. 7' is standard English citation abbreviation.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:20Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:06Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:06Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

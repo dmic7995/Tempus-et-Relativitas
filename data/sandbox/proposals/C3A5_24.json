@@ -1,0 +1,28 @@
+{
+ "key": "C3A5:24",
+ "pg": 193,
+ "status": "applied",
+ "verdict": "keep",
+ "es": "φανερὸν δὴ ὅτι τὸ [κατὰ τόπον] κινούμενον καὶ τὸ κινοῦν ἅμα, καὶ οὐδὲν αὐτῶν ἐστι μεταξύ. Aristóteles, Phys., lib. VII, cap. II, text. 10.",
+ "en_current": "φανερὸν δὴ ὅτι τὸ [κατὰ τόπον] κινούμενον καὶ τὸ κινοῦν ἅμα, καὶ οὐδὲν αὐτῶν ἐστι μεταξύ. Aristotle, Phys., bk. VII, ch. II, text. 10.",
+ "en_current_hash": "1a66885cf376b301",
+ "en_proposed": "φανερὸν δὴ ὅτι τὸ [κατὰ τόπον] κινούμενον καὶ τὸ κινοῦν ἅμα, καὶ οὐδὲν αὐτῶν ἐστι μεταξύ. Aristotle, Phys., bk. VII, ch. II, text. 10.",
+ "note": "False positive: 'lib.' -> 'bk.' and 'cap.' -> 'ch.' are standard English citation abbreviations.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:19Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:07Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:07Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

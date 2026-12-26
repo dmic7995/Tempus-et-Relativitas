@@ -1,0 +1,28 @@
+{
+ "key": "INTRO:25",
+ "pg": "xvi",
+ "status": "applied",
+ "verdict": "keep",
+ "es": "17 Para no citar más que la obra muy reciente de un ilustre profesor tomista, nombramos a Maritain, Trois Réformateurs: Luther, Descartes, Rousseau. París, 1926. Véase también el interesante artículo de Loria sobre Il periodo Galileiano nella Storia delle Scienze en «Scientia», 1-XII-1925, ps. 361 y siguientes. Véase también, aunque se lea con precaución, el cap. I del libro IV, titulado La Sécularisation des Sciences de la Nature et l’affranchissement d’Aristote de la obra de Luis Rougier, La Scolastique et le Thomisme, París, Gauthier-Villars, 1925",
+ "en_current": "17 Not to cite more than the very recent work of an illustrious Thomist professor, we name Maritain, Trois Réformateurs [Three Reformers]: Luther, Descartes, Rousseau. Paris, 1926. See also the interesting article by Loria on Il periodo Galileiano nella Storia delle Scienze in «Scientia», 1 December 1925, pp. 361 ff. See also, though it should be read with caution, ch. I of book IV, entitled La Sécularisation des Sciences de la Nature et l'affranchissement d'Aristote from the work of Louis Rougier, La Scolastique et le Thomisme [Scholasticism and Thomism], Paris, Gauthier-Villars, 1925.",
+ "en_current_hash": "afc6c687987a5aee",
+ "en_proposed": "17 Not to cite more than the very recent work of an illustrious Thomist professor, we name Maritain, Trois Réformateurs [Three Reformers]: Luther, Descartes, Rousseau. Paris, 1926. See also the interesting article by Loria on Il periodo Galileiano nella Storia delle Scienze in «Scientia», 1 December 1925, pp. 361 ff. See also, though it should be read with caution, ch. I of book IV, entitled La Sécularisation des Sciences de la Nature et l'affranchissement d'Aristote from the work of Louis Rougier, La Scolastique et le Thomisme [Scholasticism and Thomism], Paris, Gauthier-Villars, 1925.",
+ "note": "False positive: bracketed English titles follow house bilingual style.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:18Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:09Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:09Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}
