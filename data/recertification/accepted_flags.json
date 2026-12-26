@@ -36,6 +36,12 @@
    "reason": "ratio raised by the required [English translation] of two long French book titles (Duhem, Höffding) in notes 23–24; both notes are complete",
    "by": "gemini",
    "date": "2026-12-20"
+  },
+  {
+   "key": "C1P|HIGH_WC_RATIO|No cerraremos este preámbulo sin registrar la bu",
+   "reason": "EN preserves Dr. Carner's Catalan quotation verbatim and appends the full bracketed English translation (+80 words); both Spanish and English are complete",
+   "by": "gemini",
+   "date": "2026-12-20"
   }
  ]
 }
