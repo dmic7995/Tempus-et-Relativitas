@@ -1,0 +1,28 @@
+{
+ "key": "INTRO:11",
+ "pg": "xii",
+ "status": "applied",
+ "verdict": "keep",
+ "es": "4 Cf. Meyerson: La Déduction Relativiste, p. 78–79",
+ "en_current": "4 Cf. Meyerson: La Déduction Relativiste [The Relativistic Deduction], pp. 78–79",
+ "en_current_hash": "a38a01dd6545f787",
+ "en_proposed": "4 Cf. Meyerson: La Déduction Relativiste [The Relativistic Deduction], pp. 78–79",
+ "note": "False positive: bracketed English title [The Relativistic Deduction] follows house bilingual style.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:18Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:08Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:08Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

@@ -1,0 +1,28 @@
+{
+ "key": "C1P:10",
+ "pg": "3",
+ "status": "applied",
+ "verdict": "keep",
+ "es": "1 Miscel·lania Tomista. El seu contingut, Art. en La Veu de Catalunya, 30 mayo, 1925.",
+ "en_current": "1 Miscel·lania Tomista. El seu contingut [The Thomist Miscellany: Its Contents], article in La Veu de Catalunya, 30 May 1925.",
+ "en_current_hash": "5e80772ae7a79fa1",
+ "en_proposed": "1 Miscel·lania Tomista. El seu contingut [The Thomist Miscellany: Its Contents], article in La Veu de Catalunya, 30 May 1925.",
+ "note": "False positive: bracketed English title on Catalan source follows house bilingual style.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:19Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:07Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:07Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

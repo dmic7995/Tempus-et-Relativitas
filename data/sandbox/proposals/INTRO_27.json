@@ -1,0 +1,28 @@
+{
+ "key": "INTRO:27",
+ "pg": "xviii",
+ "status": "applied",
+ "verdict": "keep",
+ "es": "Brillante confirmación de esta ansiedad mundial se dió en la riente ciudad de Nápoles durante el Congreso celebrado en 1924 para conmemorar el VII Centenario de la fundación de la Universidad napolitana, y al propio tiempo los Centenarios de tres filósofos ilustres: Santo Tomás de Aquino, Manuel Kant y Maine de Biran: o sea la canonización del Doctor Angélico (1323), el nacimiento de Kant (1724) y la muerte de Maine de Biran (1824). Ya la coincidencia de tres filósofos tan divergentes en un mismo tríptico de admiración universal era bastante significativa. Más de quinientos filósofos venidos de todo el mundo, incluso indios y negros, aclamaron a Santo Tomás de Aquino, como aplaudieron después a Kant y se deleitaron ante las elucubraciones metafísicas del filósofo escocés. Cuando el 9 de mayo terminó el Congreso, viene a decir el gran tomista Gaston Rabeau, una impresión de experiencia apologética llenaba mi alma. Pensadores venidos de todas las naciones de la tierra habían traído cada uno su filosofía propia, sin comprender la de los otros, quizá sin interesarle nada la de los demás: doctrinas individuales, efímeras, incapaces de unir las inteligencias y de contribuir a la salvación de los valores, que tanto nos importan. Cantó Russell el Credo del desesperado ante las ruinas del alcázar de la Ciencia... Sólo un grupo de pensadores católicos unidos por una afirmación integral continuaban la tradición de un racionalismo sano... Parece como si al salir de Nápoles se preguntaban los filósofos anhelantes de orientación: Domine, ad quem ibimus?»",
+ "en_current": "A brilliant confirmation of this worldwide anxiety took place in the smiling city of Naples during the Congress held in 1924 to commemorate the seventh centenary of the foundation of the Neapolitan University, and at the same time the centenaries of three illustrious philosophers: St. Thomas Aquinas, Immanuel Kant, and Maine de Biran: that is, the canonization of the Angelic Doctor (1323), the birth of Kant (1724), and the death of Maine de Biran (1824). Already the coincidence of three such divergent philosophers in a single triptych of universal admiration was quite significant. More than five hundred philosophers from all over the world, including Indians and Africans, acclaimed St. Thomas Aquinas, as they later applauded Kant and delighted in the metaphysical elucubrations of the Scottish philosopher. When on the 9th of May the Congress ended, the great Thomist Gaston Rabeau tells us, an impression of apologetic experience filled my soul. Thinkers who had come from every nation on earth had each brought their own philosophy, without understanding that of the others, perhaps without any interest in that of anyone else: individual, ephemeral doctrines, incapable of uniting minds and of contributing to the salvation of the values that matter so much to us. Russell sang the Creed of the desperate before the ruins of the citadel of Science... Only a group of Catholic thinkers united by an integral affirmation continued the tradition of a sound rationalism... It seemed as if upon leaving Naples the philosophers, yearning for orientation, asked themselves: Domine, ad quem ibimus?»",
+ "en_current_hash": "fcb25eb3a9d8ea0e",
+ "en_proposed": "A brilliant confirmation of this worldwide anxiety took place in the smiling city of Naples during the Congress held in 1924 to commemorate the seventh centenary of the foundation of the Neapolitan University, and at the same time the centenaries of three illustrious philosophers: St. Thomas Aquinas, Immanuel Kant, and Maine de Biran: that is, the canonization of the Angelic Doctor (1323), the birth of Kant (1724), and the death of Maine de Biran (1824). Already the coincidence of three such divergent philosophers in a single triptych of universal admiration was quite significant. More than five hundred philosophers from all over the world, including Indians and Africans, acclaimed St. Thomas Aquinas, as they later applauded Kant and delighted in the metaphysical elucubrations of the Scottish philosopher. When on the 9th of May the Congress ended, the great Thomist Gaston Rabeau tells us, an impression of apologetic experience filled my soul. Thinkers who had come from every nation on earth had each brought their own philosophy, without understanding that of the others, perhaps without any interest in that of anyone else: individual, ephemeral doctrines, incapable of uniting minds and of contributing to the salvation of the values that matter so much to us. Russell sang the Creed of the desperate before the ruins of the citadel of Science... Only a group of Catholic thinkers united by an integral affirmation continued the tradition of a sound rationalism... It seemed as if upon leaving Naples the philosophers, yearning for orientation, asked themselves: Domine, ad quem ibimus?»",
+ "note": "False positive: 'el 9 de mayo' is accurately rendered 'the 9th of May' (digit regex missed '9th').",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:18Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:09Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:09Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

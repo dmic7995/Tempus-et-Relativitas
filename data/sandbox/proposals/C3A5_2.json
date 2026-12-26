@@ -1,0 +1,28 @@
+{
+ "key": "C3A5:2",
+ "pg": 189,
+ "status": "applied",
+ "verdict": "change",
+ "es": "A esta afirmación, que inmediatamente vamos a justificar, pudiera oponerse una sentencia del Angélico Doctor, quien dice que el «movimiento no es algo separado de las cosas, no tiene una naturaleza separada de las cosas, sino que cada forma, en cuanto está actualizándose, es un acto imperfecto, se está haciendo (est in fieri)», en lo cual consiste esencialmente el movimiento, según se definió arriba y según lo hacen todos los tratadistas amigos de Aristóteles178 . Pero precisamente en esas palabras se inicia la clave de la solución. Porque fuera de nosotros no existen más que las cosas, los cuerpos, los seres que se mueven; fuera de ellos no hay una forma separada que se llame movimiento. Esos cuerpos se van moviendo a través del tiempo y del espacio, tratándose de movimiento local. Sobre el móvil que ocupa el aquí, suena el ahora. Pasa el aquí, para estar allí ; aquel ahora se transformó en pasado, y el que era entonces después pasó a ser ahora. Análogamente sucede en las franjas del espacio, y en eso consiste el movimiento, haciéndose, in fieri. Si las cosas moviéndose conservaran lo que fueron y lo que serán, se vería allí reflejada la imagen real del movimiento. Pero cuando está aquí no está allí, y sólo racionalmente se diferencian porque sólo en la razón se guarda el allí, mientras se realiza en la naturaleza y se refleja en la conciencia y se archiva en la memoria el aquí ; como correspondientes cronológicos, se registran igualmente y se archivan el antes y el ahora179 .",
+ "en_current": "Against this affirmation, which we shall immediately proceed to justify, one might oppose a statement of the Angelic Doctor, who says that «movement is not something separate from things, it does not have a nature separate from things, but rather each form, insofar as it is being actualized, is an imperfect act, it is in the making (est in fieri)»,¹⁷⁸ in which movement essentially consists, as defined above and as all the commentators friendly to Aristotle maintain. But precisely in those words the key to the solution begins. Because outside of ourselves there exist nothing but things, bodies, beings that move; outside of them there is no separate form called movement. Those bodies go on moving through time and space, in the case of local movement. Upon the mobile body occupying the here, the now resounds. The here passes, to become there; that now was transformed into the past, and what was then the after became the now. Analogously it happens in the bands of space, and in that consists movement, becoming, in fieri. If things in their moving preserved what they were and what they shall be, one would see reflected there the real image of movement. But when it is here it is not there, and they are differentiated only rationally because only in reason is the there preserved, while in nature the here is realized and reflected in consciousness and archived in memory; as chronological correspondents, the before and the now are likewise registered and archived.¹⁷⁹",
+ "en_current_hash": "1faea467601f954c",
+ "en_proposed": "Against this affirmation, which we shall immediately proceed to justify, one might oppose a statement of the Angelic Doctor, who says that «movement is not something separate from things, it does not have a nature separate from things, but rather each form, insofar as it is being actualized, is an imperfect act, it is in the making (est in fieri)», in which movement essentially consists, as defined above and as all the commentators friendly to Aristotle maintain.<sup>178</sup> But precisely in those words the key to the solution begins. Because outside of ourselves there exist nothing but things, bodies, beings that move; outside of them there is no separate form called movement. Those bodies go on moving through time and space, in the case of local movement. Upon the mobile body occupying the here, the now resounds. The here passes, to become there; that now was transformed into the past, and what was then the after became the now. Analogously it happens in the bands of space, and in that consists movement, becoming, in fieri. If things in their moving preserved what they were and what they shall be, one would see reflected there the real image of movement. But when it is here it is not there, and they are differentiated only rationally because only in reason is the there preserved, while in nature the here is realized and reflected in consciousness and archived in memory; as chronological correspondents, the before and the now are likewise registered and archived.<sup>179</sup>",
+ "note": "Convert Unicode superscripts to <sup>178</sup>/<sup>179</sup> and place <sup>178</sup> at sentence end matching Spanish.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:17Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:07Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:07Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

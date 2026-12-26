@@ -1,0 +1,28 @@
+{
+ "key": "INTRO:42",
+ "pg": "xxiii",
+ "status": "applied",
+ "verdict": "keep",
+ "es": "28«Illorum tamen suppositiones quas adinvenerunt, non est necessarium esse veras. Licet enim, talibus suppositionibus factis, apparentia salvarentur, non tamen oportet dicere has suppositiones esse veras; quia forte secundum aliquem alium modum, nondum ab hominibus comprehensum, apparentia circa stellas salvarentur». Santo Tomás, Com. De Coelo, II, lect. 17, n. 2 (Edic. Leon.). 29«Dicendum quod ad aliquam rem dupliciter inducitur ratio. Uno modo ad probandum sufficienter aliquam radicem; sicut in scientia naturali inducitur ratio sufficiens ad probandum quod motus coeli semper sit uniformis velocitatis. Alio modo inducitur ratio non quae sufficienter probet radicem, sed quae radice jam posita ostendat congruere consequentes effectus. Sicut in astrologia ponitur ratio excentricorum et epicyclorum ex hoc quod, hac positione facta, possunt salvari apparentia sensibilia circa motus caelestes; non tamen ratio haec est sufficienter probans, quia etiam forte alia positione facta salvari possent.» (Santo Tomás, Sum. Theol., p. I, q. XXXII, a. 1, ad 2.m).",
+ "en_current": "28«Illorum tamen suppositiones quas adinvenerunt, non est necessarium esse veras. Licet enim, talibus suppositionibus factis, apparentia salvarentur, non tamen oportet dicere has suppositiones esse veras; quia forte secundum aliquem alium modum, nondum ab hominibus comprehensum, apparentia circa stellas salvarentur». St. Thomas, Com. De Coelo, II, lect. 17, n. 2 (Leon. ed.). 29«Dicendum quod ad aliquam rem dupliciter inducitur ratio. Uno modo ad probandum sufficienter aliquam radicem; sicut in scientia naturali inducitur ratio sufficiens ad probandum quod motus coeli semper sit uniformis velocitatis. Alio modo inducitur ratio non quae sufficienter probet radicem, sed quae radice jam posita ostendat congruere consequentes effectus. Sicut in astrologia ponitur ratio excentricorum et epicyclorum, ex hoc quod, hac positione facta, possunt salvari apparentia sensibilia circa motus caelestes; non tamen ratio haec est sufficienter probans, quia etiam forte alia positione facta possent salvari». St. Thomas, Summa Theologica, p. I, q. 32, a. 1, ad 2.",
+ "en_current_hash": "e195f98ba2b0820e",
+ "en_proposed": "28«Illorum tamen suppositiones quas adinvenerunt, non est necessarium esse veras. Licet enim, talibus suppositionibus factis, apparentia salvarentur, non tamen oportet dicere has suppositiones esse veras; quia forte secundum aliquem alium modum, nondum ab hominibus comprehensum, apparentia circa stellas salvarentur». St. Thomas, Com. De Coelo, II, lect. 17, n. 2 (Leon. ed.). 29«Dicendum quod ad aliquam rem dupliciter inducitur ratio. Uno modo ad probandum sufficienter aliquam radicem; sicut in scientia naturali inducitur ratio sufficiens ad probandum quod motus coeli semper sit uniformis velocitatis. Alio modo inducitur ratio non quae sufficienter probet radicem, sed quae radice jam posita ostendat congruere consequentes effectus. Sicut in astrologia ponitur ratio excentricorum et epicyclorum, ex hoc quod, hac positione facta, possunt salvari apparentia sensibilia circa motus caelestes; non tamen ratio haec est sufficienter probans, quia etiam forte alia positione facta possent salvari». St. Thomas, Summa Theologica, p. I, q. 32, a. 1, ad 2.",
+ "note": "False positive: both footnote numbers 28 and 29 are present; 'ad 2.m' -> 'ad 2' is standard English citation.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:18Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:10Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:10Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

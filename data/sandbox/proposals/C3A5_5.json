@@ -1,0 +1,28 @@
+{
+ "key": "C3A5:5",
+ "pg": 190,
+ "status": "applied",
+ "verdict": "change",
+ "es": "En todo movimiento aparecen y desaparecen los elementos integrantes, porque hay siempre una generación y una corrupción, hablando en términos de Escuela. Si el movimiento es una alteración o un crecimiento o una disminución, claro es que aparece una cosa y desaparece otra, saliendo y entrando en la potencialidad de la materia esas formas que se pierden mientras se adquieren otras. En el movimiento local no se ve claramente la pérdida de una forma, pero hay también una corrupción, una desaparición local, el ab hinc, el aquí que se hunde en lo pasado, mientras el in hoc loco, otro aquí, fluye de la potencialidad de lo futuro y viene a ocupar el puesto del desaparecido ahí : exactamente igual que sucede con las fases del tiempo180 .",
+ "en_current": "In every movement the integrating elements appear and disappear, because there is always a generation and a corruption, speaking in scholastic terms. If the movement is an alteration or a growth or a diminution, it is clear that one thing appears and another disappears, those forms that are lost exiting and entering the potentiality of matter while others are acquired. In local movement the loss of a form is not clearly seen, but there is also a corruption, a local disappearance, the ab hinc, the here that sinks into the past, while the in hoc loco, another here, flows from the potentiality of the future and comes to occupy the post of the disappeared there: exactly as happens with the phases of time.¹⁸⁰",
+ "en_current_hash": "fe5589726cf28bdd",
+ "en_proposed": "In every movement the integrating elements appear and disappear, because there is always a generation and a corruption, speaking in scholastic terms. If the movement is an alteration or a growth or a diminution, it is clear that one thing appears and another disappears, those forms that are lost exiting and entering the potentiality of matter while others are acquired. In local movement the loss of a form is not clearly seen, but there is also a corruption, a local disappearance, the ab hinc, the here that sinks into the past, while the in hoc loco, another here, flows from the potentiality of the future and comes to occupy the post of the disappeared there: exactly as happens with the phases of time.<sup>180</sup>",
+ "note": "Convert Unicode superscript footnote calls to HTML <sup> tags so code checks and reader match book style.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:17Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:07Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:07Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}

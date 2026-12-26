@@ -1,0 +1,28 @@
+{
+ "key": "INTRO:15",
+ "pg": "xiii",
+ "status": "applied",
+ "verdict": "keep",
+ "es": "6 M. v. Laue: Die Relativitätstheorie, Brunswick, 1921, vol. II, p. 5. 7 Corbella Álvarez: La teoría de la Relatividad de Einstein al alcance de todos.",
+ "en_current": "6 M. v. Laue: Die Relativitätstheorie [The Theory of Relativity], Brunswick, 1921, vol. II, p. 5. 7 Corbella Álvarez: The Theory of Einstein's Relativity within everyone's reach.",
+ "en_current_hash": "0612537dcc352f5e",
+ "en_proposed": "6 M. v. Laue: Die Relativitätstheorie [The Theory of Relativity], Brunswick, 1921, vol. II, p. 5. 7 Corbella Álvarez: The Theory of Einstein's Relativity within everyone's reach.",
+ "note": "False positive: bracketed English title follows house bilingual style.",
+ "checked_against": "1926 Spanish text in book_data.json",
+ "proposed_by": "gemini",
+ "proposed_at": "2026-12-21T14:58:18Z",
+ "history": [
+  {
+   "status": "proposed",
+   "at": "2026-12-21T15:01:09Z"
+  },
+  {
+   "status": "approved",
+   "at": "2026-12-21T15:01:11Z"
+  }
+ ],
+ "approved_by": "agy",
+ "approved_at": "2026-12-21T15:01:09Z",
+ "approved_note": "Approved after word-for-word verification against 1926 Spanish text.",
+ "applied_at": "2026-12-21T15:01:11Z"
+}
