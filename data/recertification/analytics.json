@@ -1,6 +1,6 @@
 {
  "generated_by": "tools/recert_analytics.py",
- "as_of": "2026-12-20",
+ "as_of": "2026-12-26",
  "measure": "tools/urbano_ledger.py measure() (scan_recertify.py flags plus translation and apparatus checks), accepted flags excluded",
  "families": {
   "Continuity": [
