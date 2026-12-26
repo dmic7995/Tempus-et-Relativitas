@@ -5,9 +5,9 @@
  "weighting": "Weights are thousands of Spanish words handled by each phase (book words where a phase covers both the book and the identical Divus Thomas text); U3, U17, U18, U21 have fixed weights. % complete of a pending phase = share of its baseline open items now closed (tools/urbano_ledger.py).",
  "total_phases": 22,
  "completed_phases": 5,
- "overall_complete_pct": 89.1,
+ "overall_complete_pct": 89.2,
  "next_phase": "U16: Hand check of the minor sections",
- "open_items_total": 541,
+ "open_items_total": 539,
  "open_by_kind": {
   "TRUNCATED_OR_SPLIT_ES": 103,
   "TRUNCATED_OR_SPLIT_EN": 89,
@@ -15,7 +15,7 @@
   "ABRUPT_OPEN_EN": 84,
   "ORPHAN_FRAGMENT": 64,
   "INDEX_EN_MISSING": 41,
-  "HIGH_WC_RATIO": 33,
+  "HIGH_WC_RATIO": 31,
   "MISALIGNED_EN": 27,
   "WORD_SPLIT": 9,
   "SHORT_JUNK": 4,
@@ -460,7 +460,7 @@
    "work": "Hand check of the minor sections",
    "part": "Libro",
    "weight": 5.7,
-   "complete": 14,
+   "complete": 18,
    "status": "In progress",
    "run": "",
    "claimed_by": "",
@@ -478,7 +478,7 @@
     ]
    },
    "baseline_open": 49,
-   "open": 42,
+   "open": 40,
    "notes": "Weight = Spanish words of the flagged items only (the rest of these sections is clean)."
   },
   {

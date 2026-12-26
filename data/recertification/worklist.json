@@ -4740,13 +4740,13 @@
    "work": "Hand check of the minor sections",
    "status": "In progress",
    "claimed_by": "",
-   "open": 42,
+   "open": 40,
    "by_kind": {
     "ORPHAN_FRAGMENT": 8,
     "ABRUPT_OPEN_ES": 8,
     "ABRUPT_OPEN_EN": 8,
-    "HIGH_WC_RATIO": 7,
     "TRUNCATED_OR_SPLIT_ES": 6,
+    "HIGH_WC_RATIO": 5,
     "TRUNCATED_OR_SPLIT_EN": 4,
     "SHORT_JUNK": 1
    },
@@ -5120,26 +5120,6 @@
      "kind": "TRUNCATED_OR_SPLIT_EN",
      "detail": "EN lacks terminal punctuation: \"...Whence\"",
      "es": "De donde"
-    },
-    {
-     "section": "C1A6",
-     "source": "book",
-     "index": 14,
-     "pg": "49",
-     "k": "fn",
-     "kind": "HIGH_WC_RATIO",
-     "detail": "EN/ES ratio 1.52 (32/21)",
-     "es": "122 Warrain: Critique de la théorie de la relativité de l’Espace et du Temps, Communicationes Congr. Thom., Ro"
-    },
-    {
-     "section": "C1A6",
-     "source": "book",
-     "index": 23,
-     "pg": "51",
-     "k": "fn",
-     "kind": "HIGH_WC_RATIO",
-     "detail": "EN/ES ratio 1.47 (25/17)",
-     "es": "125 Poppovich (N. M.), Die Lehre vom diskreten Raum in der neueren Philosophie. Wien u. Leipzig, 1922."
     },
     {
      "section": "C3A5b",
