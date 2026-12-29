@@ -238,3 +238,13 @@ Source: /home/claude/rel. Build: `./build.sh` (two parts). Checks: `python3 chec
     found was an unauthorized upload, not used). Owed; noted in data/mensura_phases.json. Done by Daniel's decision.
   - Build 213 + 76; check.py: HARD FAILURES none. Pages 119-127 looked at. The p. 120 "gap" is the white space
     between the two panels of fig:train, not a layout fault.
+- 2026-12-29 Phase 8 (Chapter VI: Minkowski) done — ch04.tex (Claude review and completion of the Gemini build of 2026-12-03):
+  - Kept the Gemini Ratio Thomistica; quotations checked against data/book_data.json (C2A6 seq 13, C2A5 seq 3, C2A4 seq 19).
+    Added: the "mystical formula" in Minkowski's own words (p. 11) with In Boeth. De Trin. q. 5 a. 3 ad 5; the light-cone and
+    S.Th. I q. 46 a. 2 ad 1 (stated as said in reporting the case for an eternal world; the application is marked as ours).
+  - §VI.2, new subsection "Velocity as an angle": rapidity, theorem and proof, the two rockets of Ch. V redone, fig:rapidity.
+  - §VI.2, "The longest time between two events": Langevin's traveller of 1911; gamma = 100.0 and signal ratio 200 recomputed.
+  - Lead: Minkowski's terms (Weltpunkt, Weltlinie, Eigenzeit, Postulat der absoluten Welt) with pages of the 1909 edition.
+  - New bib (appended, so earlier numbers do not move): varicak1910, robb1911, langevin1911.
+  - Build 215 + 76. Pages 107-113 looked at. No regression: the chapter has no measurement of its own to fit.
+  - To confirm: Langevin p. 50 on the Scientia scan (now from a secondary source).
