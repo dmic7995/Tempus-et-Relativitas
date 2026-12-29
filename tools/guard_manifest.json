@@ -33,7 +33,7 @@
    "heading": "\\caput{Mathematical Theorems Employed}"
   },
   "treatise/bib.tex": {
-   "words": 5846,
+   "words": 5920,
    "labels": [],
    "heading": null
   },
@@ -184,6 +184,22 @@
     "fig:train"
    ],
    "heading": "\\caput{Einstein, 1905: The Special Theory}"
+  },
+  "treatise/ch04.tex": {
+   "words": 3139,
+   "labels": [
+    "box:covariant-maxwell-equations",
+    "box:the-spacetime-interval",
+    "ch:minkowski",
+    "eq:covmax",
+    "eq:fourmomentum",
+    "eq:interval",
+    "eq:rapidity",
+    "fig:cone",
+    "fig:minkowski",
+    "fig:rapidity"
+   ],
+   "heading": "\\caput{Minkowski: Space and Time United}"
   },
   "treatise/chnewton.tex": {
    "words": 8839,
@@ -418,6 +434,7 @@
    "renderAllViews",
    "renderClaudeDispatchBanner",
    "renderDossiers",
+   "renderInlineHtml",
    "renderMensura",
    "renderOverview",
    "renderPlaceholders",
@@ -431,8 +448,8 @@
  "data": {
   "book": {
    "sections": 32,
-   "es_words": 117399,
-   "en_words": 120364
+   "es_words": 117605,
+   "en_words": 120813
   },
   "urbano_phases": 22,
   "mensura_phases": 27
