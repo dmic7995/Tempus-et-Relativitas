@@ -8,9 +8,11 @@
 /* Floating, Collapsible 60-30-10 Aesthetics Bar (ter) */
 #ter-aes-bar {
   position: fixed;
-  top: 0;
+  top: var(--bar-h, 56px);
   left: 0;
   right: 0;
+  max-height: calc(100dvh - var(--bar-h, 56px));
+  overflow-y: auto;
   z-index: 9990;
   font-family: var(--aes-ui-font, "Cabin", "IBM Plex Sans", system-ui, -apple-system, sans-serif);
   font-size: 13px;
@@ -23,15 +25,8 @@
   transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
-#ter-aes-bar.is-collapsed {
-  left: auto;
-  right: 14px;
-  top: 12px;
-  width: auto;
-  border: 1px solid var(--aes-bar-border, rgba(220, 192, 130, 0.34));
-  border-radius: 999px;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
-}
+/* closed: opened from the Aa button in the site bar */
+#ter-aes-bar.is-collapsed { display: none; }
 
 #ter-aes-bar .aes-inner {
   max-width: 1440px;
@@ -40,11 +35,6 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
-}
-
-#ter-aes-bar.is-collapsed .aes-inner {
-  padding: 5px 10px;
-  gap: 0;
 }
 
 #ter-aes-bar .aes-head {
@@ -64,13 +54,6 @@
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--aes-bar-accent, #e0bd70);
-}
-
-#ter-aes-bar.is-collapsed .aes-brand-text,
-#ter-aes-bar.is-collapsed .aes-body,
-#ter-aes-bar.is-collapsed .aes-mode-group,
-#ter-aes-bar.is-collapsed .aes-reset-btn {
-  display: none !important;
 }
 
 #ter-aes-bar .aes-swatch-603010 {
@@ -242,12 +225,16 @@
   --gold: var(--aes-accent);
   --hair: var(--aes-border-soft);
   --shadow: rgba(24, 18, 12, 0.14);
+  --ok: #25643A;
+  --warn: #7A470A;
   color-scheme: light;
 }
 
 :root[data-aes-palette][data-aes-mode="dark"],
 :root[data-theme="nocturne"][data-aes-palette][data-aes-mode="dark"] {
   --shadow: rgba(0, 0, 0, 0.52);
+  --ok: #63D297;
+  --warn: #F0B65A;
   color-scheme: dark;
 }
 
@@ -425,8 +412,3 @@
 :root[data-aes-lh] .mnp-body {
   line-height: var(--aes-body-lh) !important;
 }
-
-/* Reserve the bar's height at the top of the page so it never covers the
-   masthead, the topbar or the site's theme button (set by the script). */
-html { scroll-padding-top: var(--ter-aes-offset, 0px); }
-body { padding-top: var(--ter-aes-offset, 0px) !important; transition: padding-top 0.2s ease; }

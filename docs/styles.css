@@ -1,361 +1,213 @@
+/* Fonts are the site's own copies (docs/fonts), the same faces the PDF is set in. */
+@font-face { font-family: "EB Garamond"; src: url(fonts/eb-garamond.woff2) format("woff2"); font-weight: 400 800; font-style: normal; font-display: swap; }
+@font-face { font-family: "EB Garamond"; src: url(fonts/eb-garamond-italic.woff2) format("woff2"); font-weight: 400 800; font-style: italic; font-display: swap; }
+@font-face { font-family: "IM Fell English"; src: url(fonts/im-fell-english.woff2) format("woff2"); font-style: normal; font-display: swap; }
+@font-face { font-family: "IM Fell English"; src: url(fonts/im-fell-english-italic.woff2) format("woff2"); font-style: italic; font-display: swap; }
+@font-face { font-family: "IM Fell English SC"; src: url(fonts/im-fell-english-sc.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "UnifrakturMaguntia"; src: url(fonts/unifraktur.woff2) format("woff2"); font-display: swap; }
+
 :root {
-  --paper: #F7F0DE;
-  --card: #FDF9EE;
-  --ink: #22190F;
-  --soft: #5A4E3E;
-  --grey: #8C7F68;
+  --paper: #F6F0E2;
+  --card: #FFFDF8;
+  --ink: #1B1612;
+  --soft: #4B4239;
+  --grey: #6B5F4E;
   --hair: #D9CBAE;
-  --red: #A11A1E;
-  --red-hover: #7F1418;
-  --gold: #A97C36;
-  --tint: #F1E3CF;
+  --red: #9B1C20;
+  --red-hover: #7A1317;
+  --gold: #A67C2E;
+  --tint: #EFE4CE;
   --ok: #25643A;
-  --warn: #9E5E12;
-  --shadow: rgba(34, 25, 15, 0.08);
+  --warn: #85500F;
+  --shadow: rgba(34, 25, 15, 0.10);
+  --bar-h: 56px;
+  --sc: "IM Fell English SC", "EB Garamond", Georgia, serif;
+  --fell: "IM Fell English", "EB Garamond", Georgia, serif;
+  --fraktur: "UnifrakturMaguntia", "EB Garamond", Georgia, serif;
+  --ease: cubic-bezier(0.32, 0.72, 0, 1);
+  color-scheme: light;
 }
 
 :root[data-theme="nocturne"] {
   --paper: #0B1528;
   --card: #12213D;
   --ink: #EEF4FC;
-  --soft: #B5C8E4;
-  --grey: #7F96B8;
-  --hair: #27406B;
-  --red: #4EA8DE;
-  --red-hover: #74C0FC;
+  --soft: #BDD0E8;
+  --grey: #93A9CA;
+  --hair: #2B4778;
+  --red: #56A8DC;
+  --red-hover: #7CC0EC;
   --gold: #DFB668;
   --tint: #172B4E;
-  --ok: #63D297;
+  --ok: #5FD394;
   --warn: #F0B65A;
   --shadow: rgba(3, 8, 18, 0.55);
+  color-scheme: dark;
 }
-
-:root[data-theme="nocturne"] .page-frame {
-  background: radial-gradient(circle at top center, #182D52 0%, #0B1528 68%);
-  border-color: #56A8DC;
-}
-
-:root[data-theme="nocturne"] .page-frame::after {
-  border-color: #DFB668;
-}
-
-:root[data-theme="nocturne"] .diamond {
-  background: #DFB668;
-}
-
-:root[data-theme="nocturne"] .kpi {
-  border-top-color: #56A8DC;
-}
-
-:root[data-theme="nocturne"] .box {
-  border-color: #DFB668;
-}
-
-:root[data-theme="nocturne"] .exemplum {
-  background: #172B4E;
-  border-left-color: #64B5F6;
-}
-
-:root[data-theme="nocturne"] .subtabs {
-  background: #142646;
-  border-color: #2B4778;
-  border-left-color: #DFB668;
-}
-
-:root[data-theme="nocturne"] .subtab[aria-selected="true"] {
-  background: #1E4E8C;
-  color: #F4F8FF;
-  border-color: #64B5F6;
-}
-
-:root[data-theme="nocturne"] .phase-seg.done {
-  background: linear-gradient(90deg, #2B6CB0, #56A8DC 70%, #DFB668);
-}
-
-:root[data-theme="nocturne"] .reader-status-card {
-  background: #15294B;
-  border-color: #2B4778;
-  border-left-color: #DFB668;
-}
+:root[data-theme="nocturne"] body { background: linear-gradient(#182D52, #0B1528 38rem) no-repeat #0B1528; }
+:root[data-theme="nocturne"] .box { border-color: var(--gold); }
+:root[data-theme="nocturne"] .phase-seg.done { background: linear-gradient(90deg, #2B6CB0, #56A8DC); }
 
 * { box-sizing: border-box; }
-
-html, body {
+html { scroll-padding-top: calc(var(--bar-h) + 16px); -webkit-text-size-adjust: 100%; }
+body {
   margin: 0;
-  padding: 0;
-  width: 100%;
-  min-width: 100%;
   min-height: 100dvh;
   background: var(--paper);
   color: var(--ink);
-  font-family: "EB Garamond", Garamond, Georgia, serif;
-  font-size: 17px;
-  line-height: 1.55;
-  font-variant-numeric: oldstyle-nums tabular-nums;
+  font: 400 18px/1.55 "EB Garamond", Garamond, Georgia, serif;
+  font-variant-numeric: oldstyle-nums;
   overflow-x: clip;
-  transition: background 0.25s ease, color 0.25s ease;
 }
+a { color: var(--red); text-underline-offset: 0.16em; text-decoration-thickness: 1px; }
+a:hover { color: var(--red-hover); }
+button, select, input { font: inherit; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
+main:focus { outline: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: 16px; top: -60px; z-index: 100; padding: 8px 16px; background: var(--card); border: 1px solid var(--red); }
+.skip:focus { top: 8px; }
 
-.page-frame {
-  width: 100%;
-  max-width: 100%;
-  min-height: 100dvh;
-  margin: 0;
-  padding:
-    max(22px, env(safe-area-inset-top, 0px))
-    max(28px, env(safe-area-inset-right, 0px))
-    max(36px, env(safe-area-inset-bottom, 0px))
-    max(28px, env(safe-area-inset-left, 0px));
+/* ---------- The bar ---------- */
+.sitebar {
+  position: sticky; top: 0; z-index: 70;
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px;
+  height: var(--bar-h);
+  padding: 0 max(24px, env(safe-area-inset-right)) 0 max(24px, env(safe-area-inset-left));
   background: var(--paper);
-  border: 2.5px solid var(--red);
-  position: relative;
-  box-shadow: none;
-  display: flex;
-  flex-direction: column;
+  border-bottom: 1px solid var(--red);
 }
-
-.page-frame::after {
-  content: "";
-  position: absolute;
-  inset: 6px;
-  border: 1px solid var(--red);
-  pointer-events: none;
-}
-
-.diamond {
-  position: absolute;
-  width: 10px;
-  height: 10px;
-  background: var(--red);
-  transform: rotate(45deg);
-  z-index: 2;
-}
-.d-tl { top: -6px; left: -6px; }
-.d-tr { top: -6px; right: -6px; }
-.d-bl { bottom: -6px; left: -6px; }
-.d-br { bottom: -6px; right: -6px; }
-
-.topbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  font-family: "IM FELL English SC", Georgia, serif;
-  font-size: 0.88rem;
-  letter-spacing: 0.06em;
-  color: var(--soft);
-  border-bottom: 1px solid var(--hair);
-  padding-bottom: 10px;
-  margin-bottom: 20px;
-}
-
-.theme-btn {
-  font-family: "IM FELL English SC", Georgia, serif;
-  font-size: 0.85rem;
-  letter-spacing: 0.05em;
-  background: transparent;
-  color: var(--red);
-  border: 1px solid var(--red);
-  padding: 4px 12px;
-  border-radius: 2px;
-  cursor: pointer;
-}
-.theme-btn:hover:not(:disabled) { background: var(--red); color: var(--paper); }
-.theme-btn:disabled { opacity: 0.45; cursor: not-allowed; }
-
-.masthead { text-align: center; margin-bottom: 24px; }
-.masthead svg { display: block; margin: 0 auto 8px; fill: none; stroke: var(--red); stroke-width: 1.4; }
-.masthead h1 {
-  font-family: "UnifrakturMaguntia", Georgia, serif;
-  font-weight: 400;
-  font-size: clamp(2.2rem, 5vw, 3.5rem);
-  line-height: 1.08;
-  margin: 6px 0;
-}
-.masthead h1 .ini { color: var(--red); }
-.masthead .sub {
-  font-family: "IM FELL English SC", Georgia, serif;
-  font-size: 1.15rem;
-  letter-spacing: 0.05em;
-  color: var(--soft);
-}
-.masthead .epi {
-  font-style: italic;
-  margin: 12px auto 0;
-  max-width: 72ch;
-  font-size: 1.02rem;
-}
-.masthead .epi span {
-  display: block;
-  font-style: normal;
-  font-family: "IM FELL English SC", Georgia, serif;
-  font-size: 0.85rem;
-  color: var(--red);
-  margin-top: 2px;
-}
-
-.tabs {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px 18px;
-  border-top: 1.5px solid var(--ink);
-  border-bottom: 1px solid var(--hair);
-  padding: 10px 0;
-  margin-bottom: 24px;
-}
-.tab {
-  font-family: "IM FELL English SC", Georgia, serif;
-  font-size: 1.02rem;
-  letter-spacing: 0.05em;
-  background: none;
-  border: 0;
-  border-bottom: 2px solid transparent;
-  color: var(--soft);
-  padding: 4px 12px;
-  cursor: pointer;
-}
+:root[data-theme="nocturne"] .sitebar { background: #182D52; border-bottom-color: var(--gold); }
+.wordmark { font-family: var(--fraktur); font-size: 1.4rem; line-height: 1; color: var(--ink); text-decoration: none; white-space: nowrap; justify-self: start; transition: opacity 0.2s ease; }
+.wordmark:hover { color: var(--ink); }
+.ini { color: var(--red); }
+.title-in-view .wordmark:not(:focus-visible) { opacity: 0; pointer-events: none; }
+.tabs { display: flex; align-self: stretch; gap: 8px; }
+.tab { font-family: var(--sc); font-size: 1.06rem; background: none; border: 0; border-block: 3px solid transparent; color: var(--soft); padding: 0 16px; cursor: pointer; }
 .tab:hover { color: var(--ink); }
-.tab[aria-selected="true"] {
-  color: var(--red);
-  border-bottom-color: var(--red);
-}
+.tab[aria-selected="true"] { color: var(--red); border-bottom-color: var(--red); }
+.sitebar-tools { justify-self: end; display: flex; gap: 4px; }
+.tool-btn { width: 40px; height: 40px; display: grid; place-items: center; background: none; border: 0; border-radius: 50%; color: var(--soft); cursor: pointer; }
+.tool-btn:hover, .tool-btn[aria-expanded="true"] { background: var(--tint); color: var(--ink); }
+.tool-btn svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.tool-aa { font-size: 1.2rem; line-height: 1; }
+.tool-btn .sun, :root[data-theme="nocturne"] .tool-btn .moon { display: none; }
+:root[data-theme="nocturne"] .tool-btn .sun { display: inline; }
 
-.subtabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  padding: 8px 12px;
-  margin-bottom: 20px;
-  background: var(--tint);
-  border: 1px solid var(--hair);
-  border-left: 3px solid var(--gold);
-}
-.subtab {
-  font-family: "IM FELL English SC", Georgia, serif;
-  font-size: 0.92rem;
-  letter-spacing: 0.04em;
-  background: var(--card);
-  color: var(--soft);
-  border: 1px solid var(--hair);
-  padding: 5px 14px;
-  cursor: pointer;
-}
-.subtab:hover { color: var(--ink); border-color: var(--gold); }
-.subtab[aria-selected="true"] {
-  background: var(--red);
-  color: var(--paper);
-  border-color: var(--red);
-}
-
+.page-frame { max-width: 1320px; margin: 0 auto; padding: 32px max(24px, env(safe-area-inset-right)) 48px max(24px, env(safe-area-inset-left)); }
 .panel[hidden], .subpanel[hidden] { display: none; }
+.panel-title { font-family: var(--fraktur); font-weight: 400; font-size: 2.2rem; line-height: 1.1; margin: 0 0 16px; }
 
-.panel { flex: 1 0 auto; }
+/* ---------- Domus ---------- */
+.masthead { text-align: center; margin: 0 0 32px; }
+.masthead svg { display: block; margin: 0 auto 8px; fill: none; stroke: var(--red); stroke-width: 1.4; }
+.masthead h1 { font-family: var(--fraktur); font-weight: 400; font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 1.05; margin: 0; }
+.masthead .epi { font-style: italic; margin: 12px 0 0; }
+.masthead .epi span { font-style: normal; font-family: var(--sc); font-size: 0.86rem; color: var(--red); margin-left: 8px; white-space: nowrap; }
 
-.nested-section {
-  background: var(--card);
-  border: 1px solid var(--hair);
-  padding: 18px 22px;
-  margin-bottom: 20px;
-}
-
-h2 {
-  font-weight: 500;
-  font-size: 1.45rem;
-  color: var(--red);
-  margin: 0 0 12px;
-  border-bottom: 1px solid var(--hair);
-  padding-bottom: 6px;
-}
-h2 em {
-  display: block;
-  font-style: italic;
-  font-size: 0.98rem;
-  color: var(--soft);
-  font-weight: 400;
-  margin-top: 2px;
-}
-
-.kpi-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 14px;
-  margin: 14px 0 18px;
-}
-.kpi {
-  background: var(--paper);
-  border: 1px solid var(--hair);
-  border-top: 3px solid var(--red);
-  padding: 14px 16px;
-}
-.kpi-label {
-  font-family: "IM FELL English SC", Georgia, serif;
-  font-size: 0.85rem;
-  letter-spacing: 0.05em;
-  color: var(--soft);
-}
-.kpi-val {
-  font-size: 1.85rem;
-  font-weight: 600;
-  color: var(--ink);
-  margin: 2px 0;
-}
-.kpi-sub { font-size: 0.9rem; color: var(--soft); }
-
-/* Real-Time Phase Completion Progress Bar */
-.realtime-progress-wrap {
-  background: var(--paper);
-  border: 1px solid var(--hair);
-  border-left: 3px solid var(--gold);
-  padding: 12px 16px;
-  margin: 12px 0 14px;
-}
-
-.realtime-progress-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 12px;
-  margin-bottom: 8px;
-}
-
-.realtime-progress-title {
-  font-family: "IM FELL English SC", Georgia, serif;
-  font-size: 0.92rem;
-  letter-spacing: 0.04em;
-  color: var(--soft);
-}
-
-.realtime-progress-pct {
-  font-size: 1.15rem;
-  font-weight: 600;
-  color: var(--red);
-}
-
-.realtime-progress-track {
-  width: 100%;
-  height: 16px;
-  background: var(--tint);
-  border: 1px solid var(--hair);
-  border-radius: 2px;
-  overflow: hidden;
-}
-
-.realtime-progress-fill {
-  height: 100%;
+/* A leaf is a page of the printed book: double crimson rule, a diamond at each corner */
+.leaf { position: relative; background: var(--card); border: 2px solid var(--red); padding: 40px 40px 32px; }
+.leaf::before { content: ""; position: absolute; inset: 5px; border: 1px solid var(--red); pointer-events: none; }
+.leaf::after {
+  content: ""; position: absolute; inset: -7px; pointer-events: none;
   background: var(--red);
-  transition: width 0.25s ease;
+  clip-path: polygon(0 6px, 6px 0, 12px 6px, 6px 12px, 0 6px,
+    calc(100% - 12px) 6px, calc(100% - 6px) 0, 100% 6px, calc(100% - 6px) 12px, calc(100% - 12px) 6px, 0 6px,
+    0 calc(100% - 6px), 6px calc(100% - 12px), 12px calc(100% - 6px), 6px 100%, 0 calc(100% - 6px),
+    calc(100% - 12px) calc(100% - 6px), calc(100% - 6px) calc(100% - 12px), 100% calc(100% - 6px), calc(100% - 6px) 100%, calc(100% - 12px) calc(100% - 6px), 0 calc(100% - 6px));
 }
+:root[data-theme="nocturne"] .leaf { border-color: var(--red); }
+:root[data-theme="nocturne"] .leaf::before { border-color: var(--gold); }
 
-.realtime-progress-meta {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 8px;
-  margin-top: 6px;
-  font-size: 0.88rem;
-  color: var(--soft);
-}
+.codex { display: grid; grid-template-columns: 1fr 1fr; filter: drop-shadow(0 12px 24px var(--shadow)); }
+.leaf-verso { background: linear-gradient(to left, var(--tint), var(--card) 40px); }
+.leaf-recto { background: linear-gradient(to right, var(--tint), var(--card) 40px); }
+.leaf h2 { font-family: var(--fraktur); font-weight: 400; font-size: clamp(1.7rem, 2.8vw, 2.4rem); line-height: 1.12; margin: 0; color: var(--ink); text-align: center; }
+.leaf-sub { text-align: center; font-style: italic; color: var(--soft); margin: 8px auto 0; max-width: 34ch; text-wrap: balance; }
+.leaf-act { text-align: center; margin: 24px 0; }
+.btn-primary { display: inline-block; padding: 10px 24px; background: var(--red); color: var(--card); text-decoration: none; line-height: 1.3; }
+.btn-primary:hover { background: var(--red-hover); color: var(--card); }
+:root[data-theme="nocturne"] .btn-primary { color: var(--paper); }
+.leaf-index details { border-top: 1px solid var(--hair); }
+.leaf-index summary { font-family: var(--sc); color: var(--red); padding: 8px 0; cursor: pointer; }
+.leaf-index ol { list-style: none; margin: 0 0 12px; padding: 0; }
+.leaf-index .ix-lone { margin: 0; border-top: 1px solid var(--hair); }
+.leaf-index a { display: grid; grid-template-columns: 2.4rem 1fr auto; gap: 0 8px; padding: 4px 0; color: var(--ink); text-decoration: none; line-height: 1.35; }
+.leaf-index a:hover .ix-t { color: var(--red); text-decoration: underline; text-decoration-thickness: 1px; }
+.ix-no { color: var(--red); text-align: right; }
+.ix-n { color: var(--soft); font-style: italic; font-size: 0.9rem; align-self: end; }
+.leaf-pdf { border-top: 1px solid var(--hair); margin: 0; padding-top: 12px; color: var(--soft); font-size: 0.95rem; }
+.leaf-pdf a { margin-left: 8px; }
+
+.shelf, .state { margin-top: 56px; }
+.shelf h2, .state h2 { border: 0; margin: 0; padding: 0; font-family: var(--fell); font-size: 1.7rem; font-weight: 400; color: var(--ink); }
+.shelf-sub { margin: 4px 0 16px; color: var(--soft); }
+/* The plate under the pointer widens; the others give way */
+.gallery { display: flex; gap: 8px; }
+.plate { flex: 1 1 0; min-width: 0; position: relative; display: grid; align-content: start; color: var(--ink); text-decoration: none; transition: flex-grow 0.45s var(--ease); }
+.plate img { width: 100%; height: 150px; object-fit: cover; border: 1px solid var(--hair); background: var(--card); }
+.plate .night, :root[data-theme="nocturne"] .plate .day { display: none; }
+:root[data-theme="nocturne"] .plate .night { display: block; }
+.plate-t { margin-top: 8px; line-height: 1.25; }
+.plate-y { font-size: 0.9rem; font-style: italic; color: var(--soft); line-height: 1.3; }
+.plate:hover .plate-t { color: var(--red); }
+@media (hover: hover) and (min-width: 701px) { .plate:hover, .plate:focus-visible { flex-grow: 2.4; } }
+
+.tally { margin-top: 12px; border-top: 1px solid var(--hair); }
+.tally-row { display: grid; grid-template-columns: 9rem 4.5rem minmax(8rem, 1fr) minmax(0, 2.2fr); gap: 0 24px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--hair); color: var(--ink); text-decoration: none; }
+.tally-row:hover .tally-name { color: var(--red); }
+.tally-name { font-size: 1.1rem; }
+.tally-pct { font-size: 1.3rem; text-align: right; font-variant-numeric: lining-nums tabular-nums; }
+.tally-track { height: 6px; background: var(--tint); }
+.tally-track i { display: block; height: 100%; background: var(--red); }
+.tally-text { color: var(--soft); font-size: 0.98rem; }
+
+.colophon { text-align: center; padding: 24px 16px max(32px, env(safe-area-inset-bottom)); color: var(--soft); font-size: 0.95rem; }
+.colophon .fin { color: var(--red); }
+
+/* ---------- Instruments ---------- */
+.bench { display: grid; grid-template-columns: 17rem 1fr; gap: 32px; align-items: start; }
+.bench-list { display: grid; border-top: 1px solid var(--hair); }
+.bench-list a { display: grid; padding: 8px 12px; border-bottom: 1px solid var(--hair); color: var(--ink); text-decoration: none; line-height: 1.35; }
+.bench-list strong { font-weight: 400; font-size: 1.08rem; }
+.bench-list span { color: var(--soft); font-style: italic; font-size: 0.92rem; }
+.bench-list a:hover { background: var(--tint); }
+.bench-list a[aria-current] { background: var(--red); color: var(--card); }
+.bench-list a[aria-current] span { color: inherit; }
+:root[data-theme="nocturne"] .bench-list a[aria-current] { color: var(--paper); }
+.bench-text { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; margin-bottom: 12px; }
+.bench-text h2 { flex-basis: 100%; border: 0; padding: 0; margin: 0; font-family: var(--fell); font-size: 1.6rem; font-weight: 400; color: var(--ink); }
+.bench-text p { margin: 4px 0; max-width: 62ch; }
+#bench-frame { display: block; width: 100%; height: 740px; border: 1px solid var(--hair); background: var(--card); }
+
+/* ---------- Views inside a part ---------- */
+.subtabs { display: flex; flex-wrap: wrap; gap: 0 24px; border-bottom: 1px solid var(--hair); margin-bottom: 24px; }
+.subtab { background: none; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; padding: 8px 0; min-height: 40px; color: var(--soft); cursor: pointer; }
+.subtab:hover { color: var(--ink); }
+.subtab[aria-selected="true"] { color: var(--red); border-bottom-color: var(--red); }
+
+.theme-btn { background: transparent; color: var(--red); border: 1px solid var(--red); padding: 4px 16px; min-height: 40px; cursor: pointer; text-decoration: none; }
+.theme-btn:hover:not(:disabled) { background: var(--red); color: var(--card); }
+.theme-btn:disabled { color: var(--grey); border-color: var(--hair); cursor: default; }
+
+.nested-section { margin-bottom: 48px; }
+h2 { font-family: var(--fell); font-weight: 400; font-size: 1.55rem; line-height: 1.25; color: var(--red); margin: 0 0 12px; border-bottom: 1px solid var(--hair); padding-bottom: 8px; }
+h2 em { display: block; font: italic 400 1rem/1.4 "EB Garamond", Georgia, serif; color: var(--soft); margin-top: 4px; max-width: 80ch; }
+
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px 0; margin: 16px 0 24px; }
+.kpi { padding: 0 20px; border-left: 1px solid var(--hair); }
+.kpi:first-child { padding-left: 0; border-left: 0; }
+.kpi-label { color: var(--soft); }
+.kpi-val { font-size: 1.9rem; line-height: 1.2; font-variant-numeric: lining-nums tabular-nums; }
+.kpi-sub { font-size: 0.95rem; color: var(--soft); line-height: 1.4; }
+
+.realtime-progress-wrap { margin: 16px 0; }
+.realtime-progress-header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.realtime-progress-title { color: var(--soft); }
+.realtime-progress-pct { font-variant-numeric: lining-nums tabular-nums; }
+.realtime-progress-track { height: 6px; background: var(--tint); margin: 4px 0; }
+.realtime-progress-fill { height: 100%; background: var(--red); transition: width 0.25s ease; }
+.realtime-progress-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 0.95rem; color: var(--soft); }
 
 .phase-strip {
   display: flex;
@@ -385,16 +237,15 @@ h2 em {
 }
 .box h3 {
   margin: 0 0 6px;
-  font-family: "IM FELL English SC", Georgia, serif;
+  font-family: var(--sc);
   font-size: 1.05rem;
   color: var(--red);
 }
 
 .exemplum {
   background: var(--tint);
-  border-left: 3px solid var(--gold);
-  padding: 12px 18px;
-  margin: 14px 0;
+  padding: 12px 20px;
+  margin: 16px 0;
 }
 
 .controls {
@@ -405,12 +256,11 @@ h2 em {
   margin: 12px 0 16px;
 }
 .controls select, .controls input {
-  font-family: inherit;
-  font-size: 0.95rem;
-  background: var(--paper);
+  background: var(--card);
   color: var(--ink);
-  border: 1px solid var(--hair);
-  padding: 5px 10px;
+  border: 1px solid var(--grey);
+  padding: 4px 10px;
+  min-height: 40px;
 }
 
 .table-wrap { overflow-x: auto; }
@@ -421,7 +271,7 @@ table {
   font-size: 0.96rem;
 }
 thead th {
-  font-family: "IM FELL English SC", Georgia, serif;
+  font-family: var(--sc);
   font-weight: 400;
   font-size: 0.9rem;
   text-align: left;
@@ -440,7 +290,7 @@ tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap;
 
 .badge {
   display: inline-block;
-  font-family: "IM FELL English SC", Georgia, serif;
+  font-family: var(--sc);
   font-size: 0.8rem;
   padding: 1px 8px;
   border: 1px solid currentColor;
@@ -451,8 +301,6 @@ tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap;
 .b-part { color: var(--warn); }
 .b-plan { color: var(--grey); }
 
-/* Inline E-Book Reader: full-width reading column; contents in a floating round button (bottom left) */
-.ebook-shell { display: block; margin-top: 14px; }
 
 .toc-fab {
   position: fixed; left: 22px; bottom: 22px; z-index: 60;
@@ -469,7 +317,6 @@ tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap;
 .ebook-toc {
   background: var(--paper);
   border: 1px solid var(--hair);
-  border-top: 3px solid var(--gold);
   padding: 12px 14px;
   overflow-y: auto;
 }
@@ -602,7 +449,7 @@ tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap;
 /* Bottom-of-text adjacent chapter / section navigation bar */
 .reader-bottom-nav {
   position: relative;
-  max-width: 62rem;
+  max-width: 68ch;
   margin: 30px auto 14px;
   padding-top: 24px;
   border-top: 1px solid var(--hair);
@@ -648,7 +495,7 @@ tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap;
   min-width: 0;
 }
 .reader-nav-kicker {
-  font-family: "IM FELL English SC", Georgia, serif;
+  font-family: var(--sc);
   font-size: 0.78rem;
   letter-spacing: 0.07em;
   color: var(--red);
@@ -725,17 +572,6 @@ tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap;
 }
 @media (max-width: 640px) {
   .reader-bottom-nav { grid-template-columns: 1fr; gap: 10px; }
-}
-
-@media (max-width: 720px) {
-  .page-frame {
-    padding:
-      max(14px, env(safe-area-inset-top, 0px))
-      max(14px, env(safe-area-inset-right, 0px))
-      max(24px, env(safe-area-inset-bottom, 0px))
-      max(14px, env(safe-area-inset-left, 0px));
-  }
-  .reader-grid { grid-template-columns: 1fr; }
 }
 
 .claude-dispatch-card {
@@ -815,35 +651,35 @@ tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap;
 .ra-matrix td.ra-title { max-width: 180px; }
 
 /* ---------- Mensura, Numerus, Pondus: full chapter text in the reader ---------- */
-.mnp-chapter { max-width: 62rem; margin: 0 auto; line-height: 1.65; font-size: 1.1rem; }
+.mnp-chapter { line-height: 1.6; font-size: 1.1rem; }
 .mnp-head { text-align: center; margin-bottom: 1.4rem; }
-.mnp-label { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; color: var(--red); letter-spacing: 0.06em; }
+.mnp-label { font-family: var(--sc); color: var(--red); letter-spacing: 0.06em; }
 .mnp-title { font-family: 'UnifrakturMaguntia', 'EB Garamond', serif; font-weight: 400; font-size: 2rem; line-height: 1.25; margin: 0.2rem 0 0.8rem; color: var(--ink); }
 .mnp-epigraph { margin: 0.6rem auto 0.8rem; max-width: 34rem; }
 .mnp-latin { font-style: italic; }
 .mnp-douay { font-size: 0.92rem; color: var(--soft); margin-top: 2px; }
-.mnp-cit { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; font-size: 0.82rem; color: var(--red); margin-top: 3px; }
+.mnp-cit { font-family: var(--sc); font-size: 0.82rem; color: var(--red); margin-top: 3px; }
 .mnp-meta { font-size: 0.86rem; color: var(--soft); }
 .mnp-draft { margin: 0.7rem auto 0; max-width: 34rem; font-size: 0.9rem; font-style: italic; color: var(--soft);
   border: 1px dashed var(--hair); padding: 6px 10px; border-radius: 4px; }
 .mnp-body p { margin: 0 0 0.75rem; text-align: justify; hyphens: auto; }
-.mnp-body h3 { font-family: 'IM Fell English', 'EB Garamond', Georgia, serif; font-weight: 400; font-size: 1.42rem; color: var(--red); margin: 1.9rem 0 0.55rem; scroll-margin-top: 80px; }
-.mnp-body h4 { font-family: 'IM Fell English', 'EB Garamond', Georgia, serif; font-weight: 400; font-size: 1.18rem; font-style: italic; margin: 1.3rem 0 0.4rem; scroll-margin-top: 80px; }
+.mnp-body h3 { font-family: var(--fell); font-weight: 400; font-size: 1.42rem; color: var(--red); margin: 1.9rem 0 0.55rem; scroll-margin-top: 80px; }
+.mnp-body h4 { font-family: var(--fell); font-weight: 400; font-size: 1.18rem; font-style: italic; margin: 1.3rem 0 0.4rem; scroll-margin-top: 80px; }
 .mnp-body h5, .mnp-body h6 { font-size: 1.02rem; font-weight: 600; margin: 1rem 0 0.35rem; color: var(--ink); }
 .mnp-body .mx-math { overflow-x: auto; overflow-y: hidden; margin: 0.4rem 0 0.8rem; text-align: center; }
 .mnp-body .mx-box { border: 1px solid var(--red); border-left-width: 3px; border-radius: 3px; padding: 0.7rem 0.9rem 0.3rem;
   margin: 1rem 0 1.1rem; background: color-mix(in oklab, var(--card) 88%, var(--red)); }
 .mnp-body .mx-box .mx-box { background: var(--card); }
-.mnp-body .mx-box-title { font-family: 'IM Fell English', 'EB Garamond', Georgia, serif; color: var(--red); margin-bottom: 0.45rem; font-size: 1.04rem; }
+.mnp-body .mx-box-title { font-family: var(--fell); color: var(--red); margin-bottom: 0.45rem; font-size: 1.04rem; }
 .mnp-body .mx-aeq { border-width: 1px 1px 1px 1px; outline: 1px solid var(--red); outline-offset: 2px; }
 .mnp-body .mx-aeq > .mx-box-title { text-align: center; font-style: italic; }
 .mnp-body .mx-notanda, .mnp-body .mx-thomistica { border-color: var(--red); background: color-mix(in oklab, var(--card) 80%, var(--red)); }
 .mnp-body .mx-proof { border-style: dashed; border-left-style: solid; }
 .mnp-body .mx-fons, .mnp-body .mx-sensus { font-size: 0.9rem; line-height: 1.5; border-top: 1px dashed var(--hair); padding-top: 4px; }
 .mnp-body .mx-sensus { border-top: none; padding-top: 0; }
-.mnp-body .mx-lbl { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; color: var(--red); }
+.mnp-body .mx-lbl { font-family: var(--sc); color: var(--red); }
 .mnp-body .mx-quaestio { font-style: italic; color: var(--soft); font-size: 0.95rem; }
-.mnp-body .mx-quaestio > em:first-child { font-family: 'IM Fell English', 'EB Garamond', Georgia, serif; color: var(--red); font-size: 1.05rem; }
+.mnp-body .mx-quaestio > em:first-child { font-family: var(--fell); color: var(--red); font-size: 1.05rem; }
 .mnp-body .mx-cite { color: var(--red); cursor: help; white-space: nowrap; }
 .mnp-body .mx-fig { margin: 1.1rem 0; text-align: center; }
 .mnp-body .mx-fig img { max-width: 100%; height: auto; border-radius: 3px; }
@@ -868,10 +704,71 @@ tbody td:first-child { color: var(--red); font-weight: 600; white-space: nowrap;
 .mnp-body blockquote.mx-quote p { text-align: left; hyphens: manual; margin-bottom: 0.2rem; }
 .mnp-body blockquote.mx-q-it { font-style: italic; }
 .mnp-body blockquote.mx-q-it em { font-style: normal; }
-.mnp-body .mx-attr { text-align: right !important; font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; font-style: normal; color: var(--red); font-size: 0.86rem; margin-top: 0.15rem; }
+.mnp-body .mx-attr { text-align: right !important; font-family: var(--sc); font-style: normal; color: var(--red); font-size: 0.86rem; margin-top: 0.15rem; }
 .mnp-chapter a { color: var(--red); }
 .mnp-chapter a:hover { color: var(--red-hover); }
 
+
+/* ---------- Reader ---------- */
+.reader-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin-bottom: 24px; }
+.reader-bar .controls { margin: 0; flex: 1 1 30rem; }
+.reader-bar #reader-article { flex: 1 1 14rem; max-width: 34rem; min-width: 0; }
+.reader-step { display: flex; gap: 8px; }
+.ebook-main { min-width: 0; }
+.reading-leaf { padding: 56px clamp(20px, 5vw, 72px) 40px; }
+.leaf .mnp-title { text-align: center; border: 0; padding: 0; }
+.mnp-chapter { max-width: 68ch; margin: 0 auto; }
+.urb-chapter { max-width: 68ch; margin: 0 auto; }
+.urb-chapter.is-both { max-width: none; }
+.mnp-title.urb-title { font-size: 1.9rem; }
+.urb-en { font-family: var(--fell); font-size: 1.2rem; font-style: italic; color: var(--soft); margin: 0 0 8px; text-align: center; }
+.bi { font-size: 1.1rem; line-height: 1.6; }
+.bi p { margin: 0 0 14px; hyphens: auto; }
+.bi h3, .urb-notes h3 { font-family: var(--fell); font-weight: 400; font-size: 1.25rem; line-height: 1.3; color: var(--red); margin: 24px 0 8px; }
+.bi-wide { overflow-x: auto; margin: 8px 0 16px; text-align: center; }
+.bi-note { font-style: italic; color: var(--soft); }
+.bi-rule { color: var(--red); }
+.is-both .bi { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 48px; background: linear-gradient(var(--hair), var(--hair)) center / 1px 100% no-repeat; }
+.is-both .bi-wide { grid-column: 1 / -1; background: var(--card); }
+.bi-head { font-family: var(--sc); color: var(--red); padding-bottom: 12px; }
+.urb-notes { border-top: 1px solid var(--hair); margin-top: 32px; }
+.urb-notes p { font-size: 0.95rem; line-height: 1.5; margin: 0 0 8px; }
+.is-both .urb-notes { columns: 2; column-gap: 48px; }
+.is-both .urb-notes h3 { column-span: all; }
+
+.reader-status-card { max-width: 68ch; margin: 24px auto 0; font-size: 0.95rem; color: var(--soft); }
+.reader-status-card summary { cursor: pointer; }
+.reader-status-grid { display: flex; flex-wrap: wrap; gap: 12px 24px; padding: 12px 0; }
+.marker-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.marker-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.marker-select, .ra-controls select { background: var(--card); color: var(--ink); border: 1px solid var(--grey); padding: 4px 8px; min-height: 36px; max-width: 100%; }
+
+.placeholder-panel { margin: 24px 0 0; color: var(--soft); }
+.placeholder-panel summary { cursor: pointer; padding: 8px 0; }
+.placeholder-form { display: flex; flex-wrap: wrap; gap: 8px; }
+.placeholder-form input { flex: 1 1 14rem; min-width: 0; background: var(--card); color: var(--ink); border: 1px solid var(--grey); padding: 4px 8px; min-height: 40px; }
+.placeholder-item { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--hair); }
+
+.toc-group-title { font-family: var(--sc); color: var(--red); margin: 12px 0 4px; }
+.toc-list { list-style: none; margin: 0; padding: 0; }
+.toc-link { display: block; width: 100%; padding: 4px 8px 4px 12px; background: none; border: 0; border-left: 2px solid transparent; color: var(--ink); text-align: left; line-height: 1.35; font-size: 0.98rem; cursor: pointer; }
+.toc-link:hover { background: var(--tint); }
+.toc-link.active { border-left-color: var(--red); color: var(--red); }
+.ebook-toc-head { display: flex; justify-content: space-between; align-items: center; }
+.toc-close { width: 40px; height: 40px; background: none; border: 0; font-size: 1.5rem; color: var(--soft); cursor: pointer; }
+.dossier-list { margin: 8px 0; padding-left: 1.4em; max-width: 80ch; }
+.dossier-list li { margin-bottom: 4px; }
+ol.dossier-list { list-style: none; padding: 0; }   /* the questions carry their own numerals */
+#runs-table td:nth-child(2), #uledger-runs td:nth-child(2) { white-space: nowrap; }
+#mensura-apparatus-host .exemplum p { max-width: 80ch; }
+
+/* On a wide screen the contents stand beside the text; the round button is for smaller ones */
+@media (min-width: 1100px) {
+  .ebook-shell { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 40px; align-items: start; }
+  .ebook-toc.toc-pop, .ebook-toc.toc-pop[hidden] { display: block; position: sticky; top: calc(var(--bar-h) + 16px); left: auto; bottom: auto; width: auto; max-height: calc(100dvh - var(--bar-h) - 32px); padding: 0 8px 0 0; clip-path: none; box-shadow: none; border: 0; border-radius: 0; background: none; }
+  .toc-pop > * { opacity: 1; }
+  .ebook-toc-head, .toc-fab, .chapter-fab { display: none; }
+}
 
 /* ---------- Gentle transitions between sections ---------- */
 @keyframes mxFadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
@@ -897,19 +794,19 @@ html { scroll-behavior: smooth; }
 }
 
 /* ---------- the treatise's own typography (matching the PDF) ---------- */
-.mnp-body .mx-tlab { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; }
-.mnp-body .mx-tname { font-family: 'IM Fell English', 'EB Garamond', Georgia, serif; font-style: italic; }
-.mnp-body .mx-twho { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; font-style: normal; font-size: 0.82em; }
+.mnp-body .mx-tlab { font-family: var(--sc); }
+.mnp-body .mx-tname { font-family: var(--fell); font-style: italic; }
+.mnp-body .mx-twho { font-family: var(--sc); font-style: normal; font-size: 0.82em; }
 .mnp-body .mx-tsep { margin: 0 0.15em; }
-.mnp-body .mx-tright { float: right; font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; font-style: normal; font-size: 0.82em; margin-left: 1em; }
-.mnp-body .mx-syl { display: block; text-align: right; font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; font-size: 0.74rem; color: var(--soft); margin-top: 2px; }
+.mnp-body .mx-tright { float: right; font-family: var(--sc); font-style: normal; font-size: 0.82em; margin-left: 1em; }
+.mnp-body .mx-syl { display: block; text-align: right; font-family: var(--sc); font-size: 0.74rem; color: var(--soft); margin-top: 2px; }
 .mnp-body .mx-aeq > .mx-box-title .mx-tname { font-size: 1.06em; }
 /* the laboratory boxes carry their title on a dark band, as in the PDF */
 .mnp-body .mx-experimentum > .mx-box-title { background: #4b463f; color: #f4ecd8; margin: -0.7rem -0.9rem 0.6rem; padding: 0.35rem 0.9rem; border-radius: 1px; }
 .mnp-body .mx-experimentum > .mx-box-title .mx-syl { color: #d9cfb8; }
 .mnp-body .mx-experimentum { border-color: #4b463f; }
 :root[data-theme="nocturne"] .mnp-body .mx-experimentum > .mx-box-title { background: #2a3349; }
-.mnp-body .mx-lab { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; color: var(--red); }
+.mnp-body .mx-lab { font-family: var(--sc); color: var(--red); }
 .mnp-body .mx-spec { font-size: 0.78rem; font-style: italic; color: var(--soft); text-align: left; margin-top: -0.4rem; }
 .mnp-body .mx-prae { font-size: 0.92rem; color: var(--soft); }
 .mnp-body .mx-tabcap { font-size: 0.9rem; text-align: left; max-width: 46rem; margin: -0.3rem auto 1rem; }
@@ -940,8 +837,8 @@ html { scroll-behavior: smooth; }
 .mnp-body .mx-g-it { font-style: italic; } .mnp-body .mx-g-up { font-style: normal; }
 .mnp-body .mx-g-sm { font-size: 0.92em; } .mnp-body .mx-g-fsm { font-size: 0.84em; }
 .mnp-body .mx-g-lg { font-size: 1.17em; } .mnp-body .mx-g-xl { font-size: 1.38em; }
-.mnp-body .mx-g-fell { font-family: 'IM Fell English', 'EB Garamond', Georgia, serif; }
-.mnp-body .mx-g-sc { font-family: 'IM Fell English SC', 'EB Garamond', Georgia, serif; }
+.mnp-body .mx-g-fell { font-family: var(--fell); }
+.mnp-body .mx-g-sc { font-family: var(--sc); }
 .mnp-body .mx-g-rubric { color: var(--red); } .mnp-body .mx-g-faded { color: var(--soft); }
 .mnp-body blockquote.mx-q-c p { line-height: 1.75; }
 /* the treatise's tables number their rows plainly (the site's red first column is for the Urbano tables) */
@@ -954,4 +851,83 @@ html { scroll-behavior: smooth; }
   .mnp-body .mx-init { font-size: 3.9em; }
   .mnp-body .mx-tright { float: none; display: block; margin: 2px 0 0; }
   .mnp-body blockquote.mx-quote { max-width: none; margin-left: 0.6rem; margin-right: 0.6rem; }
+}
+
+/* ---------- Smaller screens ---------- */
+@media (max-width: 1099px) {
+  /* the two chapter buttons sit in the bottom corner, clear of the text */
+  .chapter-fab, .chapter-fab:hover:not(:disabled), .chapter-fab:active:not(:disabled) { top: auto; bottom: max(18px, env(safe-area-inset-bottom)); transform: none; opacity: 1; width: 48px; height: 48px; background: var(--card); }
+  .chapter-fab:hover:not(:disabled) { background: var(--red); }
+  .chapter-fab-prev { left: auto; right: 78px; }
+  .chapter-fab-next { right: 18px; }
+  .chapter-fab:disabled { opacity: 0; }
+  .chapter-fab-tip { display: none; }
+  .page-frame { padding-bottom: 96px; }
+}
+@media (max-width: 1000px) {
+  .leaf { padding: 32px 28px 24px; }
+  .is-both .bi { column-gap: 32px; }
+  .gallery { overflow-x: auto; scroll-snap-type: x proximity; }
+  .plate { flex: 0 0 180px; scroll-snap-align: start; }
+  .bench { grid-template-columns: 1fr; gap: 16px; }
+  .bench-list { display: flex; overflow-x: auto; scroll-snap-type: x proximity; border: 0; gap: 8px; padding-bottom: 8px; }
+  .bench-list a { flex: 0 0 auto; border: 1px solid var(--hair); scroll-snap-align: start; }
+}
+@media (max-width: 700px) {
+  /* the name goes to the title page; the four parts share one row with the two tools */
+  .sitebar { grid-template-columns: 1fr auto; gap: 0; padding-inline: max(8px, env(safe-area-inset-left)) max(4px, env(safe-area-inset-right)); }
+  .wordmark { display: none; }
+  .tabs { justify-content: space-between; gap: 0; }
+  .tab { padding: 0 8px; font-size: 1.02rem; }
+  .sitebar-tools { gap: 0; }
+  .tool-btn { width: 44px; height: 44px; }
+  .page-frame { padding: 24px max(16px, env(safe-area-inset-right)) 96px max(16px, env(safe-area-inset-left)); }
+  .masthead .epi span { display: block; margin: 0; }
+  .codex { grid-template-columns: 1fr; gap: 24px; }
+  .leaf { padding: 32px 24px 24px; }
+  .leaf-verso, .leaf-recto { background: var(--card); }
+  .leaf-index a, .leaf-index summary { padding-block: 10px; }
+  .leaf-pdf a { display: block; margin: 0; padding: 8px 0; }
+  .gallery { margin-inline: -16px; padding-inline: 16px; scroll-padding-inline: 16px; }
+  .plate { flex-basis: 220px; }
+  .tally-row { grid-template-columns: 1fr auto; gap: 4px 16px; }
+  .tally-track, .tally-text { grid-column: 1 / -1; }
+  #bench-frame { height: 640px; margin-inline: -16px; width: calc(100% + 32px); border-inline: 0; }
+  .subtabs { flex-wrap: nowrap; overflow-x: auto; gap: 0 20px; margin-inline: -16px; padding-inline: 16px; }
+  .subtab { flex: 0 0 auto; min-height: 44px; margin: 0; }
+  .controls select, .controls input, .theme-btn, .marker-select { min-height: 44px; }
+  .reader-bar .controls { flex-basis: 100%; min-width: 0; }
+  .reader-bar .controls select { flex: 1 1 40%; min-width: 0; max-width: none; }
+  .reader-bar .controls #reader-article { flex: 1 1 100%; max-width: 100%; }
+  .reader-step { display: none; }                 /* the side buttons and the foot of the page do this */
+  .reading-leaf { padding: 40px 18px 24px; margin-inline: -8px; }
+  .is-both .bi { display: block; background: none; }
+  .is-both .bi-head { display: none; }
+  .is-both .bi-cell:nth-child(even) { color: var(--soft); border-left: 2px solid var(--hair); padding-left: 12px; }
+  .is-both .urb-notes { columns: 1; }
+  .kpi-grid { grid-template-columns: 1fr 1fr; gap: 20px 16px; }
+  .kpi { padding: 0; border: 0; }
+  /* the two long ledgers read as entries rather than as a table wider than the screen */
+  #phases-table thead, #runs-table thead { display: none; }
+  #phases-table tr, #runs-table tr { display: block; padding: 12px 0; border-bottom: 1px solid var(--hair); }
+  #phases-table td, #runs-table td { display: inline; border: 0; padding: 0 8px 0 0; }
+  #phases-table td:nth-child(2) { font-size: 1.1rem; }
+  #phases-table td:nth-child(5), #phases-table td:nth-child(7), #runs-table td:nth-child(5) { display: block; padding-top: 4px; overflow-wrap: anywhere; }
+}
+@media (max-width: 400px) { .tab { padding: 0 6px; font-size: 0.98rem; } .tool-btn { width: 40px; } }
+@media (max-width: 350px) { .tab { padding: 0 4px; font-size: 0.88rem; } .tool-btn { width: 34px; } }
+code { overflow-wrap: anywhere; }
+#uledger-table, #uledger-runs, #uledger-kinds { overflow-wrap: anywhere; }
+.controls select, .controls input { max-width: 100%; }
+.mnp-body p, .mnp-body li, .mnp-body td, .mx-bibitem { overflow-wrap: break-word; }
+@media (pointer: coarse) { .toc-link { padding-block: 10px; } }
+
+@media print {
+  .sitebar, .subtabs, .reader-bar, .ebook-toc.toc-pop, .toc-fab, .chapter-fab, .reader-bottom-nav, .placeholder-panel, .reader-status-card, .skip, #ter-aes-bar { display: none !important; }
+  body { background: #fff; color: #000; }
+  .page-frame, .reading-leaf { padding: 0; max-width: none; }
+  .ebook-shell { display: block; }
+  .reading-leaf, .codex { border: 0; filter: none; }
+  .reading-leaf::before, .reading-leaf::after { display: none; }
+  .mnp-chapter { max-width: none; }
 }
