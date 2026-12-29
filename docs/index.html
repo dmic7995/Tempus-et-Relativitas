@@ -2,11 +2,16 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Tempus et Relativitas — Mensura &amp; Urbano</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=IM+Fell+English:ital@0;1&family=IM+FELL+English+SC&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+  <meta name="description" content="Mensura, Numerus, Pondus, a treatise on relativity and the quantum theory, and Fr. Luis Urbano's Einstein y Santo Tomás (1926) in Spanish and English.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F6F0E2">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="preload" href="fonts/eb-garamond.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { if (localStorage.getItem('ter-theme') === 'nocturne') document.documentElement.dataset.theme = 'nocturne'; } catch (_) {}</script>
   <script>
     window.MathJax = {
       tex: {
@@ -19,67 +24,113 @@
           expval: ['\\langle #1\\rangle', 1], comm: ['[#1,#2]', 2], textup: ['\\text{#1}', 1]
         }
       },
+      startup: { typeset: false },   // app.js loads the engine when a text is opened, and sets that text only
       // Palatino-style mathematics, as in the PDF (mathpazo)
       output: { font: 'mathjax-pagella', displayOverflow: 'scroll' },
       options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
     };
   </script>
-  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-mml-chtml.js"></script>
-  <link rel="stylesheet" href="styles.css?v=20261205a">
-  <link rel="stylesheet" href="aesthetics-selector.css?v=20261209b">
+  <!-- the maths engine; app.js starts it when a text is opened -->
+  <script id="MathJax-script" type="text/plain" data-src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-mml-chtml.js"></script>
+  <link rel="stylesheet" href="styles.css?v=20261229b">
+  <link rel="stylesheet" href="aesthetics-selector.css?v=20261229a">
 </head>
 <body>
-  <div class="page-frame">
-    <i class="diamond d-tl"></i><i class="diamond d-tr"></i>
-    <i class="diamond d-bl"></i><i class="diamond d-br"></i>
-
-    <div class="topbar">
-      <span>tempus et relativitas · scriptorium marianum</span>
-      <button type="button" class="theme-btn" id="theme-toggle">Theme: Mensura</button>
-    </div>
-
-    <header class="masthead">
-      <svg width="130" height="34" viewBox="0 0 130 34" aria-hidden="true">
-        <path d="M65 4v26M58 10l7-6 7 6M60 26l5 4 5-4"/>
-        <path d="M62 17c-8-10-20-10-26-2 4 6 12 6 16 1-3-4-8-3-9 0M68 17c8-10 20-10 26-2-4 6-12 6-16 1 3-4 8-3 9 0"/>
-        <path d="M36 15c-8 0-14 2-22 2M94 15c8 0 14 2 22 2"/>
-        <circle cx="65" cy="17" r="2.2" fill="currentColor"/>
-        <circle cx="10" cy="17" r="1.6" fill="currentColor"/>
-        <circle cx="120" cy="17" r="1.6" fill="currentColor"/>
-      </svg>
-      <h1><span class="ini">T</span>empus et <span class="ini">R</span>elativitas</h1>
-      <div class="sub">Mensura, Numerus, Pondus &amp; Fr. Luis Urbano’s Einstein y Santo Tomás (1926)</div>
-      <p class="epi" id="epigraph">
-        Sed omnia in mensura, et numero, et pondere disposuisti.
-        <span>Sap. xi. 21</span>
-      </p>
-    </header>
-
-    <nav class="tabs" role="tablist" aria-label="Primary workspace branches">
-      <button type="button" class="tab" role="tab" data-tab="domus" aria-selected="true">Domus</button>
-      <button type="button" class="tab" role="tab" data-tab="analytics" aria-selected="false">Tracking &amp; Progress Analytics</button>
-      <button type="button" class="tab" role="tab" data-tab="texts" aria-selected="false">Treatises, Articles &amp; Books</button>
+  <a class="skip" href="#main">Skip to the text</a>
+  <header class="sitebar" id="sitebar">
+    <a class="wordmark" href="#domus"><span class="ini">T</span>empus et <span class="ini">R</span>elativitas</a>
+    <nav class="tabs" role="tablist" aria-label="Parts of the site">
+      <button type="button" class="tab" role="tab" id="tab-domus" aria-controls="panel-domus" data-tab="domus" aria-selected="true">Domus</button>
+      <button type="button" class="tab" role="tab" id="tab-texts" aria-controls="panel-texts" data-tab="texts" aria-selected="false">Read</button>
+      <button type="button" class="tab" role="tab" id="tab-instruments" aria-controls="panel-instruments" data-tab="instruments" aria-selected="false">Instruments</button>
+      <button type="button" class="tab" role="tab" id="tab-analytics" aria-controls="panel-analytics" data-tab="analytics" aria-selected="false">Progress</button>
     </nav>
+    <div class="sitebar-tools">
+      <button type="button" class="tool-btn" id="find-open" aria-label="Search the texts" aria-keyshortcuts="Control+K Meta+K">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6"/><path d="m15 15 5 5"/></svg>
+      </button>
+      <button type="button" class="tool-btn" id="theme-toggle" aria-label="Switch to Nocturne, the dark theme">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="moon" d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.500 9.500Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600 7 7M17 17l1.400 1.400M18.400 5.600 17 7M7 17l-1.400 1.400"/></g></svg>
+      </button>
+      <button type="button" class="tool-btn tool-aa" id="aes-open" aria-label="Colours and type" aria-expanded="false" aria-controls="ter-aes-bar">Aa</button>
+    </div>
+    <div id="read-progress" aria-hidden="true"></div>
+  </header>
 
-    <!-- Primary Branch 1: Domus -->
-    <section class="panel" id="panel-domus">
-      <div class="kpi-grid" id="overview-kpis"></div>
-      <div class="box">
-        <h3>Modular Dual-Model Architecture</h3>
-        <p>This repository organizes your work into two distinct hierarchical branches: <strong>Tracking &amp; Progress Analytics</strong> (27-phase <em>Mensura, Numerus, Pondus</em> build ledger, session runs, 33-section <em>Einstein y Santo Tomás</em> coverage, and per-section recertification audit) and <strong>Treatises, Articles &amp; Books</strong> (compiled bilingual <em>Einstein y Santo Tomás</em> &amp; <em>Divus Thomas</em> texts, inline <em>Mensura, Numerus, Pondus</em> e-book reader, and Thomist source dossiers).</p>
+  <main class="page-frame" id="main" tabindex="-1">
+    <!-- Domus: the title page and the two books, opened at their contents -->
+    <section class="panel" id="panel-domus" role="tabpanel" aria-labelledby="tab-domus">
+      <header class="masthead" id="masthead">
+        <svg width="130" height="34" viewBox="0 0 130 34" aria-hidden="true">
+          <path d="M65 4v26M58 10l7-6 7 6M60 26l5 4 5-4"/>
+          <path d="M62 17c-8-10-20-10-26-2 4 6 12 6 16 1-3-4-8-3-9 0M68 17c8-10 20-10 26-2-4 6-12 6-16 1 3-4 8-3 9 0"/>
+          <path d="M36 15c-8 0-14 2-22 2M94 15c8 0 14 2 22 2"/>
+          <circle cx="65" cy="17" r="2.2" fill="currentColor"/>
+          <circle cx="10" cy="17" r="1.6" fill="currentColor"/>
+          <circle cx="120" cy="17" r="1.6" fill="currentColor"/>
+        </svg>
+        <h1><span class="ini">T</span>empus et <span class="ini">R</span>elativitas</h1>
+        <p class="epi" id="epigraph">
+          Sed omnia in mensura, et numero, et pondere disposuisti.
+          <span>Sap. xi. 21</span>
+        </p>
+      </header>
+
+      <div class="codex">
+        <article class="leaf leaf-verso" aria-labelledby="leaf-mnp">
+          <h2 id="leaf-mnp">Mensura, Numerus, Pondus</h2>
+          <p class="leaf-sub">The development of relativity and the quantum theory, 1600&ndash;1935</p>
+          <div class="leaf-act" id="mnp-act"><a class="btn-primary" href="#read/MNP-PROEM">Begin with the Proœmium</a></div>
+          <div class="leaf-index" id="mnp-index"><!--MNP-INDEX--></div>
+          <p class="leaf-pdf">As typeset: <a href="pdf/Mensura_Numerus_Pondus_Pars_Prima.pdf" target="_blank" rel="noopener">Part One (PDF)</a> <a href="pdf/Mensura_Numerus_Pondus_Pars_Secunda.pdf" target="_blank" rel="noopener">Part Two (PDF)</a></p>
+        </article>
+        <article class="leaf leaf-recto" aria-labelledby="leaf-urb">
+          <h2 id="leaf-urb">Einstein y Santo Tomás</h2>
+          <p class="leaf-sub">Fr. Luis Urbano, O.P., 1926. In Spanish, with an English translation</p>
+          <div class="leaf-act" id="urb-act"><a class="btn-primary" href="#read/INTRO">Begin with the Introduction</a></div>
+          <div class="leaf-index" id="urb-index"><!--URB-INDEX--></div>
+        </article>
       </div>
-      <div class="exemplum">
-        <strong>Branch Navigation:</strong> Select <strong>Tracking &amp; Progress Analytics</strong> or <strong>Treatises, Articles &amp; Books</strong> above to switch between sub-tabs and nested sections. Inside <strong>Treatises, Articles &amp; Books</strong>, both books/articles and the <em>Mensura</em> treatise open directly in the inline e-book reader with a collapsible contents sidebar/drawer linking chapters, sections, and equations.
+
+      <section class="chron" aria-labelledby="chron-h">
+        <h2 id="chron-h">Year by year</h2>
+        <p class="shelf-sub">The principal events, from the treatise&rsquo;s own chronology. Choose one to find it in the texts.</p>
+        <div class="chron-axis" id="chron-axis" aria-hidden="true"></div>
+        <ol class="chron-list" id="chron-list" tabindex="0" aria-label="Chronology"></ol>
+      </section>
+
+      <section class="shelf" aria-labelledby="shelf-h">
+        <h2 id="shelf-h">The instruments</h2>
+        <p class="shelf-sub">Figures to turn, open and take apart, each beside the chapter it belongs to.</p>
+        <div class="gallery" id="instrument-gallery"></div>
+      </section>
+
+      <section class="state" aria-labelledby="state-h">
+        <h2 id="state-h">How far the work has come</h2>
+        <div class="tally" id="overview-kpis"></div>
+      </section>
+    </section>
+
+    <!-- Instruments -->
+    <section class="panel" id="panel-instruments" role="tabpanel" aria-labelledby="tab-instruments" hidden>
+      <h1 class="panel-title">Instruments</h1>
+      <div class="bench">
+        <nav class="bench-list" id="bench-list" aria-label="Choose an instrument"></nav>
+        <div class="bench-stage">
+          <div class="bench-text" id="bench-text"></div>
+          <div class="bench-view"><iframe id="bench-frame" title="Instrument"></iframe><div class="bench-poster" id="bench-poster" aria-hidden="true"></div></div>
+        </div>
       </div>
     </section>
 
     <!-- Primary Branch 2: Tracking & Progress Analytics -->
-    <section class="panel" id="panel-analytics" hidden>
-      <div class="subtabs" role="tablist" aria-label="Tracking and progress analytics sub-tabs">
-        <button type="button" class="subtab" role="tab" data-analytics-tab="mensura-progress" aria-selected="true">Mensura 27-Phase Progress</button>
-        <button type="button" class="subtab" role="tab" data-analytics-tab="urbano-recert" aria-selected="false">Urbano Coverage &amp; Recertification</button>
-        <button type="button" class="subtab" role="tab" data-analytics-tab="urbano-ledger" aria-selected="false">Urbano Phase Ledger</button>
-        <button type="button" class="subtab" role="tab" data-analytics-tab="recert-analytics" aria-selected="false">Recertification Analytics</button>
+    <section class="panel" id="panel-analytics" role="tabpanel" aria-labelledby="tab-analytics" hidden>
+      <h1 class="panel-title">Progress</h1>
+      <div class="subtabs" role="tablist" aria-label="What to follow">
+        <button type="button" class="subtab" role="tab" data-analytics-tab="mensura-progress" aria-selected="true">The treatise</button>
+        <button type="button" class="subtab" role="tab" data-analytics-tab="urbano-recert" aria-selected="false">Urbano, by section</button>
+        <button type="button" class="subtab" role="tab" data-analytics-tab="urbano-ledger" aria-selected="false">Urbano, by phase</button>
+        <button type="button" class="subtab" role="tab" data-analytics-tab="recert-analytics" aria-selected="false">Recertification</button>
       </div>
 
       <div class="subpanel" id="subpanel-mensura-progress">
@@ -88,16 +139,16 @@
           <div class="kpi-grid" id="mensura-kpis"></div>
           <div class="realtime-progress-wrap" id="realtime-progress-wrap" aria-live="polite">
             <div class="realtime-progress-header">
-              <span class="realtime-progress-title" id="realtime-progress-label">Real-Time Phase Completion Meter</span>
+              <span class="realtime-progress-title" id="realtime-progress-label">Share of the treatise finished</span>
               <span class="realtime-progress-pct" id="realtime-progress-pct">0%</span>
             </div>
-            <div class="realtime-progress-track" role="progressbar" id="realtime-progress-bar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="realtime-progress-track" role="progressbar" aria-labelledby="realtime-progress-label" id="realtime-progress-bar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
               <div class="realtime-progress-fill" id="realtime-progress-fill" style="width:0%"></div>
             </div>
             <div class="realtime-progress-meta" id="realtime-progress-meta"></div>
           </div>
           <div class="phase-strip" id="phase-strip" aria-label="Weighted completion by phase"></div>
-          <p style="font-size:0.9rem;color:var(--soft);margin-top:4px;">Filled segments mark completed phases and update dynamically as you complete phases or trigger skipped-ahead verification resets. Hover any segment for details.</p>
+          <p class="ph-hint">Each segment is a phase, as wide as its share of the pages. Filled segments are finished.</p>
         </section>
 
         <section class="nested-section">
@@ -135,7 +186,7 @@
           <h2>I. Urbano Edition Ledger<em>Transcription, translation and recertification, weighted by Spanish words handled</em></h2>
           <div class="kpi-grid" id="uledger-kpis"></div>
           <div class="phase-strip" id="uledger-strip" aria-label="Weighted completion by phase"></div>
-          <p style="font-size:0.9rem;color:var(--soft);margin-top:4px;" id="uledger-note"></p>
+          <p class="ph-hint" id="uledger-note"></p>
         </section>
 
         <section class="nested-section">
@@ -258,24 +309,24 @@
     </section>
 
     <!-- Primary Branch 3: Treatises, Articles & Books -->
-    <section class="panel" id="panel-texts" hidden>
-      <div class="subtabs" role="tablist" aria-label="Treatises, articles, and books sub-tabs">
-        <button type="button" class="subtab" role="tab" data-texts-tab="bilingual-editions" aria-selected="true">E-Book Reader (Books, Articles &amp; Mensura)</button>
-        <button type="button" class="subtab" role="tab" data-texts-tab="treatise-apparatus" aria-selected="false">Treatise &amp; Thomist Dossiers</button>
+    <section class="panel" id="panel-texts" role="tabpanel" aria-labelledby="tab-texts" hidden>
+      <div class="subtabs" role="tablist" aria-label="Reader or notes">
+        <button type="button" class="subtab" role="tab" data-texts-tab="bilingual-editions" aria-selected="true">Reader</button>
+        <button type="button" class="subtab" role="tab" data-texts-tab="treatise-apparatus" aria-selected="false">Notes and sources</button>
       </div>
 
       <div class="subpanel" id="subpanel-bilingual-editions">
-        <section class="nested-section">
-          <h2>I. Inline E-Book Reader<em>Choose a work and a chapter; the round contents button at the bottom left opens the chapters and sections</em></h2>
+        <h1 class="sr-only">Reader</h1>
+        <div class="reader-bar" id="reader-top">
           <div class="controls">
             <select id="reader-division" aria-label="Select primary reader division">
-              <option value="mensura1">Mensura, Numerus, Pondus — Pars Prima</option>
-              <option value="mensura2">Mensura, Numerus, Pondus — Pars Secunda</option>
-              <option value="other">Book &amp; Articles (Urbano &amp; Divus Thomas)</option>
+              <option value="mensura1">Mensura, Part One</option>
+              <option value="mensura2">Mensura, Part Two</option>
+              <option value="other">Fr. Urbano</option>
             </select>
             <select id="reader-other-section" aria-label="Select book or articles section" hidden>
-              <option value="book">Book (Einstein y Santo Tomás, 1926)</option>
-              <option value="articles">Articles &amp; Treatises (Divus Thomas)</option>
+              <option value="book">The book, 1926</option>
+              <option value="articles">The articles, 1925–27</option>
             </select>
             <select id="reader-article" aria-label="Select chapter or work within chosen document"></select>
             <select id="reader-lang" aria-label="Language view">
@@ -283,33 +334,44 @@
               <option value="en">English only</option>
               <option value="es">Spanish only</option>
             </select>
-            <button type="button" class="theme-btn" id="prev-chapter-btn">← Prev Chapter</button>
-            <button type="button" class="theme-btn" id="next-chapter-btn">Next Chapter →</button>
           </div>
-          <div id="reader-status-bar"></div>
-          <div class="ebook-shell" id="ebook-shell">
-            <div class="ebook-main" id="ebook-main">
-              <div id="reader-host"></div>
-              <nav class="reader-bottom-nav" id="reader-bottom-nav" aria-label="Adjacent chapter and section navigation"></nav>
-              <section class="placeholder-panel" id="reader-placeholders" aria-label="Reader placeholders and notes">
-                <h3>Reading &amp; Editorial Placeholders</h3>
-                <p style="font-size:0.9rem;color:var(--soft);margin:0 0 10px;">Add anchors/placeholders tied to the current work, paragraph, or equation (e.g., missing OCR pass, Latin/Greek collation check, or treatise derivation note).</p>
-                <div class="placeholder-form">
-                  <select id="ph-kind" class="marker-select" aria-label="Placeholder type">
-                    <option value="Recertification Gap">Recertification Gap</option>
-                    <option value="Translation / OCR Check">Translation / OCR Check</option>
-                    <option value="Equation / Derivation Note">Equation / Derivation Note</option>
-                    <option value="Bookmark">Bookmark</option>
-                  </select>
-                  <input type="text" id="ph-anchor" placeholder="Section, page, or equation (e.g. Cap. II, §II.2, Eq. II.3)..." aria-label="Anchor reference">
-                  <input type="text" id="ph-note" placeholder="Placeholder note..." aria-label="Placeholder note">
-                  <button type="button" class="theme-btn" id="add-placeholder-btn">＋ Add Placeholder</button>
-                </div>
-                <div id="placeholder-list"></div>
-              </section>
+          <div class="reader-step">
+            <button type="button" class="theme-btn" id="prev-chapter-btn">Previous</button>
+            <button type="button" class="theme-btn" id="next-chapter-btn">Next</button>
+          </div>
+        </div>
+        <div class="ebook-shell" id="ebook-shell">
+          <aside class="ebook-toc toc-pop" id="ebook-toc" aria-label="Contents: chapters and sections" hidden>
+            <div class="ebook-toc-head">
+              <strong>Contents</strong>
+              <button type="button" class="toc-close" id="collapse-toc-btn" aria-label="Close contents" title="Close">×</button>
             </div>
+            <div id="ebook-toc-body"></div>
+          </aside>
+          <div class="ebook-main" id="ebook-main">
+            <div class="leaf reading-leaf">
+              <div id="reader-host"></div>
+              <div id="reader-status-bar"></div>
+              <nav class="reader-bottom-nav" id="reader-bottom-nav" aria-label="Previous and next chapter"></nav>
+            </div>
+            <details class="placeholder-panel" id="reader-placeholders" aria-label="Reader placeholders and notes">
+              <summary>My notes on this chapter</summary>
+              <p class="ph-hint">Mark a place to come back to. Notes are kept in this browser.</p>
+              <div class="placeholder-form">
+                <select id="ph-kind" class="marker-select" aria-label="Placeholder type">
+                  <option value="Recertification Gap">Recertification Gap</option>
+                  <option value="Translation / OCR Check">Translation / OCR Check</option>
+                  <option value="Equation / Derivation Note">Equation / Derivation Note</option>
+                  <option value="Bookmark">Bookmark</option>
+                </select>
+                <input type="text" id="ph-anchor" placeholder="Section, page or equation" aria-label="Anchor reference">
+                <input type="text" id="ph-note" placeholder="Note" aria-label="Placeholder note">
+                <button type="button" class="theme-btn" id="add-placeholder-btn">Add note</button>
+              </div>
+              <div id="placeholder-list"></div>
+            </details>
           </div>
-        </section>
+        </div>
         <button type="button" class="chapter-fab chapter-fab-prev" id="float-prev-chapter-btn" aria-label="Previous section" title="Previous section">
           <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" class="chapter-fab-icon">
             <path d="M14.5 5.5 8 12l6.5 6.5"/>
@@ -329,16 +391,20 @@
             <line class="l1" x1="4" y1="6" x2="20" y2="6"/><line class="l2" x1="4" y1="12" x2="20" y2="12"/><line class="l3" x1="4" y1="18" x2="20" y2="18"/>
           </svg>
         </button>
-        <aside class="ebook-toc toc-pop" id="ebook-toc" role="dialog" aria-label="Contents: chapters and sections" hidden>
-          <div class="ebook-toc-head">
-            <strong>Contents</strong>
-            <button type="button" class="toc-close" id="collapse-toc-btn" aria-label="Close contents" title="Close">×</button>
-          </div>
-          <div id="ebook-toc-body"></div>
-        </aside>
       </div>
 
       <div class="subpanel" id="subpanel-treatise-apparatus" hidden>
+        <h1 class="sr-only">Notes and sources</h1>
+        <section class="nested-section">
+          <h2>My notes<em>Kept in this browser. Select any passage while reading to add one</em></h2>
+          <div id="my-notes"></div>
+        </section>
+
+        <section class="nested-section">
+          <h2>Analytical index of the 1926 book<em>Fr. Urbano&rsquo;s own table of matters; each entry opens the page it names</em></h2>
+          <div id="book-index"></div>
+        </section>
+
         <section class="nested-section">
           <h2>I. Mensura, Numerus, Pondus — Prolegomena &amp; Thomist Stances<em>Seven questions, three Thomist stances (1919–1955), and Notanda pro Philosopho</em></h2>
           <div id="mensura-apparatus-host"></div>
@@ -351,10 +417,36 @@
       </div>
     </section>
 
-    <div class="fin">✠</div>
-    <div class="colophon">Tempus et Relativitas · Anno Domini MMXXVI</div>
+  </main>
+  <footer class="colophon"><span class="fin" aria-hidden="true">✠</span> Tempus et Relativitas · Anno Domini MMXXVI</footer>
+  <dialog class="find" id="find" aria-label="Search the texts">
+    <form method="dialog" class="find-head">
+      <input type="search" id="find-input" placeholder="Search both books, in any language" aria-label="Search both books" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-controls="find-results">
+      <button class="theme-btn" value="close">Close</button>
+    </form>
+    <p class="find-count" id="find-count" role="status"></p>
+    <div class="find-results" id="find-results"></div>
+  </dialog>
+  <dialog class="plate-view" id="plate-view" aria-label="Figure">
+    <div class="plate-stage" id="plate-stage"></div>
+    <div class="plate-foot">
+      <div class="plate-cap" id="plate-cap"></div>
+      <div class="plate-tools">
+        <button type="button" class="theme-btn" data-plate-do="out" aria-label="Zoom out">&minus;</button>
+        <button type="button" class="theme-btn" data-plate-do="in" aria-label="Zoom in">+</button>
+        <button type="button" class="theme-btn" data-plate-do="close">Close</button>
+      </div>
+    </div>
+  </dialog>
+  <div class="cite-pop" id="cite-pop" popover="auto" role="dialog" aria-label="Reference"></div>
+  <div class="quote-bar" id="quote-bar" role="toolbar" aria-label="Selected passage" hidden>
+    <button type="button" data-quote="cite">Copy with citation</button>
+    <button type="button" data-quote="link">Copy link</button>
+    <button type="button" data-quote="note">Keep as note</button>
   </div>
-  <script src="app.js?v=20261205a"></script>
-  <script src="aesthetics-selector.js?v=20261225a" defer></script>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="folio.js?v=20261229b"></script>
+  <script src="app.js?v=20261229b"></script>
+  <script src="aesthetics-selector.js?v=20261229a" defer></script>
 </body>
 </html>

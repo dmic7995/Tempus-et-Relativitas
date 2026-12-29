@@ -38,3 +38,19 @@ Two coherent modes honor the repository's dual-mode aesthetic while keeping stro
   * Honor `prefers-reduced-transparency: reduce` (fall back to solid surface colors with zero blur).
   * Respect `env(safe-area-inset-*)` on iOS/iPadOS viewports and maintain keyboard focus rings (`:focus-visible`).
   * Keep heavy WebGL/3D canvases out of full-screen blur stacks to protect frame pacing on mobile and tablet devices.
+
+---
+
+## 4. The site as built (29 December 2026)
+* **Domus is the open book.** Two facing leaves, *Mensura, Numerus, Pondus* and *Einstein y Santo Tomás*, each opened at its contents. A **leaf** (`.leaf`: double rule, diamond at each corner) is a page of the printed book and is used only for the two title leaves and the page being read, never as a generic card.
+* **One slim bar** (56px): Domus, Read, Instruments, Progress; the theme button; **Aa** for colours and type, closed until asked for. On Domus the name in the bar waits until the large title has scrolled away.
+* **Every view has an address:** `#domus`, `#read/<chapter id>`, `#notes`, `#instruments/<figure>`, `#progress/<view>`. Back and Forward work; new views must add theirs to `currentRoute` and `applyRoute`.
+* **Reading:** 68ch measure. Spanish and English stand side by side, passage by passage, from 701px. Contents are a column from 1100px and a round button below that.
+* **Fonts are the site's own** (`docs/fonts/`), the same faces as the PDF. No request goes to a font service unless a pairing is chosen under Aa.
+* **Instruments** are `assets/anatomy/*.html`, copied to `instruments/` by the workflow. To add one, add its entry to `INSTRUMENTS` in `docs/app.js` and two pictures (day, night) to `assets/anatomy/thumbs/`.
+* **Smaller screens:** below 1100px the chapter buttons go to the bottom corner; below 701px the leaves stack.
+* **The scholar's tools** are in `docs/folio.js`, which listens to `app.js` (`ter:ready`, `ter:chapter`, `ter:maths`): search (Ctrl/⌘ K), sources, equations and terms opened in place, plates, *Copy with citation*, notes, place-keeping, chronology.
+* **A passage has an address:** `#read/<id>/p<n>`; sections, equations (`eq-VI.1`), figures (`fig-VI.1`) and sources (`bib-…`) likewise. Citations go to page and paragraph; the page given is the one on which the passage begins.
+* **The first page is written at publication** by `tools/site_index.py`. `docs/sw.js` keeps an offline copy; the network always comes first.
+* **Sizes** come from `--fs-s` to `--fs-3x`, **spacing** from a 4px step. Chosen catalog options are in `.agents/ui-motion.yml`.
+* **Measure it:** `python3 tools/site_score.py <address> --axe axe.min.js` (54 measurements). Run it before and after a change to the site; a score that falls needs a reason.

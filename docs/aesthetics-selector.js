@@ -335,6 +335,8 @@
 
     var st = loadState();
     st.pairing = resolvePairingId(st);
+    st.collapsed = true;   // the panel opens from the Aa button and always starts closed
+    var opener = document.getElementById("aes-open");
 
     var bar = document.createElement("aside");
     bar.id = "ter-aes-bar";
@@ -348,7 +350,7 @@
             '<span class="aes-swatch-603010" title="60% Ground / 30% Surface / 10% Accent">' +
               '<span class="aes-sw-60"></span><span class="aes-sw-30"></span><span class="aes-sw-10"></span>' +
             '</span>' +
-            '<span class="aes-brand-text">Aesthetics · Pre-1955 &amp; Low-Strain</span>' +
+            '<span class="aes-brand-text">Colours and type</span>' +
           '</div>' +
           '<div class="aes-actions">' +
             '<div class="aes-mode-group" role="group" aria-label="Lighting mode">' +
@@ -356,7 +358,7 @@
               '<button type="button" class="aes-btn aes-mode-btn" data-mode="light">Cloister Parchment</button>' +
             '</div>' +
             '<button type="button" class="aes-btn aes-reset-btn">Reset Default</button>' +
-            '<button type="button" class="aes-btn aes-toggle-btn">' + (st.collapsed ? "Aesthetics" : "Hide") + '</button>' +
+            '<button type="button" class="aes-btn aes-toggle-btn">Close</button>' +
           '</div>' +
         '</div>' +
         '<div class="aes-body">' +
@@ -382,18 +384,6 @@
       '</div>';
 
     document.body.appendChild(bar);
-
-    // Keep the fixed bar from covering the page: reserve its height (the open
-    // bar, or the collapsed pill plus a small gap) at the top of the page.
-    function updateOffset() {
-      var r = bar.getBoundingClientRect();
-      var off = Math.ceil(r.bottom) + (bar.classList.contains("is-collapsed") ? 8 : 0);
-      document.documentElement.style.setProperty("--ter-aes-offset", Math.max(0, off) + "px");
-    }
-    if (typeof ResizeObserver === "function") {
-      new ResizeObserver(updateOffset).observe(bar);
-    }
-    window.addEventListener("resize", updateOffset);
 
     var palSel = document.getElementById("ter-aes-palette");
     var pairSel = document.getElementById("ter-aes-pairing");
@@ -427,7 +417,8 @@
       sizeV.textContent = typeof st.size === "number" ? (st.size + "px") : "Native";
       lhV.textContent = typeof st.lh === "number" ? Number(st.lh).toFixed(2) : "Native";
       bar.classList.toggle("is-collapsed", !!st.collapsed);
-      toggleBtn.textContent = st.collapsed ? "Aesthetics" : "Hide";
+      toggleBtn.textContent = "Close";
+      if (opener) opener.setAttribute("aria-expanded", String(!st.collapsed));
       for (var i = 0; i < modeBtns.length; i++) {
         modeBtns[i].classList.toggle("is-active", modeBtns[i].getAttribute("data-mode") === st.mode);
       }
@@ -440,7 +431,6 @@
       saveState(st);
       applyState(st);
       syncUI();
-      updateOffset();
     }
 
     palSel.addEventListener("change", function () { st.palette = palSel.value; commit(); });
@@ -468,9 +458,16 @@
       });
     }
 
-    toggleBtn.addEventListener("click", function () {
-      st.collapsed = !st.collapsed;
-      commit();
+    function setOpen(open, refocus) {
+      st.collapsed = !open;
+      syncUI();
+      if (open) palSel.focus(); else if (refocus && opener) opener.focus();
+    }
+    toggleBtn.addEventListener("click", function () { setOpen(false, true); });
+    if (opener) opener.addEventListener("click", function () { setOpen(st.collapsed, true); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !st.collapsed) setOpen(false, true); });
+    document.addEventListener("click", function (e) {
+      if (!st.collapsed && !bar.contains(e.target) && !(opener && opener.contains(e.target))) setOpen(false, false);
     });
 
     resetBtn.addEventListener("click", function () {
@@ -481,7 +478,6 @@
 
     syncUI();
     applyState(st);
-    updateOffset();
   }
 
   function boot() {
