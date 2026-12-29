@@ -1,7 +1,7 @@
 {
  "title": "Mensura, Numerus, Pondus — 27-Phase Implementation Plan",
- "overall_complete_pct": 28.9,
- "completed_phases": 8,
+ "overall_complete_pct": 32.8,
+ "completed_phases": 9,
  "total_phases": 27,
  "runs": [
   {
@@ -45,6 +45,12 @@
    "date": "2026-12-03",
    "phases": "7",
    "delivered": "Chapter V (Einstein 1905): Ratio Thomistica on time as the number of motion and distant simultaneity (Gemini build, checked); Rossi–Hall 1941 result from the published abstract; Einstein's radium-salts test (Ann. Phys. 18, p. 641, from the scan); cross-reference to Bucherer's data. Regression owed (tables paywalled)."
+  },
+  {
+   "run": 8,
+   "date": "2026-12-29",
+   "phases": "8",
+   "delivered": "Chapter VI (Minkowski): velocity as a hyperbolic angle (Varićak 1910, Robb 1911) with theorem, worked example and figure; Langevin's traveller of 1911, recomputed; Minkowski's own terms with pages; Ratio Thomistica extended with St. Thomas on applying mathematics to motion (In Boeth. De Trin. q. 5 a. 3 ad 5) and on cause and effect in time (S.Th. I q. 46 a. 2 ad 1). Gemini build of 2026-12-03 checked and kept."
   }
  ],
  "phases": [
@@ -126,10 +132,10 @@
    "work": "Caput VI: Minkowski — Space & Time United",
    "part": "Pars Prima",
    "weight": 14,
-   "status": "Planned",
-   "run": "",
+   "status": "Done",
+   "run": "8",
    "deliverable": "treatise/ch04.tex",
-   "notes": "Gemini draft treatise/phase08_draft.md reviewed by Claude 2026-11-30 and retargeted to treatise/ch04.tex; not yet augmented (Claude check pass pending)."
+   "notes": "Citations to Minkowski use the pages of the 1909 separate edition (Teubner); Langevin's page numbers are taken from a secondary source and should be confirmed on the Scientia scan."
   },
   {
    "phase": 9,
@@ -294,5 +300,5 @@
    "deliverable": "docs/index.html"
   }
  ],
- "next_phase": "Phase 8: Caput VI: Minkowski — Space & Time United"
+ "next_phase": "Phase 9: Caput VII: The General Theory of Relativity"
 }

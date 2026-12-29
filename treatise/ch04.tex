@@ -7,6 +7,8 @@
 \quaestio{What is space? What is time?}{---Minkowski's answer: neither by itself, but only their union, which every observer divides differently.}
 \initium{O}{n 21 September 1908}, before the Assembly of German Natural Scientists and Physicians at Cologne, Hermann Minkowski---Einstein's former teacher of mathematics at Zürich---delivered the lecture ``Raum und Zeit'' (published in \emph{Physikalische Zeitschrift} 10, 104, 1909). Its opening became famous: henceforth space by itself and time by itself are doomed to fade into mere shadows, and only a kind of union of the two will preserve an independent reality. Einstein at first regarded the reformulation as ``superfluous learnedness''; within four years he found it indispensable for gravitation.
 
+The vocabulary of the subject is Minkowski's. A place at an instant he called a \emph{world-point} (\emph{Weltpunkt}), and the history of a substantial point a curve in the world, a \emph{world-line} (\emph{Weltlinie}); the time told along that line by the thing itself is its \emph{proper time} (\emph{Eigenzeit}); and the postulate of relativity, a name he thought ``feeble,'' he proposed to call the \emph{postulate of the absolute world}, since what it asserts is not that everything is relative but that something is not (\cite{minkowski1909}; separate edition, Teubner, 1909, pp.~2, 7 and 9).
+
 \section{The Invariant Interval}
 Poincaré's invariant \eqref{eq:quadform}, applied to the difference between two events, becomes the central object.
 
@@ -80,6 +82,54 @@ U^\mu = \tdiff{x^\mu}{\tau} = \gamma\,(c,\vect u),\qquad P^\mu = mU^\mu = \Big(\
 \end{equation}
 The relation \eqref{eq:Ep} is now seen to be no more than the statement that the length of $P^\mu$ is invariant: $\eta_{\mu\nu}P^\mu P^\nu = -m^2c^2$. The conservation of energy and the conservation of momentum, separate in Newton's mechanics, become the conservation of a single four-vector.
 
+\subsection{Velocity as an angle}
+The hyperbolae of Figura~\ref{fig:minkowski} do for a change of frame what circles do for a turning of the axes. In 1910 Vladimir Varićak of Zagreb wrote the velocity as a hyperbolic tangent, and in 1911 Alfred Robb of Cambridge gave the new quantity its English name, \emph{rapidity}:
+\begin{equation}
+\frac{v}{c} = \tanh\varphi,\qquad \gamma = \cosh\varphi,\qquad \gamma\,\frac{v}{c} = \sinh\varphi.\label{eq:rapidity}
+\end{equation}
+The Lorentz transformation \eqref{eq:LT} is then a rotation through the hyperbolic angle $\varphi$,
+\[
+ct' = ct\cosh\varphi - x\sinh\varphi,\qquad x' = x\cosh\varphi - ct\sinh\varphi,
+\]
+and the invariance of the interval is the identity $\cosh^2\varphi - \sinh^2\varphi = 1$, as the invariance of Euclid's distance is $\cos^2\theta + \sin^2\theta = 1$.
+
+\begin{theorema}
+Rapidities along one line add: $\varphi_w = \varphi_u + \varphi_v$.
+\end{theorema}
+\begin{proof}
+Put $u/c = \tanh\varphi_u$ and $v/c = \tanh\varphi_v$ in \eqref{eq:veladd}:
+\[
+\frac{w}{c} = \frac{\tanh\varphi_u + \tanh\varphi_v}{1 + \tanh\varphi_u\tanh\varphi_v} = \tanh(\varphi_u + \varphi_v).\qedhere
+\]
+\end{proof}
+\fonsnote{\cite{varicak1910}, pp.~93--96 (the substitution $v/c = \operatorname{th} u$, and the addition theorem as a triangle in Lobachevsky's plane); \cite{robb1911}, p.~9 (the definition and the name) and p.~29 (rapidities in one line add).}{Einstein's rule for combining velocities looks strange only because velocity is the wrong thing to add, as slopes are the wrong thing to add when one ramp is set upon another: it is the angles that add. Rapidity may grow without limit; the velocity, its hyperbolic tangent, approaches $c$ and never reaches it.}
+
+\begin{exemplum}{the two rockets again}
+In the example of Chapter~\ref{ch:einstein} a rocket moving at $0.8c$ fires a probe forward at $0.8c$. Each rapidity is $\operatorname{artanh} 0.8 = 1.0986$; their sum is $2.1972$; and $\tanh 2.1972 = 0.976$, as before. Each further equal push adds the same rapidity and ever less velocity (Figura~\ref{fig:rapidity}).
+\end{exemplum}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=2.35cm,y=2.9cm]
+  \draw[arr,ink] (0,0) -- (3.0,0) node[right,font=\small] {$\varphi$};
+  \draw[arr,ink] (0,0) -- (0,1.2) node[above,font=\small] {$v/c$};
+  \draw[rubric,thick,dashed] (0,1) -- (2.85,1) node[above left,font=\scriptsize] {light};
+  \draw[faded,densely dotted,thick] (0,0) -- (1.1,1.1) node[right,font=\scriptsize,fill=parchment,inner sep=1pt] {Newton: $v = c\,\varphi$};
+  \draw[ink,very thick,domain=0:2.8,smooth,samples=60,variable=\u] plot (\u,{tanh(\u)});
+  \foreach \u/\l in {0.5493/{0.500},1.0986/{0.800},1.6479/{0.929},2.1972/{0.976}}{
+    \draw[gilt!80!black,thin] (\u,0) -- (\u,{tanh(\u)}) -- (0,{tanh(\u)});
+    \fill[ink] (\u,{tanh(\u)}) circle (1.5pt);}
+  \node[left,font=\scriptsize] at (0,0.5) {$0.500$}; \node[left,font=\scriptsize] at (0,0.8) {$0.800$};
+  \node[left,font=\scriptsize] at (0,0.905) {$0.929$}; \node[left,font=\scriptsize] at (0,1.0) {$0.976$};
+  \foreach \u/\n in {0.5493/1,1.0986/2,1.6479/3,2.1972/4}{\node[below,font=\scriptsize] at (\u,0) {\n};}
+  \node[below,font=\scriptsize\itshape] at (1.37,-0.13) {equal steps of rapidity, each $\operatorname{artanh}\tfrac12 = 0.549$};
+\end{tikzpicture}
+\caption{Velocity against rapidity. Four equal steps of rapidity, each worth $0.5c$ to one starting from rest, carry a body to $0.500$, $0.800$, $0.929$ and $0.976$ of the speed of light. For small $\varphi$ the curve lies along Newton's straight line, where velocities themselves add.}
+\label{fig:rapidity}
+\end{figure}
+
+\subsection{The longest time between two events}
+Proper time belongs to a path, as length does, and two paths between the same events need not have the same amount of it (Figura~\ref{fig:cone}b).
 \begin{figure}[htbp]
 \centering
 
@@ -115,6 +165,16 @@ The relation \eqref{eq:Ep} is now seen to be no more than the statement that the
 \label{fig:cone}
 \end{figure}
 
+\begin{exemplum}{Langevin's traveller}
+At the philosophers' congress of Bologna in April 1911 Paul Langevin put the matter in human terms \cite{langevin1911}. A traveller is shut in a projectile, sent off for a year by his own clock, turned about by a star, and brought home in a second year. If his speed falls short of light's by only one twenty-thousandth, he will find the Earth ``\emph{vieilli de deux cents ans}'' (p.~50). So it is:
+\[
+\beta = 0.99995,\qquad \gamma = \frac{1}{\sqrt{1-\beta^2}} = 100.0,\qquad \Delta t = \gamma\,\Delta\tau = 100.0\times 2\text{ yr} = 200\text{ yr}.
+\]
+Langevin also followed the signals each sends the other. While they separate, each sees the other live more slowly in the ratio $\sqrt{(1+\beta)/(1-\beta)} = 200$; while they approach, faster in the same ratio. The traveller, who turns in the middle of \emph{his} two years, sees one year of the slow signals and one of the fast, and so sees two hundred years of the Earth's history. The Earth sees him turn only when the news arrives, after nearly two centuries: it watches one year of his life in slow motion for two hundred years, and the other in about two days.
+
+The two histories are therefore not alike, and Langevin says why: only the traveller has undergone an acceleration that changed the direction of his velocity. Motion at constant velocity is relative; the turning is not.
+\end{exemplum}
+
 \section{Electrodynamics in Four Dimensions}
 Minkowski (and independently Sommerfeld and von Laue) showed that the electric and magnetic fields are not separate entities but components of a single antisymmetric \emph{field tensor},
 \[
@@ -140,6 +200,10 @@ The Lorentz force \eqref{eq:lorentzforce} becomes $\dd P^\mu/\dd\tau = qF^{\mu}{
 A Minkowski diagram lays out past, present and future world-lines all at once on the page, and some have feared---as Fr.~Ibeas objected in the Spanish debate reported by Fr.~Luis Urbano, O.P.---that Minkowski's four-dimensional interval is ``the tomb of true time'' (\emph{Einstein y Santo Tomás}, ch.~II, art.~6, fifth counter-argument, p.~157) \cite{urbano1926}. St.~Thomas's own account of time supplies the exact distinction needed. Unlike a stone or a horse (\emph{sicut lapis vel equus}), motion has no fixed being all at once in things: outside the soul only the indivisible \emph{now} of motion is actual, while the totality of motion and of time is grasped by the mind comparing the prior disposition of the movable with the posterior (\emph{In IV Phys.}, lect.~23, Leonine n.~5, quoted by Urbano, ch.~II, art.~4, p.~114) \cite{aquinasphys,urbano1926}. Representing a history as a whole in a diagram is therefore legitimate---the human intellect already grasps any stretch of time as a whole when it numbers before and after---but the mathematical representation does not by itself prove that all parts of the world-line exist all at once in reality.
 
 Urbano accordingly reads Minkowski's formula not as an abolition of succession, nor as a fusion of the natures of space and time, but as ``a rational bridge for studying the equivalent magnitudes of space traversed and time taken to traverse it'' (ch.~II, art.~5, fourth conclusion, p.~151). Even Minkowski's Cologne sentence---which Urbano cites verbatim in German and notes that ``the eyes of the metaphysician regard with sympathy''---accords with a thought Urbano calls ``frankly Thomistic'': concrete physical reality is neither empty space nor bare time, each considered in itself being an abstraction, but moving corporeal substance (ch.~II, art.~6, p.~157; cf.\ Chapter~\ref{ch:einstein}).
+
+The ``mystical formula'' is Minkowski's own expression: near the end of his lecture he clothed the postulate in the equation $3\cdot10^5\,\text{km} = \sqrt{-1}\,\text{sec}$ \cite{minkowski1909} (separate ed., p.~11). St.~Thomas had already said on what terms such an equation may be written. To consider motion does not belong to the mathematician, ``\emph{sed tamen principia mathematica ad motum applicari possunt}''---yet mathematical principles can be applied to motion, and the sciences midway between mathematics and natural philosophy treat of the measures of motions (\emph{Super Boetium De Trinitate}, q.~5, a.~3, ad~5) \cite{aquinasboeth}. The formula converts one measure into another; it does not make a second out of kilometres.
+
+The light-cone, for its part, gives a quantity to an old principle. Reporting the case of those who held the world eternal, St.~Thomas grants that ``\emph{causa efficiens quae agit per motum, de necessitate praecedit tempore suum effectum}'': a cause that acts by motion must come before its effect in time, whereas one acting in an instant need not (\emph{S.Th.}\ I, q.~46, a.~2, ad~1) \cite{aquinasst}. The example given there of instantaneous action is illumination, which Rømer afterwards showed to take time (Chapter~\ref{ch:newton}). If no bodily influence outruns light, every bodily cause falls under the first member of the distinction, and the order of cause and effect is the one order of before and after on which all observers agree. The principle is St.~Thomas's; its application to the light-cone is ours.
 \end{thomistica}
 
 \begin{notanda}
