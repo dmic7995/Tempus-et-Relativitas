@@ -49,3 +49,8 @@ Two coherent modes honor the repository's dual-mode aesthetic while keeping stro
 * **Fonts are the site's own** (`docs/fonts/`), the same faces as the PDF. No request goes to a font service unless a pairing is chosen under Aa.
 * **Instruments** are `assets/anatomy/*.html`, copied to `instruments/` by the workflow. To add one, add its entry to `INSTRUMENTS` in `docs/app.js` and two pictures (day, night) to `assets/anatomy/thumbs/`.
 * **Smaller screens:** below 1100px the chapter buttons go to the bottom corner; below 701px the leaves stack.
+* **The scholar's tools** are in `docs/folio.js`, which listens to `app.js` (`ter:ready`, `ter:chapter`, `ter:maths`): search (Ctrl/⌘ K), sources, equations and terms opened in place, plates, *Copy with citation*, notes, place-keeping, chronology.
+* **A passage has an address:** `#read/<id>/p<n>`; sections, equations (`eq-VI.1`), figures (`fig-VI.1`) and sources (`bib-…`) likewise. Citations go to page and paragraph; the page given is the one on which the passage begins.
+* **The first page is written at publication** by `tools/site_index.py`. `docs/sw.js` keeps an offline copy; the network always comes first.
+* **Sizes** come from `--fs-s` to `--fs-3x`, **spacing** from a 4px step. Chosen catalog options are in `.agents/ui-motion.yml`.
+* **Measure it:** `python3 tools/site_score.py <address> --axe axe.min.js` (54 measurements). Run it before and after a change to the site; a score that falls needs a reason.

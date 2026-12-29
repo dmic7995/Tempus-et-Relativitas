@@ -37,6 +37,7 @@
   // Primary branch tabs
   const tabs = [...document.querySelectorAll('.tab')];
   const showTab = (id) => {
+    if (id === 'texts' && ready && !document.querySelector('#reader-host').childElementCount) renderReader();
     tabs.forEach((b) => {
       const on = b.dataset.tab === id;
       b.setAttribute('aria-selected', String(on));
@@ -44,7 +45,7 @@
       if (p) p.hidden = !on;
     });
   };
-  tabs.forEach((b) => b.addEventListener('click', () => { showTab(b.dataset.tab); window.scrollTo(0, 0); syncRoute(); }));
+  tabs.forEach((b) => b.addEventListener('click', () => { showTab(b.dataset.tab); window.scrollTo({ top: 0, behavior: 'instant' }); syncRoute(); }));
   // arrow keys move between the tabs, as in any tab list
   document.addEventListener('keydown', (e) => {
     const tab = e.target.closest?.('[role="tab"]');
@@ -72,20 +73,24 @@
   const showTexts = wireSubtabs('data-texts-tab', 'subpanel');
   let ready = false;   // set once the texts are loaded and drawn; until then the address is left alone
 
-  // Load JSON datasets with cache-busting query so back-end refreshes are picked up
-  const cacheBust = Date.now();
+  // Before the texts arrive the asked-for part is already open, with its outline (styles.css, #reader-host:empty)
+  const preview = () => { if (!ready) showTab({ read: 'texts', notes: 'texts', instruments: 'instruments', progress: 'analytics' }[location.hash.slice(1).split('/')[0]] || 'domus'); };
+  preview();
+  window.addEventListener('hashchange', preview);
+
+  // no-cache: the browser asks whether a file has changed and reuses its copy when it has not
   const loadJson = async (relPath) => {
-    for (const base of ['./' + relPath, '../' + relPath]) {
-      const candidate = `${base}${base.includes('?') ? '&' : '?'}v=${cacheBust}`;
+    for (const base of ['./' + relPath, ...(/^(localhost|127)/.test(location.hostname) || location.protocol === 'file:' ? ['../' + relPath] : [])]) {
+      const candidate = base;
       try {
-        const r = await fetch(candidate, { cache: 'no-store' });
+        const r = await fetch(candidate, { cache: 'no-cache' });
         if (r.ok) return await r.json();
       } catch (_) {}
     }
     return null;
   };
 
-  const [mensura, urbano, recert, bookData, dtData, urbanoLedger, mensuraNotes, uplan, recertA, mensuraText, dtText] = await Promise.all([
+  const [mensura, urbano, recert, bookData, dtData, urbanoLedger, mensuraNotes, uplan, recertA, mensuraText, dtText, apparatus] = await Promise.all([
     loadJson('data/mensura_phases.json'),
     loadJson('data/urbano_status.json'),
     loadJson('data/recertification/manifest.json'),
@@ -96,7 +101,8 @@
     loadJson('data/urbano_phases.json'),
     loadJson('data/recertification/analytics.json'),
     loadJson('pdf/web/mensura_text.json'),
-    loadJson('data/divus_thomas.json')
+    loadJson('data/divus_thomas.json'),
+    loadJson('data/book_apparatus.json')
   ]);
 
   // ---------- Addresses: #domus, #read/<chapter>, #notes, #instruments/<figure>, #progress/<view> ----------
@@ -127,9 +133,11 @@
   }
   function applyRoute() {
     const [head, ...rest] = decodeURIComponent(location.hash.slice(1)).split('/');
-    const arg = rest.join('/');
+    const arg = head === 'read' ? rest[0] : rest.join('/');
+    const place = head === 'read' ? rest.slice(1).join('/') : '';
     if (head === 'main') return;
-    if (location.hash === `#${currentRoute()}`) { afterRoute(); return; }
+    if (place && currentRoute() === `read/${arg}`) { afterRoute(); window.TER.goTo(place); return; }
+    if (location.hash === `#${currentRoute()}`) { showTab(selected('data-tab')); afterRoute(); if (head === 'read') window.scrollTo({ top: 0, behavior: 'instant' }); return; }
     if (head === 'read' || head === 'notes') {
       showTab('texts');
       showTexts(head === 'notes' ? 'treatise-apparatus' : 'bilingual-editions');
@@ -146,8 +154,9 @@
       showTab('analytics');
       if (document.querySelector(`[data-analytics-tab="${CSS.escape(arg)}"]`)) showProgress(arg);
     } else showTab('domus');
-    window.scrollTo(0, 0);
+    window.scrollTo({ top: 0, behavior: 'instant' });
     afterRoute();
+    if (place) window.TER.goTo(place);
   }
 
   // Interactive status, Claude work dispatch & placeholder state
@@ -433,6 +442,8 @@
   };
 
   // The two books on the first page, opened at their contents
+  const READING_KEY = 'ter-reading-v1';
+  const reading = () => { try { return JSON.parse(localStorage.getItem(READING_KEY) || '{}') || {}; } catch (_) { return {}; } };
   const LAST_KEY = 'ter-last-read-v1';
   const lastRead = () => { try { return JSON.parse(localStorage.getItem(LAST_KEY) || 'null') || {}; } catch (_) { return {}; } };
   const renderDomusIndex = () => {
@@ -444,13 +455,14 @@
     const group = (title, items, fn, open) => items.length ? `<details${open ? ' open' : ''}><summary>${title}</summary><ol>${items.map(fn).join('')}</ol></details>` : '';
     const wide = window.matchMedia('(min-width: 701px)').matches;
     const inPart = (part) => mensuraChapters.filter((a) => a.mnp?.part === part);
-    $('#mnp-index').innerHTML = mensuraText
+    const drawn = (el) => $(el).dataset.built === 'yes';
+    if (!drawn('#mnp-index')) $('#mnp-index').innerHTML = mensuraText
       ? group('Part One: the theories, 1600&ndash;1935', inPart('pars1'), mnpLine, wide) + group('Part Two: 1935&ndash;1955, and the appendices', inPart('pars2'), mnpLine, wide)
       : '<p>The chapters are built with the site and could not be loaded here.</p>';
 
     const artLine = (a) => line(a, a.num || '', esc(a.title), '');
     const caps = ['I', 'II', 'III'];
-    $('#urb-index').innerHTML = !bookData ? '<p>The book could not be loaded.</p>'
+    if (!drawn('#urb-index')) $('#urb-index').innerHTML = !bookData ? '<p>The book could not be loaded.</p>'
       : `<ol class="ix-lone">${bookItems.filter((a) => a.id === 'INTRO').map((a) => line(a, '', 'General introduction', '')).join('')}</ol>`
       + (bookData.caps || []).map((c, i) => group(`Chapter ${caps[i]}: ${['space', 'time', 'motion'][i] || esc(c.title)}`, bookItems.filter((a) => (c.arts || []).some((x) => x.id === a.id)), artLine, wide)).join('')
       + group('Appendix: reply to a critic', bookItems.filter((a) => /^AP/.test(a.id)), artLine, false)
@@ -459,10 +471,19 @@
     const last = lastRead();
     const resume = (el, which) => {
       const item = last[which] && allReaderEntries.find((a) => a.id === last[which]);
-      if (item) $(el).innerHTML = `<a class="btn-primary" href="#read/${esc(item.id)}">Continue: ${esc(item.mnp ? item.title : (item.id === 'INTRO' ? 'General introduction' : item.title))}</a>`;
+      if (item) $(el).innerHTML = `<a class="btn-primary" href="#read/${esc(item.id)}${reading()[item.id]?.at ? `/${esc(reading()[item.id].at)}` : ''}">Continue: ${esc(item.mnp ? item.title : (item.id === 'INTRO' ? 'General introduction' : item.title))}</a>`;
     };
     resume('#mnp-act', 'mnp');
     resume('#urb-act', 'urb');
+    // how much of each chapter has been read
+    const seen = reading();
+    document.querySelectorAll('.leaf-index a').forEach((a) => {
+      const pct = seen[a.hash.slice(6)]?.pct || 0;
+      let m = a.querySelector('.ix-r');
+      if (pct < 3) { m?.remove(); return; }
+      if (!m) { m = document.createElement('span'); m.className = 'ix-r'; a.append(m); }
+      m.innerHTML = pct > 94 ? '<svg viewBox="0 0 16 16" width="14" height="14" role="img" aria-label="Read"><path d="M2.500 8.500 6 12l7.500-8"/></svg>' : `${pct}%`;
+    });
   };
 
   // ---------- Instruments ----------
@@ -481,7 +502,19 @@
   const renderInstruments = () => {
     $('#instrument-gallery').innerHTML = INSTRUMENTS.map((i) => `<a class="plate" href="#instruments/${i.slug}">${thumb(i)}<span class="plate-t">${esc(i.name)}</span><span class="plate-y">${esc(i.year)}</span></a>`).join('');
     $('#bench-list').innerHTML = INSTRUMENTS.map((i) => `<a href="#instruments/${i.slug}" data-slug="${i.slug}"><strong>${esc(i.name)}</strong><span>${esc(i.year)}</span></a>`).join('');
-    $('#bench-frame').addEventListener('load', syncInstrumentTheme);
+    $('#bench-frame').addEventListener('load', () => { syncInstrumentTheme(); dressInstrument(); $('#bench-poster').classList.add('gone'); });
+  };
+  // the figures borrow the site's typefaces and accent
+  const dressInstrument = () => {
+    try {
+      const doc = $('#bench-frame').contentDocument;
+      if (!doc?.head || doc.getElementById('ter-dress') || doc.URL === 'about:blank') return;
+      const st = doc.createElement('style');
+      st.id = 'ter-dress';
+      st.textContent = `@font-face{font-family:"EB Garamond";src:url(${new URL('fonts/eb-garamond.woff2', location.href)}) format("woff2");font-weight:400 800}
+        body,button,input,text,.ctrl-btn{font-family:"EB Garamond",Garamond,Georgia,serif!important} input[type=range]{accent-color:#A67C2E} :focus-visible{outline:2px solid #A67C2E;outline-offset:2px}`;
+      doc.head.append(st);
+    } catch (_) {}
   };
   const showInstrument = (slug) => {
     const i = INSTRUMENTS.find((x) => x.slug === slug) || INSTRUMENTS[0];
@@ -491,6 +524,8 @@
     const chap = allReaderEntries.find((a) => a.id === i.chap);
     $('#bench-text').innerHTML = `<h2>${esc(i.name)}</h2><p>${esc(i.text)}</p>${chap ? `<a href="#read/${esc(i.chap)}">Read ${esc(chap.title)}</a>` : ''}`;
     $('#bench-frame').title = i.name;
+    $('#bench-poster').innerHTML = thumb(i);
+    $('#bench-poster').classList.remove('gone');
     // replace, not a new history entry, so Back leaves the page rather than stepping through figures
     const src = new URL(`instruments/${i.file}.html`, location.href).href;
     try { $('#bench-frame').contentWindow.location.replace(src); } catch (_) { $('#bench-frame').src = src; }
@@ -512,7 +547,7 @@
           <div>
             <span class="badge b-part">${esc(modeLabel)}</span>
             <strong>Phase ${esc(claudeDispatch.phase)}: ${esc(claudeDispatch.work)}</strong>
-            <span style="font-size:0.85rem;color:var(--soft);">(${esc(claudeDispatch.triggeredAt)})</span>
+            <span class="ph-hint">(${esc(claudeDispatch.triggeredAt)})</span>
           </div>
           <div class="marker-row">
             <button type="button" class="theme-btn" id="copy-claude-prompt-btn">Copy Prompt</button>
@@ -633,14 +668,14 @@
         $('#uledger-table tbody').innerHTML = rows.map((p) => `
           <tr>
             <td>${esc(p.phase)}</td>
-            <td>${esc(p.work)}${p.reference ? `<div style="font-size:0.85rem;color:var(--soft)">${esc(p.reference)}</div>` : ''}</td>
+            <td>${esc(p.work)}${p.reference ? `<div class="ph-hint">${esc(p.reference)}</div>` : ''}</td>
             <td>${esc(p.part)}</td>
             <td>${esc(p.weight)}</td>
             <td><span class="badge ${stCls(p.status)}">${esc(p.status)}</span></td>
             <td>${esc(p.complete)}%</td>
             <td>${p.open == null ? '—' : esc(p.open)}</td>
-            <td>${esc(p.claimed_by || '—')}${p.branch ? `<div style="font-size:0.85rem;color:var(--soft)">${esc(p.branch)}</div>` : ''}</td>
-            <td>${esc(p.deliverable)}${p.notes ? `<div style="font-size:0.85rem;color:var(--soft)">${esc(p.notes)}</div>` : ''}</td>
+            <td>${esc(p.claimed_by || '—')}${p.branch ? `<div class="ph-hint">${esc(p.branch)}</div>` : ''}</td>
+            <td>${esc(p.deliverable)}${p.notes ? `<div class="ph-hint">${esc(p.notes)}</div>` : ''}</td>
           </tr>`).join('');
       };
       renderULedgerTable();
@@ -761,7 +796,7 @@
       if (sortSel === 'open') order.sort((a, b) => b.open - a.open);
       if (sortSel === 'clean') order.sort((a, b) => (a.clean_word_pct ?? 101) - (b.clean_word_pct ?? 101));
       if (sortSel === 'density') order.sort((a, b) => (b.per_kwords ?? -1) - (a.per_kwords ?? -1));
-      let h = `<thead><tr><th colspan="3"></th>${famSpans.map(([f, n]) => `<th class="ra-fam" colspan="${n}">${f}</th>`).join('')}<th colspan="8"></th></tr>`;
+      let h = `<thead><tr><td colspan="3"></td>${famSpans.map(([f, n]) => `<th class="ra-fam" colspan="${n}">${f}</th>`).join('')}<th colspan="8"></th></tr>`;
       h += `<tr><th>Unit</th><th>Title</th><th>Phase</th>${kinds.map((k) => `<th class="ra-kind" title="${esc(k)}">${RA_KIND_SHORT[k] || k}</th>`).join('')}<th>Open</th><th>Items</th><th>Flagged</th><th>Words (ES)</th><th>EN/ES</th><th>Clean</th><th>/1k words</th><th>Grade</th></tr></thead><tbody>`;
       order.forEach((u) => {
         const ph = Object.entries(u.phases || {}).map(([p, n]) => `${p}${Object.keys(u.phases).length > 1 ? ` (${n})` : ''}`).join(', ') || '—';
@@ -879,11 +914,22 @@
     if (!host) return;
     if (mathJaxTimer) clearTimeout(mathJaxTimer);
     mathJaxTimer = setTimeout(() => {
-      if (!window.MathJax?.typesetPromise) return;
+      if (!window.MathJax?.typesetPromise) {
+        const slot = $('#MathJax-script');
+        if (slot && !slot.dataset.asked) {
+          slot.dataset.asked = 'yes';
+          const s = document.createElement('script');
+          s.async = true; s.src = slot.dataset.src;
+          s.onload = () => window.MathJax.startup.promise.then(typesetReaderMath);
+          document.head.append(s);
+        }
+        return;
+      }
       mathJaxQueue = mathJaxQueue
         .then(() => window.MathJax.startup?.promise)
         .then(() => window.MathJax.typesetPromise([host]))
-        .catch(() => {});
+        .catch(() => {})
+        .then(() => document.dispatchEvent(new Event('ter:maths')));
     }, 60);
   };
 
@@ -900,14 +946,14 @@
   const renderPlaceholders = (chapterId) => {
     const items = placeholders.filter((item) => item.chapterId === chapterId);
     if (!items.length) {
-      phListEl.innerHTML = `<p style="font-size:0.88rem;color:var(--soft);margin:6px 0 0;">No placeholders recorded for <strong>${esc(chapterId)}</strong> yet.</p>`;
+      phListEl.innerHTML = `<p class="ph-hint">No notes on this chapter yet. Select a passage to keep it here.</p>`;
       return;
     }
     phListEl.innerHTML = items.map((item) => `
       <div class="placeholder-item">
         <div>
           <span class="badge b-part">${esc(item.kind)}</span>
-          <strong>${esc(item.anchor || chapterId)}</strong> — ${esc(item.note || 'Placeholder')}
+          ${item.at ? `<a href="#read/${esc(item.chapterId)}/${esc(item.at)}">${esc(item.anchor || chapterId)}</a>` : `<strong>${esc(item.anchor || chapterId)}</strong>`}: ${esc(item.note || '')}
         </div>
         <button type="button" class="theme-btn del-ph-btn" data-ph-id="${esc(item.id)}">Remove</button>
       </div>`).join('');
@@ -1076,6 +1122,7 @@
         tb.replaceWith(w); w.append(tb);
       });
       renderPlaceholders(a.id);
+      document.dispatchEvent(new CustomEvent('ter:chapter', { detail: a }));
       typesetReaderMath();
       return;
     }
@@ -1119,12 +1166,16 @@
       return txt ? `<p lang="${lang}">${renderInlineHtml(txt)}</p>` : '';
     };
     const langs = mode === 'both' ? ['es', 'en'] : [mode];
+    let page = '';
     const passage = (x, sIdx) => {
       if (x.k === 'eq' && x.tex) return `<div class="bi-wide">\\[${esc(x.tex)}\\]</div>`;
       if (x.k === 'hr') return '<div class="bi-wide bi-rule" aria-hidden="true">❦</div>';
-      if (x.k === 'fig') return `<div class="bi-wide bi-note">Figure on p. ${esc(x.pg || '')} of the printed article</div>`;
+      const f = x.k === 'fig' && dtText?.figures?.[x.fig];
+      if (f) return `<figure class="bi-wide bi-fig">${f.svg}<figcaption>${esc(mode === 'es' ? (f.cap_es || f.cap) : f.cap)}</figcaption></figure>`;
       if (!x.es && !x.en) return '';
-      return langs.map((l) => `<div class="bi-cell">${cell(x, sIdx, l)}</div>`).join('');
+      const turn = x.pg && String(x.pg) !== page ? `<span class="pg" title="Page ${esc(x.pg)} of the printed text begins at or before this passage"><span class="sr-only">Page </span>${esc(x.pg)}</span>` : '';
+      page = String(x.pg || page);
+      return langs.map((l, n) => `<div class="bi-cell" data-p="${sIdx}" data-pg="${esc(x.pg || '')}">${n ? '' : turn}${cell(x, sIdx, l)}</div>`).join('');
     };
 
     const eqHtml = eqs.length
@@ -1153,10 +1204,11 @@
           ${body.map(passage).join('')}
         </div>
         ${eqHtml}
-        ${fns.length ? `<section class="urb-notes"><h3>${mode === 'es' ? 'Notas' : 'Notes'}</h3>${fns.map((f) => `<p>${renderInlineHtml(mode === 'es' ? f.es : (f.en || f.es))}</p>`).join('')}</section>` : ''}
+        ${fns.length ? `<section class="urb-notes"><h3>${mode === 'es' ? 'Notas' : 'Notes'}</h3>${fns.map((f, n) => `<p id="n${n}">${renderInlineHtml(mode === 'es' ? f.es : (f.en || f.es))}</p>`).join('')}</section>` : ''}
       </article>`;
 
     renderPlaceholders(a.id);
+    document.dispatchEvent(new CustomEvent('ter:chapter', { detail: a }));
     typesetReaderMath();
   };
 
@@ -1200,7 +1252,7 @@
     renderUrbanoLedger();
     renderRecertAnalytics();
     renderUrbano();
-    renderReader();
+    if (ready && !$('#panel-texts').hidden) renderReader();   // otherwise drawn when first opened
     renderDossiers();
   };
 
@@ -1433,6 +1485,16 @@
   renderInstruments();
   renderAllViews();
   ready = true;
+  window.removeEventListener('hashchange', preview);
+  window.TER = {
+    entries: allReaderEntries, chapters: mensuraChapters, book: bookItems, articles: articleItems, instruments: INSTRUMENTS, apparatus, bookData, mensuraText,
+    active: activeItem, step: (d) => stepChapter(d), fullTitle, placeNo, inline: renderInlineHtml, esc, reading, readingKey: READING_KEY, reduce: () => !!reduceMotion?.matches,
+    notes: () => placeholders,
+    addNote: (n) => { placeholders.push({ id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`, kind: 'Bookmark', ...n }); savePlaceholders(); renderPlaceholders(activeItem()?.id); },
+    removeNote: (id) => { placeholders = placeholders.filter((x) => x.id !== id); savePlaceholders(); if (activeItem()) renderPlaceholders(activeItem().id); },
+    goTo: () => {}
+  };
+  document.dispatchEvent(new Event('ter:ready'));
   applyRoute();
   window.addEventListener('hashchange', applyRoute);
   window.addEventListener('popstate', applyRoute);

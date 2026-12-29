@@ -2,10 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Tempus et Relativitas — Mensura &amp; Urbano</title>
   <meta name="description" content="Mensura, Numerus, Pondus, a treatise on relativity and the quantum theory, and Fr. Luis Urbano's Einstein y Santo Tomás (1926) in Spanish and English.">
   <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F6F0E2">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
   <link rel="preload" href="fonts/eb-garamond.woff2" as="font" type="font/woff2" crossorigin>
   <script>try { if (localStorage.getItem('ter-theme') === 'nocturne') document.documentElement.dataset.theme = 'nocturne'; } catch (_) {}</script>
   <script>
@@ -20,13 +24,15 @@
           expval: ['\\langle #1\\rangle', 1], comm: ['[#1,#2]', 2], textup: ['\\text{#1}', 1]
         }
       },
+      startup: { typeset: false },   // app.js loads the engine when a text is opened, and sets that text only
       // Palatino-style mathematics, as in the PDF (mathpazo)
       output: { font: 'mathjax-pagella', displayOverflow: 'scroll' },
       options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
     };
   </script>
-  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-mml-chtml.js"></script>
-  <link rel="stylesheet" href="styles.css?v=20261229a">
+  <!-- the maths engine; app.js starts it when a text is opened -->
+  <script id="MathJax-script" type="text/plain" data-src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-mml-chtml.js"></script>
+  <link rel="stylesheet" href="styles.css?v=20261229b">
   <link rel="stylesheet" href="aesthetics-selector.css?v=20261229a">
 </head>
 <body>
@@ -40,11 +46,15 @@
       <button type="button" class="tab" role="tab" id="tab-analytics" aria-controls="panel-analytics" data-tab="analytics" aria-selected="false">Progress</button>
     </nav>
     <div class="sitebar-tools">
+      <button type="button" class="tool-btn" id="find-open" aria-label="Search the texts" aria-keyshortcuts="Control+K Meta+K">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6"/><path d="m15 15 5 5"/></svg>
+      </button>
       <button type="button" class="tool-btn" id="theme-toggle" aria-label="Switch to Nocturne, the dark theme">
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="moon" d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.500 9.500Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600 7 7M17 17l1.400 1.400M18.400 5.600 17 7M7 17l-1.400 1.400"/></g></svg>
       </button>
       <button type="button" class="tool-btn tool-aa" id="aes-open" aria-label="Colours and type" aria-expanded="false" aria-controls="ter-aes-bar">Aa</button>
     </div>
+    <div id="read-progress" aria-hidden="true"></div>
   </header>
 
   <main class="page-frame" id="main" tabindex="-1">
@@ -71,16 +81,23 @@
           <h2 id="leaf-mnp">Mensura, Numerus, Pondus</h2>
           <p class="leaf-sub">The development of relativity and the quantum theory, 1600&ndash;1935</p>
           <div class="leaf-act" id="mnp-act"><a class="btn-primary" href="#read/MNP-PROEM">Begin with the Proœmium</a></div>
-          <div class="leaf-index" id="mnp-index"></div>
+          <div class="leaf-index" id="mnp-index"><!--MNP-INDEX--></div>
           <p class="leaf-pdf">As typeset: <a href="pdf/Mensura_Numerus_Pondus_Pars_Prima.pdf" target="_blank" rel="noopener">Part One (PDF)</a> <a href="pdf/Mensura_Numerus_Pondus_Pars_Secunda.pdf" target="_blank" rel="noopener">Part Two (PDF)</a></p>
         </article>
         <article class="leaf leaf-recto" aria-labelledby="leaf-urb">
           <h2 id="leaf-urb">Einstein y Santo Tomás</h2>
           <p class="leaf-sub">Fr. Luis Urbano, O.P., 1926. In Spanish, with an English translation</p>
           <div class="leaf-act" id="urb-act"><a class="btn-primary" href="#read/INTRO">Begin with the Introduction</a></div>
-          <div class="leaf-index" id="urb-index"></div>
+          <div class="leaf-index" id="urb-index"><!--URB-INDEX--></div>
         </article>
       </div>
+
+      <section class="chron" aria-labelledby="chron-h">
+        <h2 id="chron-h">Year by year</h2>
+        <p class="shelf-sub">The principal events, from the treatise&rsquo;s own chronology. Choose one to find it in the texts.</p>
+        <div class="chron-axis" id="chron-axis" aria-hidden="true"></div>
+        <ol class="chron-list" id="chron-list" tabindex="0" aria-label="Chronology"></ol>
+      </section>
 
       <section class="shelf" aria-labelledby="shelf-h">
         <h2 id="shelf-h">The instruments</h2>
@@ -101,7 +118,7 @@
         <nav class="bench-list" id="bench-list" aria-label="Choose an instrument"></nav>
         <div class="bench-stage">
           <div class="bench-text" id="bench-text"></div>
-          <iframe id="bench-frame" title="Instrument" loading="lazy"></iframe>
+          <div class="bench-view"><iframe id="bench-frame" title="Instrument"></iframe><div class="bench-poster" id="bench-poster" aria-hidden="true"></div></div>
         </div>
       </div>
     </section>
@@ -131,7 +148,7 @@
             <div class="realtime-progress-meta" id="realtime-progress-meta"></div>
           </div>
           <div class="phase-strip" id="phase-strip" aria-label="Weighted completion by phase"></div>
-          <p style="font-size:0.9rem;color:var(--soft);margin-top:4px;">Each segment is a phase, as wide as its share of the pages. Filled segments are finished.</p>
+          <p class="ph-hint">Each segment is a phase, as wide as its share of the pages. Filled segments are finished.</p>
         </section>
 
         <section class="nested-section">
@@ -169,7 +186,7 @@
           <h2>I. Urbano Edition Ledger<em>Transcription, translation and recertification, weighted by Spanish words handled</em></h2>
           <div class="kpi-grid" id="uledger-kpis"></div>
           <div class="phase-strip" id="uledger-strip" aria-label="Weighted completion by phase"></div>
-          <p style="font-size:0.9rem;color:var(--soft);margin-top:4px;" id="uledger-note"></p>
+          <p class="ph-hint" id="uledger-note"></p>
         </section>
 
         <section class="nested-section">
@@ -379,6 +396,16 @@
       <div class="subpanel" id="subpanel-treatise-apparatus" hidden>
         <h1 class="sr-only">Notes and sources</h1>
         <section class="nested-section">
+          <h2>My notes<em>Kept in this browser. Select any passage while reading to add one</em></h2>
+          <div id="my-notes"></div>
+        </section>
+
+        <section class="nested-section">
+          <h2>Analytical index of the 1926 book<em>Fr. Urbano&rsquo;s own table of matters; each entry opens the page it names</em></h2>
+          <div id="book-index"></div>
+        </section>
+
+        <section class="nested-section">
           <h2>I. Mensura, Numerus, Pondus — Prolegomena &amp; Thomist Stances<em>Seven questions, three Thomist stances (1919–1955), and Notanda pro Philosopho</em></h2>
           <div id="mensura-apparatus-host"></div>
         </section>
@@ -392,7 +419,34 @@
 
   </main>
   <footer class="colophon"><span class="fin" aria-hidden="true">✠</span> Tempus et Relativitas · Anno Domini MMXXVI</footer>
-  <script src="app.js?v=20261229a"></script>
+  <dialog class="find" id="find" aria-label="Search the texts">
+    <form method="dialog" class="find-head">
+      <input type="search" id="find-input" placeholder="Search both books, in any language" aria-label="Search both books" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-controls="find-results">
+      <button class="theme-btn" value="close">Close</button>
+    </form>
+    <p class="find-count" id="find-count" role="status"></p>
+    <div class="find-results" id="find-results"></div>
+  </dialog>
+  <dialog class="plate-view" id="plate-view" aria-label="Figure">
+    <div class="plate-stage" id="plate-stage"></div>
+    <div class="plate-foot">
+      <div class="plate-cap" id="plate-cap"></div>
+      <div class="plate-tools">
+        <button type="button" class="theme-btn" data-plate-do="out" aria-label="Zoom out">&minus;</button>
+        <button type="button" class="theme-btn" data-plate-do="in" aria-label="Zoom in">+</button>
+        <button type="button" class="theme-btn" data-plate-do="close">Close</button>
+      </div>
+    </div>
+  </dialog>
+  <div class="cite-pop" id="cite-pop" popover="auto" role="dialog" aria-label="Reference"></div>
+  <div class="quote-bar" id="quote-bar" role="toolbar" aria-label="Selected passage" hidden>
+    <button type="button" data-quote="cite">Copy with citation</button>
+    <button type="button" data-quote="link">Copy link</button>
+    <button type="button" data-quote="note">Keep as note</button>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="folio.js?v=20261229b"></script>
+  <script src="app.js?v=20261229b"></script>
   <script src="aesthetics-selector.js?v=20261229a" defer></script>
 </body>
 </html>

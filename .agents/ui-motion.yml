@@ -1,0 +1,6 @@
+# Options from ai-skills-library's ui-motion-catalog in use on this site (29 December 2026).
+# Chosen by an exact search over all 84 options against the gaps tools/site_score.py measured; goal weights were a judgement.
+preset: custom
+add: [M5, M6, S2, S7, S13, S14, S15, T3, P1, C1, C2, C3, L1, L3, E5, E6, D6]
+exclude: [M1, M3, D5, C11, C13, S12, G1, G2, G3, G6]
+notes: "A reading site: motion only where it shows where something went. No GSAP; no effects on running text."
